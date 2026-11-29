@@ -308,7 +308,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .spec--w6 { grid-column: span 6; }
 .grain { width: 118px; height: 118px; }
 .grain .husk { fill: none; stroke: var(--ink); stroke-width: 3; stroke-dasharray: 6 6; }
-.grain .core { fill: var(--accent); stroke: var(--ink); stroke-width: 3; }
+.grain .core { fill: var(--accent); stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.grain .husk { stroke-linejoin: round; }
 .scale { position: relative; height: 58px; margin-top: 6px; }
 .scale-line { position: absolute; left: 0; right: 0; top: 30px; border-top: var(--b) solid var(--ink); }
 .scale-tick { position: absolute; top: 24px; width: 3px; height: 15px; background: var(--ink); }

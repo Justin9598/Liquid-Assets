@@ -1,5 +1,5 @@
 // Spec cards (Plan 18 sections 3.2 and 3.4): a big number or word, a label and a one-line meaning. The polishing ratio draws a rice grain
-// with an inner grain scaled to the ratio by area; the SMV draws the sweet-to-dry scale (-15 to +15) with a pin. Everything else is a
+// with a core of the same shape scaled by the square root of the ratio (Plan 19 section 1); the SMV draws the sweet-to-dry scale (-15 to +15) with a pin. Everything else is a
 // plain card. Used by the home page's feature and by the drink page.
 import { termHTML } from './chrome.js';
 import { esc, num } from './util.js';
@@ -25,11 +25,21 @@ const WHY = {
 };
 const polishWhy = (v) => `${num(Math.round((100 - v) * 10) / 10)}% of each rice grain is milled away before brewing.`;
 
-/** The rice grain: a dashed outline for the whole grain and a solid core that holds `v` percent of its area. */
+/** One short Japonica grain, drawn by hand in a 120 by 120 box, standing upright: about 1.7 times as long as it is wide (57 by 96). The
+ * bottom is the rounder, fuller end. The top is narrower and a touch flatter, with a small notch on the left where the germ sits. The
+ * sides bow gently and not alike, so it reads as a grain and not an egg. Its centre is (60, 60). */
+export const GRAIN_PATH = 'M47.5 16.5C54 13 66 13 73 17C83 25 89 44 88 64C87 90 76 108 58 108C40 108 30 91 32 66C33 50 36 38 41 30Q50 27.5 44.5 22C44 20 45 18 47.5 16.5Z';
+export const GRAIN_CENTRE = [60, 60];
+/** The core is the whole grain scaled about its centre by the square root of the polishing ratio: milling removes area, and area goes
+ * with the square of the length. 50 percent gives 0.707 and 70 percent gives 0.837. */
+export const grainScale = (v) => Math.sqrt(Math.max(0, Math.min(100, v)) / 100);
+
+/** The rice grain: a dashed outline for the whole grain and a solid core of the same shape that holds `v` percent of its area. */
 export function grainSVG(v) {
-  const k = Math.sqrt(Math.max(0, Math.min(100, v)) / 100);
+  const k = grainScale(v);
+  const [cx, cy] = GRAIN_CENTRE;
   return `<svg class="grain" viewBox="0 0 120 120" role="img" aria-label="A rice grain milled to ${num(v)} percent">
-<ellipse class="husk" cx="60" cy="60" rx="40" ry="54"/><ellipse class="core" cx="60" cy="60" rx="${(40 * k).toFixed(1)}" ry="${(54 * k).toFixed(1)}"/></svg>`;
+<path class="husk" d="${GRAIN_PATH}"/><path class="core" d="${GRAIN_PATH}" transform="translate(${cx} ${cy}) scale(${+k.toFixed(4)}) translate(${-cx} ${-cy})"/></svg>`;
 }
 
 /** The sweet-to-dry scale from -15 to +15 with a pin. A value outside the range pins at the end. */
