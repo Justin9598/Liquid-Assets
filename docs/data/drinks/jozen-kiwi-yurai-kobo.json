@@ -1,0 +1,72 @@
+{
+ "id": "jozen-kiwi-yurai-kobo",
+ "name": "Kiwi Yurai Kobo by Jozen Junmai (Kiwi-Yeast)",
+ "category": "sake",
+ "sub": "junmai",
+ "producer": {
+  "key": "shirataki-shuzo",
+  "name": "Shirataki Shuzo",
+  "native": "白瀧酒造",
+  "location": "Yuzawa, Niigata, Japan",
+  "founded": 1855,
+  "about": "Shirataki Shuzo is a sake brewery in Yuzawa, in the heavy snow country of Niigata. Brewing began there in 1855 under Minatoya Tosuke, serving travellers and merchants on the old road between Echigo and Edo. The company was incorporated in 1951 and is led by Shintaro Takahashi.",
+  "url": "https://www.jozen.co.jp/"
+ },
+ "abv": 8,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Domestic rice"
+  },
+  {
+   "label": "Yeast",
+   "value": "Kiwi-derived yeast"
+  },
+  {
+   "label": "ABV",
+   "value": 8,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/jozen-kiwi-yurai-kobo-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "jozen-hachimitsu"
+ ],
+ "prev": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+ "next": "koikuma-bear-no-24-and-bear-no-25-kimoto-junma"
+}

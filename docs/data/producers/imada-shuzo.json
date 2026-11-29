@@ -23,20 +23,26 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 1,
+  "drinks": 2,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 1
+  "timesHad": 3
  },
  "drinks": [
   {
    "id": "umifudo-sea-food",
    "category": "sake",
    "sub": "junmai"
+  },
+  {
+   "id": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto",
+   "category": "sake",
+   "sub": "junmai-ginjo"
   }
  ],
  "moreFromRegion": [
-  "enoki-shuzo"
+  "enoki-shuzo",
+  "kirei-shuzo"
  ],
  "lat": 34.344,
  "lon": 132.801,

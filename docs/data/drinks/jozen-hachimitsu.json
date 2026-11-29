@@ -69,7 +69,9 @@
    "h": 1200
   }
  ],
- "moreFromProducer": [],
+ "moreFromProducer": [
+  "jozen-kiwi-yurai-kobo"
+ ],
  "prev": "hakugakusen-mufu",
  "next": "hakutsuru-junmaishu"
 }

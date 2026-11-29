@@ -399,9 +399,9 @@ def map_checks(page, base, tag, full=True):
         probs.append(f"{tag}: clearing the search left place '{s['at']}' {s['crumbs']}")
     page.eval("(() => { const c = document.querySelector('#mcountry'); c.value = 'south-korea'; c.dispatchEvent(new Event('change', { bubbles: true })); })()")
     s = state(page)
-    if s["at"] != "asia/east-asia/south-korea" or s["country"] != "south-korea" or s["tiles"] != 8:
+    if s["at"] != "asia/east-asia/south-korea" or s["country"] != "south-korea" or s["tiles"] != 9:
         probs.append(f"{tag}: choosing South Korea: place '{s['at']}', {s['tiles']} makers")
-    for old, want_at, want_n in (("country=japan", "asia/east-asia/japan", None), ("region=iwate", "asia/east-asia/japan/tohoku/iwate", None), ("country=south-korea", "asia/east-asia/south-korea", 8)):
+    for old, want_at, want_n in (("country=japan", "asia/east-asia/japan", None), ("region=iwate", "asia/east-asia/japan/tohoku/iwate", None), ("country=south-korea", "asia/east-asia/south-korea", 9)):
         go(page, f"#/makers?{old}")
         s = state(page)
         if s["at"] != want_at or (want_n and s["tiles"] != want_n):

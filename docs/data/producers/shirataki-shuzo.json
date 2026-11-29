@@ -27,14 +27,19 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 1,
+  "drinks": 2,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 1
+  "timesHad": 2
  },
  "drinks": [
   {
    "id": "jozen-hachimitsu",
+   "category": "sake",
+   "sub": "junmai"
+  },
+  {
+   "id": "jozen-kiwi-yurai-kobo",
    "category": "sake",
    "sub": "junmai"
   }

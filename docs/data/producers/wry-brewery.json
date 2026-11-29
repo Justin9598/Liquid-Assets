@@ -1,0 +1,39 @@
+{
+ "key": "wry-brewery",
+ "name": "WRY Brewery",
+ "native": null,
+ "location": "Seongsu, Seongdong-gu, Seoul",
+ "region": "Seoul",
+ "country": "South Korea",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "wry-makgeolli",
+   "category": "fermented",
+   "sub": "makgeolli"
+  }
+ ],
+ "moreFromRegion": [],
+ "lat": 37.55,
+ "lon": 127.052,
+ "cid": "south-korea",
+ "prov": "seoul",
+ "provName": "Seoul",
+ "area": null,
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "fermented",
+ "exact": true
+}

@@ -1,0 +1,42 @@
+{
+ "key": "kirei-shuzo",
+ "name": "Kirei Shuzo",
+ "native": null,
+ "location": "Saijo, Higashihiroshima, Hiroshima",
+ "region": "Hiroshima",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "kirei-mannen-junmai-daiginjo-nama-genshu",
+   "category": "sake",
+   "sub": "junmai-daiginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "imada-shuzo",
+  "enoki-shuzo"
+ ],
+ "lat": 34.43,
+ "lon": 132.746,
+ "cid": "japan",
+ "prov": "hiroshima",
+ "provName": "Hiroshima",
+ "area": "chugoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": true
+}

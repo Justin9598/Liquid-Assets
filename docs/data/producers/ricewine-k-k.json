@@ -22,12 +22,27 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 2,
+  "drinks": 6,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 2
+  "timesHad": 6
  },
  "drinks": [
+  {
+   "id": "hinemos-crow-persona-5-royal",
+   "category": "sake",
+   "sub": "ungraded"
+  },
+  {
+   "id": "hinemos-joker-persona-5-royal",
+   "category": "sake",
+   "sub": "ungraded"
+  },
+  {
+   "id": "hinemos-mona-persona-5-royal",
+   "category": "sake",
+   "sub": "ungraded"
+  },
   {
    "id": "hinemos-sanji",
    "category": "sake",
@@ -37,6 +52,11 @@
    "id": "hinemos-shichiji",
    "category": "sake",
    "sub": "junmai"
+  },
+  {
+   "id": "hinemos-violet-persona-5-royal",
+   "category": "sake",
+   "sub": "ungraded"
   }
  ],
  "moreFromRegion": [

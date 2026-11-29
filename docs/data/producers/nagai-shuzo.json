@@ -23,12 +23,17 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 5,
+  "drinks": 6,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 5
+  "timesHad": 6
  },
  "drinks": [
+  {
+   "id": "mizubasho-artist-series-dessert-sake-2022",
+   "category": "sake",
+   "sub": "ungraded"
+  },
   {
    "id": "mizubasho-artist-series-floral-sparkling-2023",
    "category": "sake",

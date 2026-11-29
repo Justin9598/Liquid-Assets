@@ -365,6 +365,7 @@
   "cropBy": "owner"
  },
  "umifudo-sea-food": {
+  "front": "Fukucho Seafood Sparkling (second photo).jpg",
   "labelStatus": "skip",
   "labelSkip": "no usable label (owner)",
   "cropBy": "owner"
@@ -2311,6 +2312,215 @@
  "garage-project-tutaki-haze": {
   "labelStatus": "skip",
   "labelSkip": "poured glass, no label",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "fukucho-hattanso-junmai-ginjo-hybrid-kimoto": {
+  "labelCrop": [
+   0.19,
+   0.51,
+   0.48,
+   0.42
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "grace-cabernet-franc-2015": {
+  "labelCrop": [
+   0.18,
+   0.43,
+   0.66,
+   0.44
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "hinemos-crow-persona-5-royal": {
+  "labelCrop": [
+   0.23,
+   0.07,
+   0.5,
+   0.86
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "hinemos-joker-persona-5-royal": {
+  "labelCrop": [
+   0.33,
+   0.05,
+   0.42,
+   0.86
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "hinemos-mona-persona-5-royal": {
+  "labelCrop": [
+   0.28,
+   0.37,
+   0.42,
+   0.52
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "hinemos-violet-persona-5-royal": {
+  "labelCrop": [
+   0.35,
+   0.2,
+   0.4,
+   0.72
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "jozen-kiwi-yurai-kobo": {
+  "labelCrop": [
+   0.27,
+   0.3,
+   0.53,
+   0.62
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "kirei-mannen-junmai-daiginjo-nama-genshu": {
+  "labelCrop": [
+   0.22,
+   0.46,
+   0.5,
+   0.48
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "koueigiku-hello-aiyama-muroka-nama-genshu": {
+  "labelCrop": [
+   0.27,
+   0.5,
+   0.62,
+   0.42
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "mansakunohana-summer-snowman-junmai-ginjo": {
+  "labelCrop": [
+   0.28,
+   0.46,
+   0.54,
+   0.47
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "mizubasho-artist-series-dessert-sake-2022": {
+  "labelCrop": [
+   0.32,
+   0.37,
+   0.41,
+   0.5
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "nabeshima-tokubetsu-junmai": {
+  "labelCrop": [
+   0.25,
+   0.4,
+   0.47,
+   0.52
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "obuse-clos-de-cacteau-chardonnay-2016": {
+  "labelCrop": [
+   0.18,
+   0.53,
+   0.62,
+   0.45
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "obuse-ordinaire-sauvignon-blanc-2016": {
+  "labelCrop": [
+   0.17,
+   0.53,
+   0.66,
+   0.45
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "rokkon-junmai-ginjo-sapphire": {
+  "labelCrop": [
+   0.29,
+   0.52,
+   0.42,
+   0.45
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "tatenokawa-malolac-junmai-daiginjo": {
+  "labelCrop": [
+   0.26,
+   0.61,
+   0.55,
+   0.3
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "umakara-mansaku-hiyaoroshi": {
+  "labelCrop": [
+   0.28,
+   0.5,
+   0.52,
+   0.45
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "wry-makgeolli": {
+  "labelCrop": [
+   0.26,
+   0.37,
+   0.58,
+   0.53
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto": {
+  "labelCrop": [
+   0.23,
+   0.49,
+   0.52,
+   0.48
+  ],
+  "labelStatus": "ok",
   "cropBy": "shipper",
   "cropCheck": "passed"
  }

@@ -1,0 +1,41 @@
+{
+ "key": "grace-wine",
+ "name": "Grace Wine",
+ "native": null,
+ "location": "Katsunuma, Koshu, Yamanashi",
+ "region": "Yamanashi",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "grace-cabernet-franc-2015",
+   "category": "wine",
+   "sub": "cabernet-franc"
+  }
+ ],
+ "moreFromRegion": [
+  "takenoi-shuzo"
+ ],
+ "lat": 35.666,
+ "lon": 138.714,
+ "cid": "japan",
+ "prov": "yamanashi",
+ "provName": "Yamanashi",
+ "area": "chubu",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "wine",
+ "exact": true
+}

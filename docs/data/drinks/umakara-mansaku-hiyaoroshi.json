@@ -1,0 +1,81 @@
+{
+ "id": "umakara-mansaku-hiyaoroshi",
+ "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+ "category": "sake",
+ "sub": "tokubetsu-junmai",
+ "producer": {
+  "key": "hinomaru-jozo",
+  "name": "Hinomaru Jozo",
+  "native": "日の丸醸造",
+  "location": "Yokote, Akita, Japan",
+  "founded": 1689,
+  "about": "Hinomaru Jozo has brewed in Masuda, Yokote, Akita, since 1689. Its name comes from the sun crest of the Akita domain lords. Wartime restrictions closed it in 1943, and it reopened in 1948.",
+  "url": "https://hinomaru-sake.com/"
+ },
+ "abv": 16,
+ "styles": [
+  "Genshu",
+  "Hiyaoroshi"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Tokubetsu Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 55,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Yeast",
+   "value": "Kyokai No. 9"
+  },
+  {
+   "label": "SMV",
+   "value": 9,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.7
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/umakara-mansaku-hiyaoroshi-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "mansakunohana-junmai-daiginjo-nama-genshu-kame",
+  "mansakunohana-summer-snowman-junmai-ginjo"
+ ],
+ "prev": "taka-tokubetsu-junmai-fukamari",
+ "next": "utama-native-tokubetsu-junmai"
+}

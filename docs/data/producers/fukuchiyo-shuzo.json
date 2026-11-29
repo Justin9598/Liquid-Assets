@@ -24,10 +24,10 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 6,
+  "drinks": 7,
   "categories": 1,
   "favourites": 1,
-  "timesHad": 7
+  "timesHad": 8
  },
  "drinks": [
   {
@@ -59,6 +59,11 @@
    "id": "nabeshima-junmai-ginjo-gohyakumangoku",
    "category": "sake",
    "sub": "junmai-ginjo"
+  },
+  {
+   "id": "nabeshima-tokubetsu-junmai",
+   "category": "sake",
+   "sub": "tokubetsu-junmai"
   }
  ],
  "moreFromRegion": [

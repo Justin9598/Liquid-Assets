@@ -1,0 +1,56 @@
+{
+ "id": "wry-makgeolli",
+ "name": "WRY Makgeolli",
+ "category": "fermented",
+ "sub": "makgeolli",
+ "producer": {
+  "key": "wry-brewery",
+  "name": "WRY Brewery",
+  "native": null,
+  "location": "Seongsu, Seongdong-gu, Seoul, South Korea",
+  "founded": null,
+  "about": null,
+  "url": null
+ },
+ "abv": 9,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Base",
+   "value": "Rice (domestic)"
+  },
+  {
+   "label": "ABV",
+   "value": 9,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/wry-makgeolli-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "traditional-jeju-makgeolli",
+ "next": "93-hwanggeum-gotgan"
+}

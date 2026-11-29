@@ -1,0 +1,41 @@
+{
+ "key": "matsumidori-shuzo",
+ "name": "Matsumidori Shuzo",
+ "native": null,
+ "location": "Hirosaki, Aomori",
+ "region": "Aomori",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "rokkon-junmai-ginjo-sapphire",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "nishida-shuzoten"
+ ],
+ "lat": 40.608,
+ "lon": 140.453,
+ "cid": "japan",
+ "prov": "aomori",
+ "provName": "Aomori",
+ "area": "tohoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": true
+}

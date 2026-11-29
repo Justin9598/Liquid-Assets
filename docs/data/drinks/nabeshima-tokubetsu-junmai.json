@@ -1,0 +1,69 @@
+{
+ "id": "nabeshima-tokubetsu-junmai",
+ "name": "Nabeshima Tokubetsu Junmai",
+ "category": "sake",
+ "sub": "tokubetsu-junmai",
+ "producer": {
+  "key": "fukuchiyo-shuzo",
+  "name": "Fukuchiyo Shuzo",
+  "native": "富久千代酒造",
+  "location": "Kashima, Saga, Japan",
+  "founded": 1923,
+  "about": "Fukuchiyo Shuzo brews Nabeshima in Hamamachi, an old street of clay-walled storehouses in Kashima, Saga, near the Ariake Sea. The brewery was founded in 1923 and marked its centenary in 2023.",
+  "url": "https://nabeshima.biz/"
+ },
+ "abv": 15,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Tokubetsu Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 55,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-27",
+   "size": "60ml Tasting",
+   "where": "Fermenteria by Sake Mama",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/nabeshima-tokubetsu-junmai-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "nabeshima-the-nabeshima-junmai-daiginjo",
+  "nabeshima-blossoms-moon",
+  "nabeshima-harvest-moon-classic",
+  "nabeshima-junmai-daiginjo-aiyama",
+  "nabeshima-junmai-ginjo-akaiwa-omachi",
+  "nabeshima-junmai-ginjo-gohyakumangoku"
+ ],
+ "prev": "nabeshima-harvest-moon-classic",
+ "next": "shizenango-bio-tokubetsu-junmai"
+}

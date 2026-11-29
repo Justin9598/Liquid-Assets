@@ -23,12 +23,17 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 2,
+  "drinks": 3,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 2
+  "timesHad": 4
  },
  "drinks": [
+  {
+   "id": "koueigiku-hello-aiyama-muroka-nama-genshu",
+   "category": "sake",
+   "sub": "ungraded"
+  },
   {
    "id": "koueigiku-hello-omachi-sumizake",
    "category": "sake",

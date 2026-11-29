@@ -25,12 +25,17 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 3,
-  "categories": 1,
+  "drinks": 5,
+  "categories": 2,
   "favourites": 0,
-  "timesHad": 3
+  "timesHad": 5
  },
  "drinks": [
+  {
+   "id": "obuse-clos-de-cacteau-chardonnay-2016",
+   "category": "wine",
+   "sub": "chardonnay"
+  },
   {
    "id": "obuse-jamais-deux-sans-toi",
    "category": "sake",
@@ -40,6 +45,11 @@
    "id": "obuse-numero-six",
    "category": "sake",
    "sub": "junmai-ginjo"
+  },
+  {
+   "id": "obuse-ordinaire-sauvignon-blanc-2016",
+   "category": "wine",
+   "sub": "sauvignon-blanc"
   },
   {
    "id": "obuse-trois",

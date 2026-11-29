@@ -1,0 +1,46 @@
+{
+ "key": "tatenokawa-shuzo",
+ "name": "Tatenokawa Shuzo",
+ "native": null,
+ "location": "Sakata, Yamagata",
+ "region": "Yamagata",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "tatenokawa-malolac-junmai-daiginjo",
+   "category": "sake",
+   "sub": "junmai-daiginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "fuji-shuzo",
+  "kamenoi-shuzo",
+  "kojima-sohonten",
+  "shindo-shuzoten",
+  "takagi-shuzo",
+  "wakanoi-shuzo"
+ ],
+ "lat": 38.904,
+ "lon": 139.946,
+ "cid": "japan",
+ "prov": "yamagata",
+ "provName": "Yamagata",
+ "area": "tohoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": true
+}

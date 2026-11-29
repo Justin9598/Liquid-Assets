@@ -1,0 +1,75 @@
+{
+ "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
+ "name": "Yuho UFO Kioke Junmai Muroka Nama Genshu Kimoto",
+ "category": "sake",
+ "sub": "junmai",
+ "producer": {
+  "key": "mioya-shuzo",
+  "name": "Mioya Shuzo",
+  "native": null,
+  "location": "Hakui, Ishikawa, Japan",
+  "founded": null,
+  "about": null,
+  "url": null
+ },
+ "abv": 17,
+ "styles": [
+  "Muroka",
+  "Nama",
+  "Genshu",
+  "Kimoto"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 62,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Gohyakumangoku (koji), Noto Hikari (kake)"
+  },
+  {
+   "label": "Yeast",
+   "value": "Natural"
+  },
+  {
+   "label": "ABV",
+   "value": 17,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "yoshidagura-u-night-and-dance-junmai",
+ "next": "zaku-g"
+}

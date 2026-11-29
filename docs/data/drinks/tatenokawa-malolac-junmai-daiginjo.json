@@ -1,0 +1,66 @@
+{
+ "id": "tatenokawa-malolac-junmai-daiginjo",
+ "name": "Tatenokawa Malolac Junmai Daiginjo",
+ "category": "sake",
+ "sub": "junmai-daiginjo",
+ "producer": {
+  "key": "tatenokawa-shuzo",
+  "name": "Tatenokawa Shuzo",
+  "native": null,
+  "location": "Sakata, Yamagata, Japan",
+  "founded": null,
+  "about": null,
+  "url": null
+ },
+ "abv": 13,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Dewasansan (Yamagata) 100%"
+  },
+  {
+   "label": "ABV",
+   "value": 13,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/tatenokawa-malolac-junmai-daiginjo-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "suigei-junmai-daiginjo-joh",
+ "next": "tenmei-arabashiri"
+}

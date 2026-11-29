@@ -34,7 +34,9 @@
    "sub": "tokubetsu-junmai"
   }
  ],
- "moreFromRegion": [],
+ "moreFromRegion": [
+  "matsumidori-shuzo"
+ ],
  "lat": 40.857,
  "lon": 140.69,
  "cid": "japan",

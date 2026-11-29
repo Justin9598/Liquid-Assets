@@ -1,0 +1,73 @@
+{
+ "id": "obuse-ordinaire-sauvignon-blanc-2016",
+ "name": "Obuse Ordinaire Sauvignon Blanc 2016",
+ "category": "wine",
+ "sub": "sauvignon-blanc",
+ "producer": {
+  "key": "obuse-winery",
+  "name": "Obuse Winery",
+  "native": "小布施ワイナリー",
+  "location": "Obuse, Nagano, Japan",
+  "founded": 1942,
+  "about": "Obuse Winery was founded by Ichinojo Soga in Obuse, Nagano. Its own history begins in 1942, when it took a wine licence during the war and made mostly cider. A wine writer adds that the building began as a sake brewery in 1842.",
+  "url": "http://obusewinery.com/"
+ },
+ "abv": 12,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Vintage",
+   "value": 2016
+  },
+  {
+   "label": "Grape(s)",
+   "value": "Sauvignon Blanc"
+  },
+  {
+   "label": "Appellation",
+   "value": "Nagano"
+  },
+  {
+   "label": "Colour",
+   "value": "White"
+  },
+  {
+   "label": "ABV",
+   "value": 12,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "100ml Pour"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-27",
+   "size": "100ml Pour",
+   "where": "Fermenteria by Sake Mama",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/obuse-ordinaire-sauvignon-blanc-2016-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "obuse-clos-de-cacteau-chardonnay-2016",
+  "obuse-jamais-deux-sans-toi",
+  "obuse-numero-six",
+  "obuse-trois"
+ ],
+ "prev": "obuse-ordinaire-sauvignon-blanc-2016",
+ "next": "obuse-ordinaire-sauvignon-blanc-2016"
+}

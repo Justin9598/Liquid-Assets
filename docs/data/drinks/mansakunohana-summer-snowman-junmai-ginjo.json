@@ -1,0 +1,84 @@
+{
+ "id": "mansakunohana-summer-snowman-junmai-ginjo",
+ "name": "Mansakunohana Summer Snowman Junmai Ginjo",
+ "category": "sake",
+ "sub": "junmai-ginjo",
+ "producer": {
+  "key": "hinomaru-jozo",
+  "name": "Hinomaru Jozo",
+  "native": "日の丸醸造",
+  "location": "Yokote, Akita, Japan",
+  "founded": 1689,
+  "about": "Hinomaru Jozo has brewed in Masuda, Yokote, Akita, since 1689. Its name comes from the sun crest of the Akita domain lords. Wartime restrictions closed it in 1943, and it reopened in 1948.",
+  "url": "https://hinomaru-sake.com/"
+ },
+ "abv": 16,
+ "styles": [
+  "Genshu"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Ginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Akita Sake Komachi 84%, Yamadanishiki 16%"
+  },
+  {
+   "label": "Yeast",
+   "value": "Akita Yukiguni Yeast (UT-1)"
+  },
+  {
+   "label": "SMV",
+   "value": 0.5,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.5
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/mansakunohana-summer-snowman-junmai-ginjo-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "mansakunohana-junmai-daiginjo-nama-genshu-kame",
+  "umakara-mansaku-hiyaoroshi"
+ ],
+ "prev": "machida-55",
+ "next": "meiho-akagi-junmai-ginjo-nama"
+}

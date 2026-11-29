@@ -49,6 +49,12 @@
  "story": null,
  "visits": [
   {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  },
+  {
    "date": null,
    "size": "60ml Tasting",
    "where": "Isego Honten",
@@ -65,6 +71,7 @@
   }
  ],
  "moreFromProducer": [
+  "koueigiku-hello-aiyama-muroka-nama-genshu",
   "koueigiku-gekka-burai"
  ],
  "prev": "harada-natsu",

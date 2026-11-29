@@ -1,0 +1,60 @@
+{
+ "id": "mizubasho-artist-series-dessert-sake-2022",
+ "name": "Mizubasho Artist Series Dessert Sake 2022",
+ "category": "sake",
+ "sub": "ungraded",
+ "producer": {
+  "key": "nagai-shuzo",
+  "name": "Nagai Shuzo",
+  "native": "永井酒造",
+  "location": "Kawaba, Gunma, Japan",
+  "founded": 1886,
+  "about": "Nagai Shuzo was founded in 1886 in Kawaba, a mountain village in northern Gunma, by Shoji Nagai, who chose the place for its water. Rain and snow on Mount Hotaka filter through the Oze area to reach it, and the family later bought the forest along both banks of the stream to protect it.",
+  "url": "https://nagai-sake.co.jp/"
+ },
+ "abv": 12,
+ "styles": [
+  "Dessert"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "ABV",
+   "value": 12,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "300ml Bottle"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-27",
+   "size": "300ml Bottle",
+   "where": "Fermenteria by Sake Mama",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/mizubasho-artist-series-dessert-sake-2022-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "mizubasho-artist-series-floral-sparkling-2023",
+  "mizubasho-junmai-daiginjo",
+  "mizubasho-junmai-daiginjo-premium",
+  "mizubasho-junmai-ginjo-sparkling-dry",
+  "mizubasho-natsusake-junmai-ginjo-origarami-namachozo"
+ ],
+ "prev": "mimurosugi-dio-abita",
+ "next": "mizubasho-artist-series-floral-sparkling-2023"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "kirei-mannen-junmai-daiginjo-nama-genshu",
+ "name": "Kirei Mannen Junmai Daiginjo Nama Genshu",
+ "category": "sake",
+ "sub": "junmai-daiginjo",
+ "producer": {
+  "key": "kirei-shuzo",
+  "name": "Kirei Shuzo",
+  "native": null,
+  "location": "Saijo, Higashihiroshima, Hiroshima, Japan",
+  "founded": null,
+  "about": null,
+  "url": null
+ },
+ "abv": 17.5,
+ "styles": [
+  "Nama",
+  "Genshu"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Yeast",
+   "value": "Akita No. 4"
+  },
+  {
+   "label": "SMV",
+   "value": 2,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.9
+  },
+  {
+   "label": "ABV",
+   "value": 17.5,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "60ml Tasting",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/kirei-mannen-junmai-daiginjo-nama-genshu-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "kikunotsukasa-innocent-40-junmai-daiginj",
+ "next": "kirinzan-nagareboshi-junmai-daiginjo"
+}

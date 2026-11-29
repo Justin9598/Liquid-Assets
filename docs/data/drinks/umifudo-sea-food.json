@@ -47,6 +47,12 @@
    "size": "720ml Bottle",
    "where": "Taipei Alcohol Fair",
    "note": null
+  },
+  {
+   "date": "2026-11-29",
+   "size": "720ml Bottle",
+   "where": "Sake Matsuri",
+   "note": null
   }
  ],
  "photos": [
@@ -58,7 +64,9 @@
    "h": 1200
   }
  ],
- "moreFromProducer": [],
+ "moreFromProducer": [
+  "fukucho-hattanso-junmai-ginjo-hybrid-kimoto"
+ ],
  "prev": "azumatsuru-minori-kimoto-junmai",
  "next": "gakki-masamune-junjo"
 }

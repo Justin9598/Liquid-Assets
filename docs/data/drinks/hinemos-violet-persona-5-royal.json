@@ -1,0 +1,62 @@
+{
+ "id": "hinemos-violet-persona-5-royal",
+ "name": "HINEMOS Violet Edition (Persona 5 The Royal)",
+ "category": "sake",
+ "sub": "ungraded",
+ "producer": {
+  "key": "ricewine-k-k",
+  "name": "RiceWine K.K.",
+  "native": "株式会社RiceWine",
+  "location": "Odawara, Kanagawa, Japan",
+  "founded": 2019,
+  "about": "RiceWine was founded in Odawara, Kanagawa, in August 2018 by Yuta Sakai, who had worked in web marketing. It has no brewery of its own and sells the HINEMOS brand, whose name means all day.",
+  "url": "https://ricewine.co.jp/"
+ },
+ "abv": 13,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Rice",
+   "value": "Domestic rice 100% (variety not given)"
+  },
+  {
+   "label": "ABV",
+   "value": 13,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "500ml Bottle"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-29",
+   "size": "500ml Bottle",
+   "where": "Sake Matsuri",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/hinemos-violet-persona-5-royal-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "hinemos-crow-persona-5-royal",
+  "hinemos-joker-persona-5-royal",
+  "hinemos-mona-persona-5-royal",
+  "hinemos-sanji",
+  "hinemos-shichiji"
+ ],
+ "prev": "hinemos-mona-persona-5-royal",
+ "next": "jukyu-gattolibero-557-white-cat"
+}

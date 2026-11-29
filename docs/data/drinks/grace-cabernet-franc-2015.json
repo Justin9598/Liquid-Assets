@@ -1,0 +1,72 @@
+{
+ "id": "grace-cabernet-franc-2015",
+ "name": "Grace Cabernet Franc 2015",
+ "category": "wine",
+ "sub": "cabernet-franc",
+ "producer": {
+  "key": "grace-wine",
+  "name": "Grace Wine",
+  "native": null,
+  "location": "Katsunuma, Koshu, Yamanashi, Japan",
+  "founded": null,
+  "about": null,
+  "url": null
+ },
+ "abv": 13,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Vintage",
+   "value": 2015
+  },
+  {
+   "label": "Grape(s)",
+   "value": "Cabernet Franc"
+  },
+  {
+   "label": "Appellation",
+   "value": "GI Yamanashi"
+  },
+  {
+   "label": "Colour",
+   "value": "Red"
+  },
+  {
+   "label": "Oak",
+   "value": "French oak, 18 months"
+  },
+  {
+   "label": "ABV",
+   "value": 13,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "100ml Pour"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-11-27",
+   "size": "100ml Pour",
+   "where": "Fermenteria by Sake Mama",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/grace-cabernet-franc-2015-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "grace-cabernet-franc-2015",
+ "next": "grace-cabernet-franc-2015"
+}

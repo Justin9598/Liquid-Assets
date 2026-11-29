@@ -16,8 +16,8 @@ def test_real_counts(tmp_path):
     res = run(ship, ledger_path=LEDGER, photos_dir=SHIP.parent / "Photos", new_dir=tmp_path / "New", check=True)
     assert res.exit_code == 0, res.issues.errors
     c = res.summary["counts"]
-    assert c["drinks"] == 306
-    assert c["categories"] == {"Sake": 264, "Fermented Beverages": 18, "Umeshu": 3, "Liqueur": 1, "Wine": 8,
+    assert c["drinks"] == 325
+    assert c["categories"] == {"Sake": 279, "Fermented Beverages": 19, "Umeshu": 3, "Liqueur": 1, "Wine": 11,
                                "Spirits": 9, "Cocktails": 3}
     assert c["unshelved"] == 0
-    assert sum(c["categories"].values()) == 306
+    assert sum(c["categories"].values()) == 325

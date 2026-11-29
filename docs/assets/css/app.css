@@ -604,6 +604,7 @@ a.card:hover .card-name, a.card:focus-visible .card-name { color: var(--glow); }
 /* the place sign (Plan 14 section 13.3): a short plank on two little chains, in the map's top-left corner */
 .mm-sign { position: absolute; top: 0; left: 12px; z-index: 8; pointer-events: none; width: max-content; min-width: 18%; max-width: 200px; transform-origin: 50% 0; }
 .mm-sign.right { left: auto; right: 12px; }
+.mm-sign.narrow { min-width: 0; max-width: 34%; }
 .mm-sign[hidden] { display: none; }
 .mm-sign.swing { animation: sign-swing 400ms ease-out; }
 @keyframes sign-swing { from { transform: rotate(6deg); } to { transform: rotate(0); } }

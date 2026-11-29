@@ -311,7 +311,13 @@ ${board(`    <div class="m-controls">
       const r = sg.getBoundingClientRect();
       return [...host.querySelectorAll('.pin-head, .pin-tag.always')].some((e) => { const q = e.getBoundingClientRect(); return q.left < r.right && q.right > r.left && q.top < r.bottom && q.bottom > r.top; });
     };
+    sg.classList.remove('narrow');
     if (hitsPin()) sg.classList.add('right');
+    if (hitsPin()) {                                   // a pin in the middle of a narrow map: wrap the words and try the left corner, then the right
+      sg.classList.remove('right');
+      sg.classList.add('narrow');
+      if (hitsPin()) sg.classList.add('right');
+    }
     if (text.join('/') !== signText) {
       signText = text.join('/');
       sg.classList.remove('swing');
