@@ -45,18 +45,30 @@ export function smvScale(v) {
 export function specCardsHTML(spec, { withTerms = false, skip = ['Size'], max = 12 } = {}) {
   const label = (t) => (withTerms ? termHTML(t) : esc(t));
   const items = (spec || []).filter((it) => !skip.includes(it.label) && it.value != null && it.value !== '').slice(0, max);
-  const cards = [];
+  const polish = []; const smv = []; const plain = [];
   for (const it of items) {
-    if (it.viz === 'polish' && typeof it.value === 'number') {
-      cards.push(`<div class="box spec spec--polish"><div><span class="spec-label">${label(it.label)}</span><div class="spec-value num">${num(it.value)}%</div><p class="spec-why">${esc(polishWhy(it.value))}</p></div>${grainSVG(it.value)}</div>`);
-    } else if (it.viz === 'smv' && typeof it.value === 'number') {
-      cards.push(`<div class="box spec spec--smv"><span class="spec-label">${label('SMV')}</span><div class="spec-value num">${signed(it.value)}</div>${smvScale(it.value)}</div>`);
-    } else {
-      const v = typeof it.value === 'number' ? num(it.value) : String(it.value);
-      const text = typeof it.value !== 'number' && v.length > 9;
-      const why = WHY[it.label]?.(it);
-      cards.push(`<div class="box spec spec--sm"><span class="spec-label">${label(it.label)}</span><div class="spec-value${text ? ' spec-value--text' : ' num'}">${esc(v)}${it.unit ? esc(it.unit) : ''}</div>${why ? `<p class="spec-why">${esc(why)}</p>` : ''}</div>`);
-    }
+    if (it.viz === 'polish' && typeof it.value === 'number') polish.push(it);
+    else if (it.viz === 'smv' && typeof it.value === 'number') smv.push(it);
+    else plain.push(it);
   }
+  // the polish and SMV cards share the first row (3 + 3 columns of 6); a lone one takes the whole row. Plain cards go three to a row, and
+  // a last row of one or two cards stretches, so the grid never has an empty cell.
+  const wide = polish.length + smv.length === 1 ? ' spec--w6' : '';
+  const cards = [];
+  for (const it of polish) {
+    cards.push(`<div class="box spec spec--polish${wide}"><div><span class="spec-label">${label(it.label)}</span><div class="spec-value num">${num(it.value)}%</div><p class="spec-why">${esc(polishWhy(it.value))}</p></div>${grainSVG(it.value)}</div>`);
+  }
+  for (const it of smv) {
+    cards.push(`<div class="box spec spec--smv${wide}"><span class="spec-label">${label('SMV')}</span><div class="spec-value num">${signed(it.value)}</div>${smvScale(it.value)}</div>`);
+  }
+  const rem = plain.length % 3;
+  plain.forEach((it, k) => {
+    const v = typeof it.value === 'number' ? num(it.value) : String(it.value);
+    const text = typeof it.value !== 'number' && v.length > 9;
+    const why = WHY[it.label]?.(it);
+    const last = plain.length - k;
+    const span = rem === 1 && last === 1 ? ' spec--w6' : rem === 2 && last <= 2 ? ' spec--w3' : '';
+    cards.push(`<div class="box spec spec--sm${span}"><span class="spec-label">${label(it.label)}</span><div class="spec-value${text ? ' spec-value--text' : ' num'}">${esc(v)}${it.unit ? esc(it.unit) : ''}</div>${why ? `<p class="spec-why">${esc(why)}</p>` : ''}</div>`);
+  });
   return cards.join('');
 }

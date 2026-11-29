@@ -44,13 +44,9 @@ export function pageHTML({ crumbs, boards, cls = '' }) {
 </div>`;
 }
 
-/** The friendly "empty shelf" page (Plan 02 section 2, Plan 08 section 3.9): one board, then a way back to the bar. */
-export function emptyHTML(message = 'This shelf is empty', crumbs = [{ label: 'Empty shelf' }]) {
-  return pageHTML({
-    crumbs, cls: 'empty',
-    boards: `<div class="empty-wrap">${board(`<h1 class="t-title" tabindex="-1">${esc(message)}</h1><p class="t-body" style="margin-inline:auto">Nothing is standing here.</p>`)}
-  <a class="chalkboard chalkboard--s btn-s" href="#/">Back to the bar</a></div>`,
-  });
+/** The friendly "empty shelf" page: one box, then a way back home. */
+export function emptyHTML(message = 'This shelf is empty') {
+  return `<div class="wrap empty-page"><section class="box"><h1 tabindex="-1">${esc(message)}</h1><p>Nothing is standing here.</p></section><a class="btn" href="#/">Back to home</a></div>`;
 }
 
 // ---- glossary ------------------------------------------------------------------------------------------------
@@ -88,7 +84,7 @@ function openPopover(btn) {
   if (!e) return;
   closePopover();
   popover = document.createElement('div');
-  popover.className = 'popover chalkboard chalkboard--s';
+  popover.className = 'popover box';
   popover.id = 'gl-pop';
   popover.setAttribute('role', 'region');
   popover.setAttribute('aria-label', e.term);
