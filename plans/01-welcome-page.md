@@ -1,5 +1,7 @@
 # Plan 01: Welcome page ("The Bar")
 
+> **Superseded by Plan 18 (2026-11-29).** The illustrated bar (scene, counter menu, shelves on the plate) is retired; the home page is now Plan 18 §3.2. Still in force: the categories and subcategories (§3, §4), the fallback-label rules and the label-photo rules (§15).
+
 Status: **Approved design, revision 3 (2026-10-31):** full-bleed rendered scene and counter menu (§2, §7, §12, §13; §10 Q11–Q12). **Waiting on the owner's images (§12).** Earlier: rustic direction and Liqueur (Q7–Q10). Two ledger updates are needed (§10.1).
 Author: Claude (designer). This is a plan only. Nothing here is built yet.
 Data snapshot: `Drinks Ledger.xlsx` as of 2026-10-30. That's 290 Core rows and 265 unique drinks.

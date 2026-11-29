@@ -1,5 +1,7 @@
 # Plan 17: A real map in chalkboard style (MapLibre and OpenFreeMap)
 
+> **Restyled by Plan 18 (2026-11-29), §3.7 and D6.** The chalk style is replaced by the brutalist map style. Still in force: MapLibre with OpenFreeMap, the levels and framing, the overlays and the SVG fallback.
+
 Status: **Approved by the owner (2026-11-23): "Approve, build it".** D1 to D6 are confirmed as recommended. The owner first asked for MapLibre with Protomaps, then changed the tile source (2026-11-23): "use OpenFreeMap, update the plan". No push without the owner's word.
 
 ## 1. Brief

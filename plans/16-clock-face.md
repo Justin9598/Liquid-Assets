@@ -1,5 +1,7 @@
 # Plan 16: The new clock face
 
+> **Superseded by Plan 18 (2026-11-29).** The clock is retired with the bar scene; nothing in this plan is live.
+
 Status: **Approved by the owner (2026-11-15): "use the new clock face too".** No push without the owner's word.
 
 ## 1. Brief

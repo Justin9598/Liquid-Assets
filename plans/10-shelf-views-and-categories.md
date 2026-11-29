@@ -1,5 +1,7 @@
 # Plan 10: New categories, shelf views, the reset clock and front-only photos
 
+> **Superseded in part by Plan 18 (2026-11-29).** The shelf views on the bar and the reset clock are retired. Still in force: the categories, the subcategory pages' data and front-only photos (§7).
+
 Status: **Approved by the owner (2026-11-03).** Built by the shipper; no push without the owner's word.
 
 This changes the welcome page (Plans 01 and 07), the category tree (Plan 01 §4), and the drink page photos (Plan 03). It applies on every page size, under the Plan 07 §5.3 parity rule.

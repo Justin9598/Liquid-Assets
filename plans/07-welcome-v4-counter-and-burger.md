@@ -1,5 +1,7 @@
 # Plan 07: Welcome page v4: bottle shells, counter displays, burger menu, phone parity
 
+> **Superseded by Plan 18 (2026-11-29).** The counter displays and the burger menu are retired; the About text moved to `#/about`. Still in force: the bottle shells (§2, now per Plan 15) and the counter-pick data (New arrivals, In season), which Plan 18 shows as card rows.
+
 Status: **Approved (owner brief and answers, 2026-11-01).**
 Author: Claude (designer). This is a plan only. The `shipper` implements it.
 Builds on: [Plan 01](01-welcome-page.md) (v3 scene, §15), [Plan 06](06-deployment.md) (Phase 1, welcome page only).
