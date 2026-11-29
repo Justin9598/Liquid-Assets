@@ -66,7 +66,7 @@ export function viewOf(node) {
   return { kind: 'groups', node: eff, makers: eff.own, groups: eff.children };
 }
 
-/** The chalk breadcrumb: World, then each place on the way down. A place with the same name as the one before it is dropped
+/** The breadcrumb: World, then each place on the way down. A place with the same name as the one before it is dropped
  * (South America, then the South America region, then Chile reads "South America > Chile"). */
 export function crumbs(node) {
   const chain = [];

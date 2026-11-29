@@ -164,7 +164,7 @@ export class MapStage {
     this.gCountry.innerHTML = data ? [...data.provinces].sort((a, b) => area(b) - area(a)).map((p) => `<path data-id="${esc(p.id)}" d="${p.d}"/>`).join('') : '';
   }
 
-  /** `has`: countries with makers, hatched lightly. `sel`: the chosen countries or provinces, hatched in glow chalk. */
+  /** `has`: countries with makers, hatched lightly. `sel`: the chosen countries or provinces, hatched in the accent. */
   mark({ has = [], sel = [], edge = [], provSel = [], provAll = false, provHas = [], focus = false } = {}) {
     this.gCountry.classList.toggle('focus', focus);
     const provHasSet = new Set(provHas);
@@ -294,7 +294,7 @@ export class MapStage {
     }
     const make = (it, tip, extra = {}) => {
       const L = it.r + (it.kind === 'group' ? 14 : 10);
-      const tagW = it.tag ? Math.ceil(String(it.name).length * 7.4 + 14) : 0;
+      const tagW = it.tag ? Math.ceil(String(it.name).length * 7.6 + 15) : 0;
       return { it, tip, cx: tip[0] + 0.3 * L, cy: tip[1] - L, bl: it.r, br: it.r, bt: it.r, bb: it.r, tagW, flip: false, ...extra };
     };
     for (const it of items) if (it.kind === 'group' || (it.kind === 'maker' && !stacked.has(it.id))) laid.push(make(it, tipOf(it)));
@@ -344,7 +344,7 @@ export class MapStage {
    * a little farther out, in the first free spot: clear of every head, every other tag, the credit and the edges of the map. */
   placeLostTags(laid) {
     const { W, H } = this;
-    const TH = 26;
+    const TH = 25;
     const head = (l) => (l.obstacle ? { l: l.cx - l.bl, r: l.cx + l.br, t: l.cy - l.bt, b: l.cy + l.bb } : { l: l.cx - l.it.r, r: l.cx + l.it.r, t: l.cy - l.it.r, b: l.cy + l.it.r });
     const tagBox = (l) => {
       if (l.place) return { l: l.cx + l.place.tx, r: l.cx + l.place.tx + l.tagW, t: l.cy + l.place.ty, b: l.cy + l.place.ty + TH };
@@ -354,7 +354,7 @@ export class MapStage {
     const hit = (a, b) => a.l < b.r + 2 && a.r > b.l - 2 && a.t < b.b + 2 && a.b > b.t - 2;
     const wants = laid.filter((l) => !l.obstacle && l.it.kind === 'group' && l.it.tag);
     for (const l of wants.filter((x) => x.noTag)) {
-      const w = Math.ceil(String(l.it.name).length * 7.4 + 14);
+      const w = Math.ceil(String(l.it.name).length * 7.6 + 15);
       const r = l.it.r;
       for (const d of [4, 14, 26, 40, 56, 76]) {
         const o = r + d;
@@ -383,7 +383,7 @@ export class MapStage {
       const tag = it.kind === 'group' || it.kind === 'maker'
         ? `<span class="pin-tag${(l.tagW ? l.flip : l.cx > W / 2) ? ' flip' : ''}${it.tag && !l.noTag ? ' always' : ''}${l.place ? ' placed' : ''}"${l.place ? ` style="left:${(22 + l.place.tx).toFixed(1)}px;top:${(22 + l.place.ty).toFixed(1)}px;right:auto;transform:none"` : ''} aria-hidden="true">${esc(it.name)}</span>` : '';
       let lead = '';
-      if (l.place && l.place.far) {                    // a tag set well away from its pin keeps a thin chalk line back to it
+      if (l.place && l.place.far) {                    // a tag set well away from its pin keeps a thin line back to it
         const { tx, ty, w } = l.place;
         const nx = Math.min(Math.max(0, tx), tx + w);
         const ny = Math.min(Math.max(0, ty), ty + 26);
@@ -454,7 +454,7 @@ export const FRAME_SKIP = { usa: ['alaska', 'hawaii'], japan: ['okinawa'] };
 const INSET_SKIP = { usa: ['alaska', 'hawaii'] };          // so the continental states fill the inset
 const textW = (s, px) => Math.ceil(String(s).length * px * 0.6) + 8;
 
-/** The province the maker is in, drawn in chalk with its pin, its capital and up to 4 towns of 50,000 or more, a small country
+/** The province the maker is in, drawn with its pin, its capital and up to 4 towns of 50,000 or more, a small country
  * inset in the corner, and words for screen readers. Resolves to true when drawn, false when it could not be (the caller then
  * leaves the map out). */
 export async function drawProvinceMap(host, { p }, opts = {}) {

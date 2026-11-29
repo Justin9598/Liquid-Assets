@@ -30,10 +30,10 @@ export async function mount(root, ctx) {
   const title = `<header class="titleblock titleblock--ink"><h1 tabindex="-1">The Makers</h1><p class="count">${esc(plural(producers.length, 'producer'))}, ${esc(plural(countries.length, 'country', 'countries'))}</p></header>`;
   const mapBoard = `<div class="m-top"><section class="box map-board" aria-label="Map of the makers. The list below does the same job.">
     <div class="mm-bar"><button type="button" class="btn btn--plain btn--small mm-back" id="mm-back">Back</button><nav class="mm-crumbs" aria-label="Place on the map"><ol id="mm-crumbs"></ol></nav><ul class="mm-menu box" id="mm-menu" hidden aria-label="The whole path"></ul></div>
-    <div id="mapbox" class="mm-host"></div>
-    <div class="mm-legend" id="mm-legend" aria-label="Pin colours"></div>
-    <p class="mm-info" id="map-info" aria-live="polite"></p></section>
+    <div id="mapbox" class="mm-host"></div></section>
   <section class="box controls m-side" aria-label="Filters">
+    <p class="mm-info" id="map-info" aria-live="polite"></p>
+    <div class="mm-legend" id="mm-legend" aria-label="Pin colours"></div>
     <div class="m-controls">
       <label class="ctl grow"><span>Search makers</span><input class="input" type="search" id="mq" placeholder="Name, native name or brand" autocomplete="off"></label>
       <label class="ctl"><span>Country</span><select class="select" id="mcountry"><option value="">All</option>${countries.map((c) => `<option value="${esc(c)}">${esc(countryName.get(c))} (${countryCounts.get(c)})</option>`).join('')}</select></label>
@@ -103,7 +103,7 @@ export async function mount(root, ctx) {
       ? `<li aria-current="location"><span class="tag here">${esc(n.label)}</span></li>`
       : `<li><button type="button" class="tag mm-crumb" data-at="${esc(n.path)}">${esc(n.label)}</button></li>`);
     // phones: one line that ends before the Menu button (Plan 14 sections 11.3 and 12.2). Back, then the whole path if it fits, else
-    // "… › Japan › Tohoku", then "… › Tohoku", then just "Tohoku"; the dots open the whole path as a small chalk menu
+    // "… › Japan › Tohoku", then "… › Tohoku", then just "Tohoku"; the dots open the whole path as a small menu
     const dots = '<li><button type="button" class="tag mm-crumb mm-more" id="mm-more" aria-haspopup="true" aria-expanded="false" aria-label="Show the whole path">...</button></li>';
     const tail = (k) => trail.map((n, i) => [n, i]).slice(-k).map(([n, i]) => item(n, i)).join('');
     const ol = $('#mm-crumbs', root);

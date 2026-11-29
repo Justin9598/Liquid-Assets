@@ -1,6 +1,6 @@
 """Plan 17: the real map's files and build checks (the browser checks are in build/tools/smoke_map.py).
 
-The GeoJSON outlines, the chalk style (token colours only, E10), the missing tile source warning (W31), the self-hosted MapLibre,
+The GeoJSON outlines, the brutalist styles (token colours only, E10; Plan 18 section 3.7), the missing tile source warning (W31), the self-hosted MapLibre,
 and the rule that only the Makers page and maker pages load the map code.
 """
 import copy
@@ -56,38 +56,56 @@ def test_fiji_outline_stays_whole_across_180():
     assert max(lons) > 180 and min(lons) > 100          # unwrapped east of 180, not smeared across the whole map
 
 
-def test_style_uses_only_token_colours():
-    style = load(MAPS / "chalk-style.json")
-    tokens = mapstyle.tokens((DOCS / "assets" / "css" / "app.css").read_text(encoding="utf-8"))
-    assert {"slate", "iron", "chalk", "glow"} <= set(tokens)
-    assert mapstyle.colours_in(style), "the style has colours to check"
-    assert mapstyle.bad_colours(style, tokens) == []
-    # E10 would catch a stock colour: both a hex and a function
-    for stock in ("#ff0000", "rgb(27 ,27 ,29)", "hsl(0,0%,21%)", "white"):
-        bad = copy.deepcopy(style)
-        bad["layers"][0]["paint"]["background-color"] = stock
-        assert mapstyle.bad_colours(bad, tokens), stock
-    ok = copy.deepcopy(style)
-    ok["layers"][0]["paint"]["background-color"] = "rgba(242,237,228,0.3)"          # a token, fainter
-    assert mapstyle.bad_colours(ok, tokens) == []
+CSS = DOCS / "assets" / "css" / "brutal.css"
 
 
-def test_style_follows_the_plan():
-    style = load(MAPS / "chalk-style.json")
-    ids = [l["id"] for l in style["layers"]]
-    assert len(ids) == len(set(ids))
-    assert style["sources"]["openmaptiles"]["url"].startswith("https://tiles.openfreemap.org/")
-    assert style["glyphs"].startswith("https://tiles.openfreemap.org/fonts/")
-    assert "place-country" in ids                                    # our overlay layers go in before it
-    by = {l["id"]: l for l in style["layers"]}
-    assert by["background"]["paint"]["background-color"] == "#262a28"          # slate land
-    assert by["water"]["paint"]["fill-color"] == "#1f1c1a"                     # iron sea
-    assert by["boundary-state"]["paint"]["line-dasharray"] == [3, 2] and by["boundary-state"]["minzoom"] == 4
-    assert by["waterway"]["minzoom"] == 6 and by["road-major"]["minzoom"] == 6 and by["road-mid"]["minzoom"] == 9 and by["road-minor"]["minzoom"] == 12
-    layers_used = {l.get("source-layer") for l in style["layers"]} - {None}
-    assert layers_used <= {"water", "waterway", "boundary", "transportation", "place", "landuse"}          # no buildings, landcover, poi, aeroway
-    assert all("railway" not in json.dumps(l) for l in style["layers"])
-    assert all(("name:en" in json.dumps(l["layout"]["text-field"])) for l in style["layers"] if l["type"] == "symbol")
+def test_styles_use_only_token_colours_in_both_themes():
+    for scheme in ("light", "dark"):
+        style = load(MAPS / f"brutal-{scheme}-style.json")
+        tokens = mapstyle.tokens(CSS.read_text(encoding="utf-8"), scheme)
+        assert {"paper", "card", "ink", "sea", "accent"} <= set(tokens)
+        assert mapstyle.colours_in(style), "the style has colours to check"
+        assert mapstyle.bad_colours(style, tokens) == []
+        # E10 would catch a stock colour: both a hex and a function
+        for stock in ("#ff0000", "rgb(27 ,27 ,29)", "hsl(0,0%,21%)", "white"):
+            bad = copy.deepcopy(style)
+            bad["layers"][0]["paint"]["background-color"] = stock
+            assert mapstyle.bad_colours(bad, tokens), stock
+        ink = tokens["ink"]
+        ok = copy.deepcopy(style)
+        ok["layers"][0]["paint"]["background-color"] = f"rgba({ink[0]},{ink[1]},{ink[2]},0.3)"          # a token, fainter
+        assert mapstyle.bad_colours(ok, tokens) == []
+    # the light and dark values differ, and the sea is the paper tinted 6% toward ink
+    light, dark = mapstyle.tokens(CSS.read_text(encoding="utf-8"), "light"), mapstyle.tokens(CSS.read_text(encoding="utf-8"), "dark")
+    assert light["paper"] == (233, 236, 239) and dark["paper"] == (20, 22, 25) and light["ink"] != dark["ink"]
+    for t in (light, dark):
+        tint = tuple(round(p + (i - p) * 0.06) for p, i in zip(t["paper"], t["ink"]))
+        assert all(abs(a - b) <= 1 for a, b in zip(t["sea"], tint)), (t["sea"], tint)
+
+
+def test_styles_follow_plan_18():
+    for scheme in ("light", "dark"):
+        style = load(MAPS / f"brutal-{scheme}-style.json")
+        tokens = mapstyle.tokens(CSS.read_text(encoding="utf-8"), scheme)
+        hx = lambda name: "#%02x%02x%02x" % tokens[name]  # noqa: E731
+        ids = [l["id"] for l in style["layers"]]
+        assert len(ids) == len(set(ids))
+        assert style["sources"]["openmaptiles"]["url"].startswith("https://tiles.openfreemap.org/")
+        assert style["glyphs"].startswith("https://tiles.openfreemap.org/fonts/")
+        assert "place-country" in ids and "park" in ids                  # our overlay layers go in before and after these
+        by = {l["id"]: l for l in style["layers"]}
+        assert by["background"]["paint"]["background-color"] == hx("card")          # land is the card colour
+        assert by["water"]["paint"]["fill-color"] == hx("sea")                      # the sea is the paper tinted toward ink
+        assert by["coastline"]["paint"]["line-color"] == hx("ink") and by["coastline"]["paint"]["line-width"] == 1.6
+        assert by["boundary-country"]["paint"]["line-width"] == 1.6
+        assert by["boundary-state"]["paint"]["line-width"] == 1 and by["boundary-state"]["minzoom"] == 4 and "line-dasharray" not in by["boundary-state"]["paint"]
+        assert "0.45" in by["boundary-state"]["paint"]["line-color"]
+        assert by["waterway"]["minzoom"] == 6 and by["road-major"]["minzoom"] == 6 and by["road-mid"]["minzoom"] == 9 and by["road-minor"]["minzoom"] == 12
+        assert by["place-city"]["paint"]["text-color"] == hx("ink")                  # labels in ink
+        layers_used = {l.get("source-layer") for l in style["layers"]} - {None}
+        assert layers_used <= {"water", "waterway", "boundary", "transportation", "place", "landuse"}          # no buildings, landcover, poi, aeroway
+        assert all(("name:en" in json.dumps(l["layout"]["text-field"])) for l in style["layers"] if l["type"] == "symbol")
+    assert not (MAPS / "chalk-style.json").exists()                          # the chalk style is retired
 
 
 def test_w31_when_there_is_no_tile_source(tmp_path):
@@ -106,9 +124,9 @@ def test_e10_is_raised_for_a_stock_colour(tmp_path):
     docs = tmp_path / "docs"
     (docs / "assets" / "css").mkdir(parents=True)
     (docs / "assets" / "maps").mkdir(parents=True)
-    (docs / "assets" / "css" / "app.css").write_text(":root {\n  --slate: #262a28;\n  --chalk: #f2ede4;\n}\n", encoding="utf-8")
+    (docs / "assets" / "css" / "brutal.css").write_text(":root {\n  --paper: #e9ecef;\n  --ink: #15171a;\n}\n", encoding="utf-8")
     style = {"layers": [{"id": "a", "type": "line", "paint": {"line-color": ["interpolate", ["linear"], ["zoom"], 5, "hsla(0,0%,85%,0.53)", 6, "#000"]}}]}
-    (docs / "assets" / "maps" / "chalk-style.json").write_text(json.dumps(style), encoding="utf-8")
+    (docs / "assets" / "maps" / "brutal-light-style.json").write_text(json.dumps(style), encoding="utf-8")
     content = tmp_path / "content"
     content.mkdir()
     (content / "map-config.json").write_text(json.dumps({"tileSource": "x"}), encoding="utf-8")

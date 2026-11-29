@@ -1,4 +1,4 @@
-"""Plan 07: bottle shells cut from the sheet, counter picks, burger layers and the E06 parity check."""
+"""Plan 07 (kept by Plan 18): bottle shells cut from the sheet and the counter picks."""
 import json
 import re
 import sys
@@ -8,17 +8,12 @@ import numpy as np
 import pytest
 from PIL import Image, ImageDraw
 
-from liquid import burger as burger_mod
 from liquid import counter as counter_mod
 from liquid import scene as scene_mod
 from liquid import shells as shells_mod
 from liquid.common import Issues
 
 SHIP = Path(__file__).resolve().parents[2]
-
-
-def real_scene():
-    return json.loads((SHIP / "content" / "scene.json").read_text(encoding="utf-8"))
 
 
 # ------------------------------------------------------------------ shells
@@ -177,152 +172,3 @@ def test_seasonal_config_is_validated():
     bad = Issues()
     assert not counter_mod.validate_seasonal({"keywords": {"spring": []}, "maxPerCategory": 0}, bad)
     assert all(e["code"] == "E04" for e in bad.errors) and len(bad.errors) == 2
-
-
-# ------------------------------------------------------------------ burger
-
-def _burger_src(path: Path):
-    im = Image.new("RGB", (300, 400), (0, 0, 0))
-    d = ImageDraw.Draw(im)
-    for i, col in enumerate([(200, 120, 40), (60, 160, 50), (130, 60, 40), (220, 170, 90)]):
-        d.rectangle([60, 40 + i * 80, 240, 40 + i * 80 + 76], fill=col)
-    im.save(path)
-
-
-def _burger_cfg():
-    return {"source": "burger", "options": [{"key": k, "label": k.title()} for k in ("bar", "shelves", "makers", "about")],
-            "cuts": [[[0, 118], [300, 118]], [[0, 198], [300, 198]], [[0, 278], [300, 278]]],
-            "plateSplit": [[40, 280], [260, 280], [260, 360], [40, 360]],
-            "mask": {"splitY": 400, "thresholdTop": 16, "thresholdBottom": 46, "plate": {"cx": 150, "cy": 340, "rx": 130, "ry": 30},
-                     "burgerX": [20, 280], "plateTop": 380, "bunX": [20, 280], "bunBottom": 380}}
-
-
-def test_burger_splits_into_one_layer_per_option_in_order(tmp_path):
-    _burger_src(tmp_path / "burger.png")
-    cfg = _burger_cfg()
-    assert burger_mod.validate(cfg, Issues())
-    res = burger_mod.cut(tmp_path / "burger.png", cfg)
-    assert len(res["layers"]) == 4
-    tops = [bb[1] for bb, _ in res["layers"]]
-    assert tops == sorted(tops) and tops[0] <= 45 and 195 <= tops[2] <= 202   # top first, cut where the cuts are
-    assert [round(c) for c in res["centres"]] == sorted(round(c) for c in res["centres"])
-    # layers never overlap by more than the 1 px that hides the seam
-    (_, _, _, b0), (_, y1, _, _) = res["layers"][0][0], res["layers"][1][0]
-    assert b0 - y1 <= 2
-    files = {f"layer{i}": {"1x": f"a{i}", "2x": f"b{i}"} for i in range(4)} | {"plate": {"1x": "p", "2x": "q"}}
-    m = burger_mod.manifest(res, cfg, files)
-    assert [l["key"] for l in m["layers"]] == ["bar", "shelves", "makers", "about"] and m["layers"][0]["cy"] < m["layers"][3]["cy"]
-    for bad in ({"cuts": cfg["cuts"][:2]}, {"cuts": [cfg["cuts"][1], cfg["cuts"][0], cfg["cuts"][2]]}, {"options": cfg["options"][:1]}):
-        issues = Issues()
-        assert not burger_mod.validate({**cfg, **bad}, issues) and issues.errors
-
-
-# ------------------------------------------------------------------ parity (E06) and the real plates
-
-def test_e06_fails_when_bar_tall_exists_without_phone_values():
-    manifest = real_scene()
-    info = {"plates": {"wide": {}, "tall": {}}}
-    ok = Issues()
-    assert scene_mod.check_parity(manifest, info, ok) and not ok.errors
-    del manifest["plates"]["tall"]["counter"]
-    bad = Issues()
-    assert not scene_mod.check_parity(manifest, info, bad) and [e["code"] for e in bad.errors] == ["E06"]
-    none = Issues()                                                         # no tall plate yet: nothing to enforce
-    assert scene_mod.check_parity(manifest, {"plates": {"wide": {}}}, none) and not none.errors
-
-
-def test_real_scene_has_matching_desktop_and_phone_features_and_valid_content():
-    m = real_scene()
-    issues = Issues()
-    assert scene_mod.validate_manifest(m, issues) and not issues.errors
-    wide, tall = m["plates"]["wide"]["counter"], m["plates"]["tall"]["counter"]
-    assert set(wide) - {"shelfX"} <= set(tall) | {"mode"}                   # every desktop counter value has a phone value
-    assert len(m["plates"]["tall"]["shelves"]) == 3 and tall["mode"] == "tabs"
-    cfg = json.loads((SHIP / "content" / "burger.json").read_text(encoding="utf-8"))
-    assert burger_mod.validate(cfg, Issues())
-
-
-# ------------------------------------------------------------------ chalkboards (sections 9 and 10)
-
-def _rgb(h):
-    h = h.lstrip("#")
-    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
-
-
-def _blend(fg, bg, a):
-    return tuple(f * a + b * (1 - a) for f, b in zip(fg, bg))
-
-
-def _lum(c):
-    f = lambda v: (v / 255) / 12.92 if v / 255 <= 0.03928 else (((v / 255) + 0.055) / 1.055) ** 2.4
-    r, g, b = (f(v) for v in c)
-    return 0.2126 * r + 0.7152 * g + 0.0722 * b
-
-
-def _ratio(a, b):
-    la, lb = sorted((_lum(a), _lum(b)), reverse=True)
-    return (la + 0.05) / (lb + 0.05)
-
-
-def test_chalk_on_slate_is_readable_at_every_size_and_state():
-    css = (SHIP / "docs" / "assets" / "css" / "app.css").read_text(encoding="utf-8")
-    chalk = _rgb(re.search(r"--chalk:\s*(#[0-9a-fA-F]{6})", css).group(1))
-    glow = _rgb(re.search(r"--glow:\s*(#[0-9a-fA-F]{6})", css).group(1))
-    slate = _rgb(re.search(r"#262a28", css).group(0))
-    # the faint chalk smudges lighten the slate a little: test against the worst case, the strongest smudge (6%)
-    worst = _blend(chalk, slate, 0.06)
-    cases = {"chalk (L, M and S boards)": 1.0, "Soon at 65%": 0.65, "counts at 70%": 0.7, "inactive tab at 75%": 0.75,
-             "unavailable tag at 55%": 0.55}
-    small = _blend(chalk, slate, 0.03)                          # S boards carry half-strength smudges (peak 3%)
-    for name, alpha in cases.items():
-        for ground, label in ((slate, "slate"), (worst if alpha > 0.55 else small, "slate with smudge")):
-            r = _ratio(_blend(chalk, ground, alpha), ground)
-            assert r >= 4.5, f"{name} on {label}: {r:.2f}:1"
-    for ground in (slate, worst):
-        assert _ratio(glow, ground) >= 4.5
-        for body in ("#e6dfd3", "#d2c8b8"):                                     # About body text and credits
-            assert _ratio(_rgb(body), ground) >= 4.5
-    assert re.search(r"font-family: 'Kalam'; font-style: normal; font-weight: 700", css) and "fonts.googleapis" not in css
-
-
-def test_kalam_is_self_hosted_with_its_licence():
-    fonts = SHIP / "docs" / "assets" / "fonts"
-    for w in (400, 700):
-        for sub in ("latin", "latin-ext"):
-            assert (fonts / f"Kalam-{w}-{sub}.woff2").read_bytes()[:4] == b"wOF2"
-    assert "Indian Type Foundry" in (fonts / "OFL-kalam.txt").read_text(encoding="utf-8")
-    html = (SHIP / "docs" / "index.html").read_text(encoding="utf-8")
-    assert "fonts.googleapis" not in html and "fonts.gstatic" not in html
-
-
-def test_browser_smoke_test_passes_at_all_four_sizes():
-    """Real browser: tags, captions, counter bottles, the burger boards at opacity 1 after a real open (tools/smoke.py)."""
-    sys.path.insert(0, str(SHIP / "build" / "tools"))
-    import smoke
-    if not smoke.edge_path():
-        pytest.skip("no Edge or Chrome to run the smoke test")
-    with smoke.Server() as srv:
-        for w, h in smoke.SIZES:
-            res = smoke.check_size(srv.port, w, h)
-            assert res["ok"], f"{w}x{h}: {res['problems'][:5]}"
-
-
-# ------------------------------------------------------------------ Plan 08: the inner pages in a real browser
-
-def test_phase_2_inner_pages_smoke_in_a_scratch_copy():
-    """Builds Phase 2 in a scratch copy outside Ship/ and checks every inner page type at the four sizes (tools/smoke.py)."""
-    sys.path.insert(0, str(SHIP / "build" / "tools"))
-    import smoke
-    pytest.importorskip("websockets")
-    if not smoke.edge_path():
-        pytest.skip("no Edge or Chrome to run the smoke test")
-    if not (SHIP.parent / "Drinks Ledger.xlsx").exists():
-        pytest.skip("real ledger not available")
-    docs = smoke.make_preview()
-    assert docs is not None
-    smoke.DOCS = docs
-    import smoke_inner
-    with smoke.Server() as srv:
-        problems, _ = smoke_inner.run(f"http://127.0.0.1:{srv.port}")
-        smoke.DOCS = SHIP / "docs"
-    assert not problems, problems[:8]

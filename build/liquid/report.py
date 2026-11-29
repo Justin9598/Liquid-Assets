@@ -18,7 +18,7 @@ CODE_TITLES = {
     "W10": "Category falling back to a single bottle (Type unfilled)", "W11": "Detail row with no matching Core ID",
     "W12": "Count dropped sharply since the last build", "W13": "Optional ledger column or sheet missing",
     "W14": "Ledger is open in Excel", "W15": "Value could not be parsed", "W16": "photo-map entry for an unknown drink",
-    "W17": "Duplicate row", "W18": "Related maker not found", "W20": "Content file missing", "W22": "Maker About text breaks the writing rules", "W23": "Seasonal pin names an unknown drink", "W24": "Maker Sources entry is not a web address", "W25": "Maker coordinates are outside its country", "W26": "Maker placed by its town or region, not its address", "W27": "Maker pin is in a different province from its Region and Location", "W28": "bottles.json names a drink that is not in Core", "W29": "A shell's crop no longer fits its source sheet", "W30": "The clock picture is missing or not square",
+    "W17": "Duplicate row", "W18": "Related maker not found", "W20": "Content file missing", "W22": "Maker About text breaks the writing rules", "W23": "Seasonal pin names an unknown drink", "W24": "Maker Sources entry is not a web address", "W25": "Maker coordinates are outside its country", "W26": "Maker placed by its town or region, not its address", "W27": "Maker pin is in a different province from its Region and Location", "W28": "bottles.json names a drink that is not in Core", "W29": "A shell's crop no longer fits its source sheet",
     "I01": "Empty subcategory hidden", "I02": "No rendered scene images yet", "I03": "Label skipped (not used on bottles)", "W21": "Front photo has no label judgement yet",
 }
 
@@ -193,19 +193,7 @@ def write_report(reports_dir, root, drinks, shelf, photo_map, suggestions, unmat
 
     # 5. scene art and counter picks (Plan 07)
     extras = extras or {}
-    add("<h2>5. Welcome page scene</h2>")
-    for key, title, note in (("shells_sheet", "Shells on the plates",
-                              "Each cut-out standing on the lowest shelf of the wide plate and the third shelf of the tall plate, enlarged. "
-                              "A dark halo, a missing rim or floor glow would show here."),
-                             ("labels_sheet", "Labels on the shells",
-                              "Every labelled shell wearing a sample label photo, as the page draws it (multiply on paper labels). "
-                              "Each label should sit inside its paper label, with nothing hanging past the bottle."),
-                             ("burger_sheet", "Burger layers",
-                              "Left: the burger on its plate as it rests on the counter. Right: the same layers split apart.")):
-        if extras.get(key):
-            add(f"<h3>{title}</h3><p class='muted'>{note}</p><img style='max-width:100%;border:1px solid #d8ccb3' src='{_rel(extras[key], reports_dir)}' alt=''>")
-        else:
-            add(f"<h3>{title}</h3><p class='muted'>Not made in this run.</p>")
+    add("<h2>5. Bottle shells and counter picks</h2>")
     b = extras.get("bottles")
     if b:
         add("<h3>Drinks by bottle shell</h3><p class='muted'>Edit <code>content/bottles.json</code> to change a drink's shell; "

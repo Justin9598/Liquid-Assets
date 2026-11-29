@@ -188,19 +188,19 @@ def test_js_css_stamping_is_idempotent_and_follows_the_code(tmp_path):
     js.mkdir(parents=True)
     (js / "main.js").write_text("export const a = 1;\n", encoding="utf-8")
     (ship / "docs" / "assets" / "css").mkdir()
-    (ship / "docs" / "assets" / "css" / "app.css").write_text("body{}\n", encoding="utf-8")
+    (ship / "docs" / "assets" / "css" / "brutal.css").write_text("body{}\n", encoding="utf-8")
     index = ship / "docs" / "index.html"
     index.write_text("<html><head>\n<!-- build:assets -->\n<!-- /build:assets -->\n</head></html>\n", encoding="utf-8")
     run(ship)
     first = index.read_text(encoding="utf-8")
     import re
-    v1 = re.search(r"app\.css\?v=(\w+)", first).group(1)
+    v1 = re.search(r"brutal\.css\?v=(\w+)", first).group(1)
     assert f"assets/js/main.js?v={v1}" in first and '"./assets/js/main.js": "./assets/js/main.js?v=' in first
     run(ship)
     assert index.read_text(encoding="utf-8") == first                 # nothing changes on a second run
     (js / "main.js").write_text("export const a = 2;\n", encoding="utf-8")
     run(ship)
-    assert re.search(r"app\.css\?v=(\w+)", index.read_text(encoding="utf-8")).group(1) != v1
+    assert re.search(r"brutal\.css\?v=(\w+)", index.read_text(encoding="utf-8")).group(1) != v1
 
 
 def test_label_pools_only_hold_verified_label_only_crops(tmp_path):
@@ -348,15 +348,6 @@ def test_plan_10_shelf_data_aliases_and_front_only_photos(tmp_path):
     web = sorted(p.name for p in (ship / "docs" / "img" / "web").iterdir())
     assert web and all(n.endswith("-1.webp") for n in web)
     assert [p["kind"] for p in load(ship, "drinks/sake-a.json")["photos"]] == ["front"]
-
-
-def test_the_lower_shelf_capacity_is_measured_and_capped():
-    from liquid import scene as scene_mod
-    P = json.loads((Path(__file__).resolve().parents[2] / "content" / "scene.json").read_text(encoding="utf-8"))["plates"]
-    wide = scene_mod.lower_capacity(P["wide"], "wide", {"sake": {"aspect": 0.33}, "spirits": {"aspect": 0.45}})
-    assert wide["shelves"] == 2 and 1 <= wide["perShelf"] and wide["total"] <= scene_mod.SHELF_VIEW_LIMIT
-    tall = scene_mod.lower_capacity(P["tall"], "tall", {})
-    assert tall["scrolls"] is True and tall["total"] == scene_mod.SHELF_VIEW_LIMIT
 
 
 # ------------------------------------------------------------------ Plan 09 section 7: W22, the maker About-text check

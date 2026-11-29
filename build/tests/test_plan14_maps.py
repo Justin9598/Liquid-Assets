@@ -160,10 +160,11 @@ def test_every_real_maker_gets_a_pin_in_its_own_country():
 def test_pin_maps_in_a_browser_at_all_four_sizes():
     """World down to a prefecture and back up, the fewer-than-10 and one-child rules over the whole tree, no two pin heads
     overlapping at any level, 44px buttons, map and list together, old links, and a map on a maker page in every country."""
-    import smoke
+    import smoke_common as smoke
     import smoke_map
     pytest.importorskip("websockets")
-    if not smoke.edge_path():
+    from cdp import browser_path
+    if not browser_path():
         pytest.skip("no Edge or Chrome to run the smoke test")
     from cdp import Browser
     with smoke.Server() as srv:

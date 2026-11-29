@@ -55,7 +55,7 @@ export function ensureDefs() {
 // ---- label art ---------------------------------------------------------------------------------------------
 
 const CJK_FONT = '"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN","Noto Serif KR","Malgun Gothic",serif';
-const LABEL_FONT = 'Kalam,cursive';
+const LABEL_FONT = 'Archivo,sans-serif';
 
 function wrap(text, maxChars, maxLines) {
   const words = String(text).split(/\s+/).filter(Boolean);

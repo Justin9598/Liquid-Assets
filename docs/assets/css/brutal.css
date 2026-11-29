@@ -213,7 +213,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .tally-track { display: flex; width: max-content; padding-block: 14px; }
 .tally-set { display: flex; gap: 14px; padding-right: 14px; }
 .tally .tag { background: transparent; color: var(--paper); border-color: var(--paper); }
-.tally .tag b { color: var(--fermented); opacity: 1; }
+.tally .tag b { color: var(--accent-ink); opacity: 1; }
 .tally a.tag:hover { background: var(--paper); color: var(--ink); box-shadow: none; transform: none; }
 .tally a.tag:hover b { color: var(--ink); }
 .tally :focus-visible { outline-color: var(--paper); }
@@ -515,9 +515,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .mm-menu[hidden] { display: none; }
 .mm-menu .tag { width: 100%; justify-content: flex-start; }
 .mm-host { width: 100%; height: clamp(320px, 56vh, 580px); }
-.mm-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; font: 700 13px/1.2 var(--mono); min-height: 20px; }
+.mm-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; font: 700 13px/1.2 var(--mono); min-height: 20px; }
 .mm-key { display: inline-flex; align-items: center; gap: 7px; }
-.mm-info { margin-top: 10px; font: 400 15px/1.4 var(--mono); }
+.mm-info { margin: 0; font: 400 15px/1.4 var(--mono); }
 .mm-info b { font-weight: 700; }
 .country-groups { display: grid; gap: 44px; margin-top: 48px; }
 .country-group .group-h { font: 800 clamp(26px, 3.4vw, 40px)/1 var(--display); margin: 0 0 18px; display: flex; align-items: center; gap: 14px; }
@@ -533,7 +533,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .mm-geo .g-world path.has { stroke: var(--ink); }
 .mm-geo .g-world path.sel { stroke: var(--ink); stroke-width: 1.6px; }
 .mm-geo .g-country path { stroke: color-mix(in srgb, var(--ink) 45%, transparent); stroke-width: 1px; fill: var(--card); }
-.mm-geo .g-country.focus path:not(.sel) { stroke: color-mix(in srgb, var(--ink) 30%, transparent); }
+.mm-geo .g-country.focus path:not(.sel) { stroke: color-mix(in srgb, var(--ink) 40%, transparent); }
 .mm-geo .g-country.focus path.sel, .mm-geo .g-country path.sel { stroke: var(--ink); stroke-width: 3px; }
 .mm-pins { position: absolute; inset: 0; pointer-events: none; }
 .mm-pin { position: absolute; width: 44px; height: 44px; padding: 0; margin: 0; border: 0; background: none; border-radius: 0; color: var(--ink); pointer-events: auto; cursor: pointer; z-index: 1; font: inherit; }
@@ -541,7 +541,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .mm-pin:hover, .mm-pin:focus-visible { z-index: 6; }
 .mm-pin:hover .pin-art, .mm-pin:focus-visible .pin-art { transform: translate(-2px, -2px); }
 .mm-pin:focus-visible { outline: 3px solid var(--ink); outline-offset: 0; }
-.mm-pin .pin-tag { position: absolute; left: calc(50% + var(--r) + 6px); top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 120ms; z-index: 2; font: 700 13px/1 var(--mono); padding: 5px 7px; background: var(--card); color: var(--ink); border: 2px solid var(--ink); }
+.mm-pin .pin-tag { position: absolute; left: calc(50% + var(--r) + 6px); top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 120ms; z-index: 2; font: 700 12px/1 var(--mono); padding: 4px 5px; background: var(--card); color: var(--ink); border: 2px solid var(--ink); }
 .mm-pin .pin-tag.flip { left: auto; right: calc(50% + var(--r) + 6px); }
 .mm-pin .pin-tag.always, .mm-pin:hover .pin-tag, .mm-pin:focus-visible .pin-tag { opacity: 1; }
 .mm-pin.fanned { z-index: 4; }
@@ -567,7 +567,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .mm-sign.swing { animation: sign-in 260ms ease-out; }
 @keyframes sign-in { from { transform: translateY(-6px); opacity: 0; } to { transform: none; opacity: 1; } }
 .mm-sign .plank { padding: 6px 12px 7px; background: var(--ink); color: var(--paper); border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--shadow); font: 700 14px/1.15 var(--mono); }
-.mm-sign small { display: block; font: 700 11px/1.1 var(--mono); letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.mm-sign small { display: block; font: 700 13px/1.1 var(--mono); letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
 .mm-sign b { display: block; font: 800 16px/1.15 var(--display); overflow-wrap: anywhere; }
 .mm-sign .plank > b:only-child { text-transform: uppercase; letter-spacing: .06em; }
 .mm-mini { position: relative; width: 100%; height: 256px; }
@@ -581,8 +581,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .mm-inset path { fill: none; stroke: color-mix(in srgb, var(--ink) 60%, transparent); stroke-width: .8px; vector-effect: non-scaling-stroke; }
 .mm-inset path.sel { stroke: var(--ink); stroke-width: 1.6px; }
 @media (max-width: 767px) { .mm-bar { flex-wrap: nowrap; } .mm-crumbs { flex: 1 1 0; min-width: 0; } .mm-crumbs ol { flex-wrap: nowrap; overflow: hidden; } }
-@media (max-width: 560px) { .map-board { padding: 12px; } .mm-host { height: clamp(300px, 52vh, 460px); } }
+@media (max-width: 560px) { .map-board { padding: 12px; } .mm-host { height: clamp(260px, 40vh, 420px); } }
 .mm-sign::before, .mm-sign::after { content: none; }
 .mm-sign .plank { border-radius: 0; text-shadow: none; background-image: none; }
 .m-controls { flex-direction: row; justify-content: flex-start; align-items: end; }
 @media (max-width: 560px) { .m-controls .ctl { flex: 1 1 100%; } .m-controls .select, .m-controls .input { width: 100%; } }
+@media (max-width: 767px) { .mm-host { height: clamp(190px, 36vh, 420px); } .map-board { padding: 12px; } .mm-bar { margin-bottom: 10px; } }

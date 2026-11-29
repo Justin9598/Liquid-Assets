@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 
 from . import assets as assets_mod, bottles as bottles_mod, phase as phase_mod, scene as scene_mod, checks, emit as emit_mod, images, og as og_mod, model, photos as photos_mod, producers as producers_mod
-from . import burger as burger_mod, shell_sheets, counter as counter_mod, maps as maps_mod, report as report_mod, scene_report
+from . import counter as counter_mod, maps as maps_mod, report as report_mod
 from . import cropguard, mapstyle as mapstyle_mod
 from .common import BuildError, Issues
 from .ledger import load_ledger
@@ -138,28 +138,16 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     for src, msg in img_errors:
         issues.error("E05", f"{msg} ({src})")
 
-    # scene plates and shells (Plan 01 section 7.6): read-only from Design/scene, converted into docs/img/scene
-    scene_manifest = content["scene"] = _load_json(content_dir / "scene.json", None, issues, "scene.json", code="W20")
+    # the bottle shells (Plan 15, kept by Plan 18): read-only from Design/scene, converted into docs/img/scene
     scene_sigs = []
-    if scene_manifest and not scene_mod.validate_manifest(scene_manifest, issues):
-        scene_manifest = None
-    if scene_manifest and not issues.errors:
-        shells_cfg = _load_json(content_dir / "shells.json", None, issues, "shells.json", code="W20")
-        if shells_cfg and not scene_mod.validate_shells(shells_cfg, issues):
-            shells_cfg = None
-        if shells_cfg:
-            scene_mod.check_shell_sources(shells_cfg, scene_dir, issues)             # W29
-        scene_mod.check_clock(scene_dir, issues)                                     # W30
-        burger_cfg = _load_json(content_dir / "burger.json", None, issues, "burger.json", code="W20")
-        if burger_cfg and not burger_mod.validate(burger_cfg, issues):
-            burger_cfg = None
+    shells_cfg = _load_json(content_dir / "shells.json", None, issues, "shells.json", code="W20")
+    if shells_cfg and not scene_mod.validate_shells(shells_cfg, issues):
+        shells_cfg = None
+    if shells_cfg and not issues.errors:
+        scene_mod.check_shell_sources(shells_cfg, scene_dir, issues)             # W29
         scene_info, scene_sigs, scene_stats = scene_mod.convert(scene_dir, docs, root / "build" / ".scene-cache.json",
-                                                                 force=force_images, write=not check, shells_cfg=shells_cfg,
-                                                                 burger_cfg=burger_cfg)
-        scene_mod.check_parity(scene_manifest, scene_info, issues)
-        content["scene_data"] = scene_mod.merge(scene_manifest, scene_info)
-        if not content["scene_data"]["ready"]:
-            issues.info("I02", "Design/scene has no plates yet: the page keeps the v2 illustrated scene")
+                                                                 force=force_images, write=not check, shells_cfg=shells_cfg)
+        content["scene_data"] = scene_mod.merge(scene_info)
 
     # S9
     generated = _generated(ledger, ledger_path)
@@ -228,14 +216,9 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
 
     if not check and not issues.errors:
         assets_mod.stamp(docs)                                  # Plan 06 section 7
-        og_mod.generate(docs, root / "build" / "fonts" / "Rye-Regular.ttf")   # Plan 06 section 8
+        og_mod.generate(docs, root / "build" / "fonts")   # Plan 06 section 8
 
-    extras = {"counter": counter_report, "shells_sheet": None, "burger_sheet": None, "labels_sheet": None, "bottles": bottle_report}
-    if not check and not issues.errors and content.get("scene_data", {}).get("ready"):
-        sd = content["scene_data"]
-        extras["shells_sheet"] = shell_sheets.shells_on_plate(docs, sd, reports_dir / "shells-on-plate.png")
-        extras["labels_sheet"] = shell_sheets.labels_on_shells(docs, sd, reports_dir / "labels-on-shells.png")
-        extras["burger_sheet"] = scene_report.burger_layers(docs, sd, reports_dir / "burger-layers.png")
+    extras = {"counter": counter_report, "bottles": bottle_report}
     res.report_path = report_mod.write_report(
         reports_dir, root, drinks, shelf, photo_map, suggestions, unmatched, issues, state, previous,
         photos_dir, new_dir, res.summary, check, extras)

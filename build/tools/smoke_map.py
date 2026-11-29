@@ -11,8 +11,6 @@ The run is in three parts (Plan 17 section 9):
   fallback  no WebGL at all, and tiles that cannot be reached (?maptest=tiles-down): the page must fall back to the SVG map by itself.
 If a machine cannot run WebGL even with the flags, the real part notices (the page falls back) and fails with that said plainly.
 
-smoke_inner.py calls map_checks() and maker_map_checks() too (in a browser without WebGL, so they see the SVG map), so the Phase 2
-smoke test covers the SVG map as before.
 """
 from __future__ import annotations
 
@@ -21,7 +19,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from smoke_inner import SIZES as _SIZES, load, settle, wait_for, wait_ready, go as _go  # noqa: E402
+from smoke_common import SIZES as _SIZES, load, settle, wait_for, wait_ready, go as _go  # noqa: E402
 
 SHIP = Path(__file__).resolve().parents[2]
 QUERY = ""            # "?map=svg" while the svg part runs: it stays in the address, the route changes are in the hash
@@ -73,7 +71,7 @@ MAP_STATE = r"""(() => {
   return {
     pins, overlaps, small, outside, at: host.dataset.at, level: host.dataset.level, kind: host.dataset.kind,
     info: document.querySelector('#map-info').textContent, crumbs: [...document.querySelectorAll('#mm-crumbs li')].map((l) => l.textContent.trim()),
-    count: document.querySelector('#mcount').textContent, tiles: document.querySelectorAll('#mlist .tile').length, hash: location.hash,
+    count: document.querySelector('#mcount').textContent, tiles: document.querySelectorAll('#mlist .maker-row').length, hash: location.hash,
     chip: document.querySelector('#region-chip')?.textContent.trim() || '', back: !document.querySelector('#mm-back').disabled,
     sign: (() => { const g = document.querySelector('.mm-sign'); if (!g) return null; g.getAnimations().forEach((x) => x.finish()); const r = g.getBoundingClientRect(); const pin = [...host.querySelectorAll('.pin-head, .pin-tag.always')].some((e) => { const q = e.getBoundingClientRect(); return q.left < r.right && q.right > r.left && q.top < r.bottom && q.bottom > r.top; });
       return { shown: !g.hidden, words: [...g.querySelectorAll('small, b')].map((e) => e.textContent), hitsPin: pin, right: g.classList.contains('right'), inside: r.left >= hr.left - 1 && r.right <= hr.right + 1 && r.top >= hr.top - 1, font: Math.min(...[...g.querySelectorAll('small, b')].map((e) => parseFloat(getComputedStyle(e).fontSize))), width: r.width }; })(),
@@ -82,7 +80,7 @@ MAP_STATE = r"""(() => {
       let l = 1e9, t = 1e9, r = -1e9, b = -1e9; for (const p of use) { const q = p.getBoundingClientRect(); l = Math.min(l, q.left); t = Math.min(t, q.top); r = Math.max(r, q.right); b = Math.max(b, q.bottom); }
       const strokes = all.map((p) => { const cs = getComputedStyle(p); return [parseFloat(cs.strokeWidth), parseFloat((cs.stroke.match(/[\d.]+\)$/) || ['1)'])[0])]; });
       return { paths: all.length, selN: sel.length, padL: (l - hr.left) / hr.width, padR: (hr.right - r) / hr.width, padT: (t - hr.top) / hr.height, padB: (hr.bottom - b) / hr.height, minStroke: Math.min(...strokes.map((s) => s[0])), minAlpha: Math.min(...strokes.map((s) => s[1])), hatched: all.filter((p) => /url/.test(p.style.fill)).length }; })(),
-    crumbRight: document.querySelector('#mm-crumbs').getBoundingClientRect().right, crumbClipped: (() => { const o = document.querySelector('#mm-crumbs'); return o.scrollWidth > o.clientWidth + 1; })(), menuLeft: (document.querySelector('#chrome') || document.body).getBoundingClientRect().left, crumbText: document.querySelector('#mm-crumbs').textContent,
+    crumbRight: document.querySelector('#mm-crumbs').getBoundingClientRect().right, crumbClipped: (() => { const o = document.querySelector('#mm-crumbs'); return o.scrollWidth > o.clientWidth + 1; })(), menuLeft: document.querySelector('.mm-bar').getBoundingClientRect().right, crumbText: document.querySelector('#mm-crumbs').textContent,
     crumbH: document.querySelector('.mm-bar').getBoundingClientRect().height, more: !!document.querySelector('#mm-more'),
     boardVh: mb.height / innerHeight, sideways: document.documentElement.scrollWidth > innerWidth + 1,
     card: !document.querySelector('#mm-card').hidden, legend: [...document.querySelectorAll('.mm-key')].map((k) => k.textContent.trim()),
@@ -94,7 +92,7 @@ CAPITALS = set()          # maker keys whose province has a capital in the map d
 
 
 def go(page, route):
-    """smoke_inner.go, with one retry: a headless tab now and then goes a few seconds without an animation frame."""
+    """smoke_common.go, with one retry: a headless tab now and then goes a few seconds without an animation frame."""
     try:
         _go(page, route)
     except RuntimeError as e:
@@ -278,7 +276,7 @@ def map_checks(page, base, tag, full=True):
     ids = sorted(p["id"] for p in s["pins"])
     if ids != ["g:asia", "g:europe", "g:north-america", "g:oceania", "g:south-america"]:
         probs.append(f"{tag} World shows pins {ids}")
-    if s["crumbs"] != ["World"] or not s["info"].startswith("Everywhere · "):
+    if s["crumbs"] != ["World"] or not s["info"].startswith("Everywhere: "):
         probs.append(f"{tag} World: crumbs {s['crumbs']}, info '{s['info']}'")
     if phone and s["boardVh"] > 0.55 + 1e-3:
         probs.append(f"{tag}: the map board is {s['boardVh'] * 100:.0f}% of the screen height (at most 55%)")
@@ -299,7 +297,7 @@ def map_checks(page, base, tag, full=True):
             probs.append(f"{tag} {name}: pins {got}, expected {sorted(want)}")
         if f"at={at}" not in s["hash"]:
             probs.append(f"{tag} {name}: the address is {s['hash']}")
-        if s["tiles"] != int(s["count"].split()[0]) or not s["info"].split(" · ")[1].startswith(s["count"]):
+        if s["tiles"] != int(s["count"].split()[0]) or not s["info"].split(": ")[1].startswith(s["count"]):
             probs.append(f"{tag} {name}: list shows {s['tiles']} tiles, count '{s['count']}', info '{s['info']}'")
         if name == "Japan":
             names = sorted(p["label"].split(",")[0] for p in s["pins"])
@@ -308,7 +306,7 @@ def map_checks(page, base, tag, full=True):
         if name == "Tohoku":
             if not all(p["id"].startswith("g:") for p in s["pins"]) or len(s["pins"]) != 6:
                 probs.append(f"{tag} Tohoku: {len(s['pins'])} pins, expected 6 prefecture pins")
-            if "Tohoku" not in s["chip"] or not s["info"].startswith("Tohoku · "):
+            if "Tohoku" not in s["chip"] or not s["info"].startswith("Tohoku: "):
                 probs.append(f"{tag} Tohoku: chip '{s['chip']}', info '{s['info']}'")
     click(page, '.mm-pin[data-id="g:asia/east-asia/japan/tohoku/iwate"]')
     s = state(page)
@@ -374,7 +372,7 @@ def map_checks(page, base, tag, full=True):
     for st in tree["states"]:
         s = open_at(page, st["path"])
         probs += pin_problems(s, f"{tag} {st['path'] or 'World'}")
-        if phone and (s['crumbClipped'] or s['crumbRight'] > s['menuLeft'] - 2):
+        if phone and (s['crumbClipped'] or s['crumbRight'] > s['menuLeft'] + 1):
             probs.append(f"{tag} {st['path'] or 'World'}: the breadcrumb '{s['crumbText']}' runs under the Menu button (ends {s['crumbRight']:.0f}, Menu starts {s['menuLeft']:.0f}) or is clipped")
         if st["kind"] == "groups" and not all(p["id"].startswith("g:") or p["id"].startswith("m:") for p in s["pins"]):
             probs.append(f"{tag} {st['path']}: group view shows {[p['id'] for p in s['pins']][:3]}")
@@ -389,7 +387,7 @@ def map_checks(page, base, tag, full=True):
     page.eval("(() => { const q = document.querySelector('#mq'); q.value = 'akabu'; q.dispatchEvent(new Event('input', { bubbles: true })); })()")
     page.eval("new Promise(r => setTimeout(r, 400))", await_promise=True)
     s = state(page)
-    if s["tiles"] != 1 or s["count"] != "1 maker" or not s["info"].split(" · ")[1].startswith("1 maker") or s["crumbs"][-1] != "Iwate":
+    if s["tiles"] != 1 or s["count"] != "1 maker" or not s["info"].split(": ")[1].startswith("1 maker") or s["crumbs"][-1] != "Iwate":
         probs.append(f"{tag}: search 'akabu': tiles {s['tiles']}, count '{s['count']}', info '{s['info']}', crumbs {s['crumbs']}")
     probs += pin_problems(s, f"{tag} search")
     page.eval("(() => { const q = document.querySelector('#mq'); q.value = ''; q.dispatchEvent(new Event('input', { bubbles: true })); })()")
@@ -599,8 +597,6 @@ def gl_checks(page, base, tag):
         probs.append(f"{tag}: layers missing: {info['layers']}")
     if not info["attribShown"] or not all(w in info["attrib"] for w in ("OpenStreetMap", "OpenFreeMap", "OpenMapTiles", "MapLibre")):
         probs.append(f"{tag}: the credit line is not visible or incomplete: '{info['attrib']}' (shown {info['attribShown']})")
-    if not info["grain"]:
-        probs.append(f"{tag}: no chalk grain over the map")
     if not info["coop"]:
         probs.append(f"{tag}: cooperative gestures are off")
     if info["maxZoom"] > 14.001 or info["minZoom"] > 1.001 or info["copies"]:
@@ -773,7 +769,7 @@ def main():
     ap.add_argument("--only", choices=["real", "svg", "fallback"], default=None)
     ap.add_argument("--sizes", default=None, help="for example 1440x900,375x812")
     a = ap.parse_args()
-    import smoke
+    import smoke_common as smoke
     smoke.DOCS = Path(a.docs)
     sizes = [tuple(int(v) for v in z.split("x")) for z in a.sizes.split(",")] if a.sizes else SIZES
     with smoke.Server() as srv:

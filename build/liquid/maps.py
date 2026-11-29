@@ -128,7 +128,7 @@ class Maps:
         self.by_name = {}
         self._country = {}
         for f in sorted(self.dir.glob("*.json")):
-            if f.name in ("world.json", "chalk-style.json"):          # the style (Plan 17) is not a country file
+            if f.name == "world.json" or f.name.endswith("-style.json"):          # the basemap styles (Plan 17, Plan 18) are not country files
                 continue
             try:
                 head = json.loads(f.read_text(encoding="utf-8"))

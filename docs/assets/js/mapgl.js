@@ -103,7 +103,7 @@ function loadGeo(name) {
   return geoFiles.get(name);
 }
 
-/** The 6 px diagonal chalk line our hatched places use (Plan 17 section 5): a tile whose diagonal runs corner to corner, drawn at
+/** The 6 px diagonal line our hatched places use (Plan 17 section 5, ink in Plan 18): a tile whose diagonal runs corner to corner, drawn at
  * twice the density so it stays sharp. The lines are 6 css px apart. */
 function hatchImage(color) {
   const S = 17;                                            // device px: 8.5 css px across, so the lines stand 6 css px apart
@@ -280,7 +280,7 @@ export class GLStage {
     m.setFilter('ours-prov-sel-line', inIds(provSel));
     m.setFilter('ours-prov-wash', ['!', inIds(provSel)]);
     m.setLayoutProperty('ours-prov-wash', 'visibility', focus && provSel.length ? 'visible' : 'none');
-    this.lineAlpha = this.mini ? 0.35 : focus ? 0.3 : 0.45;
+    this.lineAlpha = this.mini ? 0.45 : focus ? 0.4 : 0.45;
     m.setPaintProperty('ours-prov-line', 'line-opacity', ['case', inIds(provSel), 0, this.lineAlpha]);
     m.setPaintProperty('ours-prov-sel-line', 'line-width', 3);
   }
