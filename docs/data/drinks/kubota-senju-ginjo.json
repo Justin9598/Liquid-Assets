@@ -53,12 +53,14 @@
    "date": "2026-11-15",
    "size": "720ml Bottle",
    "where": "Gift",
+   "place": null,
    "note": null
   },
   {
    "date": null,
    "size": "720ml Bottle",
    "where": "Shopee",
+   "place": "shopee",
    "note": null
   }
  ],

@@ -155,7 +155,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
         dated = sorted([v for v in visits if v["date"]], key=lambda v: v["date"], reverse=True)
         undated = [v for v in visits if not v["date"]]
         ordered_visits = sorted(dated + undated, key=lambda v: v["price"] or 0)
-        visits_out = [{"date": v["date"], "size": v["size"], "where": v["where"],
+        visits_out = [{"date": v["date"], "size": v["size"], "where": v["where"], "place": v.get("place"),
                        "note": v["note"]} for v in ordered_visits]
         entry = photo_map.get(d["id"], {})
         photos = []
@@ -211,6 +211,10 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
         used_terms.add("wset-style tasting")   # caption of the tasting card (Plan 05 section 14)
     glossary = content.get("glossary", {})
     files["glossary.json"] = dumps({k: v for k, v in glossary.items() if k.casefold() in used_terms})
+
+    # ---- places.json (Plan 19 section 2): every place, with the drinks had there. A draft carries ledger facts only.
+    files["places.json"] = dumps([{k: p[k] for k in ("key", "name", "status", "kind", "native", "city", "country", "blurb", "website", "socials",
+                                                     "address", "drinkCount", "first", "last", "visits")} for p in content.get("places", [])])
 
     files["aliases.json"] = dumps({"routes": T.ROUTE_ALIASES, "producers": content.get("aliases", {})})   # Plan 10 section 2.5
 

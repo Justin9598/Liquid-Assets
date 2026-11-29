@@ -1,0 +1,565 @@
+{
+ "_note": "Hand-edited. Drafts show ledger facts only; set status to approved once the write-up is approved. aliases are the exact 'Bought From' strings from the ledger. kind is one of shop, bar, event, brewery, online, travel retail.",
+ "places": [
+  {
+   "key": "mangwoo-makgeolli-bistro",
+   "name": "Mangwoo Makgeolli Bistro",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Mangwoo Makgeolli Bistro"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "woodstock",
+   "name": "Woodstock",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Woodstock"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "mirai-sake-hall",
+   "name": "Mirai Sake Hall",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Mirai Sake Hall"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "shu-kuu-izakaya",
+   "name": "Shu Kuu Izakaya",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Shu Kuu Izakaya"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "inter-rice",
+   "name": "Inter Rice",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Inter Rice"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "sake-hub",
+   "name": "Sake Hub",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Sake Hub"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "omu-nomu",
+   "name": "Omu Nomu",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Omu Nomu"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "changi-airport-duty-free",
+   "name": "Changi Airport Duty Free",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Changi Airport Duty Free"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "dosake-bistro",
+   "name": "DoSake Bistro",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "DoSake Bistro"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "sakerama",
+   "name": "Sakerama",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Sakerama"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "ishop-changi",
+   "name": "iShop Changi",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "iShop Changi"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "suiraku",
+   "name": "Suiraku",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Suiraku"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "isego-honten",
+   "name": "Isego Honten",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Isego Honten"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "fermenteria-by-sake-mama",
+   "name": "Fermenteria by Sake Mama",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Fermenteria by Sake Mama"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "taipei-alcohol-fair",
+   "name": "Taipei Alcohol Fair",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Taipei Alcohol Fair"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "mediya",
+   "name": "Mediya",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Mediya"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "fairprice",
+   "name": "Fairprice",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Fairprice"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "shopee",
+   "name": "Shopee",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Shopee"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "hinemos",
+   "name": "Hinemos",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Hinemos"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "hakkou-cafe",
+   "name": "Hakkou Cafe 日本酒專賣店",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Hakkou Cafe 日本酒專賣店"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "matsui-shuzo",
+   "name": "Matsui Shuzo",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Matsui Shuzo"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "yakitori-yatagarasu-hanare",
+   "name": "Yakitori Yatagarasu / HANARE",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Yakitori Yatagarasu / HANARE"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "gs25",
+   "name": "GS25",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "GS25"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "sake-matsuri",
+   "name": "Sake Matsuri",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Sake Matsuri"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "ripple-sake",
+   "name": "Ripple Sake",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Ripple Sake"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "yaki-soul-izakaya",
+   "name": "Yaki Soul Izakaya",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Yaki Soul Izakaya"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "sukseongdo",
+   "name": "Sukseongdo",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Sukseongdo"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "sg-taps",
+   "name": "SG Taps",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "SG Taps"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "orchid-sake-brewery",
+   "name": "Orchid Sake Brewery",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Orchid Sake Brewery"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "space-box",
+   "name": "Space Box 串梭时空",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Space Box 串梭时空"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "sakanahikaru",
+   "name": "魚光る | SAKANAHIKARU",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "魚光る | SAKANAHIKARU"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "jeju-beer-brewery",
+   "name": "Jeju Beer Brewery 제주맥주 양조장",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Jeju Beer Brewery 제주맥주 양조장"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "kyu-izakaya",
+   "name": "Kyu Izakaya",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Kyu Izakaya"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "shoot-taproom",
+   "name": "Shoot Taproom",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Shoot Taproom"
+   ],
+   "status": "draft"
+  },
+  {
+   "key": "chaos-natural-wine-bar",
+   "name": "Chaos Natural Wine Bar",
+   "native": null,
+   "kind": null,
+   "city": null,
+   "country": null,
+   "blurb": null,
+   "website": null,
+   "socials": [],
+   "address": null,
+   "aliases": [
+    "Chaos Natural Wine Bar"
+   ],
+   "status": "draft"
+  }
+ ]
+}

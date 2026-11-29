@@ -64,7 +64,11 @@ function tastingHTML(t) {
 }
 
 const paragraphs = (text) => String(text).split(/\n\s*\n|\n/).map((p) => p.trim()).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join('');
-const visitText = (v) => [v.date && fmtDate(v.date), v.size && sizeShort(v.size), v.where].filter(Boolean).join(', ');
+/** A visit for The Tab: date, size and where, with the place's name linking to its Shops page (Plan 19 section 2.4). */
+const visitHTML = (v) => {
+  const parts = [v.date && esc(fmtDate(v.date)), v.size && esc(sizeShort(v.size)), v.where && (v.place ? `<a href="#/shop/${encodeURIComponent(v.place)}">${esc(v.where)}</a>` : esc(v.where))].filter(Boolean);
+  return parts.join(', ');
+};
 
 export async function mount(root, ctx) {
   const { ix, id, state } = ctx;
@@ -141,7 +145,7 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
   ${wsetNote ? `<p class="wset muted">${esc(wsetNote)}</p>` : ''}
   <div class="t-grid">${tastingHTML(d.tasting)}</div></section>` : '';
   const story = d.story ? `<section class="block story" aria-labelledby="h-story"><h2 class="sec-h" id="h-story">The story</h2><div class="prose">${paragraphs(d.story)}</div></section>` : '';
-  const visitTags = d.visits.map((v) => `<li class="tag">${esc(visitText(v) || 'A visit')}${v.note ? `, ${esc(v.note)}` : ''}</li>`).join('');
+  const visitTags = d.visits.map((v) => `<li class="tag">${visitHTML(v) || 'A visit'}${v.note ? `, ${esc(v.note)}` : ''}</li>`).join('');
   const hasVisitInfo = d.visits.length > 1 || d.visits[0]?.date || d.visits[0]?.where;
   const tab = hasVisitInfo ? `<section class="block" aria-labelledby="h-tab"><h2 class="sec-h" id="h-tab">The Tab</h2><ul class="tab-list">${visitTags}</ul></section>` : '';
 

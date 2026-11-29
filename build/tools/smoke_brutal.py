@@ -143,6 +143,8 @@ BENTO_JS = r"""
 
 
 class Q(http.server.SimpleHTTPRequestHandler):
+    overrides: dict = {}                   # {"/data/places.json": text}: files the test serves in place of the built ones (fixtures, never published)
+
     def log_message(self, *a):
         pass
 
@@ -151,6 +153,17 @@ class Q(http.server.SimpleHTTPRequestHandler):
             super().handle()
         except OSError:
             pass
+
+    def do_GET(self):
+        body = self.overrides.get(self.path.split("?", 1)[0])
+        if body is None:
+            return super().do_GET()
+        raw = body.encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(raw)))
+        self.end_headers()
+        self.wfile.write(raw)
 
 
 class Quick(socketserver.ThreadingTCPServer):
@@ -162,8 +175,9 @@ class Quick(socketserver.ThreadingTCPServer):
         pass
 
 
-def serve(docs):
-    srv = Quick(("127.0.0.1", 0), functools.partial(Q, directory=str(docs)))
+def serve(docs, overrides=None):
+    handler = type("QO", (Q,), {"overrides": dict(overrides or {})})
+    srv = Quick(("127.0.0.1", 0), functools.partial(handler, directory=str(docs)))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv, f"http://127.0.0.1:{srv.server_address[1]}"
 
@@ -180,7 +194,23 @@ def pick_routes(docs):
     for name, did in (("drink-full", "kirei-mannen-junmai-daiginjo-nama-genshu"), ("drink-nophoto", by_cat("sake", False)), ("drink-wine", by_cat("wine", True))):
         routes[name] = f"drink/{did or full}"
     routes["maker"] = "producer/akabu-shuzo"
+    places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
+    routes["shops"] = "shops"
+    routes["shop"] = f"shop/{places[0]['key']}"                     # the busiest place: a draft, with ledger facts only
     return routes
+
+
+def fixture_routes(docs):
+    """The Shops pages again, with the approved-place fixture served in place of data/places.json (never published)."""
+    places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
+    return {"shops-approved": "shops", "shops-bars": "shops?kind=bar", "shop-approved": f"shop/{places[0]['key']}",
+            "shop-event": f"shop/{places[2]['key']}", "shop-online": f"shop/{places[4]['key']}"}
+
+
+def fixture_overrides(docs):
+    from smoke_fixtures import approved_places
+    real = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
+    return {"/data/places.json": json.dumps(approved_places(real), ensure_ascii=False)}
 
 
 def wait_ready(page, secs=12):
@@ -241,7 +271,9 @@ def run(docs, shots=None, quick=False):
     docs = Path(docs)
     problems: list[str] = []
     routes = pick_routes(docs)
+    froutes = fixture_routes(docs)
     srv, base = serve(docs)
+    fsrv, fbase = serve(docs, fixture_overrides(docs))
     sizes = [(390, 844), (1440, 900)] if quick else SIZES
     if shots:
         shots.mkdir(parents=True, exist_ok=True)
@@ -250,14 +282,16 @@ def run(docs, shots=None, quick=False):
         for (w, h) in sizes:
             for scheme in SCHEMES:
                 page = b.page(w, h, mobile=w < 600, scheme=scheme)
-                for name, route in routes.items():
+                for name, route in {**routes, **froutes}.items():
                     shot = shots if shots and (w, h) in ((1440, 900), (390, 844)) else None
                     try:
-                        check_route(page, base, name, route, w, scheme, problems, shot)
+                        check_route(page, fbase if name in froutes else base, name, route, w, scheme, problems, shot)
                         count += 1
                     except Exception as exc:  # noqa: BLE001
                         problems.append(f"{name} {w}px {scheme}: the check itself failed: {exc}")
                 page.close()
+        from smoke_shops import check_shops
+        problems += check_shops(b, base, fbase, docs)
         # old addresses open the right new page (Plan 18 section 6)
         page = b.page(1440, 900)
         expect = {"sake": ("list", "Sake"), "sake/junmai": ("list", "Junmai"), "drink/kirei-mannen-junmai-daiginjo-nama-genshu": ("drink", "Kirei Mannen"),
@@ -288,6 +322,7 @@ def run(docs, shots=None, quick=False):
     if shots:
         real_map_shots(base, routes, shots)
     srv.shutdown()
+    fsrv.shutdown()
     return problems, count
 
 

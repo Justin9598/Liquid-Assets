@@ -25,7 +25,7 @@ SCHEMAS = {
                      "about": "s?", "url": "s?"},
         "abv": "n?", "styles": ["s"], "favourite": "b", "rating": "n?",
         "spec": [{"label": "s", "value": "any"}], "tasting": "any", "story": "s?",
-        "visits": [{"date": "s?", "size": "s?", "where": "s?", "note": "s?"}],
+        "visits": [{"date": "s?", "size": "s?", "where": "s?", "place": "s?", "note": "s?"}],
         "photos": [{"kind": "s", "caption": "s", "web": "s", "w": "i", "h": "i"}],
         "moreFromProducer": ["s"], "prev": "s?", "next": "s?"},
     "producers.json": [{
@@ -39,6 +39,10 @@ SCHEMAS = {
         "related": [{"key": "s", "name": "s", "relationship": "s?"}],
         "tally": {"drinks": "i", "categories": "i", "favourites": "i", "timesHad": "i"},
         "drinks": [{"id": "s", "category": "s?", "sub": "s?"}], "moreFromRegion": ["s"]},
+    "places.json": [{
+        "key": "s", "name": "s", "status": "s", "kind": "s?", "native": "s?", "city": "s?", "country": "s?", "blurb": "s?", "website": "s?",
+        "socials": [{"network": "s", "url": "s"}], "address": "s?", "drinkCount": "i", "first": "s?", "last": "s?",
+        "visits": [{"id": "s", "date": "s?"}]}],
     "shelf.json": {
         "generated": "s?",
         "categories": [{"key": "s", "name": "s", "vessel": "s", "drinkCount": "i",
@@ -213,6 +217,31 @@ def check_privacy(files, photo_files, pages, issues, extra_markers=(), notes=())
                         issues.error("E02", f"Draft producer research leaked: {label} of '{page['name']}' "
                                             f"appears in data/{rel}")
                         break
+
+
+def check_places(files, issues):
+    """E02 for a draft place that publishes research (Plan 19 section 2.2), and E03 for a place that points at a drink that is not there."""
+    try:
+        places = json.loads(files["places.json"])
+        ids = {d["id"] for d in json.loads(files["drinks.json"])}
+    except (KeyError, ValueError):
+        return
+    keys = {p["key"] for p in places}
+    for p in places:
+        if p["status"] != "approved":
+            for field in ("native", "kind", "city", "country", "blurb", "website", "address"):
+                if p.get(field) not in (None, ""):
+                    issues.error("E02", f"Draft place '{p['name']}' publishes {field} in places.json")
+            if p.get("socials"):
+                issues.error("E02", f"Draft place '{p['name']}' publishes socials in places.json")
+        for v in p["visits"]:
+            if v["id"] not in ids:
+                issues.error("E03", f"places.json: place '{p['key']}' has a drink '{v['id']}' that does not exist")
+    for rel, text in files.items():
+        if rel.startswith("drinks/"):
+            for v in json.loads(text)["visits"]:
+                if v.get("place") is not None and v["place"] not in keys:
+                    issues.error("E03", f"{rel}: place '{v['place']}' is not in places.json")
 
 
 _META_BYTES = (b"Exif" + bytes(2), b"<x:xmpmeta", b"http://ns.adobe.com/xap/", b"ICC_PROFILE")

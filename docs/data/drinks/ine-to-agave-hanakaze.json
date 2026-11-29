@@ -46,12 +46,14 @@
    "date": null,
    "size": "60ml Tasting",
    "where": "Omu Nomu",
+   "place": "omu-nomu",
    "note": null
   },
   {
    "date": null,
    "size": "720ml Bottle",
    "where": "Sakerama",
+   "place": "sakerama",
    "note": null
   }
  ],

@@ -52,12 +52,14 @@
    "date": "2026-11-29",
    "size": "60ml Tasting",
    "where": "Sake Matsuri",
+   "place": "sake-matsuri",
    "note": null
   },
   {
    "date": null,
    "size": "60ml Tasting",
    "where": "Isego Honten",
+   "place": "isego-honten",
    "note": null
   }
  ],

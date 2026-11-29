@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 
 from . import assets as assets_mod, bottles as bottles_mod, phase as phase_mod, scene as scene_mod, checks, emit as emit_mod, images, og as og_mod, model, photos as photos_mod, producers as producers_mod
-from . import counter as counter_mod, maps as maps_mod, report as report_mod
+from . import counter as counter_mod, maps as maps_mod, places as places_mod, report as report_mod
 from . import cropguard, mapstyle as mapstyle_mod
 from .common import BuildError, Issues
 from .ledger import load_ledger
@@ -78,6 +78,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     pages, key_by_text = producers_mod.build_producers(ledger, drinks, issues)
     hand_maps = _load_json(content_dir / "map-places.json", {}, issues, "map-places.json")           # Plan 14 section 5.1
     maps_mod.place_pages(pages, maps_mod.load_maps(docs / "assets" / "maps", hand_maps), issues)
+    places, _ = places_mod.build_places(drinks, places_mod.load_places(content_dir, issues), issues)   # Plan 19 section 2: the Shops tab; W32, W33, E11
 
     # S7
     photo_files = photos_mod.list_photos(photos_dir)
@@ -108,7 +109,8 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
 
     content = {"subcategories": _load_json(content_dir / "subcategories.json", {}, issues, "subcategories.json"),
                "glossary": _load_json(content_dir / "glossary.json", {}, issues, "glossary.json"),
-               "aliases": _load_json(content_dir / "aliases.json", {}, issues, "aliases.json").get("producers", {})}
+               "aliases": _load_json(content_dir / "aliases.json", {}, issues, "aliases.json").get("producers", {}),
+               "places": places}
 
     shelf = emit_mod.build_shelf(drinks, grades, issues)
 
@@ -161,6 +163,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     private_notes = checks.load_private_notes(ledger_path)          # a deny-list only: never copied into any output
     checks.check_privacy(files, photo_files, pages, issues, notes=private_notes)
     checks.check_references(files, expected, issues, docs_dir=None if (check or phase < 2) else docs)
+    checks.check_places(files, issues)                               # Plan 19: draft places publish no research (E02)
 
     # golden counts and change tracking
     counts = {"drinks": len(drinks), "categories": {}, "subcategories": {}}
@@ -191,7 +194,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     res.summary = {"counts": counts, "photos_total": len(photo_files), "photos_matched": len(matched_photos),
                    "photos_unmatched": len(unmatched), "images": stats, "drinks_without_photo":
                        sum(1 for d in drinks if not photo_map.get(d["id"], {}).get("front")),
-                   "producers": len(pages), "generated": generated, "phase": phase,
+                   "producers": len(pages), "places": len(places), "generated": generated, "phase": phase,
                    "published": sorted(r for r in files if phase_mod.published(r, sections))}
 
     # write (only when clean)

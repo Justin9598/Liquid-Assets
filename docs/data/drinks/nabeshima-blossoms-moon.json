@@ -50,12 +50,14 @@
    "date": null,
    "size": "720ml Bottle",
    "where": "Omu Nomu",
+   "place": "omu-nomu",
    "note": null
   },
   {
    "date": null,
    "size": "60ml Tasting",
    "where": "Fermenteria by Sake Mama",
+   "place": "fermenteria-by-sake-mama",
    "note": null
   }
  ],

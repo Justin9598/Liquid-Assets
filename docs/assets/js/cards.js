@@ -20,6 +20,7 @@ export function cardPhoto(d, ix, eager) {
  * opts.eager     load the photo straight away
  * opts.shelfLine replace the producer line with "Category, subcategory" (maker page)
  * opts.level     heading level of the name (default 3)
+ * opts.extra     one more line at the foot of the card, as plain text (the shop page puts the visit date here)
  */
 export function cardHTML(d, ix, opts = {}) {
   const cat = d.category && ix.cats.get(d.category);
@@ -44,6 +45,7 @@ export function cardHTML(d, ix, opts = {}) {
     ${line ? `<span class="drink-line">${esc(line)}</span>` : ''}
     ${where ? `<span class="drink-line">${esc(where)}</span>` : ''}
     ${bits.length ? `<span class="drink-line">${esc(bits.join(', '))}</span>` : ''}
+    ${opts.extra ? `<span class="drink-line drink-extra">${esc(opts.extra)}</span>` : ''}
     ${sr ? `<span class="sr-only">${esc(sr)}</span>` : ''}
   </span>
 </a>`;

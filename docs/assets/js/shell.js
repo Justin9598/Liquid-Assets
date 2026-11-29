@@ -8,6 +8,7 @@ export const NAV = [
   { label: 'Shelves', href: '#/?to=shelves', page: 'home' },
   { label: 'New arrivals', href: '#/new', page: 'new' },
   { label: 'Makers', href: '#/makers', page: 'makers' },
+  { label: 'Shops', href: '#/shops', page: 'shops' },
   { label: 'About', href: '#/about', page: 'about' },
 ];
 

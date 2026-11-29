@@ -23,9 +23,11 @@ const PAGES = {
   drink: () => import('./drink.js'),
   producer: () => import('./producer.js'),
   makers: () => import('./makers.js'),
+  shops: () => import('./shops.js'),
+  shop: () => import('./shop.js'),
 };
 /** Which header link is the current one, by page name. */
-const NAV_OF = { home: 'home', about: 'about', makers: 'makers', producer: 'makers' };
+const NAV_OF = { home: 'home', about: 'about', makers: 'makers', producer: 'makers', shops: 'shops', shop: 'shops' };
 
 function emptyShelf(message = 'This shelf is empty') {
   setTitle('Empty shelf');
@@ -63,6 +65,8 @@ function resolve(ix) {
   const [a, b] = segs;
   if (segs.length === 1 && a === 'about') return { name: 'about', segs, params };
   if (a === 'makers' && segs.length === 1) return { name: 'makers', segs, params };
+  if (a === 'shops' && segs.length === 1) return { name: 'shops', segs, params };
+  if (a === 'shop' && b && segs.length === 2) return { name: 'shop', key: b, segs, params };
   if (a === 'producer' && b && segs.length === 2) return { name: 'producer', key: b, segs, params };
   if (a === 'drink' && b && segs.length === 2) return { name: 'drink', id: b, segs, params };
   if (segs.length === 1 && (a === 'new' || a === 'season')) return { name: 'list', kind: a, segs, params };
