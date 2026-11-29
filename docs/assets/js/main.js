@@ -17,7 +17,7 @@ let routing = 0;
 let header = null;
 
 const PAGES = {
-  welcome: () => import('./welcome.js'),
+  home: () => import('./home.js'),
   about: () => import('./about.js'),
   shelf: () => import('./shelf.js'),
   drink: () => import('./drink.js'),
@@ -25,7 +25,7 @@ const PAGES = {
   makers: () => import('./makers.js'),
 };
 /** Which header link is the current one, by page name. */
-const NAV_OF = { welcome: 'home', about: 'about', makers: 'makers', producer: 'makers' };
+const NAV_OF = { home: 'home', about: 'about', makers: 'makers', producer: 'makers' };
 
 function emptyShelf(message = 'This shelf is empty') {
   setTitle('Empty shelf');
@@ -59,13 +59,13 @@ function applyAliases() {
 
 function resolve(ix) {
   const { segs, params } = parseHash();
-  if (!segs.length) return { name: 'welcome', cat: null, segs, params };
+  if (!segs.length) return { name: 'home', cat: null, segs, params };
   const [a, b] = segs;
   if (segs.length === 1 && a === 'about') return { name: 'about', segs, params };
   if (a === 'makers' && segs.length === 1) return { name: 'makers', segs, params };
   if (a === 'producer' && b && segs.length === 2) return { name: 'producer', key: b, segs, params };
   if (a === 'drink' && b && segs.length === 2) return { name: 'drink', id: b, segs, params };
-  if (segs.length === 1 && ix.cats.has(a)) return { name: 'welcome', cat: a, segs, params };
+  if (segs.length === 1 && ix.cats.has(a)) return { name: 'home', cat: a, segs, params };
   if (segs.length === 2 && ix.subs.has(`${a}/${b}`)) return { name: 'shelf', cat: a, sub: b, segs, params };
   return { name: 'notfound', segs, params };
 }
@@ -127,7 +127,7 @@ async function route() {
   const handle = (await mod.mount(app, ctx)) || {};
   if (ticket !== routing) { handle.unmount?.(); return; }
   current = { name: ctx.name, handle };
-  if (ctx.name !== 'welcome') {
+  if (ctx.name !== 'home') {
     window.scrollTo(0, 0);
     fitCrumbs(app);
     fitNative(app);

@@ -721,4 +721,3 @@ a.tile:hover .nm, a.tile:focus-visible .nm { color: var(--glow); }
 /* ---- transitional (Plan 18 step 1): the legacy pages sit under the new header until they are rebuilt; removed with this file in step 6 */
 :root { --content-top: 28px; }
 .sign-link { display: none; }
-body[data-page='welcome'] #site-header, body[data-page='welcome'] #site-footer { display: none; }

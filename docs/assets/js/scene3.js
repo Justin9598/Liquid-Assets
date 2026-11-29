@@ -3,7 +3,6 @@
 // shows a plain placeholder in its place, so the layout can still be checked.
 import { img } from './data.js';
 import { esc } from './util.js';
-import { labelArt } from './labels.js';
 
 const pct = (v) => `${+(v * 100).toFixed(3)}%`;
 
@@ -61,28 +60,4 @@ ${lines}
 <i class="dbg-pt" style="${anchorStyle(a.slate)}"><b>slate</b></i><i class="dbg-pt" style="${anchorStyle(a.menu)}"><b>menu</b></i></div>`;
 }
 
-/** A bottle assembled from the rendered shell. The label photo goes on the sake's paper label with `multiply` (the shell's
- * shading shows through) and on every other bottle as a normal label stuck to the glass, with a curvature overlay and a
- * soft 1px shadow (Plan 07 section 2.3). Glasses have no label rectangle, so they carry no photo. */
-export function shellBottle(manifest, shape, { label, native, name, motif } = {}) {
-  const sh = manifest?.shells?.[shape];
-  if (!sh || !sh.files) return null;
-  let lab = '';
-  const blend = sh.labelBlend === 'multiply' ? 'multiply' : 'normal';
-  if (sh.labelRect) {
-    const [lx, ly, lw, lh] = sh.labelRect;
-    let inner;
-    if (label) {
-      inner = `<img src="${esc(label)}" alt="">`;
-    } else {
-      const aspect = (lw * sh.aspect) / lh;          // label box width / height in real pixels
-      const H = 100 / aspect;
-      inner = `<svg viewBox="0 0 100 ${H.toFixed(2)}" preserveAspectRatio="none" aria-hidden="true" focusable="false">${labelArt({ x: 0, y: 0, w: 100, h: +H.toFixed(2) }, { native, name, motif })}</svg>`;
-    }
-    lab = `<span class="lab ${blend}" style="left:${pct(lx)};top:${pct(ly)};width:${pct(lw)};height:${pct(lh)}">${inner}</span>`;
-  }
-  const f = sh.files;
-  const sd = sh.shadow || { w: 0.8, h: 0.06, opacity: 0.3 };
-  const style = `--ar:${sh.aspect};--sc:${sh.scale ?? 1};--sh-w:${pct(sd.w)};--sh-h:${pct(sd.h)};--sh-o:${sd.opacity}`;
-  return `<span class="b3 b3-${shape}" style="${style}"><img class="shell" src="${esc(img(f['1x']))}" srcset="${esc(img(f['1x']))} 1x, ${esc(img(f['2x']))} 2x" alt="">${lab}</span>`;
-}
+export { shellBottle } from './shells.js';
