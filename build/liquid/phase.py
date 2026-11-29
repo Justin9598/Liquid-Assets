@@ -33,6 +33,8 @@ def published(rel: str, sec: dict) -> bool:
         return sec["shelves"] or sec["drinks"]
     if rel == "places.json":                                  # Plan 19: the Shops tab comes with the drinks
         return sec["drinks"]
+    if rel == "news.json":                                    # Plan 19: the News tab comes with the shelves
+        return sec["shelves"] or sec["drinks"]
     if rel == "subcategories.json":
         return sec["shelves"]
     if rel == "glossary.json" or rel.startswith("drinks/"):

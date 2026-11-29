@@ -32,6 +32,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cdp import Browser  # noqa: E402
+from smoke_news import fixed_date  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 SIZES = [(375, 812), (390, 844), (745, 900), (1440, 900), (1920, 1080)]
@@ -196,6 +197,7 @@ def pick_routes(docs):
     routes["maker"] = "producer/akabu-shuzo"
     places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
     routes["shops"] = "shops"
+    routes["news"] = "news"                                          # the real list is empty until the owner approves a refresh
     routes["shop"] = f"shop/{places[0]['key']}"                     # the busiest place: a draft, with ledger facts only
     return routes
 
@@ -204,13 +206,14 @@ def fixture_routes(docs):
     """The Shops pages again, with the approved-place fixture served in place of data/places.json (never published)."""
     places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
     return {"shops-approved": "shops", "shops-bars": "shops?kind=bar", "shop-approved": f"shop/{places[0]['key']}",
-            "shop-event": f"shop/{places[2]['key']}", "shop-online": f"shop/{places[4]['key']}"}
+            "shop-event": f"shop/{places[2]['key']}", "shop-online": f"shop/{places[4]['key']}", "news-filled": "news"}
 
 
 def fixture_overrides(docs):
     from smoke_fixtures import approved_places
     real = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
-    return {"/data/places.json": json.dumps(approved_places(real), ensure_ascii=False)}
+    from smoke_fixtures import news_fixture_json
+    return {"/data/places.json": json.dumps(approved_places(real), ensure_ascii=False), "/data/news.json": news_fixture_json()}
 
 
 def wait_ready(page, secs=12):
@@ -282,16 +285,22 @@ def run(docs, shots=None, quick=False):
         for (w, h) in sizes:
             for scheme in SCHEMES:
                 page = b.page(w, h, mobile=w < 600, scheme=scheme)
+                fpage = b.page(w, h, mobile=w < 600, scheme=scheme)          # the fixture pages run on a fixed day (see smoke_news.py)
+                fixed_date(fpage)
                 for name, route in {**routes, **froutes}.items():
                     shot = shots if shots and (w, h) in ((1440, 900), (390, 844)) else None
                     try:
-                        check_route(page, fbase if name in froutes else base, name, route, w, scheme, problems, shot)
+                        check_route(fpage if name in froutes else page, fbase if name in froutes else base, name, route, w, scheme, problems, shot)
                         count += 1
                     except Exception as exc:  # noqa: BLE001
                         problems.append(f"{name} {w}px {scheme}: the check itself failed: {exc}")
                 page.close()
+                fpage.close()
+        from smoke_news import check_header, check_news
         from smoke_shops import check_shops
         problems += check_shops(b, base, fbase, docs)
+        problems += check_news(b, base, fbase, docs)
+        problems += check_header(b, base)
         # old addresses open the right new page (Plan 18 section 6)
         page = b.page(1440, 900)
         expect = {"sake": ("list", "Sake"), "sake/junmai": ("list", "Junmai"), "drink/kirei-mannen-junmai-daiginjo-nama-genshu": ("drink", "Kirei Mannen"),

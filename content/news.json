@@ -1,0 +1,10 @@
+{
+ "_note": "Hand-edited, from the owner's approved research (Plan 19 section 3.1). checked is the date of the last refresh (null before the first). Each item: id, type (event, festival, tasting, trade fair, release or news), title, start and end (events) or published (news), city, country, summary, url (https), source, and optional tags (Ticketed, Trade only). horizon lists recurring events with no announced date: name, month, url. No prices.",
+ "checked": null,
+ "singapore": [],
+ "asia": [],
+ "horizon": {
+  "singapore": [],
+  "asia": []
+ }
+}

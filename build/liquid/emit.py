@@ -216,6 +216,8 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
     files["places.json"] = dumps([{k: p[k] for k in ("key", "name", "status", "kind", "native", "city", "country", "blurb", "website", "socials",
                                                      "address", "drinkCount", "first", "last", "visits")} for p in content.get("places", [])])
 
+    files["news.json"] = dumps(content.get("news") or {"checked": None, "singapore": [], "asia": [], "horizon": {"singapore": [], "asia": []}})   # Plan 19 section 3
+
     files["aliases.json"] = dumps({"routes": T.ROUTE_ALIASES, "producers": content.get("aliases", {})})   # Plan 10 section 2.5
 
     if content.get("scene_data"):

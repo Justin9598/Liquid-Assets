@@ -43,6 +43,13 @@ SCHEMAS = {
         "key": "s", "name": "s", "status": "s", "kind": "s?", "native": "s?", "city": "s?", "country": "s?", "blurb": "s?", "website": "s?",
         "socials": [{"network": "s", "url": "s"}], "address": "s?", "drinkCount": "i", "first": "s?", "last": "s?",
         "visits": [{"id": "s", "date": "s?"}]}],
+    "news.json": {
+        "checked": "s?",
+        "singapore": [{"id": "s", "region": "s", "type": "s", "title": "s", "start": "s?", "end": "s?", "published": "s?", "city": "s?", "country": "s?",
+                       "summary": "s?", "url": "s", "source": "s", "tags": ["s"]}],
+        "asia": [{"id": "s", "region": "s", "type": "s", "title": "s", "start": "s?", "end": "s?", "published": "s?", "city": "s?", "country": "s?",
+                  "summary": "s?", "url": "s", "source": "s", "tags": ["s"]}],
+        "horizon": {"singapore": [{"name": "s", "month": "s", "url": "s"}], "asia": [{"name": "s", "month": "s", "url": "s"}]}},
     "shelf.json": {
         "generated": "s?",
         "categories": [{"key": "s", "name": "s", "vessel": "s", "drinkCount": "i",
