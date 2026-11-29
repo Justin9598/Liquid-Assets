@@ -153,9 +153,17 @@ class Q(http.server.SimpleHTTPRequestHandler):
             pass
 
 
+class Quick(socketserver.ThreadingTCPServer):
+    request_queue_size = 256            # the default backlog of 5 refuses connections when a page fetches a dozen files at once
+    allow_reuse_address = True
+    daemon_threads = True
+
+    def handle_error(self, request, client_address):
+        pass
+
+
 def serve(docs):
-    srv = socketserver.ThreadingTCPServer(("127.0.0.1", 0), functools.partial(Q, directory=str(docs)))
-    srv.daemon_threads = True
+    srv = Quick(("127.0.0.1", 0), functools.partial(Q, directory=str(docs)))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv, f"http://127.0.0.1:{srv.server_address[1]}"
 

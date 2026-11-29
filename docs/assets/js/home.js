@@ -66,7 +66,7 @@ export async function mount(root, ctx) {
   const hero = `<div class="wrap hero">
   <div>
     <h1 tabindex="-1">Every bottle, <mark>logged.</mark></h1>
-    <p>A personal drinks log from Singapore. Mostly sake, some makgeolli and natural wine, every one tasted first-hand.</p>
+    <p>The only portfolio that grows by the glass. Logged one pour at a time.</p>
     <a class="btn" href="#/?to=shelves" data-to="shelves">Browse the shelf ${icon('arrow-right', 20)}</a>
   </div>
   <div class="stack" aria-label="Three recent bottles">${trio.map(polar).join('')}<div class="sticker"><b class="num">${ix.drinks.length}</b>${ix.drinks.length === 1 ? 'drink' : 'drinks'} from ${esc(plural(producers.length, 'maker'))}</div></div>

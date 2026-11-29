@@ -65,7 +65,8 @@ def test_the_home_page_markup_follows_the_plan():
     assert "Every bottle, <mark>logged.</mark>" in js and "Browse the shelf" in js and "Pick a shelf." in js and "On the counter" in js
     assert "In season: " in js and "See all new arrivals" in js
     assert js.count("tally") >= 3                                                  # the marquee
-    hero_text = re.search(r"<p>(A personal drinks log[^<]+)</p>", js).group(1)
+    hero_text = re.search(r"<p>(The only portfolio[^<]+)</p>", js).group(1)
+    assert "Singapore" not in js
     assert len(hero_text.split()) <= 20
 
 
