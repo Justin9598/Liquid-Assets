@@ -1,5 +1,5 @@
-// The real map in chalk (Plan 17): MapLibre GL JS draws OpenStreetMap vector tiles from OpenFreeMap in our own style (assets/maps/
-// chalk-style.json, made by build/tools/makestyle.py), and our overlays go on top: the hatched countries and provinces as map layers,
+// The real map (Plan 17, restyled in Plan 18): MapLibre GL JS draws OpenStreetMap vector tiles from OpenFreeMap in our own style (assets/maps/
+// brutal-light-style.json and brutal-dark-style.json, made by build/tools/makestyle.py), and our overlays go on top: the hatched countries and provinces as map layers,
 // and the pins, name tags and capital as the same HTML and SVG the SVG map uses. This file is loaded only by the Makers page and the
 // maker pages; MapLibre itself is loaded on first use, as a dynamic import, from assets/vendor/maplibre-gl/ (self-hosted).
 //
@@ -13,10 +13,10 @@ import { esc, reducedMotion } from './util.js';
 export const MAPLIBRE_VERSION = '6.17.0';
 const VENDOR = new URL('../vendor/maplibre-gl/', import.meta.url);
 const LOAD_TIMEOUT = 8000;
-const CHALK = '#f2ede4';
-const GLOW = '#f4c27a';
-const SLATE = '#262a28';
-const IRON = '#1f1c1a';
+/** The site's colours as the page has them now (light or dark), read from the CSS tokens, so the map layers match the page. */
+const token = (name, fallback) => getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+const palette = () => ({ ink: token('--ink', '#15171a'), paper: token('--paper', '#e9ecef'), sea: token('--sea', '#dcdfe2'), accent: token('--accent', '#ff5a4e') });
+export const schemeNow = () => (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 const MAX_ZOOM = 14;                                       // OpenFreeMap's top zoom (Plan 17 section 6)
 const WORLD = [[-170, -58], [180, 77]];                    // south-west, north-east: the world as the Makers map frames it
 const EMPTY = { type: 'FeatureCollection', features: [] };
@@ -82,7 +82,7 @@ function loadLib() {
 }
 
 async function loadStyle(params) {
-  const r = await fetch(withVersion('assets/maps/chalk-style.json'));
+  const r = await fetch(withVersion(`assets/maps/brutal-${schemeNow()}-style.json`));
   if (!r.ok) throw new Error(`style ${r.status}`);
   const style = await r.json();
   if (!style.sources?.openmaptiles?.url) throw new Error('the style has no tile source');
@@ -142,7 +142,7 @@ export class GLStage {
     this.cTok = 0;
     this.marks = { has: [], edge: [], provSel: [], provAll: false, provHas: [], focus: false };
     host.classList.add('mm-stage', 'mm-gl');
-    host.innerHTML = `<div class="mm-gl-map"></div><div class="mm-grain" aria-hidden="true"></div><div class="mm-pins"></div>${mini ? '' : '<button type="button" class="mm-reset chalkboard chalkboard--s btn-s" hidden aria-label="Reset the map to the place chosen"><span class="chalk">Reset view</span></button>'}<p class="mm-attrib"><button type="button" class="mm-attrib-btn" aria-expanded="false" aria-label="Map credits"><span aria-hidden="true">i</span></button><span class="mm-attrib-links"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://maplibre.org" target="_blank" rel="noopener noreferrer">MapLibre</a></span></p>`;
+    host.innerHTML = `<div class="mm-gl-map"></div><div class="mm-pins"></div>${mini ? '' : '<button type="button" class="mm-reset btn btn--plain btn--small" hidden aria-label="Reset the map to the place chosen">Reset view</button>'}<p class="mm-attrib"><button type="button" class="mm-attrib-btn" aria-expanded="false" aria-label="Map credits"><span aria-hidden="true">i</span></button><span class="mm-attrib-links"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a> · <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> · <a href="https://openmaptiles.org" target="_blank" rel="noopener noreferrer">OpenMapTiles</a> · <a href="https://maplibre.org" target="_blank" rel="noopener noreferrer">MapLibre</a></span></p>`;
     this.pinsEl = host.querySelector('.mm-pins');
     this.resetBtn = host.querySelector('.mm-reset');
     this.attrib = host.querySelector('.mm-attrib');
@@ -215,24 +215,27 @@ export class GLStage {
 
   addLayers() {
     const m = this.map;
-    m.addImage('hatch-glow', hatchImage(GLOW), { pixelRatio: 2 });
+    const c = palette();
+    m.addImage('hatch-ink', hatchImage(c.ink), { pixelRatio: 2 });
     m.addSource('seam', { type: 'geojson', data: SEAM });
-    m.addLayer({ id: 'seam', type: 'line', source: 'seam', paint: { 'line-color': IRON, 'line-width': 3.5 } }, 'park');
+    m.addLayer({ id: 'seam', type: 'line', source: 'seam', paint: { 'line-color': c.sea, 'line-width': 3.5 } }, 'park');
     m.addSource('ours-world', { type: 'geojson', data: EMPTY });
     m.addSource('ours-prov', { type: 'geojson', data: EMPTY });
     const before = 'place-country';
-    const hatch = (id, source, opacity, filter) => ({ id, type: 'fill', source, filter, paint: { 'fill-pattern': 'hatch-glow', 'fill-opacity': opacity } });
-    m.addLayer(hatch('ours-world-hatch', 'ours-world', 0.35, ['in', ['get', 'id'], ['literal', none()]]), before);
-    m.addLayer({ id: 'ours-world-edge', type: 'line', source: 'ours-world', filter: ['in', ['get', 'id'], ['literal', none()]],
-      layout: { 'line-join': 'round' }, paint: { 'line-color': CHALK, 'line-opacity': 0.9, 'line-width': 1.6 } }, before);
-    m.addLayer(hatch('ours-prov-hatch', 'ours-prov', 0.35, ['in', ['get', 'id'], ['literal', none()]]), before);
-    m.addLayer({ id: 'ours-prov-wash', type: 'fill', source: 'ours-prov', layout: { visibility: 'none' }, filter: ['in', ['get', 'id'], ['literal', none()]],
-      paint: { 'fill-color': SLATE, 'fill-opacity': 0.5 } }, before);
-    m.addLayer(hatch('ours-prov-sel-hatch', 'ours-prov', 0.85, ['in', ['get', 'id'], ['literal', none()]]), before);
+    const none0 = ['in', ['get', 'id'], ['literal', none()]];
+    const hatch = (id, source, opacity, filter) => ({ id, type: 'fill', source, filter, paint: { 'fill-pattern': 'hatch-ink', 'fill-opacity': opacity } });
+    m.addLayer(hatch('ours-world-hatch', 'ours-world', 0.3, none0), before);
+    m.addLayer({ id: 'ours-world-edge', type: 'line', source: 'ours-world', filter: none0,
+      layout: { 'line-join': 'round' }, paint: { 'line-color': c.ink, 'line-opacity': 0.9, 'line-width': 1.6 } }, before);
+    m.addLayer(hatch('ours-prov-hatch', 'ours-prov', 0.3, none0), before);
+    m.addLayer({ id: 'ours-prov-wash', type: 'fill', source: 'ours-prov', layout: { visibility: 'none' }, filter: none0,
+      paint: { 'fill-color': c.paper, 'fill-opacity': 0.55 } }, before);
+    // the chosen place: the accent at 25% with a 3px ink outline
+    m.addLayer({ id: 'ours-prov-sel-hatch', type: 'fill', source: 'ours-prov', filter: none0, paint: { 'fill-color': c.accent, 'fill-opacity': 0.25 } }, before);
     m.addLayer({ id: 'ours-prov-line', type: 'line', source: 'ours-prov', layout: { 'line-join': 'round' },
-      paint: { 'line-color': CHALK, 'line-opacity': 0.78, 'line-width': 1.4 } }, before);
-    m.addLayer({ id: 'ours-prov-sel-line', type: 'line', source: 'ours-prov', layout: { 'line-join': 'round' }, filter: ['in', ['get', 'id'], ['literal', none()]],
-      paint: { 'line-color': GLOW, 'line-width': 2 } }, before);
+      paint: { 'line-color': c.ink, 'line-opacity': 0.45, 'line-width': 1 } }, before);
+    m.addLayer({ id: 'ours-prov-sel-line', type: 'line', source: 'ours-prov', layout: { 'line-join': 'round' }, filter: none0,
+      paint: { 'line-color': c.ink, 'line-width': 3 } }, before);
     this.applyMarks();
   }
 
@@ -277,9 +280,9 @@ export class GLStage {
     m.setFilter('ours-prov-sel-line', inIds(provSel));
     m.setFilter('ours-prov-wash', ['!', inIds(provSel)]);
     m.setLayoutProperty('ours-prov-wash', 'visibility', focus && provSel.length ? 'visible' : 'none');
-    this.lineAlpha = this.mini ? 0.5 : focus ? 0.4 : 0.78;
+    this.lineAlpha = this.mini ? 0.35 : focus ? 0.3 : 0.45;
     m.setPaintProperty('ours-prov-line', 'line-opacity', ['case', inIds(provSel), 0, this.lineAlpha]);
-    m.setPaintProperty('ours-prov-sel-line', 'line-width', focus ? 2.4 : 2);
+    m.setPaintProperty('ours-prov-sel-line', 'line-width', 3);
   }
 
   /** The box (map units) that holds the outlines of these provinces: the boxes the build wrote. */

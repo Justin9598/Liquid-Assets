@@ -1,48 +1,6 @@
-// Shared page chrome for the inner pages: the frame every page sits in (breadcrumb and boards, over the fixed bar), the
-// blackboard helpers and the glossary popovers (Plan 03 section 9, Plan 08 sections 3.1 to 3.9).
+// Shared page helpers: the empty-shelf page and the glossary popovers (Plan 03 section 9, restyled in Plan 18).
 import { getJSON } from './data.js';
-import { icon } from './icons.js';
 import { esc, fold } from './util.js';
-
-/** A content board (XL): the page hero and each section. */
-export const board = (inner, cls = '', attrs = '') => `<section class="chalkboard chalkboard--xl board ${cls}"${attrs ? ' ' + attrs : ''}>${inner}</section>`;
-
-/** An M board holding a heading, for a group of boards or cards (section headings that are not inside a board). */
-export const headBoard = (inner, cls = '', tag = 'h2') => `<${tag} class="chalkboard chalkboard--m head-board ${cls}"><span class="chalk">${inner}</span></${tag}>`;
-
-/** The breadcrumb S board. crumbs: [{ label, href? }] after "Bar". On a phone, when it does not fit on one line, only the
- * parent link shows ("< Parent"); fitCrumbs() decides. */
-export function crumbsHTML(crumbs) {
-  const items = [{ label: 'Bar', href: '#/' }, ...crumbs];
-  const lis = items.map((c, i) => {
-    const last = i === items.length - 1;
-    const sep = i ? `<span class="sep" aria-hidden="true">${icon('caret-right', 12)}</span>` : '';
-    return `<li>${sep}${last || !c.href ? `<span${last ? ' aria-current="page"' : ''}>${esc(c.label)}</span>` : `<a href="${esc(c.href)}">${esc(c.label)}</a>`}</li>`;
-  }).join('');
-  const parent = items.length > 1 ? items[items.length - 2] : null;
-  const back = parent?.href ? `<a class="back" href="${esc(parent.href)}"><span aria-hidden="true">${icon('caret-left', 14)}</span>${esc(parent.label)}</a>` : '';
-  return `<nav class="crumbs" aria-label="Breadcrumb"><div class="chalkboard chalkboard--s"><ol>${lis}</ol>${back}</div></nav>`;
-}
-
-/** Switch the breadcrumb to its parent-only form when the full trail does not fit on one line. */
-export function fitCrumbs(root) {
-  const nav = root.querySelector('.crumbs');
-  if (!nav) return;
-  nav.classList.remove('compact');
-  const ol = nav.querySelector('ol');
-  const room = nav.clientWidth - 30;
-  if (ol && ol.scrollWidth > room && nav.querySelector('.back')) nav.classList.add('compact');
-}
-
-/** The frame of every inner page: the fixed bar shows through above the first board, which starts below the sign.
- * `boards` is the page's markup (boards and groups of cards); `link` is a sign link that goes back to the bar. */
-export function pageHTML({ crumbs, boards, cls = '' }) {
-  return `<div class="inner ${cls}">
-  <a class="sign-link" href="#/" aria-label="Liquid Assets, back to the bar"></a>
-  ${crumbsHTML(crumbs)}
-  <div class="boards">${boards}</div>
-</div>`;
-}
 
 /** The friendly "empty shelf" page: one box, then a way back home. */
 export function emptyHTML(message = 'This shelf is empty') {
@@ -118,16 +76,3 @@ export function wireGlossary() {
   window.addEventListener('hashchange', closePopover);
 }
 export { closePopover };
-
-/** A native name is never broken inside a word. On a phone it sits on its own line; if it is still wider than its board its
- * type steps down, to no less than 18px (Plan 09 section 11.2). */
-export function fitNative(root) {
-  for (const el of root.querySelectorAll('.t-title .native')) {
-    el.style.fontSize = '';
-    const room = el.closest('.chalkboard')?.clientWidth;
-    if (!room) continue;
-    const avail = room - 2 * parseFloat(getComputedStyle(el.closest('.chalkboard')).paddingLeft || 0);
-    let px = parseFloat(getComputedStyle(el).fontSize);
-    while (el.scrollWidth > avail && px > 18) { px -= 1; el.style.fontSize = `${px}px`; }
-  }
-}

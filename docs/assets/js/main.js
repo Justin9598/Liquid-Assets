@@ -3,12 +3,12 @@
 // Plan 18: every page sits in the same shell, a sticky header (mark, links, search, Menu on phones) above the page and the footer
 // below it. Every address from the earlier sites still works: the router resolves the same hash shapes, and the alias table
 // (data/aliases.json) sends old addresses to where they live now.
-import { emptyHTML, fitCrumbs, fitNative, loadGlossary, wireGlossary } from './chrome.js';
+import { emptyHTML, loadGlossary, wireGlossary } from './chrome.js';
 import { getBuild, getIndex, getJSON, getSections, initData } from './data.js';
 import { ensureDefs } from './labels.js';
 import { loadScene } from './shells.js';
 import { mountFooter, mountHeader } from './shell.js';
-import { $, debounce, esc, parseHash, setTitle } from './util.js';
+import { $, esc, parseHash, setTitle } from './util.js';
 
 const app = $('#page');
 const state = { lastShelf: null, picked: {} };
@@ -108,7 +108,6 @@ async function route() {
     current = { name: 'notfound', handle: {} };
     emptyShelf();
     window.scrollTo(0, 0);
-    fitCrumbs(app);
     $('h1', app)?.focus({ preventScroll: true });
     settled(ticket);
     return;
@@ -130,8 +129,6 @@ async function route() {
   current = { name: ctx.name, handle };
   if (ctx.name !== 'home') {
     window.scrollTo(0, 0);
-    fitCrumbs(app);
-    fitNative(app);
     $('h1', app)?.focus({ preventScroll: true });
   }
   settled(ticket);
@@ -146,9 +143,6 @@ async function boot() {
   if (getSections().drinks) loadGlossary();
   try { await loadScene(); } catch { /* the shells fall back to nothing */ }
   window.addEventListener('hashchange', route);
-  const refit = debounce(() => { fitCrumbs(app); fitNative(app); }, 120);
-  window.addEventListener('resize', refit);
-  document.fonts?.ready.then(() => { fitCrumbs(app); fitNative(app); });
   route();
 }
 

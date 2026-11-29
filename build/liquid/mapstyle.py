@@ -1,8 +1,8 @@
-"""The chalk basemap style and its checks (Plan 17 sections 3, 4 and 9).
+"""The basemap styles and their checks (Plan 17 sections 3, 4 and 9, restyled in Plan 18 section 3.7).
 
-build/tools/makestyle.py writes docs/assets/maps/chalk-style.json from content/map-config.json. The build then checks it here:
+build/tools/makestyle.py writes docs/assets/maps/brutal-light-style.json and brutal-dark-style.json from content/map-config.json. The build then checks it here:
 
-  E10  the style uses a colour that is not one of the site's tokens (app.css :root), so a stock colour has survived;
+  E10  the style uses a colour that is not one of the site's tokens (brutal.css :root, light and dark), so a stock colour has survived;
   W31  content/map-config.json has no tileSource. A warning, not an error: the page falls back to the SVG map.
 
 A colour in the style may be a token written as #rrggbb, or rgba(r, g, b, a) / rgb(r, g, b) with a token's red, green and blue
@@ -21,13 +21,21 @@ _NAMED = {"white", "black", "red", "green", "blue", "yellow", "orange", "purple"
 _TOKEN = re.compile(r"--([a-z-]+)\s*:\s*(#[0-9a-fA-F]{6})\s*;")
 
 
-def tokens(css_text: str) -> dict:
-    """{name: (r, g, b)} for every colour token in app.css's :root block."""
-    start = css_text.find(":root")
-    root = css_text[start:].split("}", 1)[0] if start >= 0 else ""
+def _block(css_text: str, opener: str) -> str:
+    start = css_text.find(opener)
+    return css_text[start + len(opener):].split("}", 1)[0] if start >= 0 else ""
+
+
+def tokens(css_text: str, scheme: str = "light") -> dict:
+    """{name: (r, g, b)} for every colour token of the theme: the light :root block, and for dark the same with the dark block's values
+    on top (the dark theme only overrides some)."""
     out = {}
-    for name, hx in _TOKEN.findall(root):
-        out[name] = tuple(int(hx[i:i + 2], 16) for i in (1, 3, 5))
+    blocks = [_block(css_text, ":root {")]
+    if scheme == "dark":
+        blocks.append(_block(css_text, ':root[data-theme="dark"] {'))
+    for root in blocks:
+        for name, hx in _TOKEN.findall(root):
+            out[name] = tuple(int(hx[i:i + 2], 16) for i in (1, 3, 5))
     return out
 
 
@@ -81,17 +89,20 @@ def check(docs: Path, content_dir: Path, issues) -> None:
     if not cfg.get("tileSource"):
         issues.warn("W31", "content/map-config.json has no tileSource: the Makers map uses the SVG fallback until "
                            "build/tools/makestyle.py has written it")
-    style_path = Path(docs) / "assets" / "maps" / "chalk-style.json"
-    css_path = Path(docs) / "assets" / "css" / "app.css"
-    if not style_path.exists() or not css_path.exists():
+    css_path = Path(docs) / "assets" / "css" / "brutal.css"
+    if not css_path.exists():
         return
-    try:
-        style = json.loads(style_path.read_text(encoding="utf-8"))
-    except ValueError:
-        issues.error("E10", "assets/maps/chalk-style.json is not valid JSON")
-        return
-    allowed = tokens(css_path.read_text(encoding="utf-8"))
-    bad = bad_colours(style, allowed)
-    if bad:
-        issues.error("E10", f"assets/maps/chalk-style.json uses colours that are not site tokens: {', '.join(bad[:6])}"
-                            f"{' and more' if len(bad) > 6 else ''}")
+    css = css_path.read_text(encoding="utf-8")
+    for scheme in ("light", "dark"):
+        style_path = Path(docs) / "assets" / "maps" / f"brutal-{scheme}-style.json"
+        if not style_path.exists():
+            continue
+        try:
+            style = json.loads(style_path.read_text(encoding="utf-8"))
+        except ValueError:
+            issues.error("E10", f"assets/maps/brutal-{scheme}-style.json is not valid JSON")
+            continue
+        bad = bad_colours(style, tokens(css, scheme))
+        if bad:
+            issues.error("E10", f"assets/maps/brutal-{scheme}-style.json uses colours that are not site tokens: {', '.join(bad[:6])}"
+                                f"{' and more' if len(bad) > 6 else ''}")

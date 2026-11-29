@@ -1,4 +1,4 @@
-// The chalk maps (Plan 14 sections 5 and 6), drawn from the Natural Earth files in assets/maps/ (public domain; see
+// The maps (Plan 14 sections 5 and 6), drawn from the Natural Earth files in assets/maps/ (public domain; see
 // assets/maps/LICENSE.txt). One Miller projection for every level, so zooming from the world to a province is one smooth move
 // of the view. The outlines are SVG paths in map units (0.005 degree, y down) inside a scaled group; the pins are real
 // <button>s laid over the map in pixels, so they keep one size whatever the zoom.
@@ -38,40 +38,31 @@ export const loadCountry = (cid) => fetchMap(cid);
 
 // ---- pins (Plan 14 section 5.4) ------------------------------------------------------------------------------------
 /** Maker pin colours by main category, and the white of a group pin. */
-export const PIN_COLORS = { sake: '#d8453d', fermented: '#e8c43c', umeshu: '#ec8fb4', liqueur: '#ef8a2c', wine: '#8f5ab8', spirits: '#4b88d3', cocktails: '#4fae6c' };
-export const GROUP_COLOR = '#f2ede4';
-export const pinColor = (cat) => PIN_COLORS[cat] || '#b9b2a6';
+export const PIN_COLORS = { sake: '#ff6b5b', fermented: '#f7c948', umeshu: '#ff9ec7', liqueur: '#ff9f43', wine: '#b49cff', spirits: '#64adff', cocktails: '#4fd48c' };
+export const GROUP_COLOR = 'group';                 // a stack of makers: an ink circle with the count in the paper colour
+export const pinColor = (cat) => PIN_COLORS[cat] || '#c9ced4';
 
-let defsDone = false;
-/** The gloss shared by every pin head, once per page (gradients in a hidden <svg> do not draw, so this one is just out of sight). */
-export function ensurePinDefs() {
-  if (defsDone && document.getElementById('pin-gloss')) return;
-  defsDone = true;
-  document.body.insertAdjacentHTML('beforeend', `<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<radialGradient id="pin-gloss" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".32" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient>
-<linearGradient id="pin-needle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d949a"/><stop offset=".5" stop-color="#e9edf0"/><stop offset="1" stop-color="#7c8389"/></linearGradient></defs></svg>`);
-}
+/** Kept so callers need not change: the pins are flat now and need no shared gradients. */
+export function ensurePinDefs() {}
 
-/** One pin as SVG markup with its origin at the middle of the head. `tip` is the offset from the head to the real spot: the
- * needle goes there, slanting a little because the pin is seen at an angle. A pin that was nudged far from its spot keeps a thin
- * chalk line back to it instead of a needle. */
-export function pinArt({ r, color, count, tip, text }) {
-  const light = ['#e8c43c', '#ec8fb4', '#f2ede4', '#ef8a2c', '#b9b2a6'].includes(color);
-  text = text || (light ? '#262a28' : '#fff');
+/** One pin as SVG markup with its origin at the middle of the head: a flat circle in the category colour with a 3px ink border and a 3px
+ * hard shadow. A stack of makers (`color` is GROUP_COLOR) is an ink circle with the count in the paper colour. `tip` is the offset from the
+ * head to the real spot: a thin ink needle goes there with a small dot; a pin nudged far from its spot gets a dashed line instead. The
+ * colours come from CSS (the .pin-* classes), so the pins follow the light and dark themes. */
+export function pinArt({ r, color, count, tip }) {
+  const group = color === GROUP_COLOR;
   const [dx, dy] = tip;
   const d = Math.hypot(dx, dy) || 1;
   const far = d > r + 26;
-  const ux = dx / d;
-  const uy = dy / d;
-  const sx = ux * r * 0.78;
-  const sy = uy * r * 0.78;
+  const sx = (dx / d) * r;
+  const sy = (dy / d) * r;
   const needle = far
-    ? `<line x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#f2ede4" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="3 3"/><circle cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2" fill="#f2ede4" fill-opacity=".75"/>`
-    : `<line x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="#40464b" stroke-width="3.2" stroke-linecap="round" opacity=".55"/><line x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke="url(#pin-needle)" stroke-width="2" stroke-linecap="round"/>`;
-  const shadow = `<ellipse cx="${(dx + 3).toFixed(1)}" cy="${(dy + 1).toFixed(1)}" rx="${(r * 0.8).toFixed(1)}" ry="${(r * 0.28).toFixed(1)}" fill="#000" opacity="${far ? 0 : 0.34}"/>`;
-  const head = `<circle class="pin-head" r="${r}" fill="${color}"/><circle r="${r}" fill="url(#pin-gloss)"/><circle r="${r - 0.5}" fill="none" stroke="#000" stroke-opacity=".38"/><ellipse cx="${(-r * 0.36).toFixed(1)}" cy="${(-r * 0.42).toFixed(1)}" rx="${(r * 0.3).toFixed(1)}" ry="${(r * 0.18).toFixed(1)}" transform="rotate(-35 ${(-r * 0.36).toFixed(1)} ${(-r * 0.42).toFixed(1)})" fill="#fff" opacity=".6"/>`;
-  const label = count != null ? `<text y="${(r * 0.36).toFixed(1)}" text-anchor="middle" font-family="Kalam, 'Segoe Print', cursive" font-weight="700" font-size="${(r * (String(count).length > 2 ? 0.92 : 1.08)).toFixed(1)}" fill="${text}">${count}</text>` : '';
-  return `${shadow}${needle}${head}${label}`;
+    ? `<line class="pin-lead-line" x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}" stroke-dasharray="3 3"/><circle class="pin-dot" cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2.2"/>`
+    : `<line class="pin-needle" x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${dx.toFixed(1)}" y2="${dy.toFixed(1)}"/><circle class="pin-dot" cx="${dx.toFixed(1)}" cy="${dy.toFixed(1)}" r="2.2"/>`;
+  const shadow = `<circle class="pin-shadow" cx="3" cy="3" r="${r}"/>`;
+  const head = group ? `<circle class="pin-head pin-group" r="${r}"/>` : `<circle class="pin-head" r="${r}" style="fill:${color}"/>`;
+  const label = count != null ? `<text class="pin-count${group ? ' on-ink' : ''}" y="${(r * 0.36).toFixed(1)}" text-anchor="middle" font-size="${(r * (String(count).length > 2 ? 0.92 : 1.08)).toFixed(1)}">${count}</text>` : '';
+  return `${needle}${shadow}${head}${label}`;
 }
 
 /** Pins that would touch are pushed apart. Each item has a centre (cx, cy) and a box around it; `fixed` items stay put. */
@@ -114,7 +105,10 @@ export function relax(items, W, H, gap = 3) {
 
 // ---- the stage -------------------------------------------------------------------------------------------------------
 let stageIds = 0;
-const HATCH = (id, colour, opacity) => `<pattern id="${id}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="${colour}" stroke-opacity="${opacity}" stroke-width="2.2"/></pattern>`;
+/** The hatch for a place with makers (ink lines at 30%) and the wash for the chosen place (the accent at 25%). The colours are CSS variables, so both follow the theme. */
+const HATCH = (id, kind) => (kind === 'sel'
+  ? `<pattern id="${id}" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" style="fill:var(--accent);fill-opacity:.25"/></pattern>`
+  : `<pattern id="${id}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--ink);stroke-opacity:.3" stroke-width="2.2"/></pattern>`);
 const ease = (t) => 1 - (1 - t) ** 3;
 
 export class MapStage {
@@ -130,7 +124,7 @@ export class MapStage {
     this.fan = null;                                   // the stack of makers fanned out into a ring, if any
     this.onResize = null;
     host.classList.add('mm-stage');
-    host.innerHTML = `<svg class="mm-svg" aria-hidden="true" focusable="false"><defs>${HATCH(`mm-hl-${this.uid}`, '#f2ede4', 0.4)}${HATCH(`mm-hg-${this.uid}`, '#f4c27a', 0.95)}</defs>
+    host.innerHTML = `<svg class="mm-svg" aria-hidden="true" focusable="false"><defs>${HATCH(`mm-hl-${this.uid}`, 'ink')}${HATCH(`mm-hg-${this.uid}`, 'sel')}</defs>
 <g class="mm-geo"><g class="g-world"></g><g class="g-country"></g></g></svg><div class="mm-pins"></div>`;
     this.svg = host.querySelector('.mm-svg');
     this.geo = host.querySelector('.mm-geo');
@@ -387,13 +381,13 @@ export class MapStage {
       const { it } = l;
       const art = pinArt({ r: it.r, color: it.kind === 'group' ? GROUP_COLOR : it.color, count: it.count, tip: [l.tip[0] - l.cx, l.tip[1] - l.cy] });
       const tag = it.kind === 'group' || it.kind === 'maker'
-        ? `<span class="pin-tag chalkboard chalkboard--s${(l.tagW ? l.flip : l.cx > W / 2) ? ' flip' : ''}${it.tag && !l.noTag ? ' always' : ''}${l.place ? ' placed' : ''}"${l.place ? ` style="left:${(22 + l.place.tx).toFixed(1)}px;top:${(22 + l.place.ty).toFixed(1)}px;right:auto;transform:none"` : ''} aria-hidden="true"><span class="chalk">${esc(it.name)}</span></span>` : '';
+        ? `<span class="pin-tag${(l.tagW ? l.flip : l.cx > W / 2) ? ' flip' : ''}${it.tag && !l.noTag ? ' always' : ''}${l.place ? ' placed' : ''}"${l.place ? ` style="left:${(22 + l.place.tx).toFixed(1)}px;top:${(22 + l.place.ty).toFixed(1)}px;right:auto;transform:none"` : ''} aria-hidden="true">${esc(it.name)}</span>` : '';
       let lead = '';
       if (l.place && l.place.far) {                    // a tag set well away from its pin keeps a thin chalk line back to it
         const { tx, ty, w } = l.place;
         const nx = Math.min(Math.max(0, tx), tx + w);
         const ny = Math.min(Math.max(0, ty), ty + 26);
-        lead = `<svg class="pin-lead" width="1" height="1" style="position:absolute;left:22px;top:22px;overflow:visible;pointer-events:none" aria-hidden="true" focusable="false"><line x1="0" y1="0" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="#f2ede4" stroke-opacity=".65" stroke-width="1.2" stroke-dasharray="3 3"/></svg>`;
+        lead = `<svg class="pin-lead" width="1" height="1" style="position:absolute;left:22px;top:22px;overflow:visible;pointer-events:none" aria-hidden="true" focusable="false"><line x1="0" y1="0" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" class="pin-lead-line" stroke-dasharray="3 3"/></svg>`;
       }
       return `<button type="button" class="mm-pin ${it.kind}${l.fanned ? ' fanned' : ''}" data-id="${esc(it.id)}" aria-label="${esc(it.aria)}" style="left:${(l.cx - 22).toFixed(1)}px;top:${(l.cy - 22).toFixed(1)}px;--r:${it.r}px">${lead}<svg class="pin-art" width="1" height="1" aria-hidden="true" focusable="false">${art}</svg>${tag}</button>`;
     }).join('');
@@ -556,7 +550,7 @@ export async function drawProvinceMap(host, { p }, opts = {}) {
   const ps = Math.min((iw - 10) / (bb[2] - bb[0]), (ih - 10) / (bb[3] - bb[1]));
   const itx = (iw - ps * (bb[2] - bb[0])) / 2 - ps * bb[0];
   const ity = (ih - ps * (bb[3] - bb[1])) / 2 - ps * bb[1];
-  host.insertAdjacentHTML('beforeend', `<svg class="mm-inset" style="left:${ix}px;top:${iy}px" width="${iw}" height="${ih}" viewBox="0 0 ${iw} ${ih}" aria-hidden="true" focusable="false"><defs>${HATCH(`mm-ig-${stage.uid}`, '#f4c27a', 0.95)}</defs>
+  host.insertAdjacentHTML('beforeend', `<svg class="mm-inset" style="left:${ix}px;top:${iy}px" width="${iw}" height="${ih}" viewBox="0 0 ${iw} ${ih}" aria-hidden="true" focusable="false"><defs>${HATCH(`mm-ig-${stage.uid}`, 'sel')}</defs>
 <g transform="translate(${itx.toFixed(2)} ${ity.toFixed(2)}) scale(${ps})">${set.map((x) => `<path d="${x.d}"${x.id === prov.id ? ` class="sel" style="fill:url(#mm-ig-${stage.uid})"` : ''}/>`).join('')}</g></svg>`);
   const inset = host.querySelector('.mm-inset');
   inset.querySelector('pattern').setAttribute('patternTransform', `rotate(45) scale(${(1 / ps).toFixed(5)})`);

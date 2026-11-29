@@ -1,13 +1,13 @@
-// Makers index (Plan 04 section 5, looks from Plan 08 section 4.4, the map from Plan 14 section 5): a title board, a map board with
-// pins and a chalk breadcrumb, the filters, and a grid of small blackboards, one per maker, grouped by country.
+// Makers page (Plan 04 section 5, the map from Plan 14 section 5, restyled in Plan 18 section 3.6): a title block, a map box with pins and a
+// breadcrumb of chips, the filters, and maker rows with a category-colour edge, grouped by country.
 // The map and the list move together: the place chosen on the map filters the list, and the list's filters move the map.
-import { board, headBoard, pageHTML } from './chrome.js';
 import { getJSON } from './data.js';
 import { icon } from './icons.js';
 import { FRAME_SKIP, MapStage, innerPoint, loadCountry, loadWorld, pinColor, project, unproject } from './map.js';
 import { buildTree, chainOf, countryNode, crumbs, findNode, provinceNode, smallestHolding, tally, upFrom, viewOf } from './maptree.js';
 import { createGLStage } from './mapgl.js';
 import { makerTile } from './producer.js';
+import { crumbsHTML } from './shell.js';
 import { $, buildHash, debounce, esc, fold, plural, regionKey, replaceHash, setTitle, slug } from './util.js';
 
 const SORTS = { az: 'A to Z', most: 'Most drinks', region: 'Region' };
@@ -27,21 +27,22 @@ export async function mount(root, ctx) {
   for (const p of producers) p._path = p.lat != null ? chainOf(p).map((c) => c.id).join('/') : '';
   const catName = (k) => ix.cats.get(k)?.name || k;
 
-  const title = board(`<h1 class="t-title" tabindex="-1">The Makers</h1>
-  <p class="t-data" style="margin-top:10px">${esc(plural(producers.length, 'producer'))} · ${esc(plural(countries.length, 'country', 'countries'))}</p>`, 'title-board');
-  const mapBoard = `<div class="m-top">${board(`<div class="mm-bar"><button type="button" class="chalkboard chalkboard--s btn-s mm-back" id="mm-back"><span class="chalk">Back</span></button><nav class="mm-crumbs" aria-label="Place on the map"><ol id="mm-crumbs"></ol></nav><ul class="mm-menu chalkboard chalkboard--s" id="mm-menu" hidden aria-label="The whole path"></ul></div>
+  const title = `<header class="titleblock titleblock--ink"><h1 tabindex="-1">The Makers</h1><p class="count">${esc(plural(producers.length, 'producer'))}, ${esc(plural(countries.length, 'country', 'countries'))}</p></header>`;
+  const mapBoard = `<div class="m-top"><section class="box map-board" aria-label="Map of the makers. The list below does the same job.">
+    <div class="mm-bar"><button type="button" class="btn btn--plain btn--small mm-back" id="mm-back">Back</button><nav class="mm-crumbs" aria-label="Place on the map"><ol id="mm-crumbs"></ol></nav><ul class="mm-menu box" id="mm-menu" hidden aria-label="The whole path"></ul></div>
     <div id="mapbox" class="mm-host"></div>
     <div class="mm-legend" id="mm-legend" aria-label="Pin colours"></div>
-    <p class="t-body mm-info" id="map-info" aria-live="polite"></p>`, 'map-board', 'aria-label="Map of the makers. The list below does the same job."')}
-${board(`    <div class="m-controls">
-      <label class="search"><span class="sr-only">Search makers</span><input class="chalk-input" type="search" id="mq" placeholder="Search makers, native names, brands" autocomplete="off"></label>
-      <label class="field"><span>Country</span><select class="chalk-input" id="mcountry"><option value="">All</option>${countries.map((c) => `<option value="${esc(c)}">${esc(countryName.get(c))} (${countryCounts.get(c)})</option>`).join('')}</select></label>
-      <label class="field"><span>Sort</span><select class="chalk-input" id="msort">${Object.entries(SORTS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label>
+    <p class="mm-info" id="map-info" aria-live="polite"></p></section>
+  <section class="box controls m-side" aria-label="Filters">
+    <div class="m-controls">
+      <label class="ctl grow"><span>Search makers</span><input class="input" type="search" id="mq" placeholder="Name, native name or brand" autocomplete="off"></label>
+      <label class="ctl"><span>Country</span><select class="select" id="mcountry"><option value="">All</option>${countries.map((c) => `<option value="${esc(c)}">${esc(countryName.get(c))} (${countryCounts.get(c)})</option>`).join('')}</select></label>
+      <label class="ctl"><span>Sort</span><select class="select" id="msort">${Object.entries(SORTS).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label>
     </div>
     <p class="region-chip" id="region-chip"></p>
-    <p class="t-data" id="mcount" aria-live="polite"></p>`, 'controls-board m-side', 'aria-label="Filters"')}
-</div>`;
-  root.innerHTML = pageHTML({ crumbs: [{ label: 'Makers' }], cls: 'makers-page', boards: `${title}${mapBoard}<div class="boards-list" id="mlist"></div>` });
+    <p class="mm-count" id="mcount" aria-live="polite"></p>
+  </section></div>`;
+  root.innerHTML = `${crumbsHTML([{ label: 'Makers' }])}<div class="wrap page makers-page">${title}${mapBoard}<div class="country-groups" id="mlist"></div></div>`;
 
   const st = { q: '', at: '', sort: 'az' };
   function read(params) {
@@ -87,8 +88,8 @@ ${board(`    <div class="m-controls">
     const order = [...groupsMap.keys()].sort((a, b) => (a === 'Japan' ? -1 : b === 'Japan' ? 1 : groupsMap.get(b).length - groupsMap.get(a).length || a.localeCompare(b)));
     $('#mlist', root).innerHTML = order.map((k) => {
       const items = groupsMap.get(k).sort(sorters[st.sort]);
-      return `<section class="country-group">${headBoard(`${esc(k)} <span class="n">${items.length}</span>`)}<div class="tile-grid">${items.map((p) => makerTile(p)).join('')}</div></section>`;
-    }).join('') || `<div class="chalkboard chalkboard--xl nothing"><h2 class="t-head">No makers match.</h2></div>`;
+      return `<section class="country-group"><h2 class="group-h">${esc(k)} <span class="tag">${items.length}</span></h2><div class="maker-rows maker-rows--3">${items.map((p) => makerTile(p)).join('')}</div></section>`;
+    }).join('') || `<div class="box empty nothing"><h2>No makers match.</h2></div>`;
     $('#mcount', root).textContent = plural(list.length, 'maker');
     const mq = $('#mq', root);
     if (mq.value !== st.q) mq.value = st.q;
@@ -96,14 +97,14 @@ ${board(`    <div class="m-controls">
     const cNode = (() => { for (let n = at; n; n = n.parent) if (n.level === 'country') return n; return null; })();
     $('#mcountry', root).value = cNode ? cNode.id : '';
     $('#msort', root).value = st.sort;
-    $('#region-chip', root).innerHTML = st.at ? `<button type="button" class="chalkboard chalkboard--s btn-s" id="clear-place" aria-label="Remove filter ${esc(at.name)}"><span class="chalk">${esc(at.name)} ${icon('x', 14)}</span></button>` : '';
+    $('#region-chip', root).innerHTML = st.at ? `<button type="button" class="tag" id="clear-place" aria-label="Remove filter ${esc(at.name)}">${esc(at.name)} ${icon('x', 14)}</button>` : '';
     const trail = crumbs(node);
     const item = (n, i) => (i === trail.length - 1
-      ? `<li aria-current="location"><span class="chalk">${esc(n.label)}</span></li>`
-      : `<li><button type="button" class="mm-crumb" data-at="${esc(n.path)}"><span class="chalk">${esc(n.label)}</span></button></li>`);
+      ? `<li aria-current="location"><span class="tag here">${esc(n.label)}</span></li>`
+      : `<li><button type="button" class="tag mm-crumb" data-at="${esc(n.path)}">${esc(n.label)}</button></li>`);
     // phones: one line that ends before the Menu button (Plan 14 sections 11.3 and 12.2). Back, then the whole path if it fits, else
     // "… › Japan › Tohoku", then "… › Tohoku", then just "Tohoku"; the dots open the whole path as a small chalk menu
-    const dots = '<li><button type="button" class="mm-crumb mm-more" id="mm-more" aria-haspopup="true" aria-expanded="false" aria-label="Show the whole path"><span class="chalk">…</span></button></li>';
+    const dots = '<li><button type="button" class="tag mm-crumb mm-more" id="mm-more" aria-haspopup="true" aria-expanded="false" aria-label="Show the whole path">...</button></li>';
     const tail = (k) => trail.map((n, i) => [n, i]).slice(-k).map(([n, i]) => item(n, i)).join('');
     const ol = $('#mm-crumbs', root);
     const phone = window.innerWidth < 768;
@@ -116,9 +117,9 @@ ${board(`    <div class="m-controls">
     $('#mm-menu', root).hidden = true;
     $('#mm-back', root).disabled = !node.parent;
     const t = tally(list);
-    $('#map-info', root).innerHTML = `<b>${esc(node.parent ? node.name : 'Everywhere')}</b> · ${plural(t.makers, 'maker')} · ${plural(t.drinks, 'drink')} · ${plural(t.favourites, 'favourite')}`;
+    $('#map-info', root).innerHTML = `<b>${esc(node.parent ? node.name : 'Everywhere')}</b>: ${plural(t.makers, 'maker')}, ${plural(t.drinks, 'drink')}, ${plural(t.favourites, 'favourite')}`;
     const cats = [...ix.cats.keys()].filter((k) => list.some((p) => p.main === k));
-    $('#mm-legend', root).innerHTML = cats.map((k) => `<span class="mm-key"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true" focusable="false"><circle r="6" fill="${pinColor(k)}"/><circle r="6" fill="url(#pin-gloss)"/><circle r="5.6" fill="none" stroke="#000" stroke-opacity=".38"/></svg>${esc(catName(k))}</span>`).join('');
+    $('#mm-legend', root).innerHTML = cats.map((k) => `<span class="mm-key"><svg width="18" height="18" viewBox="-9 -9 18 18" aria-hidden="true" focusable="false"><circle r="6.5" class="pin-head" style="fill:${pinColor(k)}"/></svg>${esc(catName(k))}</span>`).join('');
   }
 
   // ---- the map -------------------------------------------------------------------------------------------------------
@@ -145,7 +146,7 @@ ${board(`    <div class="m-controls">
     host._stage = stage;                                    // the tests read the map's state through this
     host.dataset.engine = stage.gl ? 'gl' : 'svg';
     stage.setWorld(world);
-    host.insertAdjacentHTML('beforeend', '<div class="mm-card chalkboard" id="mm-card" hidden role="dialog" aria-label="Maker"></div><div class="mm-sign" hidden aria-hidden="true"><div class="plank"></div></div>');
+    host.insertAdjacentHTML('beforeend', '<div class="mm-card box" id="mm-card" hidden role="dialog" aria-label="Maker"></div><div class="mm-sign" hidden aria-hidden="true"><div class="plank"></div></div>');
     stage.onResize = () => render(false);
     stage.onMoveStart = () => closeCard();
     stage.onMoved = () => { if (curNode) updateSign(curNode); };      // after the visitor has panned or zoomed, the sign may cover a pin
@@ -185,7 +186,7 @@ ${board(`    <div class="m-controls">
     cardFor = p.key;
     const nativeLang = /[ᄀ-ᇿ㄰-㆏가-힯]/.test(p.native || '') ? 'ko' : 'ja';
     c.innerHTML = `<p class="nm">${esc(p.name)}</p>${p.native ? `<p class="nat" lang="${nativeLang}">${esc(p.native)}</p>` : ''}<p class="loc">${esc(p.location || [p.region, p.country].filter(Boolean).join(', '))}</p>
-<p class="n">${esc(plural(p.drinkCount, 'drink'))}</p><a class="chalk-link" href="#/producer/${encodeURIComponent(p.key)}">Open maker ${icon('arrow-up-right', 14)}</a>`;
+<p class="n">${esc(plural(p.drinkCount, 'drink'))}</p><a class="btn btn--small" href="#/producer/${encodeURIComponent(p.key)}">Open maker ${icon('arrow-right', 16)}</a>`;
     c.hidden = false;
     const hr = host.getBoundingClientRect();
     const br = btn.getBoundingClientRect();

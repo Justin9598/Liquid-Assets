@@ -68,11 +68,11 @@ export async function mount(root, ctx) {
 </header>`;
 
   const toolbar = `<div class="toolbar box" id="toolbar">
-  <label class="field grow"><span>Search this shelf</span><input class="input" type="search" id="q" placeholder="Name or maker" autocomplete="off"${hasToolbar ? '' : ' disabled'}></label>
-  <label class="field"><span>Sort</span><select class="select" id="sort"></select></label>
+  <label class="ctl grow"><span>Search this shelf</span><input class="input" type="search" id="q" placeholder="Name or maker" autocomplete="off"${hasToolbar ? '' : ' disabled'}></label>
+  <label class="ctl"><span>Sort</span><select class="select" id="sort"></select></label>
   <button type="button" class="btn btn--plain" id="fav" aria-pressed="false">${icon('star-fill', 18)} Favourites</button>
 </div>
-<details class="more box" id="more"><summary>More filters</summary><div class="more-body"><div class="tags" id="chips" aria-label="Styles"></div><label class="field"><span>Origin</span><select class="select" id="origin"></select></label></div></details>`;
+<details class="more box" id="more"><summary>More filters</summary><div class="more-body"><div class="tags" id="chips" aria-label="Styles"></div><label class="ctl"><span>Origin</span><select class="select" id="origin"></select></label></div></details>`;
 
   root.innerHTML = `${crumbsHTML(crumbs)}
 <div class="wrap page list-page" data-kind="${kind}">
