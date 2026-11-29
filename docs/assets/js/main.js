@@ -19,7 +19,7 @@ let header = null;
 const PAGES = {
   home: () => import('./home.js'),
   about: () => import('./about.js'),
-  shelf: () => import('./shelf.js'),
+  list: () => import('./list.js'),
   drink: () => import('./drink.js'),
   producer: () => import('./producer.js'),
   makers: () => import('./makers.js'),
@@ -65,8 +65,9 @@ function resolve(ix) {
   if (a === 'makers' && segs.length === 1) return { name: 'makers', segs, params };
   if (a === 'producer' && b && segs.length === 2) return { name: 'producer', key: b, segs, params };
   if (a === 'drink' && b && segs.length === 2) return { name: 'drink', id: b, segs, params };
-  if (segs.length === 1 && ix.cats.has(a)) return { name: 'home', cat: a, segs, params };
-  if (segs.length === 2 && ix.subs.has(`${a}/${b}`)) return { name: 'shelf', cat: a, sub: b, segs, params };
+  if (segs.length === 1 && (a === 'new' || a === 'season')) return { name: 'list', kind: a, segs, params };
+  if (segs.length === 1 && ix.cats.has(a)) return { name: 'list', kind: 'cat', cat: a, segs, params };
+  if (segs.length === 2 && ix.subs.has(`${a}/${b}`)) return { name: 'list', kind: 'sub', cat: a, sub: b, segs, params };
   return { name: 'notfound', segs, params };
 }
 
@@ -101,7 +102,7 @@ async function route() {
   const ctx = { ...resolve(ix), ix, build: getBuild(), state };
   header.closeMenu();
   header.closeSearch();
-  header.setPage(NAV_OF[ctx.name] || '');
+  header.setPage(ctx.name === 'list' ? (ctx.kind === 'new' ? 'new' : '') : NAV_OF[ctx.name] || '');
   if (ctx.name === 'notfound') {
     current?.handle?.unmount?.();
     current = { name: 'notfound', handle: {} };

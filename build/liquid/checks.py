@@ -18,7 +18,7 @@ SCHEMAS = {
     "drinks.json": [{
         "id": "s", "name": "s", "category": "s?", "sub": "s?", "shell": "s?", "producer": "s?", "producerKey": "s?",
         "origin": "s?", "country": "s?", "abv": "n?", "sizes": ["s"], "occasions": "i", "styles": ["s"],
-        "favourite": "b", "rating": "n?", "added": "s?", "facts": ["s"], "hasTasting": "b", "thumb": "s?", "label": "s?"}],
+        "favourite": "b", "rating": "n?", "added": "s?", "recent": "i?", "facts": ["s"], "hasTasting": "b", "thumb": "s?", "label": "s?"}],
     "drink": {
         "id": "s", "name": "s", "category": "s?", "sub": "s?",
         "producer": {"key": "s?", "name": "s?", "native": "s?", "location": "s?", "founded": "n?",
