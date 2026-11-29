@@ -11,6 +11,8 @@ import json
 import re
 from pathlib import Path
 
+STYLESHEETS = ("app.css", "brutal.css")           # in this order, each only if the file exists: later sheets win
+
 BLOCK = re.compile(r"<!-- build:assets -->.*?<!-- /build:assets -->", re.S)
 
 
@@ -48,6 +50,10 @@ def _preloads(docs: Path) -> str:
     return out
 
 
+def _styles(docs: Path, version) -> str:
+    return "".join(f'<link rel="stylesheet" href="assets/css/{n}?v={version}">\n' for n in STYLESHEETS if (docs / "assets" / "css" / n).exists())
+
+
 def block_html(docs_dir, version) -> str:
     docs = Path(docs_dir)
     mods = sorted(p.relative_to(docs).as_posix() for p in (docs / "assets" / "js").glob("*.js"))
@@ -56,7 +62,7 @@ def block_html(docs_dir, version) -> str:
     return ("<!-- build:assets -->\n"
             f'<script type="importmap">\n{imap}\n</script>\n'
             f'{_preloads(docs)}'
-            f'<link rel="stylesheet" href="assets/css/app.css?v={version}">\n'
+            f'{_styles(docs, version)}'
             f'<script type="module" src="assets/js/main.js?v={version}"></script>\n'
             "<!-- /build:assets -->")
 

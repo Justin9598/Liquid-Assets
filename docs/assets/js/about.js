@@ -1,0 +1,46 @@
+// The About page (Plan 18 section 3.1): what the site is, the numbers, the credits (type, maps, icons), the OpenFreeMap privacy line
+// and the date the log was last updated. The old burger menu's About text lives here now.
+import { getBuild } from './data.js';
+import { crumbsHTML } from './shell.js';
+import { esc, fmtDate, plural, setTitle } from './util.js';
+
+export async function mount(root, ctx) {
+  setTitle('About');
+  const b = getBuild();
+  const date = b?.generated ? fmtDate(b.generated.slice(0, 10)) : '';
+  const cats = ctx.ix.shelf.categories.length;
+  const line = b
+    ? `A personal log of ${plural(b.drinkCount, 'drink')} from ${plural(b.producerCount, 'maker')}${date ? `, updated ${esc(date)}` : ''}.`
+    : 'A personal log of drinks.';
+  root.innerHTML = `${crumbsHTML([{ label: 'About' }])}
+<div class="wrap page">
+  <h1 class="page-title" tabindex="-1">About</h1>
+  <div class="about">
+    <div>
+      <section class="box" aria-labelledby="h-what">
+        <h2 id="h-what">What this is</h2>
+        <p class="lede">${line}</p>
+        <p>Every drink has a page with its details, tasting notes and a short story of the maker, the brewery or distillery behind it. Sake is most of the log. Makgeolli, umeshu, beer, wine, spirits and cocktails fill the other shelves.</p>
+        <p>The details come from my own ledger and the photos are my own. Tasting notes follow the WSET approach to tasting sake.</p>
+      </section>
+      <div class="facts" aria-label="The log in numbers">
+        <div class="fact"><b class="num">${b ? b.drinkCount : ''}</b><span>Drinks</span></div>
+        <div class="fact"><b class="num">${b ? b.producerCount : ''}</b><span>Makers</span></div>
+        <div class="fact"><b class="num">${cats}</b><span>Shelves</span></div>
+      </div>
+    </div>
+    <section class="box" aria-labelledby="h-credits">
+      <h2 id="h-credits">Credits</h2>
+      <ul class="credits">
+        <li>Map outlines: Natural Earth, public domain.</li>
+        <li>Map data: &copy; OpenStreetMap contributors, OpenFreeMap and OpenMapTiles. Maps are drawn with MapLibre (BSD-3).</li>
+        <li>Type: Bricolage Grotesque, Archivo and Space Mono, under the SIL Open Font Licence (<a href="assets/fonts/OFL-bricolagegrotesque.txt">Bricolage</a>, <a href="assets/fonts/OFL-archivo.txt">Archivo</a>, <a href="assets/fonts/OFL-spacemono.txt">Space Mono</a>).</li>
+        <li>Icons: Phosphor Icons (MIT).</li>
+        <li>Privacy: the Makers map loads its map tiles and map fonts from OpenFreeMap, so OpenFreeMap sees your IP address when you open it. Nothing else on the site calls another server.</li>
+        ${date ? `<li>Last updated: ${esc(date)}.</li>` : ''}
+      </ul>
+    </section>
+  </div>
+</div>`;
+  return {};
+}

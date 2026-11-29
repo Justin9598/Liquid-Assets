@@ -179,12 +179,17 @@ def test_content_top_is_required_on_both_plates_and_below_the_sign():
     assert parity.errors and parity.errors[0]["code"] == "E06"
 
 
-def test_only_kalam_is_served_and_no_other_font_is_named_in_the_site():
+def test_fonts_are_self_hosted_with_their_licences():
+    """Plan 18 section 2: Bricolage Grotesque, Archivo and Space Mono are served from assets/fonts as WOFF2 subsets with their SIL OFL
+    licences, and no page or sheet reaches for a font service."""
     docs = SHIP / "docs"
-    assert sorted(p.name for p in (docs / "assets" / "fonts").iterdir()) == sorted(
-        ["Kalam-400-latin-ext.woff2", "Kalam-400-latin.woff2", "Kalam-700-latin-ext.woff2", "Kalam-700-latin.woff2", "OFL-kalam.txt"])
+    have = {p.name for p in (docs / "assets" / "fonts").iterdir()}
+    for need in ("BricolageGrotesque-var-latin.woff2", "BricolageGrotesque-var-latin-ext.woff2", "Archivo-var-latin.woff2", "Archivo-var-latin-ext.woff2",
+                 "SpaceMono-400-latin.woff2", "SpaceMono-700-latin.woff2", "OFL-bricolagegrotesque.txt", "OFL-archivo.txt", "OFL-spacemono.txt"):
+        assert need in have, need
+    for p in (docs / "assets" / "fonts").glob("*.woff2"):
+        assert p.read_bytes()[:4] == b"wOF2", p.name
     text = "".join(p.read_text(encoding="utf-8") for p in (docs / "assets").rglob("*") if p.suffix in (".css", ".js"))
     text += (docs / "index.html").read_text(encoding="utf-8")
-    for name in ("Outfit", "Cormorant", "Stardos", "Rye"):
-        assert name not in text, name
-    assert "Type: Kalam (SIL Open Font Licence)" in text
+    for bad in ("fonts.googleapis.com", "fonts.gstatic.com", "Outfit", "Cormorant", "Stardos", "Rye"):
+        assert bad not in text, bad
