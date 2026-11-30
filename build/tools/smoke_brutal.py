@@ -216,6 +216,13 @@ def fixture_overrides(docs):
     return {"/data/places.json": json.dumps(approved_places(real), ensure_ascii=False), "/data/news.json": news_fixture_json()}
 
 
+def draft_overrides(docs):
+    """The built site with every place a draft and the news empty: the state before the owner approved the write-ups (the empty and draft rules)."""
+    from smoke_fixtures import as_drafts, empty_news
+    real = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
+    return {"/data/places.json": json.dumps(as_drafts(real), ensure_ascii=False), "/data/news.json": json.dumps(empty_news())}
+
+
 def wait_ready(page, secs=12):
     page.eval(f"new Promise((r) => {{ const t = Date.now(); const f = () => (document.body.dataset.ready || Date.now() - t > {secs * 1000}) ? r() : setTimeout(f, 100); f(); }})", await_promise=True)
 
@@ -277,6 +284,7 @@ def run(docs, shots=None, quick=False):
     froutes = fixture_routes(docs)
     srv, base = serve(docs)
     fsrv, fbase = serve(docs, fixture_overrides(docs))
+    dsrv, dbase = serve(docs, draft_overrides(docs))
     sizes = [(390, 844), (1440, 900)] if quick else SIZES
     if shots:
         shots.mkdir(parents=True, exist_ok=True)
@@ -298,8 +306,10 @@ def run(docs, shots=None, quick=False):
                 fpage.close()
         from smoke_news import check_header, check_news
         from smoke_shops import check_shops
-        problems += check_shops(b, base, fbase, docs)
-        problems += check_news(b, base, fbase, docs)
+        from smoke_real import check_real
+        problems += check_shops(b, dbase, fbase, docs)
+        problems += check_news(b, dbase, fbase, docs)
+        problems += check_real(b, base, docs)
         problems += check_header(b, base)
         # old addresses open the right new page (Plan 18 section 6)
         page = b.page(1440, 900)
@@ -332,6 +342,7 @@ def run(docs, shots=None, quick=False):
         real_map_shots(base, routes, shots)
     srv.shutdown()
     fsrv.shutdown()
+    dsrv.shutdown()
     return problems, count
 
 

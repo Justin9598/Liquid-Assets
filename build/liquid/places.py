@@ -7,7 +7,7 @@ places, the same rule as draft producers (Plan 09). No prices and no Notes, as e
 
   W32  a `Bought From` value has no place in content/places.json
   W33  a place has no drinks
-  E11  a place link (website or a social) is not https
+  E11  a place link (website, maps or a social) is not https
   I04  how many places are still drafts
 """
 from __future__ import annotations
@@ -15,7 +15,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 from .common import clean, slugify, sort_key
 
@@ -24,6 +24,9 @@ NOT_PLACES = {"", "unknown", "gift"}
 STATUSES = ("draft", "approved")
 SAFE_KEY = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 RESEARCH_FIELDS = ("native", "kind", "city", "country", "blurb", "website", "address")
+FIXED_KINDS = ("shop", "bar", "brewery")          # venues you can walk into: they get an "Open in Google Maps" button
+_GOOGLE = re.compile(r"(^|\.)(google\.[a-z.]+|goo\.gl)$")
+_NAVER = re.compile(r"(^|\.)naver\.(me|com)$")
 
 
 def is_place_value(value) -> bool:
@@ -68,6 +71,25 @@ def _text(value):
     return str(value) if value not in (None, "") else None
 
 
+def map_links(p) -> list:
+    """The place's "open in a map" buttons, Google Maps first (Plan 19, the owner's rule). A real Google Maps link from the research is used as it is.
+    Without one, a fixed venue (shop, bar or brewery) with an address or a city gets a Google Maps search for its name and that address or city.
+    A Naver link is a second button. No tracking parameters: the links carry only what identifies the place."""
+    maps = p.get("maps")
+    host = (urlparse(maps).hostname or "") if maps else ""
+    out = []
+    if maps and _GOOGLE.search(host):
+        out.append({"label": "Open in Google Maps", "url": maps})
+    elif p.get("kind") in FIXED_KINDS and (p.get("address") or p.get("city")):
+        query = f"{p['name']} {p.get('address') or p.get('city')}"
+        out.append({"label": "Open in Google Maps", "url": f"https://www.google.com/maps/search/?api=1&query={quote(query, safe="")}"})
+    if maps and _NAVER.search(host):
+        out.append({"label": "Open in Naver Map", "url": maps})
+    elif maps and not out:
+        out.append({"label": "Open map", "url": maps})
+    return out
+
+
 def build_places(drinks, entries, issues) -> tuple[list, dict]:
     """Returns (places in A to Z order, {folded Bought From string: place key}). Also sets `place` on every drink visit."""
     places, by_alias, seen = [], {}, set()
@@ -102,12 +124,12 @@ def build_places(drinks, entries, issues) -> tuple[list, dict]:
         for s in e.get("socials") or []:
             if isinstance(s, dict) and _text(s.get("url")):
                 socials.append({"network": _text(s.get("network")) or "link", "url": _text(s["url"])})
-        links = ([("website", _text(e.get("website")))] if _text(e.get("website")) else []) + [(s["network"], s["url"]) for s in socials]
+        links = ([("website", _text(e.get("website")))] if _text(e.get("website")) else []) + ([("maps", _text(e.get("maps")))] if _text(e.get("maps")) else [])             + [(s["network"], s["url"]) for s in socials]
         for label, url in links:
             if not _is_https(url):
                 issues.error("E11", f"Place '{name}': the {label} link is not https ({url})")
         places.append({"key": key, "name": name, "status": status, "kind": kind, "native": _text(e.get("native")), "city": _text(e.get("city")),
-                       "country": _text(e.get("country")), "blurb": _text(e.get("blurb")), "website": _text(e.get("website")),
+                       "country": _text(e.get("country")), "blurb": _text(e.get("blurb")), "website": _text(e.get("website")), "maps": _text(e.get("maps")),
                        "socials": socials, "address": _text(e.get("address")), "_visits": []})
     by_key = {p["key"]: p for p in places}
 
@@ -133,6 +155,8 @@ def build_places(drinks, entries, issues) -> tuple[list, dict]:
         dates = sorted(v["date"] for v in visits if v["date"])
         if not ids:
             issues.warn("W33", f"Place '{p['name']}' has no drinks")
+        p["mapLinks"] = map_links(p)                               # worked out first: the owner's map buttons show on a draft too
+        p.pop("maps", None)
         if p["status"] != "approved":                              # a draft shows ledger facts only
             for f in RESEARCH_FIELDS:
                 p[f] = None

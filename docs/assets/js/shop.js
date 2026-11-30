@@ -4,7 +4,7 @@ import { cardHTML } from './cards.js';
 import { emptyHTML } from './chrome.js';
 import { getJSON } from './data.js';
 import { icon } from './icons.js';
-import { kindChip, linksOf, mapsHref, nativeLang, visitRange } from './places.js';
+import { kindChip, linksOf, mapLinksOf, nativeLang, visitRange } from './places.js';
 import { crumbsHTML } from './shell.js';
 import { esc, fmtDate, plural, setTitle } from './util.js';
 
@@ -36,9 +36,8 @@ export async function mount(root, ctx) {
   const linkRow = links.length
     ? `<p class="place-btns">${links.map(([ic, label, url]) => `<a class="btn btn--plain btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon(ic, 20)} ${esc(label)}<span class="sr-only"> (opens in a new tab)</span></a>`).join('')}</p>`
     : '';
-  const address = p.address
-    ? `<p class="place-address"><span>${esc(p.address)}</span> <a class="btn btn--plain btn--small" href="${esc(mapsHref(p.address))}" target="_blank" rel="noopener noreferrer">${icon('map-pin', 20)} Open in Google Maps<span class="sr-only"> (opens in a new tab)</span></a></p>`
-    : '';
+  const mapBtns = mapLinksOf(p).map((m) => `<a class="btn btn--plain btn--small" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${icon('map-pin', 20)} ${esc(m.label)}<span class="sr-only"> (opens in a new tab)</span></a>`).join(' ');
+  const address = p.address || mapBtns ? `<p class="place-address">${p.address ? `<span>${esc(p.address)}</span>` : ''} ${mapBtns}</p>` : '';
 
   const head = `<header class="titleblock titleblock--shop">
   ${p.kind ? `<div class="dh-top">${kindChip(p)}</div>` : ''}

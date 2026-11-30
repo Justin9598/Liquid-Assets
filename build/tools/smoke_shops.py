@@ -22,10 +22,10 @@ def _wait_count(page, n, secs=4):
 
 def check_shops(b, base, fbase, docs=None):
     import smoke_brutal as sb
-    from smoke_fixtures import approved_places
+    from smoke_fixtures import approved_places, as_drafts
     problems = []
     docs = Path(docs or ROOT / "docs")
-    real = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
+    real = as_drafts(json.loads((docs / "data" / "places.json").read_text(encoding="utf-8")))          # `base` serves this draft-only state
     page = b.page(1440, 900)
 
     # ---- the real data is all draft: ledger facts only, no kinds, no links, no write-up
@@ -128,5 +128,12 @@ def check_shops(b, base, fbase, docs=None):
     d = page.eval("({ addr: document.querySelectorAll('.place-address').length, kind: document.querySelector('.titleblock .kind').textContent })")
     if d["addr"] or d["kind"] != "Event":
         problems.append(f"shop fixture (event): an event with no address shows one, or the wrong kind ({d})")
+    want = {3: [("Open in Google Maps", "https://www.google.com/maps/search/?api=1&query=Example%20Kori"), ("Open in Naver Map", "https://naver.me/example")],
+            6: [("Open in Google Maps", "https://www.google.com/maps/place/Example")]}
+    for idx, buttons in want.items():
+        _open(sb, page, fbase, f"shop/{real[idx]['key']}")
+        d = page.eval("[...document.querySelectorAll('.place-address a')].map((a) => [a.textContent.trim().replace(' (opens in a new tab)', ''), a.href])")
+        if [tuple(x) for x in d] != buttons:
+            problems.append(f"shop fixture: the map buttons on place {idx} are {d} (wanted {buttons}, Google first)")
     page.close()
     return problems

@@ -32,13 +32,25 @@ def load(tmp_path, doc, today=TODAY):
     return news_mod.load_news(tmp_path, issues, today), issues
 
 
-def test_the_real_news_file_is_an_empty_skeleton_and_raises_nothing():
+def test_the_real_news_file_holds_the_approved_list_and_raises_nothing(tmp_path):
+    import re
     doc = json.loads((SHIP / "content" / "news.json").read_text(encoding="utf-8"))
-    assert doc["checked"] is None and doc["singapore"] == [] and doc["asia"] == []
+    assert doc["checked"] == "2026-11-30"
+    assert [i["id"] for i in doc["singapore"]] == ["sake-inn-warehouse-sale-2026"] and len(doc["asia"]) == 5
+    assert not any("orchid" in i["title"].lower() for i in doc["singapore"] + doc["asia"])          # Orchid's open bar was removed
+    prowine = next(i for i in doc["asia"] if "ProWine" in i["title"])
+    assert prowine["tags"] == ["Trade only"] and prowine["type"] == "trade fair"
+    assert len(doc["horizon"]["singapore"]) == 11 and len(doc["horizon"]["asia"]) == 18
+    assert not any(i["country"] == "Malaysia" for i in doc["singapore"])                            # Malaysia belongs inside Asia
     issues = Issues()
-    out = news_mod.load_news(SHIP / "content", issues, TODAY)
-    assert out["checked"] is None and not issues.items                       # W34 is not raised while checked is null
+    out = news_mod.load_news(SHIP / "content", issues, dt.date(2026, 11, 30))
+    assert not issues.items and len(out["asia"]) == 5
     assert json.loads((DOCS / "data" / "news.json").read_text(encoding="utf-8")) == out
+    text = json.dumps(doc, ensure_ascii=False)
+    assert "%" not in text and not re.search(r"S[$]\s*\d", text)                                       # no prices or deals (Plan 19 D5)
+    assert all(u.startswith("https://") for u in re.findall(r'"url": "([^"]+)"', text))
+    _, issues = load(tmp_path, doc, dt.date(2027, 1, 15))
+    assert issues.counts("warning") == {"W34": 1}                                                    # 46 days on, the refresh reminder shows
 
 
 def test_a_good_document_is_normalised(tmp_path):
@@ -110,7 +122,7 @@ def test_the_news_page_and_the_header_in_a_browser():
     from cdp import Browser, browser_path
     if not browser_path():
         pytest.skip("no Edge or Chrome")
-    srv, base = smoke_brutal.serve(DOCS)
+    srv, base = smoke_brutal.serve(DOCS, smoke_brutal.draft_overrides(DOCS))          # the draft and empty state the checks expect
     fsrv, fbase = smoke_brutal.serve(DOCS, smoke_brutal.fixture_overrides(DOCS))
     try:
         with Browser() as b:
@@ -128,7 +140,7 @@ def test_the_shops_pages_in_a_browser():
     from cdp import Browser, browser_path
     if not browser_path():
         pytest.skip("no Edge or Chrome")
-    srv, base = smoke_brutal.serve(DOCS)
+    srv, base = smoke_brutal.serve(DOCS, smoke_brutal.draft_overrides(DOCS))          # the draft and empty state the checks expect
     fsrv, fbase = smoke_brutal.serve(DOCS, smoke_brutal.fixture_overrides(DOCS))
     try:
         with Browser() as b:

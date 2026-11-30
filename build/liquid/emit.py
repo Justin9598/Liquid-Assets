@@ -213,7 +213,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
     files["glossary.json"] = dumps({k: v for k, v in glossary.items() if k.casefold() in used_terms})
 
     # ---- places.json (Plan 19 section 2): every place, with the drinks had there. A draft carries ledger facts only.
-    files["places.json"] = dumps([{k: p[k] for k in ("key", "name", "status", "kind", "native", "city", "country", "blurb", "website", "socials",
+    files["places.json"] = dumps([{k: p[k] for k in ("key", "name", "status", "kind", "native", "city", "country", "blurb", "website", "mapLinks", "socials",
                                                      "address", "drinkCount", "first", "last", "visits")} for p in content.get("places", [])])
 
     files["news.json"] = dumps(content.get("news") or {"checked": None, "singapore": [], "asia": [], "horizon": {"singapore": [], "asia": []}})   # Plan 19 section 3

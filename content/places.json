@@ -1,15 +1,16 @@
 {
- "_note": "Hand-edited. Drafts show ledger facts only; set status to approved once the write-up is approved. aliases are the exact 'Bought From' strings from the ledger. kind is one of shop, bar, event, brewery, online, travel retail.",
+ "_note": "Hand-edited, from the owner-approved research of 2026-11-30. A draft shows ledger facts only (name, drinks, visit range) and the build withholds everything else in it; set status to approved to publish a write-up. aliases are the exact 'Bought From' strings from the ledger. kind is one of shop, bar, event, brewery, online, travel retail. maps is a Google Maps or Naver Map link. Every link is https, without tracking parameters. No prices.",
  "places": [
   {
    "key": "mangwoo-makgeolli-bistro",
    "name": "Mangwoo Makgeolli Bistro",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Seogwipo, Jeju",
+   "country": "South Korea",
    "blurb": null,
    "website": null,
+   "maps": "https://www.google.com/maps/place/MANGWOO+rice+wine+bistro+%26+pub/data=!3m2!1e3!4b1!4m4!3m3!1s0x350c53206eb69115:0xe3a40532812e0be4!16s%2Fg%2F11vd677sst",
    "socials": [],
    "address": null,
    "aliases": [
@@ -21,75 +22,98 @@
    "key": "woodstock",
    "name": "Woodstock",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
+   "kind": "online",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Woodstock Beverages Singapore is an online alcohol shop with a sake collection and trade supply pages. It is a company of Woodstock Beverages.",
+   "website": "https://www.woodstocksingapore.com/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/woodstock.sg"
+    },
+    {
+     "network": "facebook",
+     "url": "https://www.facebook.com/woodstocksg"
+    }
+   ],
    "address": null,
    "aliases": [
     "Woodstock"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "mirai-sake-hall",
    "name": "Mirai Sake Hall",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
-   "address": null,
+   "kind": "shop",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Mirai Sake Hall is a Singapore sake retailer that delivers across the island and keeps resident sommeliers on hand for advice. Bottles are stored and shipped chilled. It is linked with Shu Kuu Izakaya, which names it as a partner for sake tasting afternoons.",
+   "website": "https://miraisakehall.sg/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://www.instagram.com/miraisakehall/"
+    },
+    {
+     "network": "facebook",
+     "url": "https://www.facebook.com/miraisakehall"
+    }
+   ],
+   "address": "1093 Lower Delta Road #02-13, Singapore 169204",
    "aliases": [
     "Mirai Sake Hall"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
-   "key": "shu-kuu-izakaya",
+   "key": "shukuu-izakaya",
    "name": "Shu Kuu Izakaya",
-   "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "native": "酒空居酒屋",
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "ShuKuu is a casual Japanese izakaya on Stanley Street, known for sake and grilled skewers. It was founded in 2015 by four friends who are not Japanese. It also runs the Sake Sake tasting sessions and works with Mirai Sake Hall.",
+   "website": "https://shukuu.sg/",
+   "maps": null,
    "socials": [],
-   "address": null,
+   "address": "8 Stanley Street, Singapore 068727",
    "aliases": [
     "Shu Kuu Izakaya"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
-   "key": "inter-rice",
+   "key": "inter-rice-asia",
    "name": "Inter Rice",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "kind": "shop",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Inter Rice Asia is a Singapore sake importer and distributor founded in 2008. It sells online as The Art of Sake, with a monthly subscription, and holds warehouse sales. It imports from craft breweries across Japan.",
+   "website": "https://theartofsake.com",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "Inter Rice"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "sake-hub",
    "name": "Sake Hub",
    "native": null,
    "kind": null,
-   "city": null,
-   "country": null,
+   "city": "Singapore",
+   "country": "Singapore",
    "blurb": null,
-   "website": null,
+   "website": "https://www.sake-hub.com/",
+   "maps": "https://www.google.com/maps/place/Sake+Hub/@1.3142958,103.8850041,1378m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31da19752a652d6d:0x9b05b2e719082bb!8m2!3d1.3142904!4d103.8875844!16s%2Fg%2F11yf0vlzvm",
    "socials": [],
    "address": null,
    "aliases": [
@@ -101,43 +125,59 @@
    "key": "omu-nomu",
    "name": "Omu Nomu",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
-   "address": null,
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Omu Nomu is a craft sake bar and raw bar on Beach Road with a weekly-changing sake list. It says it was the first bar in Singapore to serve doburoku, and it opened in January 2022. The chef-owner is a sake sommelier.",
+   "website": "https://omunomu.sg",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/omunomu.sg"
+    },
+    {
+     "network": "facebook",
+     "url": "https://facebook.com/omunomu.sg"
+    },
+    {
+     "network": "tiktok",
+     "url": "https://tiktok.com/@omunomu.sg"
+    }
+   ],
+   "address": "302 Beach Road #01-08, Concourse Skyline, Singapore 199600",
    "aliases": [
     "Omu Nomu"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "changi-airport-duty-free",
    "name": "Changi Airport Duty Free",
    "native": null,
-   "kind": null,
+   "kind": "travel retail",
    "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "country": "Singapore",
+   "blurb": "Duty free liquor shops in Changi Airport terminals.",
+   "website": "https://www.changiairport.com",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "Changi Airport Duty Free"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "dosake-bistro",
    "name": "DoSake Bistro",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Taipei",
+   "country": "Taiwan",
    "blurb": null,
    "website": null,
+   "maps": "https://www.google.com/maps/place/%E7%8D%A8%E6%A8%82+DoSake+Bistro+(2%E6%A8%93%E7%9A%84%E6%B8%85%E9%85%92%E5%90%A7%EF%BC%89l+%E9%A2%A8%E4%B9%8B%E6%A3%AE%E5%A4%A7%E4%BD%BF%E5%BA%97+l+%E4%B8%8D%E9%99%90%E6%99%82%E9%A4%90%E9%85%92%E9%A4%A8/@25.0495818,121.5110467,1248m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3442a912ae2aaba3:0xd1c5ccb88847b4aa!8m2!3d25.049577!4d121.513627!16s%2Fg%2F11gf3l78kq",
    "socials": [],
    "address": null,
    "aliases": [
@@ -147,174 +187,227 @@
   },
   {
    "key": "sakerama",
-   "name": "Sakerama",
+   "name": "SAKERAMA",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
+   "kind": "event",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "SAKERAMA is billed as Singapore's first craft sake festival, run by the team behind Sake Matsuri. The 2026 edition ran on 25 and 26 July 2026 at Tanjong Pagar Distripark, with 100+ sakes, live DJs and workshops.",
+   "website": "https://sakerama.sg/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/sakerama.sg"
+    }
+   ],
    "address": null,
    "aliases": [
     "Sakerama"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "ishop-changi",
-   "name": "iShop Changi",
+   "name": "iShopChangi",
    "native": null,
-   "kind": null,
+   "kind": "travel retail",
    "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "country": "Singapore",
+   "blurb": "iShopChangi is Changi Airport's online shopping site.",
+   "website": "https://www.ishopchangi.com",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "iShop Changi"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "suiraku",
    "name": "Suiraku",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Suiraku is a kappo-style restaurant on Neil Road with a list of more than 200 sakes and shochu. The team also runs the bottle shop Kurara. Its sommeliers serve the same sake chilled, at room temperature or warm.",
    "website": null,
-   "socials": [],
-   "address": null,
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://www.instagram.com/suiraku_sg/"
+    }
+   ],
+   "address": "73 Neil Road, Singapore 088901",
    "aliases": [
     "Suiraku"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
-   "key": "isego-honten",
+   "key": "isego-honten-sg",
    "name": "Isego Honten",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
-   "address": null,
+   "kind": "shop",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Isego Honten is a Tokyo sake and spirits retailer founded in 1706. Its Singapore store, its first overseas branch, is the retail corner of JAPAN RAIL CAFE and opened in May 2024. It stocks over 300 sakes and spirits, and bottles bought there can be opened in the cafe.",
+   "website": "https://www.isegosg.com/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://www.instagram.com/isego_sg_official/"
+    },
+    {
+     "network": "facebook",
+     "url": "https://www.facebook.com/ISEGOHONTENSINGAPORE/"
+    }
+   ],
+   "address": "JAPAN RAIL CAFE, Guoco Tower, 5 Wallich Street #01-20, Singapore 078883",
    "aliases": [
     "Isego Honten"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
-   "key": "fermenteria-by-sake-mama",
+   "key": "fermenteria-sake-mama",
    "name": "Fermenteria by Sake Mama",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
-   "address": null,
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Fermenteria by SAKEMAMA is a small bar beside the Sake Mama retail shop, built around fermented foods. It pours Japanese sake, wines and craft beers with small plates that use fermented ingredients. Sake Mama imports and sells sake, craft beer and craft spirits in Singapore and has run tastings since 2013.",
+   "website": "https://sakemama.com.sg/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/sakemamasg"
+    },
+    {
+     "network": "facebook",
+     "url": "https://facebook.com/SGsakemama"
+    }
+   ],
+   "address": "5 Silat Avenue #01-14, Singapore 168874",
    "aliases": [
     "Fermenteria by Sake Mama"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "taipei-alcohol-fair",
-   "name": "Taipei Alcohol Fair",
+   "name": "Taipei International Wine & Spirits Festival",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "kind": "event",
+   "city": "Taipei",
+   "country": "Taiwan",
+   "blurb": "The Taipei International Wine & Spirits Festival is Taiwan's largest wine and spirits show, run by Chan Chao International, covering wine, whisky, sake and beer. It runs in spring (April) and autumn (November), with public days. The spring show is the one that was visited.",
+   "website": "https://www.chanchao.com.tw/twsf/taipei/en/",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "Taipei Alcohol Fair"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "mediya",
-   "name": "Mediya",
+   "name": "Meidi-ya",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
+   "kind": "shop",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Meidi-ya Singapore is a Japanese-style supermarket with branches at Millenia Walk and Great World, and a liquor shop at Takashimaya. It offers home delivery.",
+   "website": "https://www.meidi-ya.com.sg/en/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/meidiya.sg"
+    },
+    {
+     "network": "facebook",
+     "url": "https://facebook.com/meidiyasingapore"
+    }
+   ],
    "address": null,
    "aliases": [
     "Mediya"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "fairprice",
-   "name": "Fairprice",
+   "name": "FairPrice",
    "native": null,
-   "kind": null,
+   "kind": "shop",
    "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "country": "Singapore",
+   "blurb": "FairPrice is Singapore's largest supermarket chain.",
+   "website": "https://www.fairprice.com.sg",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "Fairprice"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "shopee",
    "name": "Shopee",
    "native": null,
-   "kind": null,
+   "kind": "online",
    "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "country": "Singapore",
+   "blurb": "Shopee is an online marketplace.",
+   "website": "https://shopee.sg",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "Shopee"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "hinemos",
-   "name": "Hinemos",
+   "name": "HINEMOS",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "kind": "brewery",
+   "city": "Kanagawa",
+   "country": "Japan",
+   "blurb": "HINEMOS is a sake brand from RiceWine K.K., launched in 2019, with bottles named after times of day. It is brewed at Moriyama Sake Brewery in Odawara. A flagship store has been open in Naka-Meguro, Tokyo, since July 2023.",
+   "website": "https://ricewine.co.jp",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "Hinemos"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "hakkou-cafe",
    "name": "Hakkou Cafe 日本酒專賣店",
    "native": null,
-   "kind": null,
+   "kind": "shop",
    "city": null,
    "country": null,
    "blurb": null,
    "website": null,
-   "socials": [],
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://www.instagram.com/hakkou.sake.cafe/"
+    }
+   ],
    "address": null,
    "aliases": [
     "Hakkou Cafe 日本酒專賣店"
@@ -324,30 +417,32 @@
   {
    "key": "matsui-shuzo",
    "name": "Matsui Shuzo",
-   "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "native": "松井酒造",
+   "kind": "brewery",
+   "city": "Kyoto",
+   "country": "Japan",
+   "blurb": "Matsui Shuzo makes Kagura sake in Sakyo-ku, Kyoto, and traces its history to 1726. Its Kamogawa Brewery has run since 2009. It has an on-site shop and offers tours.",
+   "website": "https://matsuishuzo.com",
+   "maps": null,
    "socials": [],
-   "address": null,
+   "address": "1-6 Yoshidakawaracho, Sakyo-ku, Kyoto",
    "aliases": [
     "Matsui Shuzo"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
-   "key": "yakitori-yatagarasu-hanare",
+   "key": "yatagarasu-hanare",
    "name": "Yakitori Yatagarasu / HANARE",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
    "blurb": null,
    "website": null,
+   "maps": null,
    "socials": [],
-   "address": null,
+   "address": "72 Circular Road, Singapore",
    "aliases": [
     "Yakitori Yatagarasu / HANARE"
    ],
@@ -357,45 +452,57 @@
    "key": "gs25",
    "name": "GS25",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
+   "kind": "shop",
+   "city": "Jeju",
+   "country": "South Korea",
+   "blurb": "GS25 is a South Korean convenience store chain.",
+   "website": "https://gs25.gsretail.com",
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
     "GS25"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
-   "key": "sake-matsuri",
+   "key": "sake-matsuri-sg",
    "name": "Sake Matsuri",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
+   "kind": "event",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Sake Matsuri is Singapore's largest sake festival, with Japanese breweries pouring sake, shochu and craft spirits in timed sessions. The 13th edition ran on 28 and 29 November 2026 at Marina Bay Sands. It is run by Sake Matsuri Pte Ltd.",
+   "website": "https://sakematsuri.sg",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/sakematsurisg"
+    },
+    {
+     "network": "facebook",
+     "url": "https://facebook.com/sakematsurisg"
+    }
+   ],
    "address": null,
    "aliases": [
     "Sake Matsuri"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "ripple-sake",
    "name": "Ripple Sake",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Taipei",
+   "country": "Taiwan",
    "blurb": null,
    "website": null,
+   "maps": null,
    "socials": [],
-   "address": null,
+   "address": "台北市大安區敦化南路一段190巷16號",
    "aliases": [
     "Ripple Sake"
    ],
@@ -405,13 +512,14 @@
    "key": "yaki-soul-izakaya",
    "name": "Yaki Soul Izakaya",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
    "blurb": null,
    "website": null,
+   "maps": "https://www.google.com/maps/place/Yaki+Soul,+KL/@3.1489169,101.7059118,1376m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31cc37398cc5e517:0x78e540c877d1d8b3!8m2!3d3.1489115!4d101.7084921!16s%2Fg%2F11k9l4zcwr",
    "socials": [],
-   "address": null,
+   "address": "1 Jalan Mesui, Bukit Bintang",
    "aliases": [
     "Yaki Soul Izakaya"
    ],
@@ -420,12 +528,13 @@
   {
    "key": "sukseongdo",
    "name": "Sukseongdo",
-   "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "native": "숙성도",
+   "kind": "bar",
+   "city": "Jeju",
+   "country": "South Korea",
    "blurb": null,
    "website": null,
+   "maps": "https://naver.me/IFEoWAgt",
    "socials": [],
    "address": null,
    "aliases": [
@@ -437,43 +546,60 @@
    "key": "sg-taps",
    "name": "SG Taps",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "SG Taps is a craft beer bar on Duxton Hill with about 20 rotating taps and a focus on local beer.",
    "website": null,
-   "socials": [],
-   "address": null,
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://www.instagram.com/sg.taps/"
+    }
+   ],
+   "address": "13 Duxton Hill #01-01, Singapore 089597",
    "aliases": [
     "SG Taps"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "orchid-sake-brewery",
    "name": "Orchid Sake Brewery",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
-   "website": null,
-   "socials": [],
+   "kind": "brewery",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "Orchid Sake Brewery is Singapore's first sake brewery, run by Orchid Craftworks Pte Ltd and known for its Utama range. It sells through its own online store, and a physical shop is due to open at Kallang Wave Mall in Q1 2027. It also runs tastings and workshops under the name Sake Camp.",
+   "website": "https://orchidsakebrewery.store/",
+   "maps": null,
+   "socials": [
+    {
+     "network": "instagram",
+     "url": "https://instagram.com/orchidsakebrewery"
+    },
+    {
+     "network": "facebook",
+     "url": "https://www.facebook.com/people/Orchid-Sake/61559340780388/"
+    }
+   ],
    "address": null,
    "aliases": [
     "Orchid Sake Brewery"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "space-box",
-   "name": "Space Box 串梭时空",
-   "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "name": "Space Box",
+   "native": "串梭时空",
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
    "blurb": null,
    "website": null,
+   "maps": "https://www.google.com/maps/place/Space+Box+%E4%B8%B2%E6%A2%AD%E6%97%B6%E7%A9%BA/@1.3160121,103.8789096,1378m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31da19434bb51891:0x97f76d7dbe864b7a!8m2!3d1.3160067!4d103.8814899!16s%2Fg%2F11ngrm570j",
    "socials": [],
    "address": null,
    "aliases": [
@@ -482,14 +608,15 @@
    "status": "draft"
   },
   {
-   "key": "sakanahikaru",
+   "key": "sakanahikari",
    "name": "魚光る | SAKANAHIKARU",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Singapore",
+   "country": "Singapore",
    "blurb": null,
    "website": null,
+   "maps": "https://www.google.com/maps/place/%E9%AD%9A%E5%85%89%E3%82%8B+%7C+SAKANAHIKARU/@1.2803888,103.8453746,1378m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31da19a720b8bbd7:0xa1b731fce38328d9!8m2!3d1.2803834!4d103.8479549!16s%2Fg%2F11zgmf03q3",
    "socials": [],
    "address": null,
    "aliases": [
@@ -499,45 +626,53 @@
   },
   {
    "key": "jeju-beer-brewery",
-   "name": "Jeju Beer Brewery 제주맥주 양조장",
-   "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
+   "name": "Jeju Beer Brewery",
+   "native": "제주맥주 양조장",
+   "kind": "brewery",
+   "city": "Hallim, Jeju",
+   "country": "South Korea",
+   "blurb": "The brewery of Jeju Beer Company in Hallim, one of South Korea's larger beer makers. It has a brewing floor, a hands-on space, a bar and guided tours that must be booked through the website.",
    "website": null,
+   "maps": null,
    "socials": [],
-   "address": null,
+   "address": "제주시 한림읍 금능농공길 62-11",
    "aliases": [
     "Jeju Beer Brewery 제주맥주 양조장"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "kyu-izakaya",
    "name": "Kyu Izakaya",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
+   "kind": "bar",
+   "city": "Johor Bahru",
+   "country": "Malaysia",
+   "blurb": "Kyu Izakaya is a Japanese izakaya in Taman Pelangi, Johor Bahru, known for sashimi and grilled skewers. It started in 2021 as Kyu Sushi, an omakase restaurant, and comes from the team behind Kyudon.",
    "website": null,
-   "socials": [],
-   "address": null,
+   "maps": null,
+   "socials": [
+    {
+     "network": "facebook",
+     "url": "https://www.facebook.com/kyuizakaya.jb"
+    }
+   ],
+   "address": "46 Jalan Sri Pelangi 4, Taman Pelangi, 80400 Johor Bahru",
    "aliases": [
     "Kyu Izakaya"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "shoot-taproom",
    "name": "Shoot Taproom",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
+   "kind": "bar",
+   "city": "Johor Bahru",
+   "country": "Malaysia",
    "blurb": null,
    "website": null,
+   "maps": null,
    "socials": [],
    "address": null,
    "aliases": [
@@ -549,17 +684,18 @@
    "key": "chaos-natural-wine-bar",
    "name": "Chaos Natural Wine Bar",
    "native": null,
-   "kind": null,
-   "city": null,
-   "country": null,
-   "blurb": null,
+   "kind": "bar",
+   "city": "Johor Bahru",
+   "country": "Malaysia",
+   "blurb": "A natural wine bar in Taman Melodies, Johor Bahru, serving natural wines by the glass with house-made pasta. A Campari Academy guide to Johor Bahru lists it among the city's bars.",
    "website": null,
+   "maps": null,
    "socials": [],
-   "address": null,
+   "address": "73 Jalan Kemuning, Taman Melodies, Johor Bahru",
    "aliases": [
     "Chaos Natural Wine Bar"
    ],
-   "status": "draft"
+   "status": "approved"
   }
  ]
 }

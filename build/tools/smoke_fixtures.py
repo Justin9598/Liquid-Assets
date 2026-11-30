@@ -30,12 +30,30 @@ SOCIALS = [("instagram", "https://www.instagram.com/example"), ("facebook", "htt
            ("tiktok", "https://www.tiktok.com/@example"), ("youtube", "https://www.youtube.com/@example")]
 
 
+def as_drafts(places: list) -> list:
+    """Every place as a draft, with nothing but the ledger facts (what the build publishes for a place whose write-up is not approved)."""
+    out = []
+    for p in places:
+        q = dict(p)
+        q.update(status="draft", kind=None, native=None, city=None, country=None, blurb=None, website=None, mapLinks=[], socials=[], address=None)
+        out.append(q)
+    return out
+
+
+def empty_news() -> dict:
+    return {"checked": None, "singapore": [], "asia": [], "horizon": {"singapore": [], "asia": []}}
+
+
 def approved_places(real: list) -> list:
-    """The real places.json list with the busiest few turned into approved places carrying a full write-up. Every other place stays a draft."""
-    out = [dict(p) for p in real]
+    """The places.json list with every place a draft, then the busiest few turned into approved places carrying a full write-up."""
+    out = as_drafts(real)
     for p, (kind, city, country, native, address) in zip(out, APPROVED):
         p.update(status="approved", kind=kind, city=city, country=country, native=native, address=address, blurb=BLURB,
-                 website="https://example.com/" + p["key"], socials=[{"network": n, "url": u} for n, u in SOCIALS[: 1 + (len(p["key"]) % 5)]])
+                 website="https://example.com/" + p["key"], mapLinks=[], socials=[{"network": n, "url": u} for n, u in SOCIALS[: 1 + (len(p["key"]) % 5)]])
+    gsearch = lambda q: {"label": "Open in Google Maps", "url": "https://www.google.com/maps/search/?api=1&query=" + q}  # noqa: E731
+    out[0]["mapLinks"] = [gsearch("Mirai%20Sake%20Hall%201%20Example%20Street")]                      # a shop with an address: the Google search link
+    out[3]["mapLinks"] = [gsearch("Example%20Kori"), {"label": "Open in Naver Map", "url": "https://naver.me/example"}]     # Google first, then Naver
+    out[6]["mapLinks"] = [{"label": "Open in Google Maps", "url": "https://www.google.com/maps/place/Example"}]       # a real Google link, as it is
     return out
 
 

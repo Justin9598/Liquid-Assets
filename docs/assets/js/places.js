@@ -52,5 +52,5 @@ export function iconLinksHTML(p) {
   return `<span class="place-links">${links.map(([ic, label, url]) => `<a class="icon-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${label} for ${p.name} (opens in a new tab)`)}">${icon(ic, 22)}</a>`).join('')}</span>`;
 }
 
-/** A Google Maps search link for an address (a link out: no map is embedded). */
-export const mapsHref = (address) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+/** The "open in a map" buttons the build worked out for a place, Google Maps first, then Naver Map (no map is embedded). */
+export const mapLinksOf = (p) => p.mapLinks || [];

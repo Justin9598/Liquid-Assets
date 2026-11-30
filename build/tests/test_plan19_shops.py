@@ -101,14 +101,33 @@ def test_the_pipeline_without_a_places_file_warns_and_publishes_an_empty_list(tm
     assert any(w["code"] == "W20" and "places.json" in w["message"] for w in res.issues.warnings)
 
 
-def test_the_real_places_file_is_all_draft_names_from_the_ledger_only():
+def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
     places = json.loads((SHIP / "content" / "places.json").read_text(encoding="utf-8"))["places"]
     assert len(places) == 35 and len({p["key"] for p in places}) == 35
+    aliases = [a for p in places for a in p["aliases"]]
+    assert len(aliases) == 35 and "Unknown" not in aliases and "Gift" not in aliases
+    drafts = {p["name"] for p in places if p["status"] == "draft"}
+    assert drafts == {"Sake Hub", "Mangwoo Makgeolli Bistro", "Hakkou Cafe 日本酒專賣店", "DoSake Bistro", "Ripple Sake", "Space Box", "Shoot Taproom",
+                      "Yakitori Yatagarasu / HANARE", "Yaki Soul Izakaya", "Sukseongdo", "魚光る | SAKANAHIKARU"}, drafts        # the owner's name, drinks and count only list
+    assert all(p["status"] in ("draft", "approved") for p in places)
     for p in places:
-        assert p["status"] == "draft" and p["aliases"] == [p["name"]]
-        assert all(p[f] in (None, [], "") for f in ("kind", "blurb", "website", "socials", "address", "city", "country", "native")), p["key"]
-    names = " ".join(p["name"].casefold() for p in places)
-    assert "unknown" not in names and "gift" not in names
+        links = [p["website"], p["maps"]] + [s["url"] for s in p["socials"]]
+        for url in filter(None, links):
+            assert url.startswith("https://"), (p["key"], url)
+            assert not re.search(r"[?&](gclid|srsltid|gad_source|gad_campaignid|hl|utm_[a-z]+|fbclid|igshid)=", url), (p["key"], url)
+        if p["status"] == "approved":
+            assert p["kind"] and p["blurb"], p["key"]
+        text = json.dumps(p, ensure_ascii=False)
+        assert "Enfri" not in text and not re.search(r"S[$]\s*\d|\bprice", text, re.I), p["key"]
+    suk = next(p for p in places if p["key"] == "sukseongdo")
+    assert suk["maps"] == "https://naver.me/IFEoWAgt" and suk["status"] == "draft"             # the owner named the Naver link: it is Sukseongdo's
+    # the published file holds only what an approved place may show
+    pub = {p["key"]: p for p in json.loads((DOCS / "data" / "places.json").read_text(encoding="utf-8"))}
+    for p in places:
+        if p["status"] == "draft":
+            assert pub[p["key"]]["blurb"] is None and pub[p["key"]]["website"] is None and pub[p["key"]]["socials"] == [] and "maps" not in pub[p["key"]]
+        else:
+            assert pub[p["key"]]["blurb"] == p["blurb"]
 
 
 # ---- the front end's wiring ---------------------------------------------------------------------------------------------
@@ -129,3 +148,34 @@ def test_the_social_glyphs_are_phosphor_files_with_the_same_path_data_in_icons_j
         svg = (DOCS / "assets" / "icons" / f"{name}.svg").read_text(encoding="utf-8")
         path = re.search(r'<path d="([^"]+)"', svg).group(1)
         assert f'"{name}"' in icons and path in icons, name
+
+
+def test_a_maps_link_is_checked_for_https():
+    issues = Issues()
+    places_mod.build_places([], [dict(ENTRIES[1], maps="http://maps.example/x")], issues)
+    assert [i["code"] for i in issues.errors] == ["E11"]
+
+
+def test_map_buttons_follow_the_owners_rule_google_first_and_a_draft_keeps_them():
+    ml = places_mod.map_links
+    google = "https://www.google.com/maps/place/Space+Box/@1.3,103.8,1378m/data=!3m2"
+    assert ml({"name": "Space Box", "kind": "bar", "maps": google, "city": "Singapore"}) == [{"label": "Open in Google Maps", "url": google}]          # as it is
+    out = ml({"name": "Matsui Shuzo", "kind": "brewery", "address": "1-6 Yoshida, Kyoto", "city": "Kyoto"})
+    assert out == [{"label": "Open in Google Maps", "url": "https://www.google.com/maps/search/?api=1&query=Matsui%20Shuzo%201-6%20Yoshida%2C%20Kyoto"}]   # name + address
+    assert ml({"name": "Sukseongdo", "kind": "bar", "city": "Jeju", "maps": "https://naver.me/IFEoWAgt"}) == [
+        {"label": "Open in Google Maps", "url": "https://www.google.com/maps/search/?api=1&query=Sukseongdo%20Jeju"}, {"label": "Open in Naver Map", "url": "https://naver.me/IFEoWAgt"}]
+    assert ml({"name": "Sake Matsuri", "kind": "event", "city": "Singapore"}) == [] and ml({"name": "Shopee", "kind": "online", "country": "Singapore"}) == []
+    assert ml({"name": "Shop", "kind": "shop", "country": "Singapore"}) == []                                   # neither an address nor a city: no button
+    out, _ = places_mod.build_places([_drink("a", ("Shop One", "2026-01-05"), ("The Bar", "2026-01-06"))],
+                                     [dict(ENTRIES[0], kind="shop", city="X", maps="https://naver.me/abc"), dict(ENTRIES[1])], Issues())
+    by = {p["key"]: p for p in out}
+    assert by["shop-one"]["kind"] is None and by["shop-one"]["city"] is None                                     # a draft's research stays withheld
+    assert [m["label"] for m in by["shop-one"]["mapLinks"]] == ["Open in Google Maps", "Open in Naver Map"]       # but the map buttons stay
+    assert "tracking" not in json.dumps(by) and "maps" not in by["the-bar"]
+
+
+def test_the_published_map_links_carry_no_tracking():
+    for p in json.loads((DOCS / "data" / "places.json").read_text(encoding="utf-8")):
+        for m in p["mapLinks"]:
+            assert m["url"].startswith("https://") and not re.search(r"[?&](gclid|srsltid|gad_source|hl|utm_[a-z]+)=", m["url"]), (p["key"], m)
+            assert m["label"] in ("Open in Google Maps", "Open in Naver Map")

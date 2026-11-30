@@ -1,9 +1,258 @@
 {
- "checked": null,
- "singapore": [],
- "asia": [],
+ "checked": "2026-11-30",
+ "singapore": [
+  {
+   "id": "sake-inn-warehouse-sale-2026",
+   "region": "singapore",
+   "type": "event",
+   "title": "Sake Inn Warehouse Sale 2026",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "published": null,
+   "city": "Singapore",
+   "country": "Singapore",
+   "summary": "A three day warehouse sale and tasting at Sake Inn, covering sake, shochu, liqueurs and beers, with free sampling. Entry is free and 18+ only.",
+   "url": "https://www.sakeinn.com/pages/warehouse-sale-2026",
+   "source": "Sake Inn",
+   "tags": []
+  }
+ ],
+ "asia": [
+  {
+   "id": "premium-washu-fes-2027",
+   "region": "asia",
+   "type": "festival",
+   "title": "2nd Premium WASHU FES in Nihonbashi",
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "published": null,
+   "city": "Tokyo",
+   "country": "Japan",
+   "summary": "A new-year tasting of 120+ sakes and other Japanese drinks from 34 breweries and 2 groups, with seminars and warm sake, at KABUTO ONE. Two sessions a day.",
+   "url": "https://sakefes.com/premium02/",
+   "source": "Premium WASHU FES",
+   "tags": [
+    "Ticketed"
+   ]
+  },
+  {
+   "id": "mikkeller-beer-celebration-bangkok-2027",
+   "region": "asia",
+   "type": "festival",
+   "title": "Mikkeller Beer Celebration Bangkok",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "published": null,
+   "city": "Bangkok",
+   "country": "Thailand",
+   "summary": "A craft beer festival from the Danish brewer Mikkeller. The dates come from a ticketing listing, so check them before you plan a trip.",
+   "url": "https://megatix.in.th/events/mikkeller-beer-celebration-bangkok",
+   "source": "Megatix",
+   "tags": [
+    "Ticketed"
+   ]
+  },
+  {
+   "id": "fushimi-sake-fes-2027",
+   "region": "asia",
+   "type": "festival",
+   "title": "4th Fushimi Sake Fes 2027",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "published": null,
+   "city": "Kyoto",
+   "country": "Japan",
+   "summary": "Sixteen Fushimi breweries pour 27 brands at the Gekkeikan Showa-kura, in five timed sessions. Held rain or shine, 20+ only.",
+   "url": "https://www.fushimi.or.jp/sake_blog/6670",
+   "source": "Fushimi sake brewers",
+   "tags": [
+    "Ticketed"
+   ]
+  },
+  {
+   "id": "taipei-wine-spirits-festival-spring-2027",
+   "region": "asia",
+   "type": "trade fair",
+   "title": "Taipei International Wine & Spirits Festival, spring 2027",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "published": null,
+   "city": "Taipei",
+   "country": "Taiwan",
+   "summary": "Taiwan's large wine and spirits show, including sake, whisky and beer, at Taipei World Trade Center Hall 1 with public days.",
+   "url": "https://www.chanchao.com.tw/en/expoPrint.asp?country=TW",
+   "source": "Chan Chao International",
+   "tags": [
+    "Ticketed"
+   ]
+  },
+  {
+   "id": "prowine-hong-kong-2027",
+   "region": "asia",
+   "type": "trade fair",
+   "title": "ProWine Hong Kong 2027",
+   "start": "2027-05-10",
+   "end": "2027-05-12",
+   "published": null,
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "summary": "A wine and spirits trade show held with HOFEX at the convention centre.",
+   "url": "https://prowine-hongkong.com",
+   "source": "ProWine Hong Kong",
+   "tags": [
+    "Trade only"
+   ]
+  }
+ ],
  "horizon": {
-  "singapore": [],
-  "asia": []
+  "singapore": [
+   {
+    "name": "Whisk(e)y Matsuri Singapore",
+    "month": "January",
+    "url": "https://thebeat.asia/singapore/the-list/events/whiskey-matsuri-singapore-2026"
+   },
+   {
+    "name": "World Class Cocktail Festival",
+    "month": "February to May",
+    "url": "https://www.timeout.com/singapore/bars-and-pubs/world-class-cocktail-festival-2026"
+   },
+   {
+    "name": "Sake Matsuri, spring edition",
+    "month": "March",
+    "url": "https://sakematsuri.sg"
+   },
+   {
+    "name": "Sake Festival Singapore",
+    "month": "June",
+    "url": "https://88bamboo.co/blogs/whats-on/sake-festival-singapore-returns-on-20-june-2026-with-its-biggest-lineup-yet"
+   },
+   {
+    "name": "Singapore Cocktail Crossover",
+    "month": "June",
+    "url": "https://www.theurbanlist.com/singapore/a-list/singapore-cocktail-crossover-festival-2026"
+   },
+   {
+    "name": "Sake Meguri",
+    "month": "July",
+    "url": "https://alvinology.com/2026/06/22/sake-meguri-2026-returns-with-more-than-20-japanese-breweries-and-200-premium-labels-in-singapore/"
+   },
+   {
+    "name": "SAKERAMA",
+    "month": "July",
+    "url": "https://sakerama.sg/"
+   },
+   {
+    "name": "CellarFiesta",
+    "month": "July",
+    "url": "https://happeningnext.com/event/cellarfiesta-2026-eid1ef0kx4p483r"
+   },
+   {
+    "name": "Sake Sake at ShuKuu",
+    "month": "September",
+    "url": "https://littlebigreddot.com/sake-sake-2026-september-shukuu-stanley-street-65/"
+   },
+   {
+    "name": "Beerfest Asia",
+    "month": "September",
+    "url": "https://www.timeout.com/singapore/things-to-do/beerfest-asia-the-beach"
+   },
+   {
+    "name": "Whisky Live Singapore",
+    "month": "late November",
+    "url": "https://whiskylive.sg"
+   }
+  ],
+  "asia": [
+   {
+    "name": "Niigata Sake no Jin",
+    "month": "early to mid March",
+    "url": "https://www.nvcb.or.jp/multilingual/events/niigata-sake-no-jin"
+   },
+   {
+    "name": "Kamigata Sake World, Osaka",
+    "month": "March",
+    "url": "https://www.timeout.com/osaka/things-to-do/kamigata-sake-world-2026"
+   },
+   {
+    "name": "Sake Pop Hong Kong",
+    "month": "March",
+    "url": "https://www.klook.com/activity/198310-sake-pop-2026/"
+   },
+   {
+    "name": "Sake Playground, Bangkok",
+    "month": "March",
+    "url": "https://www.timeout.com/bangkok/things-to-do/taste-60-labels-riverside-as-djs-spin-at-soul-songwats-sake-festival"
+   },
+   {
+    "name": "Craft Sake Week, Roppongi Hills",
+    "month": "mid to late April",
+    "url": "https://livejapan.com/en/article-a0003081/"
+   },
+   {
+    "name": "Sake Festival Japan, Ueno",
+    "month": "mid April",
+    "url": "https://tokyocheapo.com/events/sake-festival-japan/"
+   },
+   {
+    "name": "Kuala Lumpur Cocktail Week",
+    "month": "late April to May",
+    "url": "https://www.thestar.com.my/lifestyle/living/tipsy-turvy/2026/04/08/kl-cocktail-week-returns-for-its-third-year-with-events-across-kl-and-pj"
+   },
+   {
+    "name": "All-Star Sake Kanshasai, Sapporo",
+    "month": "May",
+    "url": "https://domingo.ne.jp/en/event/53467"
+   },
+   {
+    "name": "Hong Kong Whisky Festival",
+    "month": "May",
+    "url": "https://www.hongkong.intercontinental.com/dining/hong-kong-whisky-festival"
+   },
+   {
+    "name": "Hokkaido Sake Fair, Sapporo",
+    "month": "late May",
+    "url": "https://domingo.ne.jp/en/event/53566"
+   },
+   {
+    "name": "Japan Sake Fair, Tokyo",
+    "month": "June",
+    "url": "https://prtimes.jp/main/html/rd/p/000000110.000083559.html"
+   },
+   {
+    "name": "Vinexpo Asia, Hong Kong",
+    "month": "June",
+    "url": "https://www.aap.com.au/aapreleases/cision20260626ae92359/"
+   },
+   {
+    "name": "MIFB wines, spirits and beer showcase, Kuala Lumpur",
+    "month": "July",
+    "url": "https://mifb.com.my/wines-spirits-and-beer-showcase"
+   },
+   {
+    "name": "Chan Chao wine and spirits shows, Taichung, Kaohsiung and Tainan",
+    "month": "July to September",
+    "url": "https://www.chanchao.com.tw/en/expoPrint.asp?country=TW"
+   },
+   {
+    "name": "Hong Kong Sake Festival",
+    "month": "August",
+    "url": "https://ma.to/event/hong-kong-sake-festival-21-aug-2026"
+   },
+   {
+    "name": "K-Sool Festival, Seoul",
+    "month": "November",
+    "url": "https://www.mafra.go.kr/bbs/english/25/582250/artclView.do?layout=unknown"
+   },
+   {
+    "name": "Taipei Wine & Spirits Festival, autumn",
+    "month": "November",
+    "url": "https://www.chanchao.com.tw/twsf/taipei/en/visitor.asp"
+   },
+   {
+    "name": "Tokyo Whisky Festival",
+    "month": "December",
+    "url": "https://en.japantravel.com/tokyo/tokyo-whisky-festival/68442"
+   }
+  ]
  }
 }

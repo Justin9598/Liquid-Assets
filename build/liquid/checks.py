@@ -40,7 +40,7 @@ SCHEMAS = {
         "tally": {"drinks": "i", "categories": "i", "favourites": "i", "timesHad": "i"},
         "drinks": [{"id": "s", "category": "s?", "sub": "s?"}], "moreFromRegion": ["s"]},
     "places.json": [{
-        "key": "s", "name": "s", "status": "s", "kind": "s?", "native": "s?", "city": "s?", "country": "s?", "blurb": "s?", "website": "s?",
+        "key": "s", "name": "s", "status": "s", "kind": "s?", "native": "s?", "city": "s?", "country": "s?", "blurb": "s?", "website": "s?", "mapLinks": [{"label": "s", "url": "s"}],
         "socials": [{"network": "s", "url": "s"}], "address": "s?", "drinkCount": "i", "first": "s?", "last": "s?",
         "visits": [{"id": "s", "date": "s?"}]}],
     "news.json": {
