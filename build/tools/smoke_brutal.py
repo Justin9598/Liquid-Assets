@@ -197,7 +197,7 @@ def pick_routes(docs):
     routes["maker"] = "producer/akabu-shuzo"
     places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
     routes["shops"] = "shops"
-    routes["news"] = "news"                                          # the real list is empty until the owner approves a refresh
+    routes["events"] = "events"                                          # the real list is empty until the owner approves a refresh
     routes["shop"] = f"shop/{places[0]['key']}"                     # the busiest place: a draft, with ledger facts only
     return routes
 
@@ -206,7 +206,7 @@ def fixture_routes(docs):
     """The Shops pages again, with the approved-place fixture served in place of data/places.json (never published)."""
     places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
     return {"shops-approved": "shops", "shops-bars": "shops?kind=bar", "shop-approved": f"shop/{places[0]['key']}",
-            "shop-event": f"shop/{places[2]['key']}", "shop-online": f"shop/{places[4]['key']}", "news-filled": "news"}
+            "shop-event": f"shop/{places[2]['key']}", "shop-online": f"shop/{places[4]['key']}", "events-filled": "events"}
 
 
 def fixture_overrides(docs):
@@ -315,7 +315,7 @@ def run(docs, shots=None, quick=False):
         page = b.page(1440, 900)
         expect = {"sake": ("list", "Sake"), "sake/junmai": ("list", "Junmai"), "drink/kirei-mannen-junmai-daiginjo-nama-genshu": ("drink", "Kirei Mannen"),
                   "producer/akabu-shuzo": ("producer", "Akabu Shuzo"), "makers?at=asia/east-asia/japan": ("makers", "The Makers"),
-                  "makgeolli": ("list", "Makgeolli"), "beer": ("list", "Fermented"), "about": ("about", "About"), "new": ("list", "New arrivals"), "season": ("list", "In season")}
+                  "makgeolli": ("list", "Makgeolli"), "beer": ("list", "Fermented"), "about": ("about", "About"), "new": ("list", "New arrivals"), "season": ("list", "In season"), "news": ("events", "Events")}
         for route, (pg, h1) in expect.items():
             page.goto(f"{base}/#/{route}", settle=True)
             wait_ready(page)

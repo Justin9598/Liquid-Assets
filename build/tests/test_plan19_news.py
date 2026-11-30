@@ -106,12 +106,15 @@ def test_the_fixture_is_never_published():
 
 def test_the_news_page_and_header_are_wired():
     main = (JS / "main.js").read_text(encoding="utf-8")
-    assert "a === 'news'" in main and "news: () => import('./news.js')" in main
+    assert "a === 'events'" in main and "events: () => import('./news.js')" in main
     import re
     shell = (JS / "shell.js").read_text(encoding="utf-8")
     labels = re.findall(r"label: '([^']+)'", shell.split("export const NAV", 1)[1].split("];", 1)[0])
-    assert labels == ["News", "Shelves", "New arrivals", "Makers", "Shops", "About"]
+    assert labels == ["Events", "Shelves", "New arrivals", "Makers", "Shops", "About"]
     src = (JS / "news.js").read_text(encoding="utf-8")
+    assert "setTitle('Events')" in src and "Sake and drinks events and news." in src
+    from liquid.taxonomy import ROUTE_ALIASES
+    assert {"from": "news", "to": "events"} in ROUTE_ALIASES                                          # old #/news links still work
     assert "No upcoming items yet." in src and "Dates come from the organisers and can change." in src and "On the horizon" in src
 
 

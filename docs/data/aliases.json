@@ -23,6 +23,10 @@
   {
    "from": "liqueur/umeshu",
    "to": "umeshu"
+  },
+  {
+   "from": "news",
+   "to": "events"
   }
  ],
  "producers": {

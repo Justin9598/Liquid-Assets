@@ -45,10 +45,10 @@ def check_news(b, base, nbase, docs=None):
 
     # ---- the real data: the empty state, well laid out
     page = b.page(1440, 900)
-    _open(sb, page, base, "news")
+    _open(sb, page, base, "events")
     top = page.eval("({ h1: document.querySelector('h1').textContent, line: document.querySelector('.titleblock .blurb').textContent, dis: document.querySelector('.disclaimer').textContent, "
                     "events: document.querySelectorAll('.event, .nl-item').length })")
-    if top["h1"] != "News" or top["line"] != "Sake and drinks news and events. Not checked yet." or top["dis"] != DISCLAIMER or top["events"]:
+    if top["h1"] != "Events" or top["line"] != "Sake and drinks events and news. Not checked yet." or top["dis"] != DISCLAIMER or top["events"]:
         problems.append(f"news (empty): the title block, the disclaimer or the empty list is wrong ({top})")
     for key, name in (("sg", "Singapore"), ("asia", "Asia")):
         s = section(page, key)
@@ -59,9 +59,9 @@ def check_news(b, base, nbase, docs=None):
     # ---- the fixture, on a fixed day
     page = b.page(1440, 900)
     fixed_date(page)
-    _open(sb, page, nbase, "news")
+    _open(sb, page, nbase, "events")
     top = page.eval("({ line: document.querySelector('.titleblock .blurb').textContent })")
-    if top["line"] != "Sake and drinks news and events. Last checked 27 Nov 2026.":
+    if top["line"] != "Sake and drinks events and news. Last checked 27 Nov 2026.":
         problems.append(f"news fixture: the checked line reads {top['line']!r}")
     sg, asia = section(page, "sg"), section(page, "asia")
     want_sg = ["sg-1", "sg-2", "sg-3", "sg-4"]
@@ -121,7 +121,7 @@ def check_news(b, base, nbase, docs=None):
     # ---- later days: items go out of date in the visitor's browser without a rebuild
     page = b.page(1440, 900)
     fixed_date(page, "2026-12-21")
-    _open(sb, page, nbase, "news")
+    _open(sb, page, nbase, "events")
     sg, asia = section(page, "sg"), section(page, "asia")
     if sg["ids"] != ["sg-2", "sg-3", "sg-4"] or asia["ids"] != ["as-2", "as-3", "as-4"]:
         problems.append(f"news fixture on 21 Dec: Singapore {sg['ids']} and Asia {asia['ids']} (a 20 to 22 Dec event is still on; 3 Dec and 12 Dec are over)")
@@ -130,7 +130,7 @@ def check_news(b, base, nbase, docs=None):
     page.close()
     page = b.page(1440, 900)
     fixed_date(page, "2027-01-20")
-    _open(sb, page, nbase, "news")
+    _open(sb, page, nbase, "events")
     sg, asia = section(page, "sg"), section(page, "asia")
     if sg["ids"] != ["sg-4"] or asia["ids"] != ["as-4"] or asia["months"] != ["February 2027"]:
         problems.append(f"news fixture on 20 Jan: Singapore {sg['ids']}, Asia {asia['ids']} {asia['months']}")
@@ -139,7 +139,7 @@ def check_news(b, base, nbase, docs=None):
     page.close()
     page = b.page(1440, 900)
     fixed_date(page, "2028-01-01")
-    _open(sb, page, nbase, "news")
+    _open(sb, page, nbase, "events")
     sg, asia = section(page, "sg"), section(page, "asia")
     want = ["Everything listed here has passed. Last checked 27 Nov 2026."]
     if sg["empty"] != want or asia["empty"] != want or sg["ids"] or asia["news"] or not sg["horizon"] or len(asia["horizon"]) != 2:
@@ -149,13 +149,13 @@ def check_news(b, base, nbase, docs=None):
 
 
 def check_header(b, base):
-    """Plan 19 section 2.1: News first; six links on one line from 1024 px up; below that New arrivals sits in the Menu panel."""
+    """Plan 19 section 2.1: Events first; six links on one line from 1024 px up; below that New arrivals sits in the Menu panel."""
     import smoke_brutal as sb
     problems = []
     js = """({ nav: [...document.querySelectorAll('.nav a')].filter((a) => a.offsetParent).map((a) => a.textContent), tops: [...new Set([...document.querySelectorAll('.nav a')].filter((a) => a.offsetParent).map((a) => Math.round(a.getBoundingClientRect().top)))].length,
       menu: getComputedStyle(document.querySelector('#menu-btn')).display, sw: document.documentElement.scrollWidth, iw: innerWidth, bar: Math.round(document.querySelector('.head-bar').getBoundingClientRect().height),
       panel: [...document.querySelectorAll('.menu-links a')].map((a) => a.textContent) })"""
-    six = ["News", "Shelves", "New arrivals", "Makers", "Shops", "About"]
+    six = ["Events", "Shelves", "New arrivals", "Makers", "Shops", "About"]
     for w in (1024, 1100, 1180, 1440):
         page = b.page(w, 800)
         _open(sb, page, base, "shops")
@@ -176,7 +176,7 @@ def check_header(b, base):
         page.close()
     for w in (390, 745, 900):
         page = b.page(w, 800, mobile=w < 600)
-        _open(sb, page, base, "news")
+        _open(sb, page, base, "events")
         d = page.eval(js)
         if d["nav"] or d["menu"] == "none" or d["sw"] > d["iw"]:
             problems.append(f"header at {w}px: {d}")

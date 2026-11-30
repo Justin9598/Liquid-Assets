@@ -50,7 +50,7 @@ def check_real(b, base, docs=None):
         problems.append(f"real draft shop page {d0['key']}: {d}")
     # the map buttons: Google Maps first, then Naver; a venue with only an address gets a Google search; an event or an online shop gets none
     mapbtn = "[...document.querySelectorAll('.place-address a')].map((a) => [a.textContent.trim().replace(' (opens in a new tab)', ''), a.href])"
-    # listed places (step 5): kind, place and links, but never a write-up; Sake Hub has no kind, so no chip
+    # listed places (step 5): kind, place and links, but never a write-up; Sake Hub is a shop
     for p in listed:
         _open(sb, page, base, f"shop/{p['key']}")
         d = page.eval("({ blurb: document.querySelectorAll('.titleblock .blurb').length, kind: (document.querySelector('.titleblock .kind') || {}).textContent || '', count: document.querySelector('.titleblock .count').textContent, btns: document.querySelectorAll('.place-btns a, .place-address a').length })")
@@ -59,8 +59,8 @@ def check_real(b, base, docs=None):
             problems.append(f"real listed place {p['key']}: {d} (wanted kind {want_kind!r}, {p['country']})")
     _open(sb, page, base, "shops")
     d = page.eval("({ kinds: [...document.querySelectorAll('#kind-row .tag')].map((a) => a.textContent), hub: [...document.querySelectorAll('.place')].filter((c) => c.dataset.key === 'sake-hub').map((c) => [c.querySelectorAll('.kind').length, c.querySelectorAll('.icon-link').length, c.querySelectorAll('.place-intro').length]) })")
-    if d["hub"] != [[0, 1, 0]] or "All" + str(len(places)) != d["kinds"][0]:
-        problems.append(f"real shops: the Sake Hub card is {d['hub']} (wanted no kind chip, its website icon, no write-up)")
+    if d["hub"] != [[1, 1, 0]] or "All" + str(len(places)) != d["kinds"][0]:
+        problems.append(f"real shops: the Sake Hub card is {d['hub']} (wanted a Shop chip, its website icon, no write-up)")
     _open(sb, page, base, "shop/sukseongdo")
     got = page.eval(mapbtn)
     if [g[0] for g in got] != ["Open in Google Maps", "Open in Naver Map"] or got[1][1] != "https://naver.me/IFEoWAgt" or "api=1&query=Sukseongdo" not in got[0][1]:
@@ -71,18 +71,18 @@ def check_real(b, base, docs=None):
         problems.append(f"real Fermenteria: map buttons {got}")
     _open(sb, page, base, "shop/sake-hub")
     got = page.eval(mapbtn)
-    if len(got) != 1 or "google.com/maps/place/Sake+Hub" not in got[0][1]:
+    if len(got) != 1 or got[0][1] != "https://maps.app.goo.gl/RvKGcA4J7dYNhQTMA":
         problems.append(f"real Sake Hub (listed): the owner's Google link should show as it is, got {got}")
     for key in ("sake-matsuri-sg", "shopee"):
         _open(sb, page, base, f"shop/{key}")
         if page.eval("document.querySelectorAll('.place-address').length"):
             problems.append(f"real {key}: an event or online shop shows a map button")
-    _open(sb, page, base, "news")
+    _open(sb, page, base, "events")
     d = page.eval("""({ line: document.querySelector('.titleblock .blurb').textContent, sg: [...document.querySelectorAll('.news-sg .event')].map((e) => e.dataset.id), asia: [...document.querySelectorAll('.news-asia .event')].map((e) => e.dataset.id),
       empty: document.querySelectorAll('.news-empty').length, hz: [document.querySelectorAll('.news-sg .horizon li').length, document.querySelectorAll('.news-asia .horizon li').length],
       trade: [...document.querySelectorAll('[data-id="prowine-hong-kong-2027"] .tag')].map((e) => e.textContent), orchid: document.body.innerText.includes('Orchid Sake Brewery open bar') })""")
     want_asia = [i["id"] for i in sorted(news["asia"], key=lambda i: i["start"])]
-    if d["line"] != "Sake and drinks news and events. Last checked 30 Nov 2026." or d["sg"] != [i["id"] for i in news["singapore"]] or d["asia"] != want_asia or d["empty"]:
+    if d["line"] != "Sake and drinks events and news. Last checked 30 Nov 2026." or d["sg"] != [i["id"] for i in news["singapore"]] or d["asia"] != want_asia or d["empty"]:
         problems.append(f"real news: {d}")
     if d["hz"] != [len(news["horizon"]["singapore"]), len(news["horizon"]["asia"])] or d["trade"] != ["Trade only"] or d["orchid"]:
         problems.append(f"real news: horizon {d['hz']}, ProWine tags {d['trade']}, Orchid listed {d['orchid']}")

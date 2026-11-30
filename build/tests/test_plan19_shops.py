@@ -106,9 +106,9 @@ def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
     assert len(places) == 35 and len({p["key"] for p in places}) == 35
     aliases = [a for p in places for a in p["aliases"]]
     assert len(aliases) == 35 and "Unknown" not in aliases and "Gift" not in aliases
-    assert {p["name"] for p in places if p["status"] == "draft"} == {"Ripple Sake", "Shoot Taproom", "Yakitori Yatagarasu / HANARE"}
+    assert {p["name"] for p in places if p["status"] == "draft"} == {"Ripple Sake", "Yakitori Yatagarasu / HANARE"}
     listed = {p["name"] for p in places if p["status"] == "listed"}
-    assert listed == {"Sake Hub", "Mangwoo Makgeolli Bistro", "Hakkou Cafe 日本酒專賣店", "DoSake Bistro", "Space Box", "Yaki Soul Izakaya", "Sukseongdo",
+    assert listed == {"Sake Hub", "Mangwoo Makgeolli Bistro", "Hakkou Cafe 日本酒專賣店", "DoSake Bistro", "Space Box", "Yaki Soul Izakaya", "Sukseongdo", "Shoot Taproom",
                       "魚光る | SAKANAHIKARU"}, listed                                   # the owner: show their links, but no write-up
     assert all(p["status"] in ("draft", "listed", "approved") for p in places)
     for p in places:

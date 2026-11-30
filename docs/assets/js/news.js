@@ -1,4 +1,4 @@
-// The News page (Plan 19 section 3): upcoming events and recent news for Singapore, then for Asia. The list is curated at build time
+// The Events page, called News in Plan 19 section 3 (the owner renamed it): upcoming events and recent news for Singapore, then for Asia. The list is curated at build time
 // (data/news.json, from the owner's approved research), and the page hides what has gone out of date in the visitor's own browser, using
 // the visitor's own date, so a site that was last built a month ago never shows a finished event as upcoming.
 //
@@ -99,12 +99,12 @@ function sectionBody(key, items, horizon, today, checked) {
 }
 
 export async function mount(root, ctx) {
-  setTitle('News');
+  setTitle('Events');
   let data;
   try { data = await getJSON('news.json'); } catch { data = { checked: null, singapore: [], asia: [], horizon: {} }; }
   const today = todayISO();
   const checked = data.checked || '';
-  const line = checked ? `Sake and drinks news and events. Last checked ${fmtDate(checked)}.` : 'Sake and drinks news and events. Not checked yet.';
+  const line = checked ? `Sake and drinks events and news. Last checked ${fmtDate(checked)}.` : 'Sake and drinks events and news. Not checked yet.';
 
   const parts = SECTIONS.map(({ key, title }, i) => {
     const body = sectionBody(key, data[key] || [], data.horizon?.[key], today, checked);
@@ -114,9 +114,9 @@ export async function mount(root, ctx) {
       : `<section class="news-band news-asia" aria-labelledby="h-${key}"><div class="wrap">${head}${body}</div></section>`;
   });
 
-  root.innerHTML = `${crumbsHTML([{ label: 'News' }])}
+  root.innerHTML = `${crumbsHTML([{ label: 'Events' }])}
 <div class="news-page">
-  <div class="wrap"><header class="titleblock titleblock--ink"><h1 tabindex="-1">News</h1><p class="blurb">${esc(line)}</p></header></div>
+  <div class="wrap"><header class="titleblock titleblock--ink"><h1 tabindex="-1">Events</h1><p class="blurb">${esc(line)}</p></header></div>
   ${parts.join('')}
   <div class="wrap"><p class="disclaimer mono">${esc(DISCLAIMER)}</p></div>
 </div>`;

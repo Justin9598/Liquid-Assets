@@ -81,4 +81,5 @@ ROUTE_ALIASES = [
     {"from": "beer/all", "to": "fermented"},
     {"from": "beer/*", "to": "fermented/*"},
     {"from": "liqueur/umeshu", "to": "umeshu"},
+    {"from": "news", "to": "events"},                  # Plan 19: the News tab was renamed Events
 ]

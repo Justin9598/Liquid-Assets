@@ -1192,16 +1192,16 @@
   "key": "sake-hub",
   "name": "Sake Hub",
   "status": "listed",
-  "kind": null,
+  "kind": "shop",
   "native": null,
-  "city": null,
+  "city": "Singapore",
   "country": "Singapore",
   "blurb": null,
   "website": "https://www.sake-hub.com/",
   "mapLinks": [
    {
     "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/place/Sake+Hub/@1.3142958,103.8850041,1378m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31da19752a652d6d:0x9b05b2e719082bb!8m2!3d1.3142904!4d103.8875844!16s%2Fg%2F11yf0vlzvm"
+    "url": "https://maps.app.goo.gl/RvKGcA4J7dYNhQTMA"
    }
   ],
   "socials": [],
@@ -1824,17 +1824,17 @@
  {
   "key": "shoot-taproom",
   "name": "Shoot Taproom",
-  "status": "draft",
-  "kind": null,
+  "status": "listed",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
+  "city": "Johor Bahru",
+  "country": "Malaysia",
   "blurb": null,
   "website": null,
   "mapLinks": [
    {
     "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/search/?api=1&query=Shoot%20Taproom%20Johor%20Bahru"
+    "url": "https://maps.app.goo.gl/z4FXoYvBKgYQ2dbPA"
    }
   ],
   "socials": [],
