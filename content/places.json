@@ -8,7 +8,7 @@
    "kind": "bar",
    "city": "Seogwipo",
    "country": "South Korea",
-   "blurb": null,
+   "blurb": "A makgeolli and traditional Korean liquor bistro in Seogwipo on Jeju, with the house label \"Mangwoo Yakbang\". The ledger shows a list of Korean makgeolli, soju and apple brandy.",
    "website": null,
    "maps": "https://www.google.com/maps/place/MANGWOO+rice+wine+bistro+%26+pub/data=!3m2!1e3!4b1!4m4!3m3!1s0x350c53206eb69115:0xe3a40532812e0be4!16s%2Fg%2F11vd677sst",
    "socials": [],
@@ -16,7 +16,7 @@
    "aliases": [
     "Mangwoo Makgeolli Bistro"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "woodstock",
@@ -175,7 +175,7 @@
    "kind": "bar",
    "city": "Taipei",
    "country": "Taiwan",
-   "blurb": null,
+   "blurb": "A sake bistro (listed on Google as 獨樂 DoSake Bistro, a sake bar on the second floor) in Taipei. Food is built around shio koji, per one directory listing.",
    "website": null,
    "maps": "https://www.google.com/maps/place/%E7%8D%A8%E6%A8%82+DoSake+Bistro+(2%E6%A8%93%E7%9A%84%E6%B8%85%E9%85%92%E5%90%A7%EF%BC%89l+%E9%A2%A8%E4%B9%8B%E6%A3%AE%E5%A4%A7%E4%BD%BF%E5%BA%97+l+%E4%B8%8D%E9%99%90%E6%99%82%E9%A4%90%E9%85%92%E9%A4%A8/@25.0495818,121.5110467,1248m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3442a912ae2aaba3:0xd1c5ccb88847b4aa!8m2!3d25.049577!4d121.513627!16s%2Fg%2F11gf3l78kq",
    "socials": [],
@@ -183,7 +183,7 @@
    "aliases": [
     "DoSake Bistro"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "sakerama",
@@ -397,11 +397,11 @@
    "name": "Hakkou Cafe 日本酒專賣店",
    "native": null,
    "kind": "shop",
-   "city": null,
-   "country": null,
-   "blurb": null,
+   "city": "Taipei",
+   "country": "Taiwan",
+   "blurb": "A sake specialty shop with a cafe. The Instagram account is named \"Hakkou Sake & Cafe 日本酒專賣店\".",
    "website": null,
-   "maps": null,
+   "maps": "https://maps.app.goo.gl/zUNHsZSL4zWydRXA9",
    "socials": [
     {
      "network": "instagram",
@@ -412,7 +412,7 @@
    "aliases": [
     "Hakkou Cafe 日本酒專賣店"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "matsui-shuzo",
@@ -438,15 +438,15 @@
    "kind": "bar",
    "city": "Singapore",
    "country": "Singapore",
-   "blurb": null,
+   "blurb": "Yakitori Yatagarasu is an izakaya on Circular Road known for using every part of the chicken. One listing gives HANARE as another name, which I could not confirm. An unrelated Yakitori Yaoya HANARE exists in Tokyo.",
    "website": null,
-   "maps": null,
+   "maps": "https://maps.app.goo.gl/HJumZ86JnRtZn64A7",
    "socials": [],
    "address": "72 Circular Road, Singapore",
    "aliases": [
     "Yakitori Yatagarasu / HANARE"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "gs25",
@@ -498,15 +498,15 @@
    "kind": "bar",
    "city": "Taipei",
    "country": "Taiwan",
-   "blurb": null,
+   "blurb": "A sake-focused izakaya in Taipei's east district with a wabi-sabi interior. The owner is a certified sake sommelier. Groups of five or more book by phone or by Facebook or Instagram message.",
    "website": null,
-   "maps": null,
+   "maps": "https://maps.app.goo.gl/C67eYaJWeS8GyvXTA",
    "socials": [],
    "address": "台北市大安區敦化南路一段190巷16號",
    "aliases": [
     "Ripple Sake"
    ],
-   "status": "draft"
+   "status": "approved"
   },
   {
    "key": "yaki-soul-izakaya",
@@ -515,7 +515,7 @@
    "kind": "bar",
    "city": "Kuala Lumpur",
    "country": "Malaysia",
-   "blurb": null,
+   "blurb": "A late-night Japanese grill in Bukit Bintang known for sand-grilled kinki fish over charcoal. It stays open until about 3am.",
    "website": null,
    "maps": "https://www.google.com/maps/place/Yaki+Soul,+KL/@3.1489169,101.7059118,1376m/data=!3m2!1e3!4b1!4m6!3m5!1s0x31cc37398cc5e517:0x78e540c877d1d8b3!8m2!3d3.1489115!4d101.7084921!16s%2Fg%2F11k9l4zcwr",
    "socials": [],
@@ -523,7 +523,7 @@
    "aliases": [
     "Yaki Soul Izakaya"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "sukseongdo",
@@ -532,7 +532,7 @@
    "kind": "bar",
    "city": "Jeju",
    "country": "South Korea",
-   "blurb": null,
+   "blurb": "A Jeju restaurant known for aged Jeju black pork, water-aged and then dry-aged. It has long queues at the main Nohyeong branch and has opened branches elsewhere.",
    "website": null,
    "maps": "https://naver.me/IFEoWAgt",
    "socials": [],
@@ -540,7 +540,7 @@
    "aliases": [
     "Sukseongdo"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "sg-taps",
@@ -670,7 +670,7 @@
    "kind": "bar",
    "city": "Johor Bahru",
    "country": "Malaysia",
-   "blurb": null,
+   "blurb": "A craft beer bar in Johor Bahru, named in a Campari Academy guide to the city's bars.",
    "website": null,
    "maps": "https://maps.app.goo.gl/z4FXoYvBKgYQ2dbPA",
    "socials": [],
@@ -678,7 +678,7 @@
    "aliases": [
     "Shoot Taproom"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "chaos-natural-wine-bar",
@@ -689,7 +689,7 @@
    "country": "Malaysia",
    "blurb": "A natural wine bar in Taman Melodies, Johor Bahru, serving natural wines by the glass with house-made pasta. A Campari Academy guide to Johor Bahru lists it among the city's bars.",
    "website": null,
-   "maps": null,
+   "maps": "https://maps.app.goo.gl/fJs77u1hG41rFgAy6",
    "socials": [],
    "address": "73 Jalan Kemuning, Taman Melodies, Johor Bahru",
    "aliases": [

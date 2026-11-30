@@ -30,24 +30,21 @@ def check_real(b, base, docs=None):
     fixed_date(page)
     _open(sb, page, base, "shops")
     d = page.eval("""({ cards: document.querySelectorAll('.place').length, kinds: [...document.querySelectorAll('#kind-row .tag')].map((a) => a.textContent),
-      links: document.querySelectorAll('.place .icon-link').length, bad: [...document.querySelectorAll('.place a[target]')].filter((a) => !a.href.startsWith('https://') || !a.rel.includes('noopener')).length,
-      draftLinks: [...document.querySelectorAll('.place')].filter((c) => c.querySelector('.place-name a').textContent === 'Ripple Sake').map((c) => c.querySelectorAll('a[target], .kind, .place-intro').length) })""")
+      links: document.querySelectorAll('.place .icon-link').length, bad: [...document.querySelectorAll('.place a[target]')].filter((a) => !a.href.startsWith('https://') || !a.rel.includes('noopener')).length})""")
     if d["cards"] != len(places) or not d["kinds"] or d["kinds"][0] != f"All{len(places)}":
         problems.append(f"real shops: {d['cards']} cards, kind chips {d['kinds']}")
     if d["bad"] or not d["links"]:
         problems.append(f"real shops: icon links missing or unsafe ({d})")
-    if d["draftLinks"] != [0]:
-        problems.append(f"real shops: a draft place (Ripple Sake) shows research {d['draftLinks']}")
     top = next(p for p in approved if p["website"] and p["socials"])
     _open(sb, page, base, f"shop/{top['key']}")
     d = page.eval("({ btns: [...document.querySelectorAll('.place-btns a')].map((a) => a.textContent.trim()), blurb: document.querySelector('.titleblock .blurb').textContent.length, addr: document.querySelectorAll('.place-address').length })")
     if len(d["btns"]) != 1 + len(top["socials"]) or not d["btns"][0].startswith("Website") or d["blurb"] < 80 or bool(d["addr"]) != bool(top["address"]):
         problems.append(f"real shop page {top['key']}: {d}")
-    d0 = drafts[0]
-    _open(sb, page, base, f"shop/{d0['key']}")
-    d = page.eval("({ btns: document.querySelectorAll('.place-btns, .place-address > span, .titleblock .blurb, .titleblock .kind').length, cards: document.querySelectorAll('.shop-page .drink').length })")
-    if d["btns"] or not d["cards"]:
-        problems.append(f"real draft shop page {d0['key']}: {d}")
+    for d0 in drafts[:1]:                      # no real place is a draft now; the draft rule is checked on the all-draft state in smoke_shops.py
+        _open(sb, page, base, f"shop/{d0['key']}")
+        d = page.eval("({ btns: document.querySelectorAll('.place-btns, .place-address > span, .titleblock .blurb, .titleblock .kind').length, cards: document.querySelectorAll('.shop-page .drink').length })")
+        if d["btns"] or not d["cards"]:
+            problems.append(f"real draft shop page {d0['key']}: {d}")
     # the map buttons: Google Maps first, then Naver; a venue with only an address gets a Google search; an event or an online shop gets none
     mapbtn = "[...document.querySelectorAll('.place-address a')].map((a) => [a.textContent.trim().replace(' (opens in a new tab)', ''), a.href])"
     # listed places (step 5): kind, place and links, but never a write-up; Sake Hub is a shop

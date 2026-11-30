@@ -106,10 +106,9 @@ def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
     assert len(places) == 35 and len({p["key"] for p in places}) == 35
     aliases = [a for p in places for a in p["aliases"]]
     assert len(aliases) == 35 and "Unknown" not in aliases and "Gift" not in aliases
-    assert {p["name"] for p in places if p["status"] == "draft"} == {"Ripple Sake", "Yakitori Yatagarasu / HANARE"}
+    assert not [p for p in places if p["status"] == "draft"]                                  # every place now shows more than its ledger facts
     listed = {p["name"] for p in places if p["status"] == "listed"}
-    assert listed == {"Sake Hub", "Mangwoo Makgeolli Bistro", "Hakkou Cafe 日本酒專賣店", "DoSake Bistro", "Space Box", "Yaki Soul Izakaya", "Sukseongdo", "Shoot Taproom",
-                      "魚光る | SAKANAHIKARU"}, listed                                   # the owner: show their links, but no write-up
+    assert listed == {"Sake Hub", "Space Box", "魚光る | SAKANAHIKARU"}, listed                  # no write-up was researched for these: links only
     assert all(p["status"] in ("draft", "listed", "approved") for p in places)
     for p in places:
         links = [p["website"], p["maps"]] + [s["url"] for s in p["socials"]]
@@ -123,7 +122,7 @@ def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
         text = json.dumps(p, ensure_ascii=False)
         assert "Enfri" not in text and not re.search(r"S[$]\s*\d|\bprice", text, re.I), p["key"]
     suk = next(p for p in places if p["key"] == "sukseongdo")
-    assert suk["maps"] == "https://naver.me/IFEoWAgt" and suk["status"] == "listed"           # the owner named the Naver link: it is Sukseongdo's
+    assert suk["maps"] == "https://naver.me/IFEoWAgt" and suk["status"] == "approved"           # the owner named the Naver link: it is Sukseongdo's
     # the published file holds only what an approved place may show
     pub = {p["key"]: p for p in json.loads((DOCS / "data" / "places.json").read_text(encoding="utf-8"))}
     for p in places:

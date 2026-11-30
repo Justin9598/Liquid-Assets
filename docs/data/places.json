@@ -1422,12 +1422,12 @@
  {
   "key": "mangwoo-makgeolli-bistro",
   "name": "Mangwoo Makgeolli Bistro",
-  "status": "listed",
+  "status": "approved",
   "kind": "bar",
   "native": null,
   "city": "Seogwipo",
   "country": "South Korea",
-  "blurb": null,
+  "blurb": "A makgeolli and traditional Korean liquor bistro in Seogwipo on Jeju, with the house label \"Mangwoo Yakbang\". The ledger shows a list of Korean makgeolli, soju and apple brandy.",
   "website": null,
   "mapLinks": [
    {
@@ -1554,7 +1554,7 @@
   "mapLinks": [
    {
     "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/search/?api=1&query=Chaos%20Natural%20Wine%20Bar%2073%20Jalan%20Kemuning%2C%20Taman%20Melodies%2C%20Johor%20Bahru"
+    "url": "https://maps.app.goo.gl/fJs77u1hG41rFgAy6"
    }
   ],
   "socials": [],
@@ -1584,14 +1584,19 @@
  {
   "key": "hakkou-cafe",
   "name": "Hakkou Cafe 日本酒專賣店",
-  "status": "listed",
+  "status": "approved",
   "kind": "shop",
   "native": null,
-  "city": null,
-  "country": null,
-  "blurb": null,
+  "city": "Taipei",
+  "country": "Taiwan",
+  "blurb": "A sake specialty shop with a cafe. The Instagram account is named \"Hakkou Sake & Cafe 日本酒專賣店\".",
   "website": null,
-  "mapLinks": [],
+  "mapLinks": [
+   {
+    "label": "Open in Google Maps",
+    "url": "https://maps.app.goo.gl/zUNHsZSL4zWydRXA9"
+   }
+  ],
   "socials": [
    {
     "network": "instagram",
@@ -1624,12 +1629,12 @@
  {
   "key": "dosake-bistro",
   "name": "DoSake Bistro",
-  "status": "listed",
+  "status": "approved",
   "kind": "bar",
   "native": null,
   "city": "Taipei",
   "country": "Taiwan",
-  "blurb": null,
+  "blurb": "A sake bistro (listed on Google as 獨樂 DoSake Bistro, a sake bar on the second floor) in Taipei. Food is built around shio koji, per one directory listing.",
   "website": null,
   "mapLinks": [
    {
@@ -1660,21 +1665,21 @@
  {
   "key": "ripple-sake",
   "name": "Ripple Sake",
-  "status": "draft",
-  "kind": null,
+  "status": "approved",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
-  "blurb": null,
+  "city": "Taipei",
+  "country": "Taiwan",
+  "blurb": "A sake-focused izakaya in Taipei's east district with a wabi-sabi interior. The owner is a certified sake sommelier. Groups of five or more book by phone or by Facebook or Instagram message.",
   "website": null,
   "mapLinks": [
    {
     "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/search/?api=1&query=Ripple%20Sake%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E6%95%A6%E5%8C%96%E5%8D%97%E8%B7%AF%E4%B8%80%E6%AE%B5190%E5%B7%B716%E8%99%9F"
+    "url": "https://maps.app.goo.gl/C67eYaJWeS8GyvXTA"
    }
   ],
   "socials": [],
-  "address": null,
+  "address": "台北市大安區敦化南路一段190巷16號",
   "drinkCount": 3,
   "first": null,
   "last": null,
@@ -1824,12 +1829,12 @@
  {
   "key": "shoot-taproom",
   "name": "Shoot Taproom",
-  "status": "listed",
+  "status": "approved",
   "kind": "bar",
   "native": null,
   "city": "Johor Bahru",
   "country": "Malaysia",
-  "blurb": null,
+  "blurb": "A craft beer bar in Johor Bahru, named in a Campari Academy guide to the city's bars.",
   "website": null,
   "mapLinks": [
    {
@@ -2074,12 +2079,12 @@
  {
   "key": "sukseongdo",
   "name": "Sukseongdo",
-  "status": "listed",
+  "status": "approved",
   "kind": "bar",
   "native": "숙성도",
   "city": "Jeju",
   "country": "South Korea",
-  "blurb": null,
+  "blurb": "A Jeju restaurant known for aged Jeju black pork, water-aged and then dry-aged. It has long queues at the main Nohyeong branch and has opened branches elsewhere.",
   "website": null,
   "mapLinks": [
    {
@@ -2138,12 +2143,12 @@
  {
   "key": "yaki-soul-izakaya",
   "name": "Yaki Soul Izakaya",
-  "status": "listed",
+  "status": "approved",
   "kind": "bar",
   "native": null,
   "city": "Kuala Lumpur",
   "country": "Malaysia",
-  "blurb": null,
+  "blurb": "A late-night Japanese grill in Bukit Bintang known for sand-grilled kinki fish over charcoal. It stays open until about 3am.",
   "website": null,
   "mapLinks": [
    {
@@ -2166,21 +2171,21 @@
  {
   "key": "yatagarasu-hanare",
   "name": "Yakitori Yatagarasu / HANARE",
-  "status": "draft",
-  "kind": null,
+  "status": "approved",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
-  "blurb": null,
+  "city": "Singapore",
+  "country": "Singapore",
+  "blurb": "Yakitori Yatagarasu is an izakaya on Circular Road known for using every part of the chicken. One listing gives HANARE as another name, which I could not confirm. An unrelated Yakitori Yaoya HANARE exists in Tokyo.",
   "website": null,
   "mapLinks": [
    {
     "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/search/?api=1&query=Yakitori%20Yatagarasu%20%2F%20HANARE%2072%20Circular%20Road%2C%20Singapore"
+    "url": "https://maps.app.goo.gl/HJumZ86JnRtZn64A7"
    }
   ],
   "socials": [],
-  "address": null,
+  "address": "72 Circular Road, Singapore",
   "drinkCount": 1,
   "first": null,
   "last": null,
