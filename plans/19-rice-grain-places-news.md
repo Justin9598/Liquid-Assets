@@ -8,6 +8,7 @@ Status: **Approved by the owner (2026-11-30)** with changes: "Approve changes fo
 - **Header:** "New arrivals" moves into the Menu panel only between 901 and 1023 px.
 - **File shapes:** `places.json` is `{places: [...]}`, and a place's `maps` field is published as `mapLinks`. `news.json` holds `singapore`, `asia` and `horizon`, and items carry `tags` (Ticketed, Trade only).
 - **New check, I04:** counts the places still in draft.
+- **Steps 6 to 8:** the owner said "for the news page rename it to Events". The tab, title and route `#/events` are renamed, and `#/news` redirects to it. More map links and write-ups were added, then the write-ups were tidied ("Tidy, then push"). Now 32 places are approved, 3 listed and none draft.
 
 **The owner's brief** (2026-11-30): "for the polishing ratio, have the oval be more shaped as a rice. Add a new tab beside makers to show the list of retail and events that i have bought from. Do a write up of these shops and include the links to their shop and socials. Plan for a new tab called News to show upcoming News and Events in singapore and the Asia Region on sake and alcohol. have 2 sectiosn to focus on Singapore then Asia"
 
