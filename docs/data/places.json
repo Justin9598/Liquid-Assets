@@ -1191,13 +1191,13 @@
  {
   "key": "sake-hub",
   "name": "Sake Hub",
-  "status": "draft",
+  "status": "listed",
   "kind": null,
   "native": null,
   "city": null,
-  "country": null,
+  "country": "Singapore",
   "blurb": null,
-  "website": null,
+  "website": "https://www.sake-hub.com/",
   "mapLinks": [
    {
     "label": "Open in Google Maps",
@@ -1422,11 +1422,11 @@
  {
   "key": "mangwoo-makgeolli-bistro",
   "name": "Mangwoo Makgeolli Bistro",
-  "status": "draft",
-  "kind": null,
+  "status": "listed",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
+  "city": "Seogwipo",
+  "country": "South Korea",
   "blurb": null,
   "website": null,
   "mapLinks": [
@@ -1584,15 +1584,20 @@
  {
   "key": "hakkou-cafe",
   "name": "Hakkou Cafe 日本酒專賣店",
-  "status": "draft",
-  "kind": null,
+  "status": "listed",
+  "kind": "shop",
   "native": null,
   "city": null,
   "country": null,
   "blurb": null,
   "website": null,
   "mapLinks": [],
-  "socials": [],
+  "socials": [
+   {
+    "network": "instagram",
+    "url": "https://www.instagram.com/hakkou.sake.cafe/"
+   }
+  ],
   "address": null,
   "drinkCount": 4,
   "first": null,
@@ -1619,11 +1624,11 @@
  {
   "key": "dosake-bistro",
   "name": "DoSake Bistro",
-  "status": "draft",
-  "kind": null,
+  "status": "listed",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
+  "city": "Taipei",
+  "country": "Taiwan",
   "blurb": null,
   "website": null,
   "mapLinks": [
@@ -1851,11 +1856,11 @@
  {
   "key": "space-box",
   "name": "Space Box",
-  "status": "draft",
-  "kind": null,
-  "native": null,
-  "city": null,
-  "country": null,
+  "status": "listed",
+  "kind": "bar",
+  "native": "串梭时空",
+  "city": "Singapore",
+  "country": "Singapore",
   "blurb": null,
   "website": null,
   "mapLinks": [
@@ -2069,11 +2074,11 @@
  {
   "key": "sukseongdo",
   "name": "Sukseongdo",
-  "status": "draft",
-  "kind": null,
-  "native": null,
-  "city": null,
-  "country": null,
+  "status": "listed",
+  "kind": "bar",
+  "native": "숙성도",
+  "city": "Jeju",
+  "country": "South Korea",
   "blurb": null,
   "website": null,
   "mapLinks": [
@@ -2133,11 +2138,11 @@
  {
   "key": "yaki-soul-izakaya",
   "name": "Yaki Soul Izakaya",
-  "status": "draft",
-  "kind": null,
+  "status": "listed",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
   "blurb": null,
   "website": null,
   "mapLinks": [
@@ -2147,7 +2152,7 @@
    }
   ],
   "socials": [],
-  "address": null,
+  "address": "1 Jalan Mesui, Bukit Bintang",
   "drinkCount": 1,
   "first": null,
   "last": null,
@@ -2189,11 +2194,11 @@
  {
   "key": "sakanahikari",
   "name": "魚光る | SAKANAHIKARU",
-  "status": "draft",
-  "kind": null,
+  "status": "listed",
+  "kind": "bar",
   "native": null,
-  "city": null,
-  "country": null,
+  "city": "Singapore",
+  "country": "Singapore",
   "blurb": null,
   "website": null,
   "mapLinks": [

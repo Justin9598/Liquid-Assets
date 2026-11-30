@@ -6,7 +6,7 @@
    "name": "Mangwoo Makgeolli Bistro",
    "native": null,
    "kind": "bar",
-   "city": "Seogwipo, Jeju",
+   "city": "Seogwipo",
    "country": "South Korea",
    "blurb": null,
    "website": null,
@@ -16,7 +16,7 @@
    "aliases": [
     "Mangwoo Makgeolli Bistro"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "woodstock",
@@ -109,7 +109,7 @@
    "name": "Sake Hub",
    "native": null,
    "kind": null,
-   "city": "Singapore",
+   "city": null,
    "country": "Singapore",
    "blurb": null,
    "website": "https://www.sake-hub.com/",
@@ -119,7 +119,7 @@
    "aliases": [
     "Sake Hub"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "omu-nomu",
@@ -183,7 +183,7 @@
    "aliases": [
     "DoSake Bistro"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "sakerama",
@@ -412,7 +412,7 @@
    "aliases": [
     "Hakkou Cafe 日本酒專賣店"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "matsui-shuzo",
@@ -523,7 +523,7 @@
    "aliases": [
     "Yaki Soul Izakaya"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "sukseongdo",
@@ -540,7 +540,7 @@
    "aliases": [
     "Sukseongdo"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "sg-taps",
@@ -605,7 +605,7 @@
    "aliases": [
     "Space Box 串梭时空"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "sakanahikari",
@@ -622,7 +622,7 @@
    "aliases": [
     "魚光る | SAKANAHIKARU"
    ],
-   "status": "draft"
+   "status": "listed"
   },
   {
    "key": "jeju-beer-brewery",

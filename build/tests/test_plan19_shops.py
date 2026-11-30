@@ -106,10 +106,11 @@ def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
     assert len(places) == 35 and len({p["key"] for p in places}) == 35
     aliases = [a for p in places for a in p["aliases"]]
     assert len(aliases) == 35 and "Unknown" not in aliases and "Gift" not in aliases
-    drafts = {p["name"] for p in places if p["status"] == "draft"}
-    assert drafts == {"Sake Hub", "Mangwoo Makgeolli Bistro", "Hakkou Cafe 日本酒專賣店", "DoSake Bistro", "Ripple Sake", "Space Box", "Shoot Taproom",
-                      "Yakitori Yatagarasu / HANARE", "Yaki Soul Izakaya", "Sukseongdo", "魚光る | SAKANAHIKARU"}, drafts        # the owner's name, drinks and count only list
-    assert all(p["status"] in ("draft", "approved") for p in places)
+    assert {p["name"] for p in places if p["status"] == "draft"} == {"Ripple Sake", "Shoot Taproom", "Yakitori Yatagarasu / HANARE"}
+    listed = {p["name"] for p in places if p["status"] == "listed"}
+    assert listed == {"Sake Hub", "Mangwoo Makgeolli Bistro", "Hakkou Cafe 日本酒專賣店", "DoSake Bistro", "Space Box", "Yaki Soul Izakaya", "Sukseongdo",
+                      "魚光る | SAKANAHIKARU"}, listed                                   # the owner: show their links, but no write-up
+    assert all(p["status"] in ("draft", "listed", "approved") for p in places)
     for p in places:
         links = [p["website"], p["maps"]] + [s["url"] for s in p["socials"]]
         for url in filter(None, links):
@@ -117,15 +118,20 @@ def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
             assert not re.search(r"[?&](gclid|srsltid|gad_source|gad_campaignid|hl|utm_[a-z]+|fbclid|igshid)=", url), (p["key"], url)
         if p["status"] == "approved":
             assert p["kind"] and p["blurb"], p["key"]
+        if p["status"] == "listed":
+            assert not p["blurb"] and (p["maps"] or p["website"] or p["socials"]), p["key"]
         text = json.dumps(p, ensure_ascii=False)
         assert "Enfri" not in text and not re.search(r"S[$]\s*\d|\bprice", text, re.I), p["key"]
     suk = next(p for p in places if p["key"] == "sukseongdo")
-    assert suk["maps"] == "https://naver.me/IFEoWAgt" and suk["status"] == "draft"             # the owner named the Naver link: it is Sukseongdo's
+    assert suk["maps"] == "https://naver.me/IFEoWAgt" and suk["status"] == "listed"           # the owner named the Naver link: it is Sukseongdo's
     # the published file holds only what an approved place may show
     pub = {p["key"]: p for p in json.loads((DOCS / "data" / "places.json").read_text(encoding="utf-8"))}
     for p in places:
         if p["status"] == "draft":
             assert pub[p["key"]]["blurb"] is None and pub[p["key"]]["website"] is None and pub[p["key"]]["socials"] == [] and "maps" not in pub[p["key"]]
+        elif p["status"] == "listed":
+            q = pub[p["key"]]
+            assert q["blurb"] is None and q["kind"] == p["kind"] and q["country"] == p["country"] and (q["website"] or q["socials"] or q["mapLinks"])
         else:
             assert pub[p["key"]]["blurb"] == p["blurb"]
 
@@ -179,3 +185,17 @@ def test_the_published_map_links_carry_no_tracking():
         for m in p["mapLinks"]:
             assert m["url"].startswith("https://") and not re.search(r"[?&](gclid|srsltid|gad_source|hl|utm_[a-z]+)=", m["url"]), (p["key"], m)
             assert m["label"] in ("Open in Google Maps", "Open in Naver Map")
+
+
+def test_a_listed_place_shows_everything_but_the_write_up():
+    out, _ = places_mod.build_places([_drink("a", ("Shop One", "2026-01-05"))],
+                                     [dict(ENTRIES[0], status="listed", kind="bar", city="Taipei", country="Taiwan", blurb="Hidden.", website="https://s.example",
+                                           socials=[{"network": "instagram", "url": "https://instagram.com/s"}])], Issues())
+    p = out[0]
+    assert p["blurb"] is None and p["kind"] == "bar" and p["city"] == "Taipei" and p["website"] == "https://s.example" and p["socials"] and p["mapLinks"]
+    issues = Issues()
+    checks.check_places({"drinks.json": json.dumps([{"id": "a"}]), "places.json": json.dumps([dict(p, blurb="Leak")])}, issues)
+    assert any("Listed place" in i["message"] and "blurb" in i["message"] for i in issues.errors)
+    issues = Issues()
+    checks.check_places({"drinks.json": json.dumps([{"id": "a"}]), "places.json": json.dumps([p])}, issues)
+    assert not issues.errors

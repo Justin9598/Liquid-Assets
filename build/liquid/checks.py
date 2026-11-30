@@ -235,7 +235,9 @@ def check_places(files, issues):
         return
     keys = {p["key"] for p in places}
     for p in places:
-        if p["status"] != "approved":
+        if p["status"] == "listed" and p.get("blurb"):
+            issues.error("E02", f"Listed place '{p['name']}' publishes a blurb in places.json")
+        if p["status"] == "draft":
             for field in ("native", "kind", "city", "country", "blurb", "website", "address"):
                 if p.get(field) not in (None, ""):
                     issues.error("E02", f"Draft place '{p['name']}' publishes {field} in places.json")

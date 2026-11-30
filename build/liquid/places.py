@@ -3,7 +3,8 @@
 Every Core row's `Bought From` is matched to a place through the place's `aliases` (the exact ledger strings). `Unknown`, `Gift` and
 blank are never places. A place with `status: draft` publishes only what the ledger knows (its name, how many drinks, when, which
 drinks); the research fields (kind, city, country, native name, blurb, website, socials, address) are published only for `approved`
-places, the same rule as draft producers (Plan 09). No prices and no Notes, as everywhere.
+places, the same rule as draft producers (Plan 09). A `listed` place shows its kind, place, links and map buttons but no
+write-up (the owner chose name, count and drinks for these places, and then asked for their links). No prices and no Notes, as everywhere.
 
   W32  a `Bought From` value has no place in content/places.json
   W33  a place has no drinks
@@ -21,7 +22,7 @@ from .common import clean, slugify, sort_key
 
 KINDS = ["shop", "bar", "event", "brewery", "online", "travel retail"]
 NOT_PLACES = {"", "unknown", "gift"}
-STATUSES = ("draft", "approved")
+STATUSES = ("draft", "listed", "approved")
 SAFE_KEY = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 RESEARCH_FIELDS = ("native", "kind", "city", "country", "blurb", "website", "address")
 FIXED_KINDS = ("shop", "bar", "brewery")          # venues you can walk into: they get an "Open in Google Maps" button
@@ -108,7 +109,7 @@ def build_places(drinks, entries, issues) -> tuple[list, dict]:
         seen.add(key)
         status = _text(e.get("status")) or "draft"
         if status not in STATUSES:
-            issues.error("E04", f"content/places.json: place '{name}' has status '{status}' (draft or approved)")
+            issues.error("E04", f"content/places.json: place '{name}' has status '{status}' (draft, listed or approved)")
             status = "draft"
         kind = _text(e.get("kind"))
         if kind and kind not in KINDS:
@@ -157,14 +158,16 @@ def build_places(drinks, entries, issues) -> tuple[list, dict]:
             issues.warn("W33", f"Place '{p['name']}' has no drinks")
         p["mapLinks"] = map_links(p)                               # worked out first: the owner's map buttons show on a draft too
         p.pop("maps", None)
-        if p["status"] != "approved":                              # a draft shows ledger facts only
+        if p["status"] == "draft":                                 # a draft shows ledger facts only
             for f in RESEARCH_FIELDS:
                 p[f] = None
             p["socials"] = []
+        elif p["status"] == "listed":                              # listed: everything an approved place shows, except the write-up
+            p["blurb"] = None
         p.update(drinkCount=len(ids), first=dates[0] if dates else None, last=dates[-1] if dates else None, visits=visits)
         out.append(p)
     out.sort(key=lambda p: (-p["drinkCount"], sort_key(p["name"])))
-    drafts = [p for p in out if p["status"] != "approved"]
+    drafts = [p for p in out if p["status"] == "draft"]
     if drafts:
         issues.info("I04", f"{len(drafts)} of {len(out)} places are drafts: they show ledger facts only until the write-ups are approved")
     return out, by_alias

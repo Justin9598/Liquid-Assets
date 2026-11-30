@@ -24,19 +24,20 @@ def check_real(b, base, docs=None):
     places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
     news = json.loads((docs / "data" / "news.json").read_text(encoding="utf-8"))
     approved = [p for p in places if p["status"] == "approved"]
-    drafts = [p for p in places if p["status"] != "approved"]
+    drafts = [p for p in places if p["status"] == "draft"]
+    listed = [p for p in places if p["status"] == "listed"]
     page = b.page(1440, 900)
     fixed_date(page)
     _open(sb, page, base, "shops")
     d = page.eval("""({ cards: document.querySelectorAll('.place').length, kinds: [...document.querySelectorAll('#kind-row .tag')].map((a) => a.textContent),
       links: document.querySelectorAll('.place .icon-link').length, bad: [...document.querySelectorAll('.place a[target]')].filter((a) => !a.href.startsWith('https://') || !a.rel.includes('noopener')).length,
-      draftLinks: [...document.querySelectorAll('.place')].filter((c) => c.querySelector('.place-name a').textContent === 'Sake Hub').map((c) => c.querySelectorAll('a[target], .kind, .place-intro').length) })""")
+      draftLinks: [...document.querySelectorAll('.place')].filter((c) => c.querySelector('.place-name a').textContent === 'Ripple Sake').map((c) => c.querySelectorAll('a[target], .kind, .place-intro').length) })""")
     if d["cards"] != len(places) or not d["kinds"] or d["kinds"][0] != f"All{len(places)}":
         problems.append(f"real shops: {d['cards']} cards, kind chips {d['kinds']}")
     if d["bad"] or not d["links"]:
         problems.append(f"real shops: icon links missing or unsafe ({d})")
     if d["draftLinks"] != [0]:
-        problems.append(f"real shops: a draft place (Sake Hub) shows research {d['draftLinks']}")
+        problems.append(f"real shops: a draft place (Ripple Sake) shows research {d['draftLinks']}")
     top = next(p for p in approved if p["website"] and p["socials"])
     _open(sb, page, base, f"shop/{top['key']}")
     d = page.eval("({ btns: [...document.querySelectorAll('.place-btns a')].map((a) => a.textContent.trim()), blurb: document.querySelector('.titleblock .blurb').textContent.length, addr: document.querySelectorAll('.place-address').length })")
@@ -49,6 +50,17 @@ def check_real(b, base, docs=None):
         problems.append(f"real draft shop page {d0['key']}: {d}")
     # the map buttons: Google Maps first, then Naver; a venue with only an address gets a Google search; an event or an online shop gets none
     mapbtn = "[...document.querySelectorAll('.place-address a')].map((a) => [a.textContent.trim().replace(' (opens in a new tab)', ''), a.href])"
+    # listed places (step 5): kind, place and links, but never a write-up; Sake Hub has no kind, so no chip
+    for p in listed:
+        _open(sb, page, base, f"shop/{p['key']}")
+        d = page.eval("({ blurb: document.querySelectorAll('.titleblock .blurb').length, kind: (document.querySelector('.titleblock .kind') || {}).textContent || '', count: document.querySelector('.titleblock .count').textContent, btns: document.querySelectorAll('.place-btns a, .place-address a').length })")
+        want_kind = {"bar": "Bar", "shop": "Shop"}.get(p["kind"], "")
+        if d["blurb"] or d["kind"] != want_kind or not d["btns"] or (p["country"] and p["country"] not in d["count"]):
+            problems.append(f"real listed place {p['key']}: {d} (wanted kind {want_kind!r}, {p['country']})")
+    _open(sb, page, base, "shops")
+    d = page.eval("({ kinds: [...document.querySelectorAll('#kind-row .tag')].map((a) => a.textContent), hub: [...document.querySelectorAll('.place')].filter((c) => c.dataset.key === 'sake-hub').map((c) => [c.querySelectorAll('.kind').length, c.querySelectorAll('.icon-link').length, c.querySelectorAll('.place-intro').length]) })")
+    if d["hub"] != [[0, 1, 0]] or "All" + str(len(places)) != d["kinds"][0]:
+        problems.append(f"real shops: the Sake Hub card is {d['hub']} (wanted no kind chip, its website icon, no write-up)")
     _open(sb, page, base, "shop/sukseongdo")
     got = page.eval(mapbtn)
     if [g[0] for g in got] != ["Open in Google Maps", "Open in Naver Map"] or got[1][1] != "https://naver.me/IFEoWAgt" or "api=1&query=Sukseongdo" not in got[0][1]:
@@ -60,7 +72,7 @@ def check_real(b, base, docs=None):
     _open(sb, page, base, "shop/sake-hub")
     got = page.eval(mapbtn)
     if len(got) != 1 or "google.com/maps/place/Sake+Hub" not in got[0][1]:
-        problems.append(f"real Sake Hub (a draft): the owner's Google link should show as it is, got {got}")
+        problems.append(f"real Sake Hub (listed): the owner's Google link should show as it is, got {got}")
     for key in ("sake-matsuri-sg", "shopee"):
         _open(sb, page, base, f"shop/{key}")
         if page.eval("document.querySelectorAll('.place-address').length"):
