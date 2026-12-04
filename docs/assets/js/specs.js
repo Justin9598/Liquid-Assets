@@ -2,6 +2,7 @@
 // with a core of the same shape scaled by the square root of the ratio (Plan 19 section 1); the SMV draws the sweet-to-dry scale (-15 to +15) with a pin. Everything else is a
 // plain card. Used by the home page's feature and by the drink page.
 import { termHTML } from './chrome.js';
+import { RAYS, raysSVG } from './rays.js';
 import { esc, num } from './util.js';
 
 const MINUS = '-';           // a plain hyphen-minus: the type has no separate sign glyph, and no dashes are used in visible text
@@ -52,7 +53,16 @@ export function smvScale(v) {
 }
 
 /** The spec cards for a drink's `spec` list. `withTerms` wraps a label that the glossary knows as a popover button. */
-export function specCardsHTML(spec, { withTerms = false, skip = ['Size'], max = 12 } = {}) {
+/** The Flavour card (Plan 20 section 3.1): the block-ray shape at 160 px with the six scores as a text list, and an ESTIMATED chip while the
+ * profile is only an estimate. `beside` puts it in a half-width cell next to the polishing grain. */
+export function flavourCardHTML(profile, estimated, beside) {
+  if (!profile) return '';
+  const list = RAYS.map((r) => `<li><span>${esc(r.name)}</span> <b class="num">${profile[r.key]}</b></li>`).join('');
+  return `<div class="box spec spec--flavour${beside ? '' : ' spec--w6'}"><span class="spec-label">Flavour</span>${estimated ? '<a class="chip chip--est" href="#/about" title="How the estimates are made">Estimated</a>' : ''}
+<div class="flavour-body">${raysSVG(profile, { size: 160, estimated })}<ul class="rays-list">${list}</ul></div></div>`;
+}
+
+export function specCardsHTML(spec, { withTerms = false, skip = ['Size'], max = 12, flavour = null } = {}) {
   const label = (t) => (withTerms ? termHTML(t) : esc(t));
   const items = (spec || []).filter((it) => !skip.includes(it.label) && it.value != null && it.value !== '').slice(0, max);
   const polish = []; const smv = []; const plain = [];
@@ -63,11 +73,14 @@ export function specCardsHTML(spec, { withTerms = false, skip = ['Size'], max = 
   }
   // the polish and SMV cards share the first row (3 + 3 columns of 6); a lone one takes the whole row. Plain cards go three to a row, and
   // a last row of one or two cards stretches, so the grid never has an empty cell.
-  const wide = polish.length + smv.length === 1 ? ' spec--w6' : '';
+  const beside = !!flavour && polish.length === 1 && smv.length === 0;               // the Flavour card sits beside a lone polishing grain
+  const wide = polish.length + smv.length === 1 && !beside ? ' spec--w6' : '';
   const cards = [];
   for (const it of polish) {
     cards.push(`<div class="box spec spec--polish${wide}"><div><span class="spec-label">${label(it.label)}</span><div class="spec-value num">${num(it.value)}%</div><p class="spec-why">${esc(polishWhy(it.value))}</p></div>${grainSVG(it.value)}</div>`);
   }
+  if (flavour && !beside) cards.push(flavourCardHTML(flavour.profile, flavour.estimated, false));
+  if (beside) cards.push(flavourCardHTML(flavour.profile, flavour.estimated, true));
   for (const it of smv) {
     cards.push(`<div class="box spec spec--smv${wide}"><span class="spec-label">${label('SMV')}</span><div class="spec-value num">${signed(it.value)}</div>${smvScale(it.value)}</div>`);
   }

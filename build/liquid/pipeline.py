@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 
 from . import assets as assets_mod, bottles as bottles_mod, phase as phase_mod, scene as scene_mod, checks, emit as emit_mod, images, og as og_mod, model, photos as photos_mod, producers as producers_mod
-from . import counter as counter_mod, maps as maps_mod, news as news_mod, places as places_mod, report as report_mod
+from . import quiz as quiz_mod, counter as counter_mod, maps as maps_mod, news as news_mod, places as places_mod, report as report_mod
 from . import cropguard, flavours as flavours_mod, mapstyle as mapstyle_mod
 from .common import BuildError, Issues
 from .ledger import load_ledger
@@ -82,6 +82,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     places, _ = places_mod.build_places(drinks, places_mod.load_places(content_dir, issues), issues)   # Plan 19 section 2: the Shops tab; W32, W33, E11
     news = news_mod.load_news(content_dir, issues, today)                                              # Plan 19 section 3: the News tab; E12, W34
 
+    quiz = quiz_mod.load_quiz(content_dir, issues, docs / "assets" / "icons")                         # Plan 20 section 2: E14
     # S7
     photo_files = photos_mod.list_photos(photos_dir)
     manual = photos_mod.load_manual_map(content_dir / "photo-map.json", issues)
@@ -112,7 +113,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     content = {"subcategories": _load_json(content_dir / "subcategories.json", {}, issues, "subcategories.json"),
                "glossary": _load_json(content_dir / "glossary.json", {}, issues, "glossary.json"),
                "aliases": _load_json(content_dir / "aliases.json", {}, issues, "aliases.json").get("producers", {}),
-               "places": places, "news": news}
+               "places": places, "news": news, "quiz": quiz}
 
     shelf = emit_mod.build_shelf(drinks, grades, issues)
 

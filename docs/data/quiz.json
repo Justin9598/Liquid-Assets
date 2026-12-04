@@ -1,0 +1,653 @@
+{
+ "questions": [
+  {
+   "id": "breakfast",
+   "text": "Pick a breakfast",
+   "answers": [
+    {
+     "text": "A buttery croissant",
+     "icon": "bread",
+     "nudge": {
+      "sweet": -1,
+      "body": 1
+     }
+    },
+    {
+     "text": "Natto on rice",
+     "icon": "grains",
+     "nudge": {
+      "aroma": 2,
+      "funk": 2
+     }
+    },
+    {
+     "text": "Half a grapefruit",
+     "icon": "orange-slice",
+     "nudge": {
+      "zing": 2,
+      "body": -1
+     }
+    },
+    {
+     "text": "Black coffee, nothing else",
+     "icon": "coffee",
+     "nudge": {
+      "sweet": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "text": "Pick a sound",
+   "answers": [
+    {
+     "text": "Ice cracking in a glass",
+     "icon": "snowflake",
+     "nudge": {
+      "zing": 1,
+      "body": -1
+     }
+    },
+    {
+     "text": "A fire crackling",
+     "icon": "fire",
+     "nudge": {
+      "aroma": 1,
+      "body": 1
+     }
+    },
+    {
+     "text": "A can opening",
+     "icon": "cylinder",
+     "nudge": {
+      "fizz": 2
+     }
+    },
+    {
+     "text": "Rain on a tin roof",
+     "icon": "cloud-rain",
+     "nudge": {
+      "funk": -1,
+      "body": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "sock",
+   "text": "Pick a sock",
+   "answers": [
+    {
+     "text": "Plain white",
+     "icon": "circle",
+     "nudge": {
+      "funk": -2
+     }
+    },
+    {
+     "text": "Glitter",
+     "icon": "sparkle",
+     "nudge": {
+      "fizz": 1,
+      "sweet": -1
+     }
+    },
+    {
+     "text": "Mismatched wool",
+     "icon": "yarn",
+     "nudge": {
+      "funk": 1,
+      "body": 1
+     }
+    },
+    {
+     "text": "No socks, ever",
+     "icon": "footprints",
+     "nudge": {
+      "zing": 1,
+      "funk": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "text": "A door in a forest opens onto...",
+   "answers": [
+    {
+     "text": "A misty hot spring",
+     "icon": "thermometer-hot",
+     "nudge": {
+      "body": -1,
+      "funk": -1
+     }
+    },
+    {
+     "text": "A neon night market",
+     "icon": "storefront",
+     "nudge": {
+      "fizz": 1,
+      "aroma": -1
+     }
+    },
+    {
+     "text": "A quiet old library",
+     "icon": "books",
+     "nudge": {
+      "aroma": 1,
+      "body": 1
+     }
+    },
+    {
+     "text": "A warehouse rave",
+     "icon": "speaker-hifi",
+     "nudge": {
+      "funk": 2,
+      "zing": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "karaoke",
+   "text": "Your karaoke move",
+   "answers": [
+    {
+     "text": "The slow ballad",
+     "icon": "heart",
+     "nudge": {
+      "body": 1,
+      "sweet": -1
+     }
+    },
+    {
+     "text": "The J-pop banger",
+     "icon": "microphone-stage",
+     "nudge": {
+      "fizz": 1,
+      "aroma": -1
+     }
+    },
+    {
+     "text": "The one nobody knows",
+     "icon": "question",
+     "nudge": {
+      "funk": 2
+     }
+    },
+    {
+     "text": "You hold the tambourine",
+     "icon": "music-notes",
+     "nudge": {
+      "zing": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "text": "Pick a weather",
+   "answers": [
+    {
+     "text": "First spring morning",
+     "icon": "flower",
+     "nudge": {
+      "aroma": -1,
+      "body": -1
+     }
+    },
+    {
+     "text": "Thunderstorm",
+     "icon": "cloud-lightning",
+     "nudge": {
+      "body": 1,
+      "zing": 1
+     }
+    },
+    {
+     "text": "Humid night",
+     "icon": "moon",
+     "nudge": {
+      "sweet": -1,
+      "aroma": -1
+     }
+    },
+    {
+     "text": "Crisp, cold and blue",
+     "icon": "sun",
+     "nudge": {
+      "sweet": 1,
+      "zing": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "snack",
+   "text": "A snack at 2am",
+   "answers": [
+    {
+     "text": "Pickles from the jar",
+     "icon": "jar-label",
+     "nudge": {
+      "zing": 2,
+      "aroma": 1
+     }
+    },
+    {
+     "text": "Leftover cake",
+     "icon": "cake",
+     "nudge": {
+      "sweet": -2
+     }
+    },
+    {
+     "text": "Cheese, any cheese",
+     "icon": "cheese",
+     "nudge": {
+      "aroma": 2,
+      "body": 1
+     }
+    },
+    {
+     "text": "Ice, crunched",
+     "icon": "cube",
+     "nudge": {
+      "body": -2
+     }
+    }
+   ]
+  },
+  {
+   "id": "fabric",
+   "text": "Pick a fabric",
+   "answers": [
+    {
+     "text": "Silk",
+     "icon": "wind",
+     "nudge": {
+      "body": -1,
+      "funk": -1
+     }
+    },
+    {
+     "text": "Velvet",
+     "icon": "diamond",
+     "nudge": {
+      "body": 2
+     }
+    },
+    {
+     "text": "Linen",
+     "icon": "t-shirt",
+     "nudge": {
+      "sweet": 1,
+      "zing": 1
+     }
+    },
+    {
+     "text": "Leather",
+     "icon": "handbag",
+     "nudge": {
+      "aroma": 2,
+      "funk": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "holiday",
+   "text": "Your holiday",
+   "answers": [
+    {
+     "text": "Beach and nothing else",
+     "icon": "umbrella-simple",
+     "nudge": {
+      "fizz": 1,
+      "body": -1
+     }
+    },
+    {
+     "text": "Mountain hut",
+     "icon": "mountains",
+     "nudge": {
+      "aroma": 1,
+      "body": 1
+     }
+    },
+    {
+     "text": "City with no plan",
+     "icon": "buildings",
+     "nudge": {
+      "zing": 1,
+      "funk": 1
+     }
+    },
+    {
+     "text": "A spa, then a nap",
+     "icon": "bed",
+     "nudge": {
+      "body": -1,
+      "zing": -1
+     }
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "text": "Pick a colour of light",
+   "answers": [
+    {
+     "text": "Candle",
+     "icon": "flame",
+     "nudge": {
+      "body": 1
+     }
+    },
+    {
+     "text": "Neon pink",
+     "icon": "lightbulb",
+     "nudge": {
+      "fizz": 1,
+      "sweet": -1
+     }
+    },
+    {
+     "text": "Morning sun",
+     "icon": "sun-horizon",
+     "nudge": {
+      "aroma": -1
+     }
+    },
+    {
+     "text": "Fluorescent office",
+     "icon": "lamp",
+     "nudge": {
+      "funk": -1,
+      "sweet": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "pet",
+   "text": "A pet for a day",
+   "answers": [
+    {
+     "text": "Goldfish",
+     "icon": "fish",
+     "nudge": {
+      "body": -1
+     }
+    },
+    {
+     "text": "Grumpy old cat",
+     "icon": "cat",
+     "nudge": {
+      "aroma": 1,
+      "sweet": 1
+     }
+    },
+    {
+     "text": "Over-excited puppy",
+     "icon": "dog",
+     "nudge": {
+      "fizz": 2
+     }
+    },
+    {
+     "text": "A goat",
+     "icon": "paw-print",
+     "nudge": {
+      "funk": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "ringtone",
+   "text": "Your phone's ringtone",
+   "answers": [
+    {
+     "text": "Silent",
+     "icon": "bell-slash",
+     "nudge": {
+      "sweet": 1,
+      "funk": -1
+     }
+    },
+    {
+     "text": "Default, never changed",
+     "icon": "phone",
+     "nudge": {
+      "funk": -2
+     }
+    },
+    {
+     "text": "A song you'll regret",
+     "icon": "music-note",
+     "nudge": {
+      "fizz": 1,
+      "funk": 1
+     }
+    },
+    {
+     "text": "Something nobody recognises",
+     "icon": "waveform",
+     "nudge": {
+      "funk": 2,
+      "aroma": 1
+     }
+    }
+   ]
+  }
+ ],
+ "archetypes": [
+  {
+   "id": "midnight-pickle",
+   "name": "The Midnight Pickle",
+   "centre": {
+    "sweet": 4,
+    "body": 3,
+    "zing": 5,
+    "aroma": 4,
+    "fizz": 1,
+    "funk": 4
+   },
+   "lines": [
+    "Sharp, savoury and a little bit feral.",
+    "You raid the fridge at 2am and call it research."
+   ]
+  },
+  {
+   "id": "velvet-thunder",
+   "name": "Velvet Thunder",
+   "centre": {
+    "sweet": 4,
+    "body": 5,
+    "zing": 3,
+    "aroma": 4,
+    "fizz": 1,
+    "funk": 3
+   },
+   "lines": [
+    "Big, rich and not here to chat.",
+    "You light a candle before the storm arrives."
+   ]
+  },
+  {
+   "id": "champagne-problems",
+   "name": "Champagne Problems",
+   "centre": {
+    "sweet": 3,
+    "body": 1,
+    "zing": 4,
+    "aroma": 2,
+    "fizz": 5,
+    "funk": 1
+   },
+   "lines": [
+    "Light, bright and always a little bit sparkly.",
+    "Your biggest worry is the wrong playlist."
+   ]
+  },
+  {
+   "id": "quiet-librarian",
+   "name": "The Quiet Librarian",
+   "centre": {
+    "sweet": 3,
+    "body": 2,
+    "zing": 2,
+    "aroma": 4,
+    "fizz": 1,
+    "funk": 1
+   },
+   "lines": [
+    "Calm, clean and gently savoury.",
+    "You have strong opinions and a very soft voice."
+   ]
+  },
+  {
+   "id": "sugar-goblin",
+   "name": "Sugar Goblin",
+   "centre": {
+    "sweet": 1,
+    "body": 3,
+    "zing": 2,
+    "aroma": 1,
+    "fizz": 2,
+    "funk": 1
+   },
+   "lines": [
+    "Soft, sweet and suspiciously cheerful.",
+    "Dessert first is a lifestyle, not a mistake."
+   ]
+  },
+  {
+   "id": "main-character",
+   "name": "Main Character Energy",
+   "centre": {
+    "sweet": 3,
+    "body": 3,
+    "zing": 4,
+    "aroma": 1,
+    "fizz": 2,
+    "funk": 2
+   },
+   "lines": [
+    "Bright, juicy and impossible to miss.",
+    "You walk in and the lighting improves."
+   ]
+  },
+  {
+   "id": "farmhouse-ghost",
+   "name": "The Farmhouse Ghost",
+   "centre": {
+    "sweet": 3,
+    "body": 4,
+    "zing": 2,
+    "aroma": 5,
+    "fizz": 1,
+    "funk": 5
+   },
+   "lines": [
+    "Wild, earthy and perfectly still.",
+    "You are very old and very relaxed about it."
+   ]
+  },
+  {
+   "id": "cloud-nine",
+   "name": "Cloud Nine",
+   "centre": {
+    "sweet": 2,
+    "body": 1,
+    "zing": 1,
+    "aroma": 2,
+    "fizz": 1,
+    "funk": 1
+   },
+   "lines": [
+    "Light, soft and clean as a fresh sheet.",
+    "You nap well and wake up cheerful."
+   ]
+  },
+  {
+   "id": "lava-lamp",
+   "name": "The Lava Lamp",
+   "centre": {
+    "sweet": 1,
+    "body": 5,
+    "zing": 2,
+    "aroma": 3,
+    "fizz": 2,
+    "funk": 2
+   },
+   "lines": [
+    "Warm, rich and slowly glowing.",
+    "You are never in a hurry and it shows."
+   ]
+  },
+  {
+   "id": "chaos-gremlin",
+   "name": "Chaos Gremlin",
+   "centre": {
+    "sweet": 3,
+    "body": 3,
+    "zing": 5,
+    "aroma": 3,
+    "fizz": 5,
+    "funk": 5
+   },
+   "lines": [
+    "Wild, loud and sharp around the edges.",
+    "Nobody planned this and everyone is having a great time."
+   ]
+  }
+ ],
+ "banned": [
+  "acid",
+  "acidic",
+  "acidity",
+  "alcohol",
+  "alcoholic",
+  "aroma",
+  "beer",
+  "bitter",
+  "body",
+  "brew",
+  "brewed",
+  "bubbles",
+  "bubbly",
+  "cocktail",
+  "drink",
+  "drinking",
+  "drinks",
+  "drunk",
+  "dry",
+  "fizz",
+  "fizzy",
+  "flavor",
+  "flavour",
+  "fruity",
+  "funk",
+  "funky",
+  "liquor",
+  "pour",
+  "sake",
+  "sip",
+  "sour",
+  "spirit",
+  "spirits",
+  "sweet",
+  "sweetness",
+  "tannin",
+  "taste",
+  "tasting",
+  "tipsy",
+  "umami",
+  "whiskey",
+  "whisky",
+  "wine"
+ ]
+}

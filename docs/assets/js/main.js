@@ -26,6 +26,7 @@ const PAGES = {
   shops: () => import('./shops.js'),
   shop: () => import('./shop.js'),
   events: () => import('./news.js'),
+  quiz: () => import('./quiz.js'),
 };
 /** Which header link is the current one, by page name. */
 const NAV_OF = { home: 'home', about: 'about', makers: 'makers', producer: 'makers', shops: 'shops', shop: 'shops', events: 'events' };
@@ -67,6 +68,7 @@ function resolve(ix) {
   if (segs.length === 1 && a === 'about') return { name: 'about', segs, params };
   if (a === 'makers' && segs.length === 1) return { name: 'makers', segs, params };
   if (a === 'events' && segs.length === 1) return { name: 'events', segs, params };
+  if (a === 'quiz' && (segs.length === 1 || (segs.length === 3 && b === 'r'))) return { name: 'quiz', segs, params };
   if (a === 'shops' && segs.length === 1) return { name: 'shops', segs, params };
   if (a === 'shop' && b && segs.length === 2) return { name: 'shop', key: b, segs, params };
   if (a === 'producer' && b && segs.length === 2) return { name: 'producer', key: b, segs, params };

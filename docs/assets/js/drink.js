@@ -138,7 +138,7 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
 </div>`;
 
   // ---- sections ------------------------------------------------------------------------------------------------------
-  const cards = specCardsHTML(d.spec, { withTerms: true });
+  const cards = specCardsHTML(d.spec, { withTerms: true, flavour: idxRec?.profile ? { profile: idxRec.profile, estimated: idxRec.profileEstimated } : null });
   const specs = cards ? `<section class="block" aria-labelledby="h-spec"><h2 class="sec-h" id="h-spec">Specs</h2><div class="specs">${cards}</div></section>` : '';
   const wsetNote = glossaryEntry('WSET-style tasting')?.def || '';
   const tasting = d.tasting ? `<section class="block" aria-labelledby="h-glass"><h2 class="sec-h" id="h-glass">Tasting notes</h2>

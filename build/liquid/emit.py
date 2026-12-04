@@ -219,6 +219,9 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
 
     files["news.json"] = dumps(content.get("news") or {"checked": None, "singapore": [], "asia": [], "horizon": {"singapore": [], "asia": []}})   # Plan 19 section 3
 
+    if content.get("quiz"):
+        files["quiz.json"] = dumps(content["quiz"])                  # Plan 20 section 2
+
     files["aliases.json"] = dumps({"routes": T.ROUTE_ALIASES, "producers": content.get("aliases", {})})   # Plan 10 section 2.5
 
     if content.get("scene_data"):

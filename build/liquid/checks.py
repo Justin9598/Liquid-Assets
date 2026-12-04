@@ -51,6 +51,8 @@ SCHEMAS = {
         "asia": [{"id": "s", "region": "s", "type": "s", "title": "s", "start": "s?", "end": "s?", "published": "s?", "city": "s?", "country": "s?",
                   "summary": "s?", "url": "s", "source": "s", "tags": ["s"]}],
         "horizon": {"singapore": [{"name": "s", "month": "s", "url": "s"}], "asia": [{"name": "s", "month": "s", "url": "s"}]}},
+    "quiz.json": {"questions": [{"id": "s", "text": "s", "answers": [{"text": "s", "icon": "s", "nudge": "any"}]}],
+                  "archetypes": [{"id": "s", "name": "s", "centre": "any", "lines": ["s"]}], "banned": ["s"]},
     "shelf.json": {
         "generated": "s?",
         "categories": [{"key": "s", "name": "s", "vessel": "s", "drinkCount": "i",
