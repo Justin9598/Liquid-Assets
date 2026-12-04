@@ -35,7 +35,8 @@
    "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima."
  },
  {
   "id": "wadaya-soda-pop-hop",
@@ -73,7 +74,8 @@
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A hopped doburoku from Puku Puku Brewing in Fukushima, made with Omachi and Aikoku rice."
  },
  {
   "id": "93-hwanggeum-gotgan",
@@ -147,7 +149,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Kubiki Shuzo in Niigata, brewed from a blend of 25% Gohyakumangoku and 75% Tsukiakari rice milled to 60%, at 16% ABV."
  },
  {
   "id": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
@@ -187,7 +190,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A kimoto junmai ginjo from Fukunishiki in Hyogo, brewed from Aiyama rice milled to 60% and bottled as nama origarami, unpasteurised with a little rice sediment left in. At 16.2% ABV, with SMV +3.5 and acidity 1.8, it leans dry with a bright edge."
  },
  {
   "id": "aizu-homare-daiginjo",
@@ -292,7 +296,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "An umeshu from Akebono Shuzo in Fukushima, from the brewery's Color range, with a brown label."
  },
  {
   "id": "akishika-moto-plus-one-junmai-muroka-nam",
@@ -332,7 +337,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A yamahai junmai from Akishika Shuzo in Osaka, brewed from Yamadanishiki milled to 70% and bottled unfiltered and unpasteurised at 15%. An SMV of -20 and acidity of 4.3 mark it as very sweet and very sharp at once. A sibling Akishika sake is described as rich and sweet, balanced by grapefruit-like acidity."
  },
  {
   "id": "allwright-momo",
@@ -369,7 +375,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A peach craft sake from Konohana Brewery in Tokyo, sold under the ALLWRIGHT label at 6% ABV and flavoured with Fukushima Akatsuki peaches."
  },
  {
@@ -637,7 +643,8 @@
    "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima, made with Akebono rice."
  },
  {
   "id": "born-gold-junmai-daiginjo",
@@ -895,7 +902,7 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A craft sake from Sendai Station Brewery Fermenteria, the microbrewery inside Sendai Station in Miyagi, which opened in March 2024."
  },
  {
@@ -1117,7 +1124,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Dassai Blue, the Asahi Shuzo brewery in New York's Hudson Valley, made from Yamadanishiki milled to 50% at 14% ABV. Sellers describe melon, pineapple and lemon, with candied pineapple, vanilla and cantaloupe, in a light, sweet-leaning style."
  },
  {
   "id": "date-seven-season-2-episode-2",
@@ -1153,7 +1161,8 @@
    "fizz": 3,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "The second episode of DATE SEVEN Season II, a junmai daiginjo from Yamadanishiki milled to 47% and bottled at 16%. The series is a Miyagi collaboration in which seven brewers each take a different stage of the brew. A seller describes melon, pear, cherry and mochi aromas with a note of sweet rice."
  },
  {
   "id": "date-seven-season-2-episode-5-koganesawa",
@@ -1299,7 +1308,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A Pinot Noir from Domaine Defialy in Victoria's Macedon Ranges, from the 2023 vintage, aged 12 months in oak and bottled at 12.2% ABV. The fruit comes from the domaine's own organically farmed vineyard. 2023 was a low-yielding year, and the domaine calls the wine complex and inviting."
  },
  {
   "id": "domaine-la-boheme-gm-2023",
@@ -1488,7 +1498,8 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A daiginjo from Endo Shuzojo in Nagano, brewed from Miyamanishiki milled to 49% and bottled as unpasteurised, undiluted nama genshu. A close Endo bottling from the same rice lists an SMV of +1, acidity of 1.6 and 18% ABV."
  },
  {
   "id": "fermenteria-sparkling",
@@ -1525,7 +1536,7 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A bottle-conditioned sparkling craft sake from Sendai Station Brewery Fermenteria in Miyagi, made from rice and rice koji at 5% ABV in a 375ml bottle."
  },
  {
@@ -2207,7 +2218,8 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A betsu-shikomi, a separately brewed special batch, from Hagino Shuzo in Miyagi, bottled at 15%. Related betsu-shikomi bottlings from the brewery are described as fresh and fragrant with a gentle sweetness and refreshing acidity."
  },
  {
   "id": "hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko",
@@ -2315,7 +2327,8 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A honjozo from Hakushika in Hyogo, milled to 70% and bottled at 13.5% in a 300ml size. Namachozo means it is stored cold without heating and given a single low-temperature pasteurisation at bottling, rather than the usual two heat treatments."
  },
  {
   "id": "hakutsuru-awayuki-sparkling",
@@ -2680,7 +2693,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A summer junmai from Hatsumomiji in Yamaguchi, bottled as muroka nama genshu: unfiltered, unpasteurised and undiluted. Other Harada muroka sakes from the brewery are described with fresh green apple and honeyed red apple, mellow sweetness and gentle acidity."
  },
  {
   "id": "harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu",
@@ -2835,7 +2849,8 @@
    "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A muroka nama genshu junmai from Koueigiku Shuzo in Saga, brewed from Omachi milled to 50% and bottled at 14%. Sellers describe a balance of sweetness and acidity with a fruity flavour, and a lively, effervescent character."
  },
  {
   "id": "hikomago-hikozon-junmai-ginjo-funakuchishu-nam",
@@ -3521,7 +3536,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A doburoku from Happy Taro Brewery in Shiga, a thick, unfiltered rice sake flavoured with strawberry and bottled at 6% ABV. It is the strawberry release of the brewery's Ichigoya Hana label."
  },
  {
   "id": "ikusagami-x-hakurakusei-junmai-daiginjo-",
@@ -3595,7 +3611,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A hopped craft sake from Ine to Agave in Akita, a junmai base of Akita rice milled to 90% and dry-hopped, at 14% ABV. Sellers describe lychee and muscat aromas from the hops, a light mouthfeel, a slightly cloudy look and a balance of umami and sweetness."
  },
  {
   "id": "ine-to-nihoncha",
@@ -3856,7 +3873,8 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A sparkling nigori junmai from Izumibashi Shuzo in Kanagawa, brewed from Yamadanishiki milled to 80% and bottled at 15%. A sibling Izumibashi sparkling nigori is described with peach and pineapple, a yogurt-like taste and soft bubbles from fermentation in the bottle."
  },
  {
   "id": "izumibashi-shiboritate",
@@ -3966,7 +3984,8 @@
    "fizz": 3,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A fruit stout from Jeju Beer Company on Jeju, part of its Barrel Series, brewed with barley and wheat malt, blueberry, raspberry and strawberry concentrates, vanilla bean and US hops."
  },
  {
   "id": "jinya-junmai-akiagari",
@@ -4192,7 +4211,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "An umeshu from Kuge Honten in Oita, blended with kabosu, the sour citrus the prefecture is known for, and bottled at 12% ABV."
  },
  {
   "id": "kagatobi-junmai-daiginjo",
@@ -4305,7 +4325,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A Kagura junmai daiginjo from Matsui Shuzo in Kyoto, made from 100% Omachi and bottled as muroka nama genshu at 17%. Kagura is the brewery's high-end label, and a related Kagura nama junmai daiginjo is described as lively on the tongue."
  },
  {
   "id": "kagura-mitsugo-kabosu-japanese-pepper",
@@ -5555,7 +5576,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A kimoto junmai from Nyu Shuzo in Fukui, brewed from Gohyakumangoku milled to 60% and bottled muroka nama genshu at 17%. The seller describes lemon, mint and a hint of smoke on the nose, a milky, fresh umami with crisp acidity and a pleasantly sharp bite, and a clean finish."
  },
  {
   "id": "kokuryu-daiginjo",
@@ -5666,7 +5688,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai from Aoki Shuzo in Aichi, brewed from Gohyakumangoku and Wakamizu milled to 70% and bottled unfiltered and undiluted. An SMV of +16 puts it at the very dry end of the scale."
  },
  {
   "id": "koshi-no-kanbai-junmai-ginjo-sai-mikino-",
@@ -5702,7 +5725,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Ishimoto Shuzo in Niigata, brewed from Gohyakumangoku and Yamada Nishiki milled to 55% and bottled at 15%, with an SMV of +2."
  },
  {
   "id": "koshinohomare-qn-matsuri",
@@ -5887,7 +5911,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Asahi Shuzo in Niigata, brewed from Gohyakumangoku milled to 50%, at 15% ABV with an SMV of 0 and acidity of 1.3. Sellers describe pear and melon in a light, balanced style with a clean finish."
  },
  {
   "id": "kubota-senju-ginjo",
@@ -5923,7 +5948,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A ginjo from Asahi Shuzo in Niigata, brewed from Gohyakumangoku milled to 55% with a small addition of distilled alcohol. Sellers describe a light, dry style with melon and lemon and a modest nose, in line with the Kubota range's crisp, clean finish."
  },
  {
   "id": "kudoki-jozu-juicy-karakuchi-kai",
@@ -6480,7 +6506,8 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Suwa Mikotsuru Shuzojo in Nagano, brewed from Gohyakumangoku milled to 50% and bottled at 16%. A drinker's note on the brewery's unfiltered Gohyakumangoku junmai ginjo describes fresh pear and a smooth attack."
  },
  {
   "id": "mikotsuru-nigori",
@@ -6558,7 +6585,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A muroka nama genshu junmai from Suwa Mikotsuru Shuzojo in Nagano, with Suwa-contracted Miyamanishiki for the koji and a Nagano rice blend for the main mash, at 16% ABV and SMV +4. The brewery's related origarami junmai is tagged fruity, mild, acidic and umami."
  },
  {
   "id": "mikotsuru-karakuchi-junmai",
@@ -7290,7 +7318,8 @@
    "fizz": 3,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A spring-season Nabeshima junmai ginjo from Fukuchiyo Shuzo in Saga, brewed from Tajima Gouriki, an old Hyogo rice, and milled to 50%. It is bottled at 15% and suited to serving chilled."
  },
  {
   "id": "nabeshima-harvest-moon-classic",
@@ -7361,7 +7390,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Fukuchiyo Shuzo in Saga, brewed from Aiyama rice milled to 40% and bottled at 16%. Aiyama is a Hyogo rice that descends from Yamada Nishiki and Omachi."
  },
  {
   "id": "nabeshima-junmai-ginjo-akaiwa-omachi",
@@ -7580,7 +7610,8 @@
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A 6% saison from Nara Brewing in Nara, brewed with Japanese-grown pilsner malt, Shinshu Wase hops and first-flush tencha green tea."
  },
  {
   "id": "narutotai-ginjo-shiboritate-nama-genshu",
@@ -7802,7 +7833,8 @@
    "fizz": 1,
    "funk": 4
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A cedar-cask junmai from Niida Honke in Fukushima, made by the kimoto method with the brewery's own wild yeast and aged in barrels cut from cedar grown on its mountain. Sellers describe earthy, mushroom and umami notes in a full, mellow body, with caramel and chocolate from ageing."
  },
  {
   "id": "noguchi-naohiko-natsu-no-namazake-2026",
@@ -7880,7 +7912,8 @@
    "fizz": 2,
    "funk": 4
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A yamahai junmai from the Noguchi Naohiko Sake Institute in Ishikawa, milled to 50% and bottled as muroka nama genshu at 19%. The institute, established in 2017, is known for championing yamahai brewing. Other bottlings from it are described with orange peel, strawberry and yogurt-like acidity."
  },
  {
   "id": "obuse-clos-de-cacteau-chardonnay-2016",
@@ -8245,7 +8278,8 @@
    "fizz": 5,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A sparkling junmai from Niida Honke in Fukushima, bottle-fermented and bottled at 12% ABV. Sellers describe melon and fruity notes in a light, dry-to-sweet profile, and one drinker compares the bubbles to sparkling wine, with a good balance of sweet and sour."
  },
  {
   "id": "okuharima-harumachikogarete",
@@ -8868,7 +8902,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A daiginjo from Inoue Seikichi Shoten in Tochigi, brewed from Hitogokochi milled to 40%, bottled as nama origarami at 18%. The brewery's standard Sawahime daiginjo is described as refreshing, with crisp acidity and pear, kumquat and passion fruit."
  },
  {
   "id": "sawahime-ginjo",
@@ -8944,7 +8979,8 @@
    "fizz": 2,
    "funk": 4
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A yamahai junmai from Inoue Seikichi Shoten in Tochigi, brewed from Hitomebore milled to 65% and bottled as nama genshu at 18%. The importer's note on the Sawahime yamahai junmai describes a bright, dry, lively palate with medium-plus acidity, a full body and a long finish."
  },
  {
   "id": "sawanohana-sasara-super-dry-junmai-ginjo",
@@ -9124,7 +9160,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A super dry junmai from Kikunotsukasa Shuzo in Iwate, brewed from Yuinoka milled to 60% and bottled at 17%. An SMV of +12 and acidity of 1.8 make it firmly dry with a bright edge."
  },
  {
   "id": "shinomine-aiyama-junmai-murokanamagenshu",
@@ -9272,7 +9309,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Fujioka Shuzo in Kyoto, brewed from Yamadanishiki milled to 55%, with an SMV of -1, bottled at 15.6%. A seller describes a velvety texture and suggests serving it chilled or warm."
  },
  {
   "id": "sokuu-junmai-miyamanishiki",
@@ -9549,7 +9587,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, brewed from Omachi milled to 55% and bottled at 17%, with an SMV of -3 and acidity of 1.7. A sibling Sugata release is described as more acid-driven yet still full-bodied."
  },
  {
   "id": "sugata-yumesasara",
@@ -10218,7 +10257,8 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A leap-year edition of Tenmei's Nakadori series from Akebono Shuzo in Fukushima, a nama junmai daiginjo from Yamada Nishiki milled to 30%, bottled with some rice sediment left in (origarami) at 15%. A sibling release in the series is described as sweet and fruity, with strawberry and banana."
  },
  {
   "id": "tenmei-fukunoka",
@@ -10291,7 +10331,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Akebono Shuzo in Fukushima, brewed from Aizu-grown Yamadanishiki and heat-treated once (hiire). Competition notes describe pear, apricot and sweet cherry in a pretty, delicate style, while an earlier vintage was called light, clean and very fresh."
  },
  {
   "id": "tenmei-kamenoo-65-kijoshu",
@@ -11134,7 +11175,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A flavoured nama sake from Wakaze, a sake brewery in Paris, brewed with Isfahan rose, lychee and raspberry at 13% ABV. Sellers describe a nose of rose with tropical lychee and a hint of tart raspberry, and a tangy mouthfeel that suits red-fruit desserts."
  },
  {
   "id": "wakaze-unique",
@@ -11206,7 +11248,8 @@
    "fizz": 3,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A sake from Fuchu Homare in Ibaraki, brewed from Tanka Watarabune, a short-culm heirloom rice used for the brewery's Wataribune range. One drinker describes it as sweet at first, with acidity that keeps it smooth and a rum-like aroma."
  },
  {
   "id": "wataribune-shiboritate-namagin-muroka",
@@ -11501,7 +11544,8 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A nama genshu junmai ginjo from Yamamoto Gomei Kaisha in Akita, brewed from Akita Sake Komachi rice milled to 50% and bottled at 16%. The standard Midnight Blue is described as bright and fruity, with melon, sherbet, pink lady apple and underripe pineapple, and a slight prickle of CO2."
  },
  {
   "id": "yamamoto-no7-kobo-junmai-ginjo",
@@ -11650,7 +11694,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A kimoto junmai daiginjo from Koshi Meijo in Niigata, bottled as a nigori. Another Yamashiroya junmai daiginjo from the same brewery is described with a refreshing citrus aroma and no showy sweetness."
  },
  {
   "id": "yamato-damashii-mizumoto",
@@ -11842,7 +11887,8 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A low-alcohol junmai from Yoshida Sake Brewery in Ishikawa, brewed with a modern yamahai method from Hyakumangoku-no-shiro milled to 40%, at 9% ABV. It is described as light and refreshing, with a sweet ginjo aroma and peachy, muscat-like notes, and is suggested chilled."
  },
  {
   "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
