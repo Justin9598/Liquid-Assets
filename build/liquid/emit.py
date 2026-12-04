@@ -129,6 +129,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
             "thumb": d["_thumb"],
             "label": f"img/labels/{d['id']}.webp" if has_label(photo_map, d["id"]) else None,
             "profile": d.get("profile"), "profileEstimated": bool(d.get("profile_estimated")),     # Plan 20: the six flavour scores
+            **({"story": d["story"]} if d.get("story") else {}),                                   # Plan 21: the write-up, for the search box
             **({"hasTasting": d["_tasting"] is not None} if content.get("tasting_public") else {}),
         })
     files["drinks.json"] = dumps(index)

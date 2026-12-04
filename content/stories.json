@@ -1,0 +1,3 @@
+{
+ "_readme": "Write-ups for the drink pages (Plan 21). One entry per drink ID: `text` (2 to 3 sentences, 200 to 450 characters, no prices, URLs or first person), `status` (approved or draft) and a private `basis` that is never published. Only approved entries are published. Entries are added from approved batches in Research/approved/."
+}

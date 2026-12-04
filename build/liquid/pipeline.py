@@ -8,7 +8,7 @@ from pathlib import Path
 
 from . import assets as assets_mod, bottles as bottles_mod, phase as phase_mod, scene as scene_mod, checks, emit as emit_mod, images, og as og_mod, model, photos as photos_mod, producers as producers_mod
 from . import quiz as quiz_mod, counter as counter_mod, maps as maps_mod, news as news_mod, places as places_mod, report as report_mod
-from . import cropguard, flavours as flavours_mod, mapstyle as mapstyle_mod
+from . import cropguard, stories as stories_mod, flavours as flavours_mod, mapstyle as mapstyle_mod
 from .common import BuildError, Issues
 from .ledger import load_ledger
 
@@ -91,6 +91,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     model.join_details(ledger, drinks, issues)
     grades = model.classify(ledger, drinks, issues)
     flavour_counts = flavours_mod.apply_flavours(drinks, flavours_mod.load_flavours(root / "content", issues), issues)   # Plan 20 section 1: E13, W35, I05
+    story_counts = stories_mod.apply_stories(drinks, stories_mod.load_stories(root / "content", issues), issues)   # Plan 21: the write-ups; I06
     bottle_report = bottles_mod.assign(drinks, root / "content", issues)           # Plan 15 section 4: the shell for each drink
 
     # S6
@@ -185,6 +186,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     private_notes = checks.load_private_notes(ledger_path)          # a deny-list only: never copied into any output
     checks.check_privacy(files, photo_files, pages, issues, notes=private_notes)
     tasting_terms = checks.load_tasting_terms(ledger_path)                      # a deny-list only: never copied into any output
+    stories_mod.check_stories(drinks, story_counts["approved_text"], tasting_terms, issues)      # Plan 21: E15 and W36
     checks.check_tasting_private(files, tasting_terms, settings["publishTastingNotes"], issues)
     checks.check_references(files, expected, issues, docs_dir=None if (check or phase < 2) else docs)
     checks.check_places(files, issues)                               # Plan 19: draft places publish no research (E02)

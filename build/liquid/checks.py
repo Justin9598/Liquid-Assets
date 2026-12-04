@@ -19,7 +19,7 @@ SCHEMAS = {
         "id": "s", "name": "s", "category": "s?", "sub": "s?", "shell": "s?", "producer": "s?", "producerKey": "s?",
         "origin": "s?", "country": "s?", "abv": "n?", "sizes": ["s"], "occasions": "i", "styles": ["s"],
         "favourite": "b", "rating": "n?", "added": "s?", "recent": "i?", "facts": ["s"], "thumb": "s?", "label": "s?",
-        "profile": "any", "profileEstimated": "b"}],
+        "profile": "any", "profileEstimated": "b", "story?": "s"}],
     "drink": {
         "id": "s", "name": "s", "category": "s?", "sub": "s?",
         "producer": {"key": "s?", "name": "s?", "native": "s?", "location": "s?", "founded": "n?",
@@ -92,8 +92,11 @@ def _check(value, spec, path, errs):
             errs.append(f"{path}: expected an object")
             return
         for k, sub in spec.items():
+            optional = k.endswith("?")                       # a key such as "story?" may be left out of the record
+            k = k.rstrip("?")
             if k not in value:
-                errs.append(f"{path}.{k}: missing")
+                if not optional:
+                    errs.append(f"{path}.{k}: missing")
             else:
                 _check(value[k], sub, f"{path}.{k}", errs)
 

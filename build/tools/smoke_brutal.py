@@ -315,6 +315,8 @@ def run(docs, shots=None, quick=False):
         problems += check_header(b, base)
         from smoke_quiz import check_quiz, spread
         problems += check_quiz(b, base, docs, quick)
+        from smoke_story import check_story
+        problems += check_story(b, docs)                                 # Plan 21: The Story card, with and without a write-up, and the search
         flagged, rows = spread(docs, ROOT)                               # Plan 20 section 4: how often each drink is recommended in 500 random runs
         problems += flagged
         print(f"quiz spread: {len(rows)} drinks recommended in 500 runs; the most often: " + ", ".join(f"{k} {v / 5:.1f}%" for k, v in rows[:3]))

@@ -21,7 +21,9 @@ export function searchAll(q, ix, makers) {
   const words = fold(q).split(/\s+/).filter(Boolean);
   if (!words.length) return { drinks: [], makers: [], totalDrinks: 0, totalMakers: 0 };
   const hit = (hay) => words.every((w) => hay.includes(w));
-  const drinks = ix.drinks.filter((d) => hit(fold(`${d.name} ${d.producer || ''} ${d.origin || ''}`)));
+  const plain = (d) => hit(fold(`${d.name} ${d.producer || ''} ${d.origin || ''}`));
+  // Plan 21: the write-up is searched too (a search for "cedar" finds drinks), after the drinks whose name, maker or origin match.
+  const drinks = [...ix.drinks.filter(plain), ...ix.drinks.filter((d) => d.story && !plain(d) && hit(fold(`${d.name} ${d.producer || ''} ${d.origin || ''} ${d.story}`)))];
   const mk = (makers || []).filter((p) => hit(fold([p.name, p.native, ...(p.brands || [])].filter(Boolean).join(' '))));
   return { drinks: drinks.slice(0, 6), makers: mk.slice(0, 4), totalDrinks: drinks.length, totalMakers: mk.length };
 }
