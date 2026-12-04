@@ -27,7 +27,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "wadaya-soda-pop-hop",
@@ -57,7 +66,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 5,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "93-hwanggeum-gotgan",
@@ -86,7 +104,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/93-hwanggeum-gotgan.webp",
-  "label": "img/labels/93-hwanggeum-gotgan.webp"
+  "label": "img/labels/93-hwanggeum-gotgan.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 3,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "against-the-grain-normat-tokubetsu-junma",
@@ -114,7 +141,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/against-the-grain-normat-tokubetsu-junma.webp",
-  "label": "img/labels/against-the-grain-normat-tokubetsu-junma.webp"
+  "label": "img/labels/against-the-grain-normat-tokubetsu-junma.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
@@ -146,7 +182,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "aizu-homare-daiginjo",
@@ -174,7 +219,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "akabu-junmai-daiginjo-red-emblem",
@@ -202,7 +256,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "akebono-color-umeshu-brown-label",
@@ -227,7 +290,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "akishika-moto-plus-one-junmai-muroka-nam",
@@ -259,7 +331,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/akishika-moto-plus-one-junmai-muroka-nam.webp",
-  "label": "img/labels/akishika-moto-plus-one-junmai-muroka-nam.webp"
+  "label": "img/labels/akishika-moto-plus-one-junmai-muroka-nam.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "allwright-momo",
@@ -288,7 +369,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/allwright-momo.webp",
-  "label": "img/labels/allwright-momo.webp"
+  "label": "img/labels/allwright-momo.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "aramasa-colors-cosmos",
@@ -319,7 +409,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/aramasa-colors-cosmos.webp",
-  "label": "img/labels/aramasa-colors-cosmos.webp"
+  "label": "img/labels/aramasa-colors-cosmos.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "ardbeg-smoketrails-cote-rotie-edition",
@@ -347,7 +446,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ardbeg-smoketrails-cote-rotie-edition.webp",
-  "label": "img/labels/ardbeg-smoketrails-cote-rotie-edition.webp"
+  "label": "img/labels/ardbeg-smoketrails-cote-rotie-edition.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "ariiso-akebono-flat",
@@ -375,7 +483,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ariiso-akebono-flat.webp",
-  "label": "img/labels/ariiso-akebono-flat.webp"
+  "label": "img/labels/ariiso-akebono-flat.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "arndorfer-die-leidenschaft-rot-2020",
@@ -403,7 +520,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/arndorfer-die-leidenschaft-rot-2020.webp",
-  "label": "img/labels/arndorfer-die-leidenschaft-rot-2020.webp"
+  "label": "img/labels/arndorfer-die-leidenschaft-rot-2020.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "asahitaka-tokusen-honjozo-namazake",
@@ -433,7 +559,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/asahitaka-tokusen-honjozo-namazake.webp",
-  "label": "img/labels/asahitaka-tokusen-honjozo-namazake.webp"
+  "label": "img/labels/asahitaka-tokusen-honjozo-namazake.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 2,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "azumatsuru-minori-kimoto-junmai",
@@ -463,7 +598,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/azumatsuru-minori-kimoto-junmai.webp",
-  "label": "img/labels/azumatsuru-minori-kimoto-junmai.webp"
+  "label": "img/labels/azumatsuru-minori-kimoto-junmai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "baton-touch-no19",
@@ -493,7 +637,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "born-gold-junmai-daiginjo",
@@ -521,7 +674,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "carlsberg-smooth-draught",
@@ -548,7 +710,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/carlsberg-smooth-draught.webp",
-  "label": "img/labels/carlsberg-smooth-draught.webp"
+  "label": "img/labels/carlsberg-smooth-draught.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "casa-silva-merlot-2025",
@@ -576,7 +747,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/casa-silva-merlot-2025.webp",
-  "label": "img/labels/casa-silva-merlot-2025.webp"
+  "label": "img/labels/casa-silva-merlot-2025.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "takezumi-bamboo-spring",
@@ -606,7 +786,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/takezumi-bamboo-spring.webp",
-  "label": "img/labels/takezumi-bamboo-spring.webp"
+  "label": "img/labels/takezumi-bamboo-spring.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "chuai-junmai-ginjo",
@@ -635,7 +824,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/chuai-junmai-ginjo.webp",
-  "label": "img/labels/chuai-junmai-ginjo.webp"
+  "label": "img/labels/chuai-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "chusa-40",
@@ -665,7 +863,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/chusa-40.webp",
-  "label": "img/labels/chusa-40.webp"
+  "label": "img/labels/chusa-40.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 5,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "citrene",
@@ -690,7 +897,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/citrene.webp",
-  "label": "img/labels/citrene.webp"
+  "label": "img/labels/citrene.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "preisinger-kalkundkiesel-weiss-2023",
@@ -718,7 +934,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/preisinger-kalkundkiesel-weiss-2023.webp",
-  "label": "img/labels/preisinger-kalkundkiesel-weiss-2023.webp"
+  "label": "img/labels/preisinger-kalkundkiesel-weiss-2023.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "daishinshu-chokarakuchi-junmai-ginjo",
@@ -746,7 +971,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/daishinshu-chokarakuchi-junmai-ginjo.webp",
-  "label": "img/labels/daishinshu-chokarakuchi-junmai-ginjo.webp"
+  "label": "img/labels/daishinshu-chokarakuchi-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "dassai-39-junmai-daiginjo",
@@ -774,7 +1008,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "dassai-39-junmai-daiginjo-enshin-bunri",
@@ -802,7 +1045,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/dassai-39-junmai-daiginjo-enshin-bunri.webp",
-  "label": "img/labels/dassai-39-junmai-daiginjo-enshin-bunri.webp"
+  "label": "img/labels/dassai-39-junmai-daiginjo-enshin-bunri.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "dassai-45-junmai-daiginjo",
@@ -830,7 +1082,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/dassai-45-junmai-daiginjo.webp",
-  "label": "img/labels/dassai-45-junmai-daiginjo.webp"
+  "label": "img/labels/dassai-45-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "dassai-blue-type-50-junmai-daiginjo",
@@ -859,7 +1120,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/dassai-blue-type-50-junmai-daiginjo.webp",
-  "label": "img/labels/dassai-blue-type-50-junmai-daiginjo.webp"
+  "label": "img/labels/dassai-blue-type-50-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "date-seven-season-2-episode-2",
@@ -887,7 +1157,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/date-seven-season-2-episode-2.webp",
-  "label": "img/labels/date-seven-season-2-episode-2.webp"
+  "label": "img/labels/date-seven-season-2-episode-2.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "date-seven-season-2-episode-5-koganesawa",
@@ -915,7 +1194,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/date-seven-season-2-episode-5-koganesawa.webp",
-  "label": "img/labels/date-seven-season-2-episode-5-koganesawa.webp"
+  "label": "img/labels/date-seven-season-2-episode-5-koganesawa.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "date-seven-season-2-episode-5-yamawa",
@@ -943,7 +1231,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/date-seven-season-2-episode-5-yamawa.webp",
-  "label": "img/labels/date-seven-season-2-episode-5-yamawa.webp"
+  "label": "img/labels/date-seven-season-2-episode-5-yamawa.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "denshu-tokubetsu-junmai",
@@ -971,7 +1268,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "defialy-candlebark-hill-pinot-noir-2023",
@@ -999,7 +1305,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/defialy-candlebark-hill-pinot-noir-2023.webp",
-  "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp"
+  "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "domaine-la-boheme-gm-2023",
@@ -1027,7 +1342,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/domaine-la-boheme-gm-2023.webp",
-  "label": "img/labels/domaine-la-boheme-gm-2023.webp"
+  "label": "img/labels/domaine-la-boheme-gm-2023.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "eiko-fuji-koh-rin",
@@ -1059,7 +1383,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "eiko-fuji-snake-eye-junmai-daiginjo",
@@ -1087,7 +1420,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "eikun-murasaki-no-eikun-junmai-ginjo",
@@ -1115,7 +1457,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/eikun-murasaki-no-eikun-junmai-ginjo.webp",
-  "label": "img/labels/eikun-murasaki-no-eikun-junmai-ginjo.webp"
+  "label": "img/labels/eikun-murasaki-no-eikun-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "endo-daiginjo",
@@ -1146,7 +1497,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/endo-daiginjo.webp",
-  "label": "img/labels/endo-daiginjo.webp"
+  "label": "img/labels/endo-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "fermenteria-sparkling",
@@ -1175,7 +1535,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/fermenteria-sparkling.webp",
-  "label": "img/labels/fermenteria-sparkling.webp"
+  "label": "img/labels/fermenteria-sparkling.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "fermenteria-yeastology-philly-sour",
@@ -1204,7 +1573,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/fermenteria-yeastology-philly-sour.webp",
-  "label": "img/labels/fermenteria-yeastology-philly-sour.webp"
+  "label": "img/labels/fermenteria-yeastology-philly-sour.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "fijian-sea-snake-contemporary-gin",
@@ -1229,7 +1607,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/fijian-sea-snake-contemporary-gin.webp",
-  "label": "img/labels/fijian-sea-snake-contemporary-gin.webp"
+  "label": "img/labels/fijian-sea-snake-contemporary-gin.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "umifudo-sea-food",
@@ -1258,7 +1645,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/umifudo-sea-food.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto",
@@ -1289,7 +1685,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp",
-  "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp"
+  "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "fukunishiki-low-alcohol-junmai",
@@ -1317,7 +1722,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "gakki-masamune-junjo",
@@ -1345,7 +1759,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/gakki-masamune-junjo.webp",
-  "label": "img/labels/gakki-masamune-junjo.webp"
+  "label": "img/labels/gakki-masamune-junjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "gangi-another-omachi",
@@ -1373,7 +1796,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/gangi-another-omachi.webp",
-  "label": "img/labels/gangi-another-omachi.webp"
+  "label": "img/labels/gangi-another-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "garage-project-tutaki-haze",
@@ -1400,7 +1832,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/garage-project-tutaki-haze.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "gardians-riz-fermente-sec",
@@ -1425,7 +1866,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/gardians-riz-fermente-sec.webp",
-  "label": "img/labels/gardians-riz-fermente-sec.webp"
+  "label": "img/labels/gardians-riz-fermente-sec.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "gasanryu-gokugetsu-junmai-daiginjo",
@@ -1457,7 +1907,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/gasanryu-gokugetsu-junmai-daiginjo.webp",
-  "label": "img/labels/gasanryu-gokugetsu-junmai-daiginjo.webp"
+  "label": "img/labels/gasanryu-gokugetsu-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "gekkeikan-argo",
@@ -1482,7 +1941,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/gekkeikan-argo.webp",
-  "label": "img/labels/gekkeikan-argo.webp"
+  "label": "img/labels/gekkeikan-argo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "gekkeikan-daiginjo",
@@ -1509,7 +1977,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/gekkeikan-daiginjo.webp",
-  "label": "img/labels/gekkeikan-daiginjo.webp"
+  "label": "img/labels/gekkeikan-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "grace-cabernet-franc-2015",
@@ -1537,7 +2014,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/grace-cabernet-franc-2015.webp",
-  "label": "img/labels/grace-cabernet-franc-2015.webp"
+  "label": "img/labels/grace-cabernet-franc-2015.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakugakusen-mufu",
@@ -1562,7 +2048,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/hakugakusen-mufu.webp",
-  "label": "img/labels/hakugakusen-mufu.webp"
+  "label": "img/labels/hakugakusen-mufu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "haccoba-jam-2025by-no4",
@@ -1593,7 +2088,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/haccoba-jam-2025by-no4.webp",
-  "label": "img/labels/haccoba-jam-2025by-no4.webp"
+  "label": "img/labels/haccoba-jam-2025by-no4.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 5,
+   "aroma": 1,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "haccoba-secret-spring",
@@ -1622,7 +2126,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/haccoba-secret-spring.webp",
-  "label": "img/labels/haccoba-secret-spring.webp"
+  "label": "img/labels/haccoba-secret-spring.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "haccoba-zairai-sea",
@@ -1651,7 +2164,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/haccoba-zairai-sea.webp",
-  "label": "img/labels/haccoba-zairai-sea.webp"
+  "label": "img/labels/haccoba-zairai-sea.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "jozen-hachimitsu",
@@ -1679,7 +2201,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/jozen-hachimitsu.webp",
-  "label": "img/labels/jozen-hachimitsu.webp"
+  "label": "img/labels/jozen-hachimitsu.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hagi-no-tsuru-betsu-shikomi",
@@ -1704,7 +2235,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/hagi-no-tsuru-betsu-shikomi.webp",
-  "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp"
+  "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko",
@@ -1732,7 +2272,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp",
-  "label": "img/labels/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp"
+  "label": "img/labels/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakushika-nada-jikomi-karakuchi",
@@ -1759,7 +2308,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 5,
+   "body": 2,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakushika-namachozou",
@@ -1788,7 +2346,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/hakushika-namachozou.webp",
-  "label": "img/labels/hakushika-namachozou.webp"
+  "label": "img/labels/hakushika-namachozou.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakutsuru-awayuki-sparkling",
@@ -1815,7 +2382,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 1,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakutsuru-junmai-daiginjo",
@@ -1842,7 +2418,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakutsuru-junmaishu",
@@ -1870,7 +2455,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hakutsuru-tokusen-daiginjo",
@@ -1897,7 +2491,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hamada-ume-liqueur-gold-leaf",
@@ -1922,7 +2525,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/hamada-ume-liqueur-gold-leaf.webp",
-  "label": "img/labels/hamada-ume-liqueur-gold-leaf.webp"
+  "label": "img/labels/hamada-ume-liqueur-gold-leaf.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hanahato-kijoshu-8-years",
@@ -1952,7 +2564,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 5,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hanami-roman",
@@ -1980,7 +2601,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hanami-roman.webp",
-  "label": "img/labels/hanami-roman.webp"
+  "label": "img/labels/hanami-roman.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "harada-junmai-daiginjo-muroka-nama-gensh",
@@ -2012,7 +2642,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/harada-junmai-daiginjo-muroka-nama-gensh.webp",
-  "label": "img/labels/harada-junmai-daiginjo-muroka-nama-gensh.webp"
+  "label": "img/labels/harada-junmai-daiginjo-muroka-nama-gensh.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "harada",
@@ -2044,7 +2683,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/harada.webp",
-  "label": "img/labels/harada.webp"
+  "label": "img/labels/harada.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "harada-natsu",
@@ -2073,7 +2721,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu",
@@ -2105,7 +2762,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu.webp",
-  "label": "img/labels/harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu.webp"
+  "label": "img/labels/harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "hatsukame-junmai-ginjo-tojo-yamadanishiki",
@@ -2133,7 +2799,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hatsukame-junmai-ginjo-tojo-yamadanishiki.webp",
-  "label": "img/labels/hatsukame-junmai-ginjo-tojo-yamadanishiki.webp"
+  "label": "img/labels/hatsukame-junmai-ginjo-tojo-yamadanishiki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "koueigiku-hello-aiyama-muroka-nama-genshu",
@@ -2164,7 +2839,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koueigiku-hello-aiyama-muroka-nama-genshu.webp",
-  "label": "img/labels/koueigiku-hello-aiyama-muroka-nama-genshu.webp"
+  "label": "img/labels/koueigiku-hello-aiyama-muroka-nama-genshu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "koueigiku-hello-omachi-sumizake",
@@ -2196,7 +2880,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koueigiku-hello-omachi-sumizake.webp",
-  "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
+  "label": "img/labels/koueigiku-hello-omachi-sumizake.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "hikomago-hikozon-junmai-ginjo-funakuchishu-nam",
@@ -2226,7 +2919,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hikomago-hikozon-junmai-ginjo-funakuchishu-nam.webp",
-  "label": "img/labels/hikomago-hikozon-junmai-ginjo-funakuchishu-nam.webp"
+  "label": "img/labels/hikomago-hikozon-junmai-ginjo-funakuchishu-nam.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hinemos-crow-persona-5-royal",
@@ -2253,7 +2955,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hinemos-crow-persona-5-royal.webp",
-  "label": "img/labels/hinemos-crow-persona-5-royal.webp"
+  "label": "img/labels/hinemos-crow-persona-5-royal.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hinemos-joker-persona-5-royal",
@@ -2280,7 +2991,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hinemos-joker-persona-5-royal.webp",
-  "label": "img/labels/hinemos-joker-persona-5-royal.webp"
+  "label": "img/labels/hinemos-joker-persona-5-royal.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hinemos-mona-persona-5-royal",
@@ -2305,7 +3025,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/hinemos-mona-persona-5-royal.webp",
-  "label": "img/labels/hinemos-mona-persona-5-royal.webp"
+  "label": "img/labels/hinemos-mona-persona-5-royal.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hinemos-sanji",
@@ -2330,7 +3059,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hinemos-shichiji",
@@ -2360,7 +3098,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hinemos-violet-persona-5-royal",
@@ -2387,7 +3134,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hinemos-violet-persona-5-royal.webp",
-  "label": "img/labels/hinemos-violet-persona-5-royal.webp"
+  "label": "img/labels/hinemos-violet-persona-5-royal.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hiraroku-layer-apple-craft-sake",
@@ -2416,7 +3172,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hiraroku-layer-grape-craft-sake",
@@ -2445,7 +3210,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hiraroku-layer-pear-craft-sake",
@@ -2474,7 +3248,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hirotogawa-tokubetsu-junmai",
@@ -2502,7 +3285,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hirotogawa-tokubetsu-junmai.webp",
-  "label": "img/labels/hirotogawa-tokubetsu-junmai.webp"
+  "label": "img/labels/hirotogawa-tokubetsu-junmai.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hitakami-chokarakuchi-junmai",
@@ -2530,7 +3322,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hitakami-chokarakuchi-junmai.webp",
-  "label": "img/labels/hitakami-chokarakuchi-junmai.webp"
+  "label": "img/labels/hitakami-chokarakuchi-junmai.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hitakami-aquarium-in-winter",
@@ -2561,7 +3362,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hitakami-aquarium-in-winter.webp",
-  "label": "img/labels/hitakami-aquarium-in-winter.webp"
+  "label": "img/labels/hitakami-aquarium-in-winter.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "hito-roman",
@@ -2592,7 +3402,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hito-roman.webp",
-  "label": "img/labels/hito-roman.webp"
+  "label": "img/labels/hito-roman.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "houou-biden-tsurugi-karakuchi-junmai",
@@ -2620,7 +3439,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/houou-biden-tsurugi-karakuchi-junmai.webp",
-  "label": "img/labels/houou-biden-tsurugi-karakuchi-junmai.webp"
+  "label": "img/labels/houou-biden-tsurugi-karakuchi-junmai.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hououbiden-mikumari-junmai-daiginjo",
@@ -2645,7 +3473,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/hououbiden-mikumari-junmai-daiginjo.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "hwanggeumbori-jeungryuju-17",
@@ -2673,7 +3510,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/hwanggeumbori-jeungryuju-17.webp",
-  "label": "img/labels/hwanggeumbori-jeungryuju-17.webp"
+  "label": "img/labels/hwanggeumbori-jeungryuju-17.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "iamnishiki-tokubetsu-junmai",
@@ -2700,7 +3546,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "ichigoya-hana-strawberry-doburoku",
@@ -2730,7 +3585,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ichigoya-hana-strawberry-doburoku.webp",
-  "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp"
+  "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "ikusagami-x-hakurakusei-junmai-daiginjo-",
@@ -2758,7 +3622,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "ine-to-agave-hanakaze",
@@ -2788,7 +3661,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ine-to-agave-hanakaze.webp",
-  "label": "img/labels/ine-to-agave-hanakaze.webp"
+  "label": "img/labels/ine-to-agave-hanakaze.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "ine-to-nihoncha",
@@ -2817,7 +3699,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ine-to-nihoncha.webp",
-  "label": "img/labels/ine-to-nihoncha.webp"
+  "label": "img/labels/ine-to-nihoncha.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "isekado-mr-dank",
@@ -2844,7 +3735,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "isibo-wonju",
@@ -2874,7 +3774,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/isibo-wonju.webp",
-  "label": "img/labels/isibo-wonju.webp"
+  "label": "img/labels/isibo-wonju.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 5,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "isshou-seishun-bessen-junmai-daiginjo",
@@ -2902,7 +3811,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "isshou-seishun",
@@ -2930,7 +3848,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "isshou-seishun-shinshu-origarami-honnama",
@@ -2962,7 +3889,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/isshou-seishun-shinshu-origarami-honnama.webp",
-  "label": "img/labels/isshou-seishun-shinshu-origarami-honnama.webp"
+  "label": "img/labels/isshou-seishun-shinshu-origarami-honnama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "izumibashi-natsu-yago-sparkling",
@@ -2993,7 +3929,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 5,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "izumibashi-shiboritate",
@@ -3024,7 +3969,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/izumibashi-shiboritate.webp",
-  "label": "img/labels/izumibashi-shiboritate.webp"
+  "label": "img/labels/izumibashi-shiboritate.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
@@ -3054,7 +4008,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/izumibashi-aki-tombo-omachi-kimoto-junmai.webp",
-  "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+  "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "jeju-beer-barrel-series-blueberry-stout",
@@ -3079,7 +4042,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/jeju-beer-barrel-series-blueberry-stout.webp",
-  "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
+  "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "jinya-junmai-akiagari",
@@ -3107,7 +4079,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/jinya-junmai-akiagari.webp",
-  "label": "img/labels/jinya-junmai-akiagari.webp"
+  "label": "img/labels/jinya-junmai-akiagari.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "jukyu-gattolibero-557-white-cat",
@@ -3138,7 +4119,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/jukyu-gattolibero-557-white-cat.webp",
-  "label": "img/labels/jukyu-gattolibero-557-white-cat.webp"
+  "label": "img/labels/jukyu-gattolibero-557-white-cat.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "jukyu-hirvi-19",
@@ -3169,7 +4159,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/jukyu-hirvi-19.webp",
-  "label": "img/labels/jukyu-hirvi-19.webp"
+  "label": "img/labels/jukyu-hirvi-19.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "junsei-jd",
@@ -3199,7 +4198,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/junsei-jd.webp",
-  "label": "img/labels/junsei-jd.webp"
+  "label": "img/labels/junsei-jd.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "junsei-jg",
@@ -3230,7 +4238,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kabosu-umeshu-sakurayama",
@@ -3257,7 +4274,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagatobi-junmai-daiginjo",
@@ -3284,7 +4310,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kagatobi-junmai-daiginjo.webp",
-  "label": "img/labels/kagatobi-junmai-daiginjo.webp"
+  "label": "img/labels/kagatobi-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagatobi-junmai-daiginjo-gokujo-genshu",
@@ -3314,7 +4349,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kagatobi-junmai-daiginjo-gokujo-genshu.webp",
-  "label": "img/labels/kagatobi-junmai-daiginjo-gokujo-genshu.webp"
+  "label": "img/labels/kagatobi-junmai-daiginjo-gokujo-genshu.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagura-hae",
@@ -3346,7 +4390,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kagura-hae.webp",
-  "label": "img/labels/kagura-hae.webp"
+  "label": "img/labels/kagura-hae.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagura-mitsugo-kabosu-japanese-pepper",
@@ -3374,7 +4427,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kagura-mitsugo-kabosu-japanese-pepper.webp",
-  "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
+  "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagura-nojoho-junmai-ginjo",
@@ -3406,7 +4468,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kagura-nojoho-junmai-ginjo.webp",
-  "label": "img/labels/kagura-nojoho-junmai-ginjo.webp"
+  "label": "img/labels/kagura-nojoho-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagura-sparkling",
@@ -3433,7 +4504,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/kagura-sparkling.webp",
-  "label": "img/labels/kagura-sparkling.webp"
+  "label": "img/labels/kagura-sparkling.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kagura-shiro-junmai-daiginjo-ikkabi",
@@ -3464,7 +4544,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kagura-shiro-junmai-daiginjo-ikkabi.webp",
-  "label": "img/labels/kagura-shiro-junmai-daiginjo-ikkabi.webp"
+  "label": "img/labels/kagura-shiro-junmai-daiginjo-ikkabi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kaiun-iwaizake-tokubetsu-junmai",
@@ -3492,7 +4581,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kameizumi-junmai-ginjo-nama-genshu-cel-24",
@@ -3523,7 +4621,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
-  "label": "img/labels/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp"
+  "label": "img/labels/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kamikawa-taisetsu-tokachi-blue",
@@ -3550,7 +4657,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kankiku-seijitsu-special-yell-junmai-daiginjo",
@@ -3582,7 +4698,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kankiku-seijitsu-special-yell-junmai-daiginjo.webp",
-  "label": "img/labels/kankiku-seijitsu-special-yell-junmai-daiginjo.webp"
+  "label": "img/labels/kankiku-seijitsu-special-yell-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kaoruyama",
@@ -3611,7 +4736,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kaoruyama.webp",
-  "label": "img/labels/kaoruyama.webp"
+  "label": "img/labels/kaoruyama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 3,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kariho-junmai-yamahai-choukarakuchi",
@@ -3641,7 +4775,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 4,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kavalan-distillery-reserve-peated-single-cask-strength",
@@ -3668,7 +4811,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kavalan-distillery-reserve-peated-single-cask-strength.webp",
-  "label": "img/labels/kavalan-distillery-reserve-peated-single-cask-strength.webp"
+  "label": "img/labels/kavalan-distillery-reserve-peated-single-cask-strength.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kavalan-dry-single-malt-highball",
@@ -3697,7 +4849,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kavalan-dry-single-malt-highball.webp",
-  "label": "img/labels/kavalan-dry-single-malt-highball.webp"
+  "label": "img/labels/kavalan-dry-single-malt-highball.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kavalan-highball-whisky-soda",
@@ -3726,7 +4887,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kavalan-highball-whisky-soda.webp",
-  "label": "img/labels/kavalan-highball-whisky-soda.webp"
+  "label": "img/labels/kavalan-highball-whisky-soda.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "keigetsu-junmai-daiginjo-sparkling-hao",
@@ -3756,7 +4926,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kenkonichi-junmai-ginjo-tejikuri",
@@ -3784,7 +4963,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kenkonichi-junmai-ginjo-tejikuri.webp",
-  "label": "img/labels/kenkonichi-junmai-ginjo-tejikuri.webp"
+  "label": "img/labels/kenkonichi-junmai-ginjo-tejikuri.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kenkonichi-ryu-ryu-shinka-junmai-daiginjo",
@@ -3814,7 +5002,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
-  "label": "img/labels/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp"
+  "label": "img/labels/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
@@ -3842,7 +5039,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kenkonichi-tokubetsu-junmai-sasanishiki.webp",
-  "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp"
+  "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kid-natsu-no-hayate-junmai-ginjo",
@@ -3869,7 +5075,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kid-natsu-no-hayate-junmai-ginjo.webp",
-  "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp"
+  "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kid-shibatas-junmai-daiginjo-be-fresh",
@@ -3899,7 +5114,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kid-shibatas-junmai-daiginjo-be-fresh.webp",
-  "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
+  "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kikiki-hopped-sour",
@@ -3929,7 +5153,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kiku-masamune-hoken-junmai-ginjo",
@@ -3957,7 +5190,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kiku-masamune-hoken-junmai-ginjo.webp",
-  "label": "img/labels/kiku-masamune-hoken-junmai-ginjo.webp"
+  "label": "img/labels/kiku-masamune-hoken-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kiku-masamune-kasen",
@@ -3982,7 +5224,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 5,
+   "body": 2,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kikunotsukasa-innocent-40-junmai-daiginj",
@@ -4009,7 +5260,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kikunotsukasa-innocent-60-junmai",
@@ -4037,7 +5297,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kikunotsukasa-shinboshi-junmai-ginjo",
@@ -4065,7 +5334,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kikunotsukasa-winter",
@@ -4092,7 +5370,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kikunotsukasa-winter.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kinoene-junmai-umakara-migaki-hachiwari",
@@ -4119,7 +5406,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kinoene-junmai-umakara-migaki-hachiwari.webp",
-  "label": "img/labels/kinoene-junmai-umakara-migaki-hachiwari.webp"
+  "label": "img/labels/kinoene-junmai-umakara-migaki-hachiwari.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kirei-mannen-junmai-daiginjo-nama-genshu",
@@ -4149,7 +5445,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kirei-mannen-junmai-daiginjo-nama-genshu.webp",
-  "label": "img/labels/kirei-mannen-junmai-daiginjo-nama-genshu.webp"
+  "label": "img/labels/kirei-mannen-junmai-daiginjo-nama-genshu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kirinzan-nagareboshi-junmai-daiginjo",
@@ -4175,7 +5480,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kirinzan-nagareboshi-junmai-daiginjo.webp",
-  "label": "img/labels/kirinzan-nagareboshi-junmai-daiginjo.webp"
+  "label": "img/labels/kirinzan-nagareboshi-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
@@ -4207,7 +5521,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
-  "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+  "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 5,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kiubijin-junmai-ginjo-yunagi",
@@ -4234,7 +5557,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "jozen-kiwi-yurai-kobo",
@@ -4262,7 +5594,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/jozen-kiwi-yurai-kobo.webp",
-  "label": "img/labels/jozen-kiwi-yurai-kobo.webp"
+  "label": "img/labels/jozen-kiwi-yurai-kobo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "koganesawa-hitomebore-brut",
@@ -4291,7 +5632,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koganesawa-hitomebore-brut.webp",
-  "label": "img/labels/koganesawa-hitomebore-brut.webp"
+  "label": "img/labels/koganesawa-hitomebore-brut.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "koikuma-bear-no-24-and-bear-no-25-kimoto-junma",
@@ -4324,7 +5674,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koikuma-bear-no-24-and-bear-no-25-kimoto-junma.webp",
-  "label": "img/labels/koikuma-bear-no-24-and-bear-no-25-kimoto-junma.webp"
+  "label": "img/labels/koikuma-bear-no-24-and-bear-no-25-kimoto-junma.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kokuryu-daiginjo",
@@ -4352,7 +5711,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kokushimuso-junmai-ginjo-kitashizuku",
@@ -4380,7 +5748,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kokushimuso-junmai-ginjo-kitashizuku.webp",
-  "label": "img/labels/kokushimuso-junmai-ginjo-kitashizuku.webp"
+  "label": "img/labels/kokushimuso-junmai-ginjo-kitashizuku.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "komesou-brocken-splash-junmai-muroka-genshu",
@@ -4411,7 +5788,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/komesou-brocken-splash-junmai-muroka-genshu.webp",
-  "label": "img/labels/komesou-brocken-splash-junmai-muroka-genshu.webp"
+  "label": "img/labels/komesou-brocken-splash-junmai-muroka-genshu.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 5,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "koshi-no-kanbai-junmai-ginjo-sai-mikino-",
@@ -4439,7 +5825,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp",
-  "label": "img/labels/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp"
+  "label": "img/labels/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "koshinohomare-qn-matsuri",
@@ -4470,7 +5865,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koshinohomare-qn-matsuri.webp",
-  "label": "img/labels/koshinohomare-qn-matsuri.webp"
+  "label": "img/labels/koshinohomare-qn-matsuri.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "koshinohomare-qn-miton-junmai-muroka-genshu",
@@ -4501,7 +5905,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koshinohomare-qn-miton-junmai-muroka-genshu.webp",
-  "label": "img/labels/koshinohomare-qn-miton-junmai-muroka-genshu.webp"
+  "label": "img/labels/koshinohomare-qn-miton-junmai-muroka-genshu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "koueigiku-gekka-burai",
@@ -4529,7 +5942,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/koueigiku-gekka-burai.webp",
-  "label": "img/labels/koueigiku-gekka-burai.webp"
+  "label": "img/labels/koueigiku-gekka-burai.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kronenbourg-1664-blanc",
@@ -4556,7 +5978,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kronenbourg-1664-blanc.webp",
-  "label": "img/labels/kronenbourg-1664-blanc.webp"
+  "label": "img/labels/kronenbourg-1664-blanc.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kubota-junmai-daiginjo",
@@ -4584,7 +6015,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kubota-senju-ginjo",
@@ -4612,7 +6052,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kubota-senju-ginjo.webp",
-  "label": "img/labels/kubota-senju-ginjo.webp"
+  "label": "img/labels/kubota-senju-ginjo.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kudoki-jozu-juicy-karakuchi-kai",
@@ -4640,7 +6089,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kudoki-jozu-juicy-karakuchi-kai.webp",
-  "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp"
+  "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
@@ -4672,7 +6130,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp",
-  "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp"
+  "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "kujira-no-kuromugi",
@@ -4700,7 +6167,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kujira-no-kuromugi.webp",
-  "label": "img/labels/kujira-no-kuromugi.webp"
+  "label": "img/labels/kujira-no-kuromugi.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "kyo-no-haru-houryou-karakuchi-junmai",
@@ -4728,7 +6204,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/kyo-no-haru-houryou-karakuchi-junmai.webp",
-  "label": "img/labels/kyo-no-haru-houryou-karakuchi-junmai.webp"
+  "label": "img/labels/kyo-no-haru-houryou-karakuchi-junmai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "leyd-marzen",
@@ -4755,7 +6240,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/leyd-marzen.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 2,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "machida-jungin-55-omachi",
@@ -4786,7 +6280,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/machida-jungin-55-omachi.webp",
-  "label": "img/labels/machida-jungin-55-omachi.webp"
+  "label": "img/labels/machida-jungin-55-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "machida-tokubetsu-junmai-55-gohyakumangoku",
@@ -4817,7 +6320,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/machida-tokubetsu-junmai-55-gohyakumangoku.webp",
-  "label": "img/labels/machida-tokubetsu-junmai-55-gohyakumangoku.webp"
+  "label": "img/labels/machida-tokubetsu-junmai-55-gohyakumangoku.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "machida-55",
@@ -4845,7 +6357,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/machida-55.webp",
-  "label": "img/labels/machida-55.webp"
+  "label": "img/labels/machida-55.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "makihata-bambino",
@@ -4873,7 +6394,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/makihata-bambino.webp",
-  "label": "img/labels/makihata-bambino.webp"
+  "label": "img/labels/makihata-bambino.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "mangwoo-yakbang-memilbogam",
@@ -4902,7 +6432,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mangwoo-yakbang-memilbogam.webp",
-  "label": "img/labels/mangwoo-yakbang-memilbogam.webp"
+  "label": "img/labels/mangwoo-yakbang-memilbogam.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 3,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "mansakunohana-junmai-daiginjo-nama-genshu-kame",
@@ -4933,7 +6472,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp",
-  "label": "img/labels/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp"
+  "label": "img/labels/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mansakunohana-summer-snowman-junmai-ginjo",
@@ -4963,7 +6511,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mansakunohana-summer-snowman-junmai-ginjo.webp",
-  "label": "img/labels/mansakunohana-summer-snowman-junmai-ginjo.webp"
+  "label": "img/labels/mansakunohana-summer-snowman-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "meiho-akagi-junmai-ginjo-nama",
@@ -4993,7 +6550,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/meiho-akagi-junmai-ginjo-nama.webp",
-  "label": "img/labels/meiho-akagi-junmai-ginjo-nama.webp"
+  "label": "img/labels/meiho-akagi-junmai-ginjo-nama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "michizakura-junmai-ginjo-suisei-55",
@@ -5021,7 +6587,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/michizakura-junmai-ginjo-suisei-55.webp",
-  "label": "img/labels/michizakura-junmai-ginjo-suisei-55.webp"
+  "label": "img/labels/michizakura-junmai-ginjo-suisei-55.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mikotsuru-junmai-ginjo-gohakyu-mangoku",
@@ -5049,7 +6624,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mikotsuru-nigori",
@@ -5079,7 +6663,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "mikotsuru-junmai-muroka-nama-genshu-origarami",
@@ -5111,7 +6704,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mikotsuru-junmai-muroka-nama-genshu-origarami.webp",
-  "label": "img/labels/mikotsuru-junmai-muroka-nama-genshu-origarami.webp"
+  "label": "img/labels/mikotsuru-junmai-muroka-nama-genshu-origarami.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "mikotsuru-karakuchi-junmai",
@@ -5136,7 +6738,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mimurosugi-dio-abita",
@@ -5166,7 +6777,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mimurosugi-dio-abita.webp",
-  "label": "img/labels/mimurosugi-dio-abita.webp"
+  "label": "img/labels/mimurosugi-dio-abita.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mimurosugi-roman-junmai-daiginjo-35",
@@ -5194,7 +6814,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mimurosugi-roman-junmai-daiginjo-35.webp",
-  "label": "img/labels/mimurosugi-roman-junmai-daiginjo-35.webp"
+  "label": "img/labels/mimurosugi-roman-junmai-daiginjo-35.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "minoh-hoppy-weizen",
@@ -5222,7 +6851,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/minoh-hoppy-weizen.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "miyakanbai-strawberry",
@@ -5251,7 +6889,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "miyoshino-jozo-hanatomoe-jundaidai-junmai-daig",
@@ -5283,7 +6930,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp",
-  "label": "img/labels/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp"
+  "label": "img/labels/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "mizubasho-artist-series-dessert-sake-2022",
@@ -5310,7 +6966,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-artist-series-dessert-sake-2022.webp",
-  "label": "img/labels/mizubasho-artist-series-dessert-sake-2022.webp"
+  "label": "img/labels/mizubasho-artist-series-dessert-sake-2022.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mizubasho-artist-series-floral-sparkling-2023",
@@ -5337,7 +7002,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-artist-series-floral-sparkling-2023.webp",
-  "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp"
+  "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mizubasho-junmai-daiginjo",
@@ -5364,7 +7038,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mizubasho-junmai-daiginjo-premium",
@@ -5392,7 +7075,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-junmai-daiginjo-premium.webp",
-  "label": "img/labels/mizubasho-junmai-daiginjo-premium.webp"
+  "label": "img/labels/mizubasho-junmai-daiginjo-premium.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mizubasho-junmai-ginjo-sparkling-dry",
@@ -5422,7 +7114,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-junmai-ginjo-sparkling-dry.webp",
-  "label": "img/labels/mizubasho-junmai-ginjo-sparkling-dry.webp"
+  "label": "img/labels/mizubasho-junmai-ginjo-sparkling-dry.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mizubasho-natsusake-junmai-ginjo-origarami-namachozo",
@@ -5452,7 +7153,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-natsusake-junmai-ginjo-origarami-namachozo.webp",
-  "label": "img/labels/mizubasho-natsusake-junmai-ginjo-origarami-namachozo.webp"
+  "label": "img/labels/mizubasho-natsusake-junmai-ginjo-origarami-namachozo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "moonlight-yuja",
@@ -5483,7 +7193,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/moonlight-yuja.webp",
-  "label": "img/labels/moonlight-yuja.webp"
+  "label": "img/labels/moonlight-yuja.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 5,
+   "aroma": 1,
+   "fizz": 5,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "morishima-hitachinishiki",
@@ -5513,7 +7232,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/morishima-hitachinishiki.webp",
-  "label": "img/labels/morishima-hitachinishiki.webp"
+  "label": "img/labels/morishima-hitachinishiki.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mozu-junmai-ginjo",
@@ -5541,7 +7269,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/mozu-junmai-ginjo.webp",
-  "label": "img/labels/mozu-junmai-ginjo.webp"
+  "label": "img/labels/mozu-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mua-classic",
@@ -5568,7 +7305,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mua-pineapple-chili",
@@ -5597,7 +7343,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 4,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "mua-pure-rice",
@@ -5624,7 +7379,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-the-nabeshima-junmai-daiginjo",
@@ -5652,7 +7416,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-the-nabeshima-junmai-daiginjo.webp",
-  "label": "img/labels/nabeshima-the-nabeshima-junmai-daiginjo.webp"
+  "label": "img/labels/nabeshima-the-nabeshima-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-blossoms-moon",
@@ -5683,7 +7456,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-blossoms-moon.webp",
-  "label": "img/labels/nabeshima-blossoms-moon.webp"
+  "label": "img/labels/nabeshima-blossoms-moon.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-harvest-moon-classic",
@@ -5710,7 +7492,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-harvest-moon-classic.webp",
-  "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+  "label": "img/labels/nabeshima-harvest-moon-classic.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-junmai-daiginjo-aiyama",
@@ -5738,7 +7529,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-junmai-daiginjo-aiyama.webp",
-  "label": "img/labels/nabeshima-junmai-daiginjo-aiyama.webp"
+  "label": "img/labels/nabeshima-junmai-daiginjo-aiyama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-junmai-ginjo-akaiwa-omachi",
@@ -5768,7 +7568,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-junmai-ginjo-akaiwa-omachi.webp",
-  "label": "img/labels/nabeshima-junmai-ginjo-akaiwa-omachi.webp"
+  "label": "img/labels/nabeshima-junmai-ginjo-akaiwa-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-junmai-ginjo-gohyakumangoku",
@@ -5798,7 +7607,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-junmai-ginjo-gohyakumangoku.webp",
-  "label": "img/labels/nabeshima-junmai-ginjo-gohyakumangoku.webp"
+  "label": "img/labels/nabeshima-junmai-ginjo-gohyakumangoku.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nabeshima-tokubetsu-junmai",
@@ -5825,7 +7643,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-tokubetsu-junmai.webp",
-  "label": "img/labels/nabeshima-tokubetsu-junmai.webp"
+  "label": "img/labels/nabeshima-tokubetsu-junmai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nanbubijin-junmaiginjo-princess-michiko",
@@ -5853,7 +7680,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nanbubijin-junmaiginjo-princess-michiko.webp",
-  "label": "img/labels/nanbubijin-junmaiginjo-princess-michiko.webp"
+  "label": "img/labels/nanbubijin-junmaiginjo-princess-michiko.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "naotora",
@@ -5881,7 +7717,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nara-eighty-eight",
@@ -5909,7 +7754,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nara-eighty-eight.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "narutotai-ginjo-shiboritate-nama-genshu",
@@ -5940,7 +7794,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nasu-kohgen-ai",
@@ -5967,7 +7830,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/nasu-kohgen-ai.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "natsu-odayaka",
@@ -5995,7 +7867,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/natsu-odayaka.webp",
-  "label": "img/labels/natsu-odayaka.webp"
+  "label": "img/labels/natsu-odayaka.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "nihonsakari-nigiwai",
@@ -6022,7 +7903,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "niida-shizenshu-melon-333",
@@ -6054,7 +7944,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/niida-shizenshu-melon-333.webp",
-  "label": "img/labels/niida-shizenshu-melon-333.webp"
+  "label": "img/labels/niida-shizenshu-melon-333.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "niida-taruzake",
@@ -6083,7 +7982,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "noguchi-naohiko-natsu-no-namazake-2026",
@@ -6113,7 +8021,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/noguchi-naohiko-natsu-no-namazake-2026.webp",
-  "label": "img/labels/noguchi-naohiko-natsu-no-namazake-2026.webp"
+  "label": "img/labels/noguchi-naohiko-natsu-no-namazake-2026.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "noguchi-naohiko-sake-institute",
@@ -6145,7 +8062,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/noguchi-naohiko-sake-institute.webp",
-  "label": "img/labels/noguchi-naohiko-sake-institute.webp"
+  "label": "img/labels/noguchi-naohiko-sake-institute.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "obuse-clos-de-cacteau-chardonnay-2016",
@@ -6173,7 +8099,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/obuse-clos-de-cacteau-chardonnay-2016.webp",
-  "label": "img/labels/obuse-clos-de-cacteau-chardonnay-2016.webp"
+  "label": "img/labels/obuse-clos-de-cacteau-chardonnay-2016.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "obuse-jamais-deux-sans-toi",
@@ -6201,7 +8136,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/obuse-jamais-deux-sans-toi.webp",
-  "label": "img/labels/obuse-jamais-deux-sans-toi.webp"
+  "label": "img/labels/obuse-jamais-deux-sans-toi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "obuse-numero-six",
@@ -6229,7 +8173,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/obuse-numero-six.webp",
-  "label": "img/labels/obuse-numero-six.webp"
+  "label": "img/labels/obuse-numero-six.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "obuse-ordinaire-sauvignon-blanc-2016",
@@ -6257,7 +8210,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/obuse-ordinaire-sauvignon-blanc-2016.webp",
-  "label": "img/labels/obuse-ordinaire-sauvignon-blanc-2016.webp"
+  "label": "img/labels/obuse-ordinaire-sauvignon-blanc-2016.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "obuse-trois",
@@ -6285,7 +8247,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/obuse-trois.webp",
-  "label": "img/labels/obuse-trois.webp"
+  "label": "img/labels/obuse-trois.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "odayaka-30th",
@@ -6314,7 +8285,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/odayaka-30th.webp",
-  "label": "img/labels/odayaka-30th.webp"
+  "label": "img/labels/odayaka-30th.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "odayaka-junmai-ginjo",
@@ -6341,7 +8321,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/odayaka-junmai-ginjo.webp",
-  "label": "img/labels/odayaka-junmai-ginjo.webp"
+  "label": "img/labels/odayaka-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "odayaka-junmai-ginjo-usunigori-nama",
@@ -6369,7 +8358,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/odayaka-junmai-ginjo-usunigori-nama.webp",
-  "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
+  "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "odayaka-kimoto-junmai-daiginjo",
@@ -6398,7 +8396,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/odayaka-kimoto-junmai-daiginjo.webp",
-  "label": "img/labels/odayaka-kimoto-junmai-daiginjo.webp"
+  "label": "img/labels/odayaka-kimoto-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "odayaka-sparkling",
@@ -6427,7 +8434,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/odayaka-sparkling.webp",
-  "label": "img/labels/odayaka-sparkling.webp"
+  "label": "img/labels/odayaka-sparkling.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "okuharima-harumachikogarete",
@@ -6456,7 +8472,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/okuharima-harumachikogarete.webp",
-  "label": "img/labels/okuharima-harumachikogarete.webp"
+  "label": "img/labels/okuharima-harumachikogarete.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "okura-junmai-namazake",
@@ -6486,7 +8511,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/okura-junmai-namazake.webp",
-  "label": "img/labels/okura-junmai-namazake.webp"
+  "label": "img/labels/okura-junmai-namazake.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "ookura-hinohikari-yamahai-junmai-jikagumi",
@@ -6519,7 +8553,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ookura-hinohikari-yamahai-junmai-jikagumi.webp",
-  "label": "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp"
+  "label": "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "oriental-whey",
@@ -6548,7 +8591,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/oriental-whey.webp",
-  "label": "img/labels/oriental-whey.webp"
+  "label": "img/labels/oriental-whey.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "oze-no-yukidoke-junmai-daiginjo-halloween",
@@ -6575,7 +8627,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/oze-no-yukidoke-junmai-daiginjo-halloween.webp",
-  "label": "img/labels/oze-no-yukidoke-junmai-daiginjo-halloween.webp"
+  "label": "img/labels/oze-no-yukidoke-junmai-daiginjo-halloween.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "librom-pear-craft-sake",
@@ -6604,7 +8665,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/librom-pear-craft-sake.webp",
-  "label": "img/labels/librom-pear-craft-sake.webp"
+  "label": "img/labels/librom-pear-craft-sake.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "pierre-jean-colombard-chardonnay-2025",
@@ -6632,7 +8702,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/pierre-jean-colombard-chardonnay-2025.webp",
-  "label": "img/labels/pierre-jean-colombard-chardonnay-2025.webp"
+  "label": "img/labels/pierre-jean-colombard-chardonnay-2025.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "rachelle-the-rabbit-chrysanthemum-mead",
@@ -6657,7 +8736,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/rachelle-the-rabbit-chrysanthemum-mead.webp",
-  "label": "img/labels/rachelle-the-rabbit-chrysanthemum-mead.webp"
+  "label": "img/labels/rachelle-the-rabbit-chrysanthemum-mead.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "raikyo-phoenix-dancong-oolong-craft-sake",
@@ -6686,7 +8774,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/raikyo-phoenix-dancong-oolong-craft-sake.webp",
-  "label": "img/labels/raikyo-phoenix-dancong-oolong-craft-sake.webp"
+  "label": "img/labels/raikyo-phoenix-dancong-oolong-craft-sake.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "raizin-heart-rock-phoenix-dancong-oolong",
@@ -6715,7 +8812,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/raizin-heart-rock-phoenix-dancong-oolong.webp",
-  "label": "img/labels/raizin-heart-rock-phoenix-dancong-oolong.webp"
+  "label": "img/labels/raizin-heart-rock-phoenix-dancong-oolong.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "rokkon-junmai-ginjo-sapphire",
@@ -6743,7 +8849,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/rokkon-junmai-ginjo-sapphire.webp",
-  "label": "img/labels/rokkon-junmai-ginjo-sapphire.webp"
+  "label": "img/labels/rokkon-junmai-ginjo-sapphire.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "roman-jg",
@@ -6771,7 +8886,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/roman-jg.webp",
-  "label": "img/labels/roman-jg.webp"
+  "label": "img/labels/roman-jg.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "roman-satsuki-junmai-daiginjo-ikkai-hi-i",
@@ -6799,7 +8923,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "ryujin-dragon-god-junmai-daiginjo-namazume",
@@ -6826,7 +8959,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/ryujin-dragon-god-junmai-daiginjo-namazume.webp",
-  "label": "img/labels/ryujin-dragon-god-junmai-daiginjo-namazume.webp"
+  "label": "img/labels/ryujin-dragon-god-junmai-daiginjo-namazume.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "santa-helena-varietal-cabernet-sauvignon-2025",
@@ -6854,7 +8996,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/santa-helena-varietal-cabernet-sauvignon-2025.webp",
-  "label": "img/labels/santa-helena-varietal-cabernet-sauvignon-2025.webp"
+  "label": "img/labels/santa-helena-varietal-cabernet-sauvignon-2025.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sara-junmai-ginjo",
@@ -6882,7 +9033,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sara-junmai-ginjo.webp",
-  "label": "img/labels/sara-junmai-ginjo.webp"
+  "label": "img/labels/sara-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sawahime-daiginjo-tobingakoi-origarami-nama",
@@ -6913,7 +9073,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sawahime-daiginjo-tobingakoi-origarami-nama.webp",
-  "label": "img/labels/sawahime-daiginjo-tobingakoi-origarami-nama.webp"
+  "label": "img/labels/sawahime-daiginjo-tobingakoi-origarami-nama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sawahime-ginjo",
@@ -6941,7 +9110,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sawahime-yamahai-junmai-shin-jizake-sengen",
@@ -6973,7 +9151,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
-  "label": "img/labels/sawahime-yamahai-junmai-shin-jizake-sengen.webp"
+  "label": "img/labels/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sawanohana-sasara-super-dry-junmai-ginjo",
@@ -7001,7 +9188,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sawanohana-sasara-super-dry-junmai-ginjo.webp",
-  "label": "img/labels/sawanohana-sasara-super-dry-junmai-ginjo.webp"
+  "label": "img/labels/sawanohana-sasara-super-dry-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "seikoh-junmai-ginjo-omachi",
@@ -7029,7 +9225,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/seikoh-junmai-ginjo-omachi.webp",
-  "label": "img/labels/seikoh-junmai-ginjo-omachi.webp"
+  "label": "img/labels/seikoh-junmai-ginjo-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "setoichi-kakupi-junmai-ginjo-omachi",
@@ -7056,7 +9261,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/setoichi-kakupi-junmai-ginjo-omachi.webp",
-  "label": "img/labels/setoichi-kakupi-junmai-ginjo-omachi.webp"
+  "label": "img/labels/setoichi-kakupi-junmai-ginjo-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sharaku-junmaishu",
@@ -7084,7 +9298,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "shichifukujin-super-dry-junmai",
@@ -7113,7 +9336,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/shichifukujin-super-dry-junmai.webp",
-  "label": "img/labels/shichifukujin-super-dry-junmai.webp"
+  "label": "img/labels/shichifukujin-super-dry-junmai.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "shinomine-aiyama-junmai-murokanamagenshu",
@@ -7145,7 +9377,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/shinomine-aiyama-junmai-murokanamagenshu.webp",
-  "label": "img/labels/shinomine-aiyama-junmai-murokanamagenshu.webp"
+  "label": "img/labels/shinomine-aiyama-junmai-murokanamagenshu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "shizenango-bio-tokubetsu-junmai",
@@ -7173,7 +9414,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/shizenango-bio-tokubetsu-junmai.webp",
-  "label": "img/labels/shizenango-bio-tokubetsu-junmai.webp"
+  "label": "img/labels/shizenango-bio-tokubetsu-junmai.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sokuu-junmai-daiginjo-yamadanishiki",
@@ -7201,7 +9451,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sokuu-junmai-daiginjo-yamadanishiki.webp",
-  "label": "img/labels/sokuu-junmai-daiginjo-yamadanishiki.webp"
+  "label": "img/labels/sokuu-junmai-daiginjo-yamadanishiki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sokuu-junmai-ginjoshu-yamadanishiki",
@@ -7229,7 +9488,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sokuu-junmai-ginjoshu-yamadanishiki.webp",
-  "label": "img/labels/sokuu-junmai-ginjoshu-yamadanishiki.webp"
+  "label": "img/labels/sokuu-junmai-ginjoshu-yamadanishiki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sokuu-junmai-miyamanishiki",
@@ -7257,7 +9525,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sokuu-junmai-miyamanishiki.webp",
-  "label": "img/labels/sokuu-junmai-miyamanishiki.webp"
+  "label": "img/labels/sokuu-junmai-miyamanishiki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-junmai-daiginjo-yamadanishiki-40",
@@ -7289,7 +9566,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-junmai-daiginjo-yamadanishiki-40.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 2,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-flying",
@@ -7321,7 +9607,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-flying.webp",
-  "label": "img/labels/sugata-flying.webp"
+  "label": "img/labels/sugata-flying.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-aiyama",
@@ -7353,7 +9648,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-aiyama.webp",
-  "label": "img/labels/sugata-aiyama.webp"
+  "label": "img/labels/sugata-aiyama.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-hitogokochi",
@@ -7385,7 +9689,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-hitogokochi.webp",
-  "label": "img/labels/sugata-hitogokochi.webp"
+  "label": "img/labels/sugata-hitogokochi.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-kitashizuku",
@@ -7417,7 +9730,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-kitashizuku.webp",
-  "label": "img/labels/sugata-kitashizuku.webp"
+  "label": "img/labels/sugata-kitashizuku.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-omachi",
@@ -7450,7 +9772,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-omachi.webp",
-  "label": "img/labels/sugata-omachi.webp"
+  "label": "img/labels/sugata-omachi.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 5,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-yumesasara",
@@ -7482,7 +9813,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/sugata-yumesasara.webp",
-  "label": "img/labels/sugata-yumesasara.webp"
+  "label": "img/labels/sugata-yumesasara.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "sugata-sparkling",
@@ -7512,7 +9852,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "suigei-junmai-daiginjo-joh",
@@ -7540,7 +9889,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/suigei-junmai-daiginjo-joh.webp",
-  "label": "img/labels/suigei-junmai-daiginjo-joh.webp"
+  "label": "img/labels/suigei-junmai-daiginjo-joh.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "suigyoku-junmai-ginjo-muroka-nama-genshu",
@@ -7572,7 +9930,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 5,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "suntory-kakubin-highball",
@@ -7599,7 +9966,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/suntory-kakubin-highball.webp",
-  "label": "img/labels/suntory-kakubin-highball.webp"
+  "label": "img/labels/suntory-kakubin-highball.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "suntory-world-whisky-ao",
@@ -7626,7 +10002,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/suntory-world-whisky-ao.webp",
-  "label": "img/labels/suntory-world-whisky-ao.webp"
+  "label": "img/labels/suntory-world-whisky-ao.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "suppin-rumiko-no-sake-muroka-nama-genshu-no-6",
@@ -7658,7 +10043,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/suppin-rumiko-no-sake-muroka-nama-genshu-no-6.webp",
-  "label": "img/labels/suppin-rumiko-no-sake-muroka-nama-genshu-no-6.webp"
+  "label": "img/labels/suppin-rumiko-no-sake-muroka-nama-genshu-no-6.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "swanlake-amber-swan-ale",
@@ -7685,7 +10079,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/swanlake-amber-swan-ale.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "taiheikai-junmai-ginjo-bin-gakoi",
@@ -7712,7 +10115,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/taiheikai-junmai-ginjo-bin-gakoi.webp",
-  "label": "img/labels/taiheikai-junmai-ginjo-bin-gakoi.webp"
+  "label": "img/labels/taiheikai-junmai-ginjo-bin-gakoi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "taiheikai-mukaatsu-junmai-ginjo-nama",
@@ -7741,7 +10153,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/taiheikai-mukaatsu-junmai-ginjo-nama.webp",
-  "label": "img/labels/taiheikai-mukaatsu-junmai-ginjo-nama.webp"
+  "label": "img/labels/taiheikai-mukaatsu-junmai-ginjo-nama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "taiheikai-sparkling",
@@ -7770,7 +10191,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/taiheikai-sparkling.webp",
-  "label": "img/labels/taiheikai-sparkling.webp"
+  "label": "img/labels/taiheikai-sparkling.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "taka-tokubetsu-junmai-fukamari",
@@ -7798,7 +10228,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/taka-tokubetsu-junmai-fukamari.webp",
-  "label": "img/labels/taka-tokubetsu-junmai-fukamari.webp"
+  "label": "img/labels/taka-tokubetsu-junmai-fukamari.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "taka-sparkling",
@@ -7829,7 +10268,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/taka-sparkling.webp",
-  "label": "img/labels/taka-sparkling.webp"
+  "label": "img/labels/taka-sparkling.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 5,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "takizawa-junmai-ginjo",
@@ -7857,7 +10305,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/takizawa-junmai-ginjo.webp",
-  "label": "img/labels/takizawa-junmai-ginjo.webp"
+  "label": "img/labels/takizawa-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tanzawa-omachi-70",
@@ -7885,7 +10342,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/tanzawa-omachi-70.webp",
-  "label": "img/labels/tanzawa-omachi-70.webp"
+  "label": "img/labels/tanzawa-omachi-70.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 3,
+   "aroma": 5,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tatenokawa-malolac-junmai-daiginjo",
@@ -7913,7 +10379,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/tatenokawa-malolac-junmai-daiginjo.webp",
-  "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp"
+  "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-arabashiri",
@@ -7944,7 +10419,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/tenmei-arabashiri.webp",
-  "label": "img/labels/tenmei-arabashiri.webp"
+  "label": "img/labels/tenmei-arabashiri.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-nakadori-urugo",
@@ -7975,7 +10459,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-fukunoka",
@@ -8003,7 +10496,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-junmai-ginjo-hiire-black-label",
@@ -8032,7 +10534,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-kamenoo-65-kijoshu",
@@ -8063,7 +10574,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/tenmei-kamenoo-65-kijoshu.webp",
-  "label": "img/labels/tenmei-kamenoo-65-kijoshu.webp"
+  "label": "img/labels/tenmei-kamenoo-65-kijoshu.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 5,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-origarami",
@@ -8091,7 +10611,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-nakadori-nigo-origarami-nama",
@@ -8119,7 +10648,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/tenmei-nakadori-nigo-origarami-nama.webp",
-  "label": "img/labels/tenmei-nakadori-nigo-origarami-nama.webp"
+  "label": "img/labels/tenmei-nakadori-nigo-origarami-nama.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-nakadori-zerogo-origarami-nama",
@@ -8151,7 +10689,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/tenmei-nakadori-zerogo-origarami-nama.webp",
-  "label": "img/labels/tenmei-nakadori-zerogo-origarami-nama.webp"
+  "label": "img/labels/tenmei-nakadori-zerogo-origarami-nama.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-sarasara-junmai-lovely-summer",
@@ -8178,7 +10725,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenmei-x-machida-shuzo-collaborative-bre",
@@ -8203,7 +10759,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/tenmei-x-machida-shuzo-collaborative-bre.webp",
-  "label": "img/labels/tenmei-x-machida-shuzo-collaborative-bre.webp"
+  "label": "img/labels/tenmei-x-machida-shuzo-collaborative-bre.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenon-harunotsuki-bihappou-junmaiginjou-nigori",
@@ -8235,7 +10800,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/tenon-harunotsuki-bihappou-junmaiginjou-nigori.webp",
-  "label": "img/labels/tenon-harunotsuki-bihappou-junmaiginjou-nigori.webp"
+  "label": "img/labels/tenon-harunotsuki-bihappou-junmaiginjou-nigori.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 5,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "tenranzan-natsu-junmai",
@@ -8260,7 +10834,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/tenranzan-natsu-junmai.webp",
-  "label": "img/labels/tenranzan-natsu-junmai.webp"
+  "label": "img/labels/tenranzan-natsu-junmai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "the-botanist-islay-dry-gin",
@@ -8285,7 +10868,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/the-botanist-islay-dry-gin.webp",
-  "label": "img/labels/the-botanist-islay-dry-gin.webp"
+  "label": "img/labels/the-botanist-islay-dry-gin.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "toko-kenjoshu-junmai-ginjo-tosui",
@@ -8310,7 +10902,16 @@
   "facts": [],
   "hasTasting": false,
   "thumb": "img/thumbs/toko-kenjoshu-junmai-ginjo-tosui.webp",
-  "label": "img/labels/toko-kenjoshu-junmai-ginjo-tosui.webp"
+  "label": "img/labels/toko-kenjoshu-junmai-ginjo-tosui.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "toyobijin-jundou-ichizu-junmai-ginjo-omachi",
@@ -8338,7 +10939,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/toyobijin-jundou-ichizu-junmai-ginjo-omachi.webp",
-  "label": "img/labels/toyobijin-jundou-ichizu-junmai-ginjo-omachi.webp"
+  "label": "img/labels/toyobijin-jundou-ichizu-junmai-ginjo-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "traditional-jeju-makgeolli",
@@ -8367,7 +10977,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/traditional-jeju-makgeolli.webp",
-  "label": "img/labels/traditional-jeju-makgeolli.webp"
+  "label": "img/labels/traditional-jeju-makgeolli.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 3,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "tsuki-no-katsura-junmai-daiginjo-nigori",
@@ -8397,7 +11016,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "ukiuki-hops",
@@ -8426,7 +11054,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "umakara-mansaku-hiyaoroshi",
@@ -8456,7 +11093,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/umakara-mansaku-hiyaoroshi.webp",
-  "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+  "label": "img/labels/umakara-mansaku-hiyaoroshi.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "under-15m",
@@ -8483,7 +11129,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/under-15m.webp",
-  "label": "img/labels/under-15m.webp"
+  "label": "img/labels/under-15m.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "underwater-luminous-sake-yeast-beer",
@@ -8511,7 +11166,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/underwater-luminous-sake-yeast-beer.webp",
-  "label": "img/labels/underwater-luminous-sake-yeast-beer.webp"
+  "label": "img/labels/underwater-luminous-sake-yeast-beer.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "underwater-sake-yeast-beer",
@@ -8539,7 +11203,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/underwater-sake-yeast-beer.webp",
-  "label": "img/labels/underwater-sake-yeast-beer.webp"
+  "label": "img/labels/underwater-sake-yeast-beer.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 1,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 4,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "utama-native-tokubetsu-junmai",
@@ -8569,7 +11242,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "wakakoma-carnival",
@@ -8601,7 +11283,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "wakamusume-tropical-bunbun-junmai-ginjo",
@@ -8632,7 +11323,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/wakamusume-tropical-bunbun-junmai-ginjo.webp",
-  "label": "img/labels/wakamusume-tropical-bunbun-junmai-ginjo.webp"
+  "label": "img/labels/wakamusume-tropical-bunbun-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "wakanoi-hanamaru-junmai-ginjo-yukimuro",
@@ -8661,7 +11361,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/wakanoi-hanamaru-junmai-ginjo-yukimuro.webp",
-  "label": "img/labels/wakanoi-hanamaru-junmai-ginjo-yukimuro.webp"
+  "label": "img/labels/wakanoi-hanamaru-junmai-ginjo-yukimuro.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "wakaze-ispahan-rose",
@@ -8691,7 +11400,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/wakaze-ispahan-rose.webp",
-  "label": "img/labels/wakaze-ispahan-rose.webp"
+  "label": "img/labels/wakaze-ispahan-rose.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 4,
+   "aroma": 1,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "wakaze-unique",
@@ -8720,7 +11438,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/wakaze-unique.webp",
-  "label": "img/labels/wakaze-unique.webp"
+  "label": "img/labels/wakaze-unique.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "wataibune-terroir-ohta-valley",
@@ -8747,7 +11474,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/wataibune-terroir-ohta-valley.webp",
-  "label": "img/labels/wataibune-terroir-ohta-valley.webp"
+  "label": "img/labels/wataibune-terroir-ohta-valley.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "wataribune-shiboritate-namagin-muroka",
@@ -8778,7 +11514,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/wataribune-shiboritate-namagin-muroka.webp",
-  "label": "img/labels/wataribune-shiboritate-namagin-muroka.webp"
+  "label": "img/labels/wataribune-shiboritate-namagin-muroka.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "woodford-reserve-distillers-select",
@@ -8806,7 +11551,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/woodford-reserve-distillers-select.webp",
-  "label": "img/labels/woodford-reserve-distillers-select.webp"
+  "label": "img/labels/woodford-reserve-distillers-select.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "wry-makgeolli",
@@ -8833,7 +11587,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/wry-makgeolli.webp",
-  "label": "img/labels/wry-makgeolli.webp"
+  "label": "img/labels/wry-makgeolli.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "wufeng-ji-qing",
@@ -8861,7 +11624,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/wufeng-ji-qing.webp",
-  "label": "img/labels/wufeng-ji-qing.webp"
+  "label": "img/labels/wufeng-ji-qing.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yama-no-kami-san-ohara-red-shiso",
@@ -8891,7 +11663,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yama-no-kami-san-ohara-red-shiso.webp",
-  "label": "img/labels/yama-no-kami-san-ohara-red-shiso.webp"
+  "label": "img/labels/yama-no-kami-san-ohara-red-shiso.webp",
+  "profile": {
+   "sweet": 1,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamamoto-junmai-ginjo-uki-uki",
@@ -8919,7 +11700,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-junmai-ginjo-uki-uki.webp",
-  "label": "img/labels/yamamoto-junmai-ginjo-uki-uki.webp"
+  "label": "img/labels/yamamoto-junmai-ginjo-uki-uki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamamoto-junmai-ginjo-wain",
@@ -8947,7 +11737,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-junmai-ginjo-wain.webp",
-  "label": "img/labels/yamamoto-junmai-ginjo-wain.webp"
+  "label": "img/labels/yamamoto-junmai-ginjo-wain.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamamoto-midnight-blue-junmai-ginjo",
@@ -8978,7 +11777,16 @@
   ],
   "hasTasting": true,
   "thumb": "img/thumbs/yamamoto-midnight-blue-junmai-ginjo.webp",
-  "label": "img/labels/yamamoto-midnight-blue-junmai-ginjo.webp"
+  "label": "img/labels/yamamoto-midnight-blue-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamamoto-no7-kobo-junmai-ginjo",
@@ -9009,7 +11817,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-no7-kobo-junmai-ginjo.webp",
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamamoto-sunset-orange-junmai-ginjo",
@@ -9037,7 +11854,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-sunset-orange-junmai-ginjo.webp",
-  "label": "img/labels/yamamoto-sunset-orange-junmai-ginjo.webp"
+  "label": "img/labels/yamamoto-sunset-orange-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamamoto-sunshine-yellow-yamahai-junmai-ginjo",
@@ -9067,7 +11893,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp",
-  "label": "img/labels/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp"
+  "label": "img/labels/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamashiroya-fuga-junmai-daiginjo",
@@ -9095,7 +11930,16 @@
   "facts": [],
   "hasTasting": true,
   "thumb": "img/thumbs/yamashiroya-fuga-junmai-daiginjo.webp",
-  "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp"
+  "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 4
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamato-damashii-mizumoto",
@@ -9128,7 +11972,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamato-damashii-mizumoto.webp",
-  "label": "img/labels/yamato-damashii-mizumoto.webp"
+  "label": "img/labels/yamato-damashii-mizumoto.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 5,
+   "zing": 5,
+   "aroma": 4,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "yamawa-junmai-ginjo-muroka-nama-genshu",
@@ -9161,7 +12014,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yamawa-junmai-ginjo-muroka-nama-genshu.webp",
-  "label": "img/labels/yamawa-junmai-ginjo-muroka-nama-genshu.webp"
+  "label": "img/labels/yamawa-junmai-ginjo-muroka-nama-genshu.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 5,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "yokoyama-junmai-ginjo-silver-choukara7",
@@ -9189,7 +12051,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yokoyama-junmai-ginjo-silver-choukara7.webp",
-  "label": "img/labels/yokoyama-junmai-ginjo-silver-choukara7.webp"
+  "label": "img/labels/yokoyama-junmai-ginjo-silver-choukara7.webp",
+  "profile": {
+   "sweet": 5,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows",
@@ -9219,7 +12090,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows.webp",
-  "label": "img/labels/yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows.webp"
+  "label": "img/labels/yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yoshidagura-u-night-and-dance-junmai",
@@ -9247,7 +12127,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yoshidagura-u-night-and-dance-junmai.webp",
-  "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp"
+  "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 1,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
@@ -9280,7 +12169,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp",
-  "label": "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp"
+  "label": "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 4,
+   "zing": 5,
+   "aroma": 5,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "zaku-g",
@@ -9311,7 +12209,16 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 4,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "zaku-m",
@@ -9342,7 +12249,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/zaku-m.webp",
-  "label": "img/labels/zaku-m.webp"
+  "label": "img/labels/zaku-m.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 2,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "zaku-omachi-2026",
@@ -9370,7 +12286,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/zaku-omachi-2026.webp",
-  "label": "img/labels/zaku-omachi-2026.webp"
+  "label": "img/labels/zaku-omachi-2026.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
@@ -9401,7 +12326,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
-  "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp"
+  "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 2,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "zao-junmai-daiginjo-k-omachi",
@@ -9429,7 +12363,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/zao-junmai-daiginjo-k-omachi.webp",
-  "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp"
+  "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 2
+  },
+  "profileEstimated": true
  },
  {
   "id": "zaruso-hourai-junmai-ginjo-oringo-kudasai",
@@ -9460,7 +12403,16 @@
   ],
   "hasTasting": false,
   "thumb": "img/thumbs/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp",
-  "label": "img/labels/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp"
+  "label": "img/labels/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp",
+  "profile": {
+   "sweet": 3,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 3
+  },
+  "profileEstimated": true
  },
  {
   "id": "something-happy-fresh-herb-tea",
@@ -9489,6 +12441,15 @@
   ],
   "hasTasting": false,
   "thumb": null,
-  "label": null
+  "label": null,
+  "profile": {
+   "sweet": 1,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 1,
+   "funk": 3
+  },
+  "profileEstimated": true
  }
 ]

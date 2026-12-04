@@ -8,7 +8,7 @@ from pathlib import Path
 
 from . import assets as assets_mod, bottles as bottles_mod, phase as phase_mod, scene as scene_mod, checks, emit as emit_mod, images, og as og_mod, model, photos as photos_mod, producers as producers_mod
 from . import counter as counter_mod, maps as maps_mod, news as news_mod, places as places_mod, report as report_mod
-from . import cropguard, mapstyle as mapstyle_mod
+from . import cropguard, flavours as flavours_mod, mapstyle as mapstyle_mod
 from .common import BuildError, Issues
 from .ledger import load_ledger
 
@@ -72,6 +72,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     drinks = model.combine_drinks(ledger, issues)
     model.join_details(ledger, drinks, issues)
     grades = model.classify(ledger, drinks, issues)
+    flavour_counts = flavours_mod.apply_flavours(drinks, flavours_mod.load_flavours(root / "content", issues), issues)   # Plan 20 section 1: E13, W35, I05
     bottle_report = bottles_mod.assign(drinks, root / "content", issues)           # Plan 15 section 4: the shell for each drink
 
     # S6
