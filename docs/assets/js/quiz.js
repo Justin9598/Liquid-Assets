@@ -3,7 +3,7 @@
 import { cardHTML } from './cards.js';
 import { getJSON } from './data.js';
 import { icon } from './icons.js';
-import { PER_RUN, decode, draw, encode, result, scaleWord, why } from './quizcore.js';
+import { PER_RUN, decode, draw, encode, result, why, wildcardWhy } from './quizcore.js';
 import { RAYS, raysSVG } from './rays.js';
 import { crumbsHTML } from './shell.js';
 import { $, $$, esc, setTitle } from './util.js';
@@ -99,12 +99,11 @@ function showResult(root, ctx, quiz, picks) {
 
   const match = (r, opts = {}) => {
     const d = r.d;
-    const cap = opts.wild ? `One to stretch you: ${scaleWord(r.scale, d.profile[r.scale])} where you lean the other way` : why(t, d);
+    const cap = opts.wild ? wildcardWhy(t, d, r.scale) : why(t, d);
     return `<li class="match${opts.wild ? ' match--wild' : ''}" data-id="${esc(d.id)}">
   ${cardHTML(d, ix, { level: 3 })}
   <div class="match-why box">${opts.wild ? `<span class="chip chip--wild">One to stretch you</span>` : ''}<p>${esc(cap)}</p>
-    <div class="match-rays">${raysSVG(t.point, { size: 64, mark: d.profile, estimated: d.profileEstimated, title: `Your shape, with this drink's scores marked. ${`Flavour: ${RAYS.map((x) => `${x.name.toLowerCase()} ${d.profile[x.key]}`).join(', ')}`}` })}
-    <span class="match-legend">Filled: you. Outlined: this drink.</span></div></div>
+    <div class="match-rays">${raysSVG(t.point, { size: 64, mark: d.profile, estimated: d.profileEstimated, title: `Your shape, with this drink's scores marked. ${`Flavour: ${RAYS.map((x) => `${x.name.toLowerCase()} ${d.profile[x.key]}`).join(', ')}`}` })}</div></div>
 </li>`;
   };
 
@@ -127,6 +126,7 @@ function showResult(root, ctx, quiz, picks) {
   </section>
   <section class="block" aria-labelledby="h-top">
     <h2 class="sec-h" id="h-top">Your top 3 matches</h2>
+    <p class="match-key mono">Key: filled blocks are you, an outlined block is the drink.</p>
     <ol class="matches">${top.map((r) => match(r)).join('')}${wild ? match(wild, { wild: true }) : ''}</ol>
   </section>
   <section class="block" id="quiz-near" hidden aria-labelledby="h-near">

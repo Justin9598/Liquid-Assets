@@ -114,6 +114,16 @@ const WORDS = {
 };
 export const scaleWord = (scale, score) => WORDS[scale][score];
 
+const MORE = { sweet: ['sweeter', 'drier'], body: ['lighter', 'richer'], zing: ['softer', 'zingier'], aroma: ['fruitier', 'more savoury'], fizz: ['less fizzy', 'fizzier'], funk: ['cleaner', 'funkier'] };
+
+/** The wildcard's line: it names the scale that differs, in plain words. "much" for a gap of 2, "far" for 3 or more: "Close to your shape, but
+ * much fizzier" or "Close to your shape, but far more savoury". */
+export function wildcardWhy(t, d, scale) {
+  const gap = d.profile[scale] - t.point[scale];
+  const word = MORE[scale][gap > 0 ? 1 : 0];
+  return `Close to your shape, but ${Math.abs(gap) >= 3 ? 'far' : 'much'} ${word}`;
+}
+
 /** "Bright and sharp, with a savoury edge": the two scales where the drink is closest to the visitor, weighted by how much the visitor cared.
  * Scales that sit in the middle for both are not interesting, so a scale the visitor pushed counts for more. */
 export function why(t, d) {

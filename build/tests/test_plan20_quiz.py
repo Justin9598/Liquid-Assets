@@ -173,3 +173,12 @@ def test_a_result_card_marks_the_drinks_score_on_each_ray():
     svg = rays({"sweet": 3, "body": 3, "zing": 3, "aroma": 3, "fizz": 3, "funk": 3}, "{ size: 64, mark: { sweet: 5, body: 1, zing: 2, aroma: 3, fizz: 4, funk: 5 } }")
     marks = re.findall(r'class="rb mark" data-ray="(\w+)" data-mark="(\d)"', svg)
     assert marks == [("sweet", "5"), ("body", "1"), ("zing", "2"), ("aroma", "3"), ("fizz", "4"), ("funk", "5")]
+
+
+def test_the_wildcard_line_names_the_scale_with_much_for_two_and_far_for_three():
+    out = json.loads(node("""const Q = await J('quizcore.js');
+const t = { point: { sweet: 3, body: 3, zing: 3, aroma: 2, fizz: 1, funk: 3 } };
+const d = (k, v) => ({ profile: { sweet: 3, body: 3, zing: 3, aroma: 2, fizz: 1, funk: 3, [k]: v } });
+console.log(JSON.stringify([Q.wildcardWhy(t, d('fizz', 3), 'fizz'), Q.wildcardWhy(t, d('aroma', 5), 'aroma'), Q.wildcardWhy(t, d('body', 5), 'body'), Q.wildcardWhy(t, d('sweet', 1), 'sweet'), Q.wildcardWhy(t, d('funk', 5), 'funk')]));"""))
+    assert out == ["Close to your shape, but much fizzier", "Close to your shape, but far more savoury", "Close to your shape, but much richer",
+                   "Close to your shape, but much sweeter", "Close to your shape, but much funkier"]
