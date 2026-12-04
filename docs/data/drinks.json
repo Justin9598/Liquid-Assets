@@ -139,14 +139,14 @@
   "thumb": "img/thumbs/against-the-grain-normat-tokubetsu-junma.webp",
   "label": "img/labels/against-the-grain-normat-tokubetsu-junma.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
@@ -180,13 +180,13 @@
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 3,
-   "zing": 5,
+   "body": 4,
+   "zing": 4,
    "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "aizu-homare-daiginjo",
@@ -327,11 +327,11 @@
    "sweet": 1,
    "body": 4,
    "zing": 5,
-   "aroma": 5,
+   "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "allwright-momo",
@@ -1129,13 +1129,13 @@
   "label": "img/labels/date-seven-season-2-episode-2.webp",
   "profile": {
    "sweet": 3,
-   "body": 3,
-   "zing": 3,
+   "body": 2,
+   "zing": 2,
    "aroma": 2,
-   "fizz": 1,
-   "funk": 2
+   "fizz": 3,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "date-seven-season-2-episode-5-koganesawa",
@@ -1461,12 +1461,12 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 4,
+   "zing": 3,
    "aroma": 2,
    "fizz": 2,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "fermenteria-sparkling",
@@ -2287,12 +2287,12 @@
   "profile": {
    "sweet": 4,
    "body": 3,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 2,
+   "aroma": 3,
    "fizz": 2,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "hakutsuru-awayuki-sparkling",
@@ -2652,12 +2652,12 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu",
@@ -3495,10 +3495,10 @@
    "body": 3,
    "zing": 3,
    "aroma": 1,
-   "fizz": 1,
+   "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "ikusagami-x-hakurakusei-junmai-daiginjo-",
@@ -4277,12 +4277,12 @@
   "profile": {
    "sweet": 4,
    "body": 4,
-   "zing": 4,
-   "aroma": 3,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "kagura-mitsugo-kabosu-japanese-pepper",
@@ -5636,14 +5636,14 @@
   "thumb": "img/thumbs/komesou-brocken-splash-junmai-muroka-genshu.webp",
   "label": "img/labels/komesou-brocken-splash-junmai-muroka-genshu.webp",
   "profile": {
-   "sweet": 5,
-   "body": 5,
-   "zing": 4,
-   "aroma": 4,
+   "sweet": 4,
+   "body": 4,
+   "zing": 3,
+   "aroma": 5,
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "koshi-no-kanbai-junmai-ginjo-sai-mikino-",
@@ -5672,14 +5672,14 @@
   "thumb": "img/thumbs/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp",
   "label": "img/labels/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 4,
+   "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "koshinohomare-qn-matsuri",
@@ -7334,11 +7334,11 @@
    "sweet": 3,
    "body": 2,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "nabeshima-junmai-ginjo-akaiwa-omachi",
@@ -7851,13 +7851,13 @@
   "label": "img/labels/noguchi-naohiko-sake-institute.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
+   "body": 4,
    "zing": 5,
-   "aroma": 5,
+   "aroma": 3,
    "fizz": 2,
-   "funk": 3
+   "funk": 4
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "obuse-clos-de-cacteau-chardonnay-2016",
@@ -8213,13 +8213,13 @@
   "label": "img/labels/odayaka-sparkling.webp",
   "profile": {
    "sweet": 3,
-   "body": 2,
+   "body": 1,
    "zing": 4,
-   "aroma": 4,
+   "aroma": 1,
    "fizz": 5,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "okuharima-harumachikogarete",
@@ -9093,11 +9093,11 @@
    "sweet": 5,
    "body": 3,
    "zing": 4,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "shinomine-aiyama-junmai-murokanamagenshu",
@@ -9240,12 +9240,12 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
+   "zing": 2,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "sokuu-junmai-miyamanishiki",
@@ -10184,14 +10184,14 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 3,
-   "body": 2,
-   "zing": 4,
-   "aroma": 2,
+   "sweet": 2,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
    "fizz": 2,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "tenmei-fukunoka",
@@ -11100,14 +11100,14 @@
   "thumb": "img/thumbs/wakaze-ispahan-rose.webp",
   "label": "img/labels/wakaze-ispahan-rose.webp",
   "profile": {
-   "sweet": 1,
-   "body": 4,
+   "sweet": 2,
+   "body": 3,
    "zing": 4,
    "aroma": 1,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "wakaze-unique",
@@ -11142,9 +11142,9 @@
    "zing": 3,
    "aroma": 4,
    "fizz": 1,
-   "funk": 2
+   "funk": 4
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "wataibune-terroir-ohta-valley",
@@ -11172,14 +11172,14 @@
   "thumb": "img/thumbs/wataibune-terroir-ohta-valley.webp",
   "label": "img/labels/wataibune-terroir-ohta-valley.webp",
   "profile": {
-   "sweet": 3,
-   "body": 3,
-   "zing": 3,
-   "aroma": 3,
-   "fizz": 1,
+   "sweet": 2,
+   "body": 2,
+   "zing": 2,
+   "aroma": 4,
+   "fizz": 3,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "wataribune-shiboritate-namagin-muroka",
@@ -11468,13 +11468,13 @@
   "label": "img/labels/yamamoto-midnight-blue-junmai-ginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
+   "body": 3,
    "zing": 4,
-   "aroma": 3,
+   "aroma": 1,
    "fizz": 2,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "yamamoto-no7-kobo-junmai-ginjo",
@@ -11616,14 +11616,14 @@
   "thumb": "img/thumbs/yamashiroya-fuga-junmai-daiginjo.webp",
   "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp",
   "profile": {
-   "sweet": 2,
-   "body": 4,
-   "zing": 4,
-   "aroma": 3,
-   "fizz": 1,
-   "funk": 4
+   "sweet": 3,
+   "body": 1,
+   "zing": 2,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "yamato-damashii-mizumoto",

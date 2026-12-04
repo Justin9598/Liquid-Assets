@@ -97,3 +97,16 @@ def test_the_real_file_covers_every_drink_and_the_site_publishes_only_the_number
         assert d["profileEstimated"] == (e["source"] == "estimate")
     text = (SHIP / "docs" / "data" / "drinks.json").read_text(encoding="utf-8")
     assert '"basis"' not in text and "rule-based" not in text
+
+
+def test_batch_1_is_in_as_researched_and_its_basis_is_not_published():
+    flav = json.loads((SHIP / "content" / "flavours.json").read_text(encoding="utf-8"))
+    researched = {k: v for k, v in flav.items() if isinstance(v, dict) and v.get("source") == "researched"}
+    assert len(researched) == 22
+    assert all(v["basis"].startswith(("http", "owner notes (private)", "ledger specs", "Sakenowa", "seller", "aroma from", "ledger")) or "http" in v["basis"] for v in researched.values())
+    published = {d["id"]: d for d in json.loads((SHIP / "docs" / "data" / "drinks.json").read_text(encoding="utf-8"))}
+    for k, v in researched.items():
+        assert published[k]["profile"] == {s: v[s] for s in F.SCALES} and published[k]["profileEstimated"] is False
+    for p in (SHIP / "docs" / "data").rglob("*.json"):
+        text = p.read_text(encoding="utf-8")
+        assert "owner notes (private)" not in text and "no published description" not in text, p.name
