@@ -307,8 +307,14 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .specs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
 .spec { padding: 18px; display: grid; gap: 8px; align-content: start; min-width: 0; }
 .spec-label { font: 400 13px/1.1 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
-.spec-value { font: 800 40px/1 var(--display); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.spec-value { font: 800 40px/1 var(--display); letter-spacing: -0.02em; overflow-wrap: normal; word-break: normal; hyphens: manual; }   /* a word is never split (Plan 22) */
 .spec-value--text { font-size: 26px; line-height: 1.1; }
+.spec-value .nb { white-space: nowrap; }
+.spec-value[data-step="1"] { font-size: 26px; line-height: 1.1; }      /* Plan 22: long values step down, measured by fitSpecs */
+.spec-value[data-step="2"] { font-size: 22px; line-height: 1.15; }
+.spec-value[data-step="3"] { font-size: 20px; line-height: 1.2; }
+.specs { grid-auto-flow: dense; }
+.specs .spec--w6, .specs .spec--fit-wide { grid-column: 1 / -1; }
 .spec-why { margin: 0; font-size: 14px; color: var(--muted); }
 .spec--polish { grid-column: span 3; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 18px; }
 .spec--smv { grid-column: span 3; }
@@ -782,3 +788,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .story-card .spec-label { display: block; margin: 0 0 12px; font-weight: 400; }
 .story-card .prose { max-width: 65ch; font-size: 17px; line-height: 1.6; }
 @media (max-width: 560px) { .story-block { margin-top: 32px; } .story-card { padding: 16px 18px 18px; } }
+
+/* Plan 22: The Tab chips wrap inside the page width. A chip is a block (not a flex box, which dropped the space after a comma before a link). */
+.tab-list > li { max-width: 100%; }
+.tab-list .tag { display: block; white-space: normal; line-height: 1.4; min-height: 0; padding: 8px 11px; overflow-wrap: break-word; }

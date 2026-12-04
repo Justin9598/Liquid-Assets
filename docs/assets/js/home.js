@@ -4,7 +4,7 @@ import { cardHTML } from './cards.js';
 import { getJSON, img } from './data.js';
 import { icon } from './icons.js';
 import { buildTree, countryNode } from './maptree.js';
-import { specCardsHTML } from './specs.js';
+import { specCardsHTML, fitSpecs } from './specs.js';
 import { $, esc, fmtDate, plural, setTitle } from './util.js';
 
 export const SEASONS = ['spring', 'summer', 'autumn', 'winter'];
@@ -105,6 +105,7 @@ ${marqueeHTML(producers, tree)}
 <section id="counter" aria-labelledby="h-counter"><div class="wrap feature" id="feature"></div></section>`;
 
   // ---- on the counter: the newest drink with a spec sheet and a front photo ----------------------------------------
+  let stopFit = () => {};
   let gone = false;
   const featured = (async () => {
     const pool = counter.newArrivals.slice(0, 12);
@@ -124,6 +125,7 @@ ${marqueeHTML(producers, tree)}
   <div class="specs">${specCardsHTML(pick.spec, { max: 8 })}</div>
   <p style="margin-top:24px"><a class="btn btn--plain" href="#/drink/${encodeURIComponent(pick.id)}">Open the full page ${icon('arrow-right', 20)}</a>${cat ? ` <a class="chip chip--${esc(cat.key)}" href="#/${esc(cat.key)}" style="margin-left:8px">${esc(cat.name)}</a>` : ''}</p>
 </div>`;
+    stopFit = fitSpecs($('#feature .specs', root) || root);
   })();
 
   const toShelves = () => { if (ctx.params.get('to') === 'shelves') requestAnimationFrame(() => $('#shelves', root)?.scrollIntoView({ block: 'start' })); };
@@ -137,6 +139,6 @@ ${marqueeHTML(producers, tree)}
   return {
     sameTarget: () => true,
     update(n) { ctx.params = n.params; toShelves(); },
-    unmount() { gone = true; root.removeEventListener('click', onClick); },
+    unmount() { gone = true; stopFit(); root.removeEventListener('click', onClick); },
   };
 }

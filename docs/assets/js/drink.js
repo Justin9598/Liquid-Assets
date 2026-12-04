@@ -6,7 +6,7 @@ import { getJSON, img } from './data.js';
 import { icon } from './icons.js';
 import { crumbsHTML } from './shell.js';
 import { drinkShell } from './shells.js';
-import { specCardsHTML } from './specs.js';
+import { specCardsHTML, fitSpecs } from './specs.js';
 import { $, $$, esc, fmtDate, num, setTitle, short, sizeShort, stars } from './util.js';
 
 const isHangul = (s) => /[ᄀ-ᇿ㄰-㆏가-힯]/.test(s || '');
@@ -242,5 +242,6 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
     if (jump) { ev.preventDefault(); const m = $('#maker', root); m?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); m?.focus({ preventScroll: true }); }
   };
   root.addEventListener('click', onClick);
-  return { unmount() { closeLightbox(); document.removeEventListener('keydown', onKey); root.removeEventListener('click', onClick); } };
+  const stopFit = fitSpecs($('.specs', root) || root);
+  return { unmount() { stopFit(); closeLightbox(); document.removeEventListener('keydown', onKey); root.removeEventListener('click', onClick); } };
 }

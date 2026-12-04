@@ -62,6 +62,42 @@ export function flavourCardHTML(profile, estimated, beside) {
 <div class="flavour-body">${raysSVG(profile, { size: 160, estimated })}<ul class="rays-list">${list}</ul></div></div>`;
 }
 
+/** A hyphenated word stays in one piece ("Ex-bourbon" never breaks after the hyphen): Plan 22. Takes escaped text. */
+const noSplit = (html) => html.replace(/[^\s<>&;]+-[^\s<>&;]+/g, '<span class="nb">$&</span>');
+
+/** Plan 22: make every spec value fit its card, measured in the browser. A value that overflows steps down in size (data-step 1 to 3); if it
+ * still does not fit at the smallest step, its card takes the whole row. Words are never split, so a word that is too wide shows as overflow
+ * here. Runs on load, when the fonts arrive and when the width changes. Returns a function that stops it. */
+export function fitSpecs(scope) {
+  const fit = () => {
+    for (const card of scope.querySelectorAll('.spec--sm')) {
+      const v = card.querySelector('.spec-value');
+      if (!v) continue;
+      card.classList.remove('spec--fit-wide');
+      const tries = (s0) => {
+        for (let s = s0; s <= 3; s += 1) {
+          v.dataset.step = String(s);
+          if (v.scrollWidth <= v.clientWidth + 0.5) return true;
+        }
+        return false;
+      };
+      const s0 = Number(v.dataset.step0 || 0);
+      if (!tries(s0) && !card.classList.contains('spec--w6')) {
+        card.classList.add('spec--fit-wide');
+        tries(s0);
+      }
+    }
+  };
+  fit();
+  let raf = 0;
+  const later = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(fit); };
+  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(later) : null;
+  ro?.observe(scope);
+  window.addEventListener('resize', later);
+  document.fonts?.ready?.then(later);
+  return () => { ro?.disconnect(); window.removeEventListener('resize', later); cancelAnimationFrame(raf); };
+}
+
 export function specCardsHTML(spec, { withTerms = false, skip = ['Size'], max = 12, flavour = null } = {}) {
   const label = (t) => (withTerms ? termHTML(t) : esc(t));
   const items = (spec || []).filter((it) => !skip.includes(it.label) && it.value != null && it.value !== '').slice(0, max);
@@ -90,8 +126,14 @@ export function specCardsHTML(spec, { withTerms = false, skip = ['Size'], max = 
     const text = typeof it.value !== 'number' && v.length > 9;
     const why = WHY[it.label]?.(it);
     const last = plain.length - k;
-    const span = rem === 1 && last === 1 ? ' spec--w6' : rem === 2 && last <= 2 ? ' spec--w3' : '';
-    cards.push(`<div class="box spec spec--sm${span}"><span class="spec-label">${label(it.label)}</span><div class="spec-value${text ? ' spec-value--text' : ' num'}">${esc(v)}${it.unit ? esc(it.unit) : ''}</div>${why ? `<p class="spec-why">${esc(why)}</p>` : ''}</div>`);
+    let span = rem === 1 && last === 1 ? ' spec--w6' : rem === 2 && last <= 2 ? ' spec--w3' : '';
+    let step = text ? 1 : 0;
+    if (text) {                                    // Plan 22: a long value steps down in size, and a list takes the whole row
+      const L = Math.max(...v.split(/\s+/).map((w) => w.length));
+      step = v.length > 60 || L > 14 ? 3 : v.length > 30 || L > 11 ? 2 : 1;
+      if (/[,;&(]/.test(v) || v.length > 22) span = ' spec--w6';
+    }
+    cards.push(`<div class="box spec spec--sm${span}"><span class="spec-label">${label(it.label)}</span><div class="spec-value${text ? ' spec-value--text' : ' num'}" data-step="${step}" data-step0="${step}">${noSplit(esc(v))}${it.unit ? esc(it.unit) : ''}</div>${why ? `<p class="spec-why">${esc(why)}</p>` : ''}</div>`);
   });
   return cards.join('');
 }
