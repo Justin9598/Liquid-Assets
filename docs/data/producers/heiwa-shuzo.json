@@ -31,16 +31,21 @@
   }
  ],
  "tally": {
-  "drinks": 1,
+  "drinks": 2,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 1
+  "timesHad": 2
  },
  "drinks": [
   {
    "id": "kid-natsu-no-hayate-junmai-ginjo",
    "category": "sake",
    "sub": "junmai-ginjo"
+  },
+  {
+   "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+   "category": "sake",
+   "sub": "junmai-daiginjo"
   }
  ],
  "moreFromRegion": [

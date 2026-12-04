@@ -1,0 +1,45 @@
+{
+ "key": "yaoshin-shuzo",
+ "name": "Yaoshin Shuzo",
+ "native": null,
+ "location": "Iwakuni, Yamaguchi",
+ "region": "Yamaguchi",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "gangi-another-omachi",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "hatsumomiji",
+  "asahi-shuzo-yamaguchi",
+  "nagayama-honke-shuzojo",
+  "shintani-shuzo",
+  "sumikawa-shuzojo"
+ ],
+ "lat": 34.165,
+ "lon": 132.22,
+ "cid": "japan",
+ "prov": "yamaguchi",
+ "provName": "Yamaguchi",
+ "area": "chugoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

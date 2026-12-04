@@ -1,17 +1,17 @@
 {
- "generated": "2026-11-29T07:49:36Z",
+ "generated": "2026-12-03T13:44:51Z",
  "categories": [
   {
    "key": "sake",
    "name": "Sake",
    "vessel": "sake",
-   "drinkCount": 279,
+   "drinkCount": 283,
    "subcategories": [
     {
      "key": "junmai-daiginjo",
      "name": "Junmai Daiginjo",
      "native": "純米大吟醸",
-     "drinkCount": 55,
+     "drinkCount": 58,
      "labels": [
       "img/labels/dassai-39-junmai-daiginjo-enshin-bunri.webp",
       "img/labels/dassai-45-junmai-daiginjo.webp",
@@ -30,6 +30,7 @@
       "img/labels/kagura-shiro-junmai-daiginjo-ikkabi.webp",
       "img/labels/kankiku-seijitsu-special-yell-junmai-daiginjo.webp",
       "img/labels/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
+      "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp",
       "img/labels/kirei-mannen-junmai-daiginjo-nama-genshu.webp",
       "img/labels/kirinzan-nagareboshi-junmai-daiginjo.webp",
       "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp",
@@ -48,9 +49,29 @@
       "img/labels/suigei-junmai-daiginjo-joh.webp",
       "img/labels/tatenokawa-malolac-junmai-daiginjo.webp",
       "img/labels/tenmei-arabashiri.webp",
-      "img/labels/yamashiroya-fuga-junmai-daiginjo.webp"
+      "img/labels/yamashiroya-fuga-junmai-daiginjo.webp",
+      "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
+      "img/labels/zao-junmai-daiginjo-k-omachi.webp"
      ],
      "drinks": [
+      {
+       "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+       "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
+       "shell": "sake-green",
+       "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
+      },
+      {
+       "id": "zao-junmai-daiginjo-k-omachi",
+       "name": "Zao Junmai Daiginjo K Omachi",
+       "shell": "sake-green",
+       "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp"
+      },
+      {
+       "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+       "name": "Zao Junmai Daiginjo K Arabashiri Yamadanishiki",
+       "shell": "sake-green",
+       "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp"
+      },
       {
        "id": "tatenokawa-malolac-junmai-daiginjo",
        "name": "Tatenokawa Malolac Junmai Daiginjo",
@@ -387,7 +408,7 @@
      "key": "junmai-ginjo",
      "name": "Junmai Ginjo",
      "native": "純米吟醸",
-     "drinkCount": 83,
+     "drinkCount": 84,
      "labels": [
       "img/labels/aramasa-colors-cosmos.webp",
       "img/labels/ariiso-akebono-flat.webp",
@@ -395,6 +416,7 @@
       "img/labels/daishinshu-chokarakuchi-junmai-ginjo.webp",
       "img/labels/eikun-murasaki-no-eikun-junmai-ginjo.webp",
       "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp",
+      "img/labels/gangi-another-omachi.webp",
       "img/labels/hanami-roman.webp",
       "img/labels/harada.webp",
       "img/labels/hatsukame-junmai-ginjo-tojo-yamadanishiki.webp",
@@ -464,6 +486,12 @@
       "img/labels/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp"
      ],
      "drinks": [
+      {
+       "id": "gangi-another-omachi",
+       "name": "Gangi Another Omachi",
+       "shell": "sake-green",
+       "label": "img/labels/gangi-another-omachi.webp"
+      },
       {
        "id": "mansakunohana-summer-snowman-junmai-ginjo",
        "name": "Mansakunohana Summer Snowman Junmai Ginjo",
@@ -1989,44 +2017,44 @@
    "counter": {
     "new": [
      {
+      "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+      "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
+      "category": "sake",
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
+     },
+     {
+      "id": "gangi-another-omachi",
+      "name": "Gangi Another Omachi",
+      "category": "sake",
+      "sub": "junmai-ginjo",
+      "shell": "sake-green",
+      "label": "img/labels/gangi-another-omachi.webp"
+     },
+     {
+      "id": "zao-junmai-daiginjo-k-omachi",
+      "name": "Zao Junmai Daiginjo K Omachi",
+      "category": "sake",
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp"
+     },
+     {
+      "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+      "name": "Zao Junmai Daiginjo K Arabashiri Yamadanishiki",
+      "category": "sake",
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp"
+     },
+     {
       "id": "koueigiku-hello-omachi-sumizake",
       "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
       "category": "sake",
       "sub": "junmai",
       "shell": "sake-black",
       "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
-     },
-     {
-      "id": "umifudo-sea-food",
-      "name": "Fukucho \"Seafood\" Sparkling",
-      "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-clear",
-      "label": null
-     },
-     {
-      "id": "jozen-kiwi-yurai-kobo",
-      "name": "Kiwi Yurai Kobo by Jozen Junmai (Kiwi-Yeast)",
-      "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-clear",
-      "label": "img/labels/jozen-kiwi-yurai-kobo.webp"
-     },
-     {
-      "id": "tatenokawa-malolac-junmai-daiginjo",
-      "name": "Tatenokawa Malolac Junmai Daiginjo",
-      "category": "sake",
-      "sub": "junmai-daiginjo",
-      "shell": "sake-sparkling",
-      "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp"
-     },
-     {
-      "id": "koueigiku-hello-aiyama-muroka-nama-genshu",
-      "name": "Hello! Koueigiku Aiyama Muroka Nama Genshu",
-      "category": "sake",
-      "sub": "ungraded",
-      "shell": "sake-black",
-      "label": "img/labels/koueigiku-hello-aiyama-muroka-nama-genshu.webp"
      }
     ],
     "newMore": false,
@@ -2718,20 +2746,20 @@
       "label": null
      },
      {
-      "id": "koueigiku-hello-omachi-sumizake",
-      "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
+      "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+      "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
       "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-black",
-      "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
      },
      {
-      "id": "umifudo-sea-food",
-      "name": "Fukucho \"Seafood\" Sparkling",
+      "id": "gangi-another-omachi",
+      "name": "Gangi Another Omachi",
       "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-clear",
-      "label": null
+      "sub": "junmai-ginjo",
+      "shell": "sake-green",
+      "label": "img/labels/gangi-another-omachi.webp"
      }
     ],
     "newMore": true,
@@ -2948,36 +2976,36 @@
       "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
      },
      {
-      "id": "koueigiku-hello-omachi-sumizake",
-      "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
-      "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-black",
-      "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
-     },
-     {
-      "id": "umifudo-sea-food",
-      "name": "Fukucho \"Seafood\" Sparkling",
-      "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-clear",
-      "label": null
-     },
-     {
-      "id": "jozen-kiwi-yurai-kobo",
-      "name": "Kiwi Yurai Kobo by Jozen Junmai (Kiwi-Yeast)",
-      "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-clear",
-      "label": "img/labels/jozen-kiwi-yurai-kobo.webp"
-     },
-     {
-      "id": "tatenokawa-malolac-junmai-daiginjo",
-      "name": "Tatenokawa Malolac Junmai Daiginjo",
+      "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+      "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
       "category": "sake",
       "sub": "junmai-daiginjo",
-      "shell": "sake-sparkling",
-      "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp"
+      "shell": "sake-green",
+      "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
+     },
+     {
+      "id": "gangi-another-omachi",
+      "name": "Gangi Another Omachi",
+      "category": "sake",
+      "sub": "junmai-ginjo",
+      "shell": "sake-green",
+      "label": "img/labels/gangi-another-omachi.webp"
+     },
+     {
+      "id": "zao-junmai-daiginjo-k-omachi",
+      "name": "Zao Junmai Daiginjo K Omachi",
+      "category": "sake",
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp"
+     },
+     {
+      "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+      "name": "Zao Junmai Daiginjo K Arabashiri Yamadanishiki",
+      "category": "sake",
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp"
      }
     ],
     "newMore": true,
@@ -3962,20 +3990,20 @@
       "label": "img/labels/kavalan-dry-single-malt-highball.webp"
      },
      {
-      "id": "koueigiku-hello-omachi-sumizake",
-      "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
+      "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+      "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
       "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-black",
-      "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
+      "sub": "junmai-daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
      },
      {
-      "id": "umifudo-sea-food",
-      "name": "Fukucho \"Seafood\" Sparkling",
+      "id": "gangi-another-omachi",
+      "name": "Gangi Another Omachi",
       "category": "sake",
-      "sub": "junmai",
-      "shell": "sake-clear",
-      "label": null
+      "sub": "junmai-ginjo",
+      "shell": "sake-green",
+      "label": "img/labels/gangi-another-omachi.webp"
      }
     ],
     "newMore": true,
@@ -4161,6 +4189,38 @@
  "counter": {
   "newArrivals": [
    {
+    "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+    "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
+    "category": "sake",
+    "sub": "junmai-daiginjo",
+    "shell": "sake-green",
+    "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp"
+   },
+   {
+    "id": "gangi-another-omachi",
+    "name": "Gangi Another Omachi",
+    "category": "sake",
+    "sub": "junmai-ginjo",
+    "shell": "sake-green",
+    "label": "img/labels/gangi-another-omachi.webp"
+   },
+   {
+    "id": "zao-junmai-daiginjo-k-omachi",
+    "name": "Zao Junmai Daiginjo K Omachi",
+    "category": "sake",
+    "sub": "junmai-daiginjo",
+    "shell": "sake-green",
+    "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp"
+   },
+   {
+    "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+    "name": "Zao Junmai Daiginjo K Arabashiri Yamadanishiki",
+    "category": "sake",
+    "sub": "junmai-daiginjo",
+    "shell": "sake-green",
+    "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp"
+   },
+   {
     "id": "koueigiku-hello-omachi-sumizake",
     "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
     "category": "sake",
@@ -4319,38 +4379,6 @@
     "sub": "cabernet-franc",
     "shell": "wine-red",
     "label": "img/labels/grace-cabernet-franc-2015.webp"
-   },
-   {
-    "id": "nabeshima-tokubetsu-junmai",
-    "name": "Nabeshima Tokubetsu Junmai",
-    "category": "sake",
-    "sub": "tokubetsu-junmai",
-    "shell": "sake-green",
-    "label": "img/labels/nabeshima-tokubetsu-junmai.webp"
-   },
-   {
-    "id": "domaine-la-boheme-gm-2023",
-    "name": "Domaine La Boheme G&M 2023",
-    "category": "wine",
-    "sub": "other",
-    "shell": "wine-white",
-    "label": "img/labels/domaine-la-boheme-gm-2023.webp"
-   },
-   {
-    "id": "preisinger-kalkundkiesel-weiss-2023",
-    "name": "Claus Preisinger Kalkundkiesel Weiss 2023",
-    "category": "wine",
-    "sub": "blend",
-    "shell": "wine-white",
-    "label": "img/labels/preisinger-kalkundkiesel-weiss-2023.webp"
-   },
-   {
-    "id": "defialy-candlebark-hill-pinot-noir-2023",
-    "name": "Domaine Defialy Candlebark Hill Pinot Noir 2023",
-    "category": "wine",
-    "sub": "pinot-noir",
-    "shell": "wine-red",
-    "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp"
    }
   ],
   "inSeason": {

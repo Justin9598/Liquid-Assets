@@ -1239,7 +1239,7 @@
    "Tsurumume",
    "Heiwa Craft"
   ],
-  "drinkCount": 1,
+  "drinkCount": 2,
   "favourites": 0,
   "hasStory": true,
   "lat": 34.16,
@@ -4342,6 +4342,28 @@
   "exact": true
  },
  {
+  "key": "yaoshin-shuzo",
+  "name": "Yaoshin Shuzo",
+  "native": null,
+  "region": "Yamaguchi",
+  "country": "Japan",
+  "location": "Iwakuni, Yamaguchi",
+  "brands": [],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": false,
+  "lat": 34.165,
+  "lon": 132.22,
+  "cid": "japan",
+  "prov": "yamaguchi",
+  "provName": "Yamaguchi",
+  "area": "chugoku",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
+ },
+ {
   "key": "yesan-winery",
   "name": "Yesan Winery",
   "native": "예산사과와인",
@@ -4394,5 +4416,27 @@
   "reg": "East Asia",
   "main": "sake",
   "exact": true
+ },
+ {
+  "key": "zao-shuzo",
+  "name": "Zao Shuzo",
+  "native": null,
+  "region": "Miyagi",
+  "country": "Japan",
+  "location": "Shiroishi, Miyagi",
+  "brands": [],
+  "drinkCount": 2,
+  "favourites": 0,
+  "hasStory": false,
+  "lat": 38.441,
+  "lon": 140.921,
+  "cid": "japan",
+  "prov": "miyagi",
+  "provName": "Miyagi",
+  "area": "tohoku",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
  }
 ]

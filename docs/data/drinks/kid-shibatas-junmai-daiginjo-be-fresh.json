@@ -1,0 +1,71 @@
+{
+ "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+ "name": "Kid Shibata's Junmai Daiginjo Be Fresh",
+ "category": "sake",
+ "sub": "junmai-daiginjo",
+ "producer": {
+  "key": "heiwa-shuzo",
+  "name": "Heiwa Shuzo",
+  "native": "平和酒造",
+  "location": "Kainan, Wakayama, Japan",
+  "founded": 1928,
+  "about": "Heiwa Shuzo is a sake brewery in Mizonokuchi, Kainan, Wakayama, founded in 1928. A man from an old sake family married into the Yamamoto family, who had kept a Buddhist temple for generations, and started the brewery, so it is still sometimes called by the temple's trade name, Chogan-ji. The name Heiwa, meaning peace, comes from the second head's wish to brew in a peaceful era after the war.",
+  "url": "https://www.heiwashuzou.co.jp/"
+ },
+ "abv": 16,
+ "styles": [
+  "Nama"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Yamadanishiki"
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "60ml Tasting"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-12-03",
+   "size": "60ml Tasting",
+   "where": "Shu Kuu Izakaya",
+   "place": "shukuu-izakaya",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/kid-shibatas-junmai-daiginjo-be-fresh-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "kid-natsu-no-hayate-junmai-ginjo"
+ ],
+ "prev": "kenkonichi-ryu-ryu-shinka-junmai-daiginjo",
+ "next": "kikunotsukasa-innocent-40-junmai-daiginj"
+}

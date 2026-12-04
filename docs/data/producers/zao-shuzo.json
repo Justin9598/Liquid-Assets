@@ -1,0 +1,55 @@
+{
+ "key": "zao-shuzo",
+ "name": "Zao Shuzo",
+ "native": null,
+ "location": "Shiroishi, Miyagi",
+ "region": "Miyagi",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 2,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 2
+ },
+ "drinks": [
+  {
+   "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+   "category": "sake",
+   "sub": "junmai-daiginjo"
+  },
+  {
+   "id": "zao-junmai-daiginjo-k-omachi",
+   "category": "sake",
+   "sub": "junmai-daiginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "date-seven",
+  "onuma-shuzoten",
+  "sendai-station-brewery-fermenteria",
+  "akiu-heart-rock-sake",
+  "hagino-shuzo",
+  "hirako-shuzo",
+  "kanbai-shuzo",
+  "kawakei-shoten",
+  "niizawa-brewery",
+  "yamawa-shuzoten"
+ ],
+ "lat": 38.441,
+ "lon": 140.921,
+ "cid": "japan",
+ "prov": "miyagi",
+ "provName": "Miyagi",
+ "area": "tohoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

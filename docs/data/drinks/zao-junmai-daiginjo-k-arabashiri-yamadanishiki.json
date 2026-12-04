@@ -1,0 +1,72 @@
+{
+ "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+ "name": "Zao Junmai Daiginjo K Arabashiri Yamadanishiki",
+ "category": "sake",
+ "sub": "junmai-daiginjo",
+ "producer": {
+  "key": "zao-shuzo",
+  "name": "Zao Shuzo",
+  "native": null,
+  "location": "Shiroishi, Miyagi, Japan",
+  "founded": null,
+  "about": null,
+  "url": null
+ },
+ "abv": 16,
+ "styles": [
+  "Nama",
+  "Arabashiri"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 40,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Yamadanishiki"
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "360ml Carafe"
+  }
+ ],
+ "tasting": null,
+ "story": null,
+ "visits": [
+  {
+   "date": "2026-12-03",
+   "size": "360ml Carafe",
+   "where": "Shu Kuu Izakaya",
+   "place": "shukuu-izakaya",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/zao-junmai-daiginjo-k-arabashiri-yamadanishiki-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "zao-junmai-daiginjo-k-omachi"
+ ],
+ "prev": "yamashiroya-fuga-junmai-daiginjo",
+ "next": "zao-junmai-daiginjo-k-omachi"
+}

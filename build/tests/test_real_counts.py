@@ -1,4 +1,4 @@
-"""Optional snapshot of the real ledger counts (Plan 05 section 10.3), updated 2026-11-22 for the JB batch. Skipped when the ledger is absent."""
+"""Optional snapshot of the real ledger counts (Plan 05 section 10.3), updated 2026-12-04 for the four Shu Kuu sakes. Skipped when the ledger is absent."""
 from pathlib import Path
 
 import pytest
@@ -16,8 +16,8 @@ def test_real_counts(tmp_path):
     res = run(ship, ledger_path=LEDGER, photos_dir=SHIP.parent / "Photos", new_dir=tmp_path / "New", check=True)
     assert res.exit_code == 0, res.issues.errors
     c = res.summary["counts"]
-    assert c["drinks"] == 325
-    assert c["categories"] == {"Sake": 279, "Fermented Beverages": 19, "Umeshu": 3, "Liqueur": 1, "Wine": 11,
+    assert c["drinks"] == 329
+    assert c["categories"] == {"Sake": 283, "Fermented Beverages": 19, "Umeshu": 3, "Liqueur": 1, "Wine": 11,
                                "Spirits": 9, "Cocktails": 3}
     assert c["unshelved"] == 0
-    assert sum(c["categories"].values()) == 325
+    assert sum(c["categories"].values()) == 329

@@ -670,6 +670,134 @@
   ]
  },
  {
+  "key": "shukuu-izakaya",
+  "name": "Shu Kuu Izakaya",
+  "status": "approved",
+  "kind": "bar",
+  "native": "酒空居酒屋",
+  "city": "Singapore",
+  "country": "Singapore",
+  "blurb": "ShuKuu is a casual Japanese izakaya on Stanley Street, known for sake and grilled skewers. It was founded in 2015 by four friends who are not Japanese. It also runs the Sake Sake tasting sessions and works with Mirai Sake Hall.",
+  "website": "https://shukuu.sg/",
+  "mapLinks": [
+   {
+    "label": "Open in Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Shu%20Kuu%20Izakaya%208%20Stanley%20Street%2C%20Singapore%20068727"
+   }
+  ],
+  "socials": [],
+  "address": "8 Stanley Street, Singapore 068727",
+  "drinkCount": 25,
+  "first": "2026-11-07",
+  "last": "2026-12-03",
+  "visits": [
+   {
+    "id": "gangi-another-omachi",
+    "date": "2026-12-03"
+   },
+   {
+    "id": "kid-shibatas-junmai-daiginjo-be-fresh",
+    "date": "2026-12-03"
+   },
+   {
+    "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
+    "date": "2026-12-03"
+   },
+   {
+    "id": "zao-junmai-daiginjo-k-omachi",
+    "date": "2026-12-03"
+   },
+   {
+    "id": "eikun-murasaki-no-eikun-junmai-ginjo",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "gakki-masamune-junjo",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "gasanryu-gokugetsu-junmai-daiginjo",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "kenkonichi-ryu-ryu-shinka-junmai-daiginjo",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "kid-natsu-no-hayate-junmai-ginjo",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "wakanoi-hanamaru-junmai-ginjo-yukimuro",
+    "date": "2026-11-07"
+   },
+   {
+    "id": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
+    "date": null
+   },
+   {
+    "id": "chuai-junmai-ginjo",
+    "date": null
+   },
+   {
+    "id": "hirotogawa-tokubetsu-junmai",
+    "date": null
+   },
+   {
+    "id": "hitakami-chokarakuchi-junmai",
+    "date": null
+   },
+   {
+    "id": "isshou-seishun-bessen-junmai-daiginjo",
+    "date": null
+   },
+   {
+    "id": "kariho-junmai-yamahai-choukarakuchi",
+    "date": null
+   },
+   {
+    "id": "kikunotsukasa-winter",
+    "date": null
+   },
+   {
+    "id": "mikotsuru-junmai-muroka-nama-genshu-origarami",
+    "date": null
+   },
+   {
+    "id": "mikotsuru-junmai-muroka-nama-genshu-origarami",
+    "date": null
+   },
+   {
+    "id": "niida-taruzake",
+    "date": null
+   },
+   {
+    "id": "odayaka-junmai-ginjo-usunigori-nama",
+    "date": null
+   },
+   {
+    "id": "sugata-junmai-daiginjo-yamadanishiki-40",
+    "date": null
+   },
+   {
+    "id": "tenmei-kamenoo-65-kijoshu",
+    "date": null
+   },
+   {
+    "id": "tenmei-nakadori-nigo-origarami-nama",
+    "date": null
+   },
+   {
+    "id": "tenranzan-natsu-junmai",
+    "date": null
+   }
+  ]
+ },
+ {
   "key": "omu-nomu",
   "name": "Omu Nomu",
   "status": "approved",
@@ -790,118 +918,6 @@
    },
    {
     "id": "yamamoto-junmai-ginjo-uki-uki",
-    "date": null
-   }
-  ]
- },
- {
-  "key": "shukuu-izakaya",
-  "name": "Shu Kuu Izakaya",
-  "status": "approved",
-  "kind": "bar",
-  "native": "酒空居酒屋",
-  "city": "Singapore",
-  "country": "Singapore",
-  "blurb": "ShuKuu is a casual Japanese izakaya on Stanley Street, known for sake and grilled skewers. It was founded in 2015 by four friends who are not Japanese. It also runs the Sake Sake tasting sessions and works with Mirai Sake Hall.",
-  "website": "https://shukuu.sg/",
-  "mapLinks": [
-   {
-    "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/search/?api=1&query=Shu%20Kuu%20Izakaya%208%20Stanley%20Street%2C%20Singapore%20068727"
-   }
-  ],
-  "socials": [],
-  "address": "8 Stanley Street, Singapore 068727",
-  "drinkCount": 21,
-  "first": "2026-11-07",
-  "last": "2026-11-07",
-  "visits": [
-   {
-    "id": "eikun-murasaki-no-eikun-junmai-ginjo",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "gakki-masamune-junjo",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "gasanryu-gokugetsu-junmai-daiginjo",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "kenkonichi-ryu-ryu-shinka-junmai-daiginjo",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "kid-natsu-no-hayate-junmai-ginjo",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "wakanoi-hanamaru-junmai-ginjo-yukimuro",
-    "date": "2026-11-07"
-   },
-   {
-    "id": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
-    "date": null
-   },
-   {
-    "id": "chuai-junmai-ginjo",
-    "date": null
-   },
-   {
-    "id": "hirotogawa-tokubetsu-junmai",
-    "date": null
-   },
-   {
-    "id": "hitakami-chokarakuchi-junmai",
-    "date": null
-   },
-   {
-    "id": "isshou-seishun-bessen-junmai-daiginjo",
-    "date": null
-   },
-   {
-    "id": "kariho-junmai-yamahai-choukarakuchi",
-    "date": null
-   },
-   {
-    "id": "kikunotsukasa-winter",
-    "date": null
-   },
-   {
-    "id": "mikotsuru-junmai-muroka-nama-genshu-origarami",
-    "date": null
-   },
-   {
-    "id": "mikotsuru-junmai-muroka-nama-genshu-origarami",
-    "date": null
-   },
-   {
-    "id": "niida-taruzake",
-    "date": null
-   },
-   {
-    "id": "odayaka-junmai-ginjo-usunigori-nama",
-    "date": null
-   },
-   {
-    "id": "sugata-junmai-daiginjo-yamadanishiki-40",
-    "date": null
-   },
-   {
-    "id": "tenmei-kamenoo-65-kijoshu",
-    "date": null
-   },
-   {
-    "id": "tenmei-nakadori-nigo-origarami-nama",
-    "date": null
-   },
-   {
-    "id": "tenranzan-natsu-junmai",
     "date": null
    }
   ]
