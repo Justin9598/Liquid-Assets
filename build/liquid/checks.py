@@ -18,14 +18,14 @@ SCHEMAS = {
     "drinks.json": [{
         "id": "s", "name": "s", "category": "s?", "sub": "s?", "shell": "s?", "producer": "s?", "producerKey": "s?",
         "origin": "s?", "country": "s?", "abv": "n?", "sizes": ["s"], "occasions": "i", "styles": ["s"],
-        "favourite": "b", "rating": "n?", "added": "s?", "recent": "i?", "facts": ["s"], "hasTasting": "b", "thumb": "s?", "label": "s?",
+        "favourite": "b", "rating": "n?", "added": "s?", "recent": "i?", "facts": ["s"], "thumb": "s?", "label": "s?",
         "profile": "any", "profileEstimated": "b"}],
     "drink": {
         "id": "s", "name": "s", "category": "s?", "sub": "s?",
         "producer": {"key": "s?", "name": "s?", "native": "s?", "location": "s?", "founded": "n?",
                      "about": "s?", "url": "s?"},
         "abv": "n?", "styles": ["s"], "favourite": "b", "rating": "n?",
-        "spec": [{"label": "s", "value": "any"}], "tasting": "any", "story": "s?",
+        "spec": [{"label": "s", "value": "any"}], "story": "s?",
         "visits": [{"date": "s?", "size": "s?", "where": "s?", "place": "s?", "note": "s?"}],
         "photos": [{"kind": "s", "caption": "s", "web": "s", "w": "i", "h": "i"}],
         "moreFromProducer": ["s"], "prev": "s?", "next": "s?"},
@@ -393,3 +393,85 @@ def check_references(files, expected_images, issues, docs_dir=None):
     for p in producers:
         if f"producers/{p['key']}.json" not in files:
             issues.error("E03", f"Missing producers/{p['key']}.json")
+
+
+# ---------------------------------------------------------------- the owner's Tasting Notes stay private until the owner says otherwise
+
+TASTING_TEXT_COLUMNS = ("app other", "aroma", "flavour", "palate other", "special style")
+
+
+def load_tasting_terms(ledger_path):
+    """Free-text phrases from the ledger's `Tasting Notes` sheet, read only so the build can look for them in what it publishes (a deny-list).
+
+    The scale words (clear, pale, medium(-) and so on) are shared vocabulary and are not listed; only the owner's own words in the free-text
+    columns are. Nothing read here is copied into any output. Returns [] when the sheet is missing."""
+    import openpyxl
+    try:
+        wb = openpyxl.load_workbook(io.BytesIO(Path(ledger_path).read_bytes()), read_only=True, data_only=True)
+        rows = wb["Tasting Notes"].iter_rows(values_only=True)
+        head = [str(c).strip().casefold() if c is not None else "" for c in next(rows)]
+    except Exception:
+        return []
+    cols = [head.index(c) for c in TASTING_TEXT_COLUMNS if c in head]
+    out = set()
+    for row in rows:
+        for i in cols:
+            if i < len(row) and row[i]:
+                for part in re.split(r"[,;\n]", str(row[i])):
+                    part = _norm_text(part)
+                    if len(part) >= 4:
+                        out.add(part)
+    wb.close()
+    return sorted(out)
+
+
+def _has_word(text, term):
+    return re.search(rf"(?<![a-z0-9]){re.escape(term)}(?![a-z0-9])", text) is not None
+
+
+def check_tasting_private(files, terms, public, issues):
+    """E02 when the owner's tasting notes are published while `publishTastingNotes` is off: a `tasting` or `hasTasting` field in the
+    emitted data, or any of the owner's free-text words in a data file."""
+    if public:
+        return
+    for rel, text in files.items():
+        _tasting_leaks(rel, text, terms, issues, "data/")
+
+
+def _tasting_leaks(rel, text, terms, issues, where):
+    try:
+        data = json.loads(text)
+    except ValueError:
+        data = None
+    if data is not None:
+        for p, k in _walk_keys(data):
+            if k in ("tasting", "hasTasting") and (rel.startswith("drinks") or rel == "drinks.json"):
+                issues.error("E02", f"Privacy leak: a '{k}' field is published in {where}{rel}{p} while tasting notes are private")
+    low = _norm_text(text)
+    drink_data = rel == "drinks.json" or rel.startswith("drinks/")
+    for t in terms:
+        if (drink_data or len(t.split()) >= 2) and _has_word(low, t):      # a single word such as 'funky' is ordinary text outside the drink data
+            issues.error("E02", f"Privacy leak: Tasting Notes text ('{t}') appears in {where}{rel}")
+
+
+def scan_docs_for_tasting(docs_dir, terms, public, issues):
+    """The same check on disk, over everything in docs/: data files for every term, and the site's code for the longer phrases (a single
+    word such as 'funky' is ordinary site text). Returns the number of files read."""
+    if public:
+        return 0
+    docs, n = Path(docs_dir), 0
+    phrases = [t for t in terms if len(t.split()) >= 2]
+    for p in sorted(docs.rglob("*")):
+        if not p.is_file() or p.suffix.lower() not in (".json", ".js", ".html", ".css", ".txt", ".md") or "fonts" in p.parts:
+            continue
+        rel = p.relative_to(docs).as_posix()
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        n += 1
+        if p.suffix == ".json" and rel.startswith("data/"):
+            _tasting_leaks(rel[len("data/"):], text, terms, issues, "data/")
+        else:
+            low = _norm_text(text)
+            for t in phrases:
+                if t in low:
+                    issues.error("E02", f"Privacy leak: Tasting Notes text ('{t}') appears in docs/{rel}")
+    return n

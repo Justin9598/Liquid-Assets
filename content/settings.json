@@ -1,0 +1,4 @@
+{
+ "_readme": "Site switches. publishTastingNotes: false keeps the owner's Tasting Notes off the site (no tasting data in docs/data, no Tasting notes section on drink pages). Set it to true, then run the build, to publish them again. The owner said on 2026-12-04: keep my notes private for now.",
+ "publishTastingNotes": false
+}

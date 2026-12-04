@@ -118,7 +118,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
         front = photo_map.get(d["id"], {}).get("front")
         d["_thumb"] = f"img/thumbs/{d['id']}.webp" if front else None
         d["_facts"] = build_facts(d)
-        d["_tasting"] = build_tasting(d, ledger)
+        d["_tasting"] = build_tasting(d, ledger) if content.get("tasting_public") else None      # the owner's notes stay private until the setting is on
         index.append({
             "id": d["id"], "name": d["name"], "category": d["category"], "sub": d["sub"], "shell": d.get("shell"),
             "producer": page["name"] if page else None,
@@ -126,9 +126,10 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
             "origin": d["origin"], "country": d["country"], "abv": d["abv"], "sizes": d["sizes"],
             "occasions": len(d["visits"]), "styles": d["styles"], "favourite": d["favourite"],
             "rating": d["rating"], "added": d["added"], "recent": (content.get("recent_rank") or {}).get(d["id"]), "facts": d["_facts"],
-            "hasTasting": d["_tasting"] is not None, "thumb": d["_thumb"],
+            "thumb": d["_thumb"],
             "label": f"img/labels/{d['id']}.webp" if has_label(photo_map, d["id"]) else None,
             "profile": d.get("profile"), "profileEstimated": bool(d.get("profile_estimated")),     # Plan 20: the six flavour scores
+            **({"hasTasting": d["_tasting"] is not None} if content.get("tasting_public") else {}),
         })
     files["drinks.json"] = dumps(index)
 
@@ -171,7 +172,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
         doc = {
             "id": d["id"], "name": d["name"], "category": d["category"], "sub": d["sub"],
             "producer": producer, "abv": d["abv"], "styles": d["styles"], "favourite": d["favourite"],
-            "rating": d["rating"], "spec": build_spec(d), "tasting": d["_tasting"], "story": d["story"],
+            "rating": d["rating"], "spec": build_spec(d), **({"tasting": d["_tasting"]} if content.get("tasting_public") else {}), "story": d["story"],
             "visits": visits_out, "photos": photos, "moreFromProducer": more,
             "prev": pn[0], "next": pn[1],
         }
@@ -241,5 +242,5 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
     for sig in sorted(image_signatures):
         digest.update(sig.encode())
     files["build.json"] = dumps({"generated": generated, "drinkCount": len(drinks),
-                                 "producerCount": len(pages), "sections": sections, "version": digest.hexdigest()[:10]})
+                                 "producerCount": len(pages), "sections": sections, "tastingNotes": bool(content.get("tasting_public")), "version": digest.hexdigest()[:10]})
     return files

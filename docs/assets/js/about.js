@@ -9,6 +9,7 @@ export async function mount(root, ctx) {
   const b = getBuild();
   const date = b?.generated ? fmtDate(b.generated.slice(0, 10)) : '';
   const cats = ctx.ix.shelf.categories.length;
+  const tn = !!b?.tastingNotes;                         // the owner's tasting notes are published only when the build setting is on
   const line = b
     ? `A personal log of ${plural(b.drinkCount, 'drink')} from ${plural(b.producerCount, 'maker')}${date ? `, updated ${esc(date)}` : ''}.`
     : 'A personal log of drinks.';
@@ -20,8 +21,8 @@ export async function mount(root, ctx) {
       <section class="box" aria-labelledby="h-what">
         <h2 id="h-what">What this is</h2>
         <p class="lede">${line}</p>
-        <p>Every drink has a page with its details, tasting notes and a short story of the maker, the brewery or distillery behind it. Sake is most of the log. Makgeolli, umeshu, beer, wine, spirits and cocktails fill the other shelves.</p>
-        <p>The details come from my own ledger and the photos are my own. Tasting notes follow the WSET approach to tasting sake.</p>
+        <p>Every drink has a page with its details, ${tn ? 'tasting notes and ' : ''}a short story of the maker, the brewery or distillery behind it. Sake is most of the log. Makgeolli, umeshu, beer, wine, spirits and cocktails fill the other shelves.</p>
+        <p>The details come from my own ledger and the photos are my own.${tn ? ' Tasting notes follow the WSET approach to tasting sake.' : ''}</p>
         <p>Not sure what to pour? <a href="#/quiz">Take the quiz</a>: eight silly questions, then a flavour personality and a few bottles from the log to match it.</p>
       </section>
       <section class="box" id="estimates" aria-labelledby="h-est">

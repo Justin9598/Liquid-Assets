@@ -8,5 +8,6 @@
   "drinks": true,
   "makers": true
  },
- "version": "bbf626370f"
+ "tastingNotes": false,
+ "version": "1036ed09f3"
 }

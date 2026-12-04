@@ -38,6 +38,24 @@ def _load_json(path, default, issues, label, code="W20"):
     return {k: v for k, v in data.items() if not k.startswith("_")}
 
 
+def _settings(content_dir, issues):
+    """content/settings.json. `publishTastingNotes` (default false) turns the owner's Tasting Notes on the drink pages back on."""
+    out = {"publishTastingNotes": False}
+    path = Path(content_dir) / "settings.json"
+    if path.exists():
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError as exc:
+            issues.error("E04", f"content/settings.json is not valid JSON: {exc}")
+            return out
+        if "publishTastingNotes" in data:
+            if not isinstance(data["publishTastingNotes"], bool):
+                issues.error("E04", "content/settings.json: publishTastingNotes must be true or false")
+            else:
+                out["publishTastingNotes"] = data["publishTastingNotes"]
+    return out
+
+
 def _generated(ledger, ledger_path):
     """Timestamp of the ledger's last save (file modification time, UTC), not the build time."""
     try:
@@ -110,7 +128,8 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     (reports_dir / "photo-map.suggested.json").write_text(
         emit_mod.dumps(photos_mod.suggestions_document(suggestions, unmatched)), encoding="utf-8")
 
-    content = {"subcategories": _load_json(content_dir / "subcategories.json", {}, issues, "subcategories.json"),
+    settings = _settings(content_dir, issues)
+    content = {"tasting_public": settings["publishTastingNotes"], "subcategories": _load_json(content_dir / "subcategories.json", {}, issues, "subcategories.json"),
                "glossary": _load_json(content_dir / "glossary.json", {}, issues, "glossary.json"),
                "aliases": _load_json(content_dir / "aliases.json", {}, issues, "aliases.json").get("producers", {}),
                "places": places, "news": news, "quiz": quiz}
@@ -165,6 +184,8 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     checks.check_schema(files, issues)
     private_notes = checks.load_private_notes(ledger_path)          # a deny-list only: never copied into any output
     checks.check_privacy(files, photo_files, pages, issues, notes=private_notes)
+    tasting_terms = checks.load_tasting_terms(ledger_path)                      # a deny-list only: never copied into any output
+    checks.check_tasting_private(files, tasting_terms, settings["publishTastingNotes"], issues)
     checks.check_references(files, expected, issues, docs_dir=None if (check or phase < 2) else docs)
     checks.check_places(files, issues)                               # Plan 19: draft places publish no research (E02)
 
@@ -216,6 +237,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     scanned = 0
     if not check and not issues.errors:
         scanned = checks.scan_published(docs, photo_files, private_notes, issues)
+        checks.scan_docs_for_tasting(docs, tasting_terms, settings["publishTastingNotes"], issues)
         if issues.errors:
             shutil.rmtree(data_dir, ignore_errors=True)         # nothing stays published after a leak
     res.summary["scanned"] = scanned

@@ -25,7 +25,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -64,7 +63,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -102,7 +100,6 @@
   "facts": [
    "Glutinous rice (Nonghyup), rice flour"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/93-hwanggeum-gotgan.webp",
   "label": "img/labels/93-hwanggeum-gotgan.webp",
   "profile": {
@@ -139,7 +136,6 @@
    "Polished 60%",
    "Gohyakumangoku 25%, Tsukiakari 75%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/against-the-grain-normat-tokubetsu-junma.webp",
   "label": "img/labels/against-the-grain-normat-tokubetsu-junma.webp",
   "profile": {
@@ -180,7 +176,6 @@
    "Polished 60%",
    "Aiyama"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -217,7 +212,6 @@
    "Polished 40%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -254,7 +248,6 @@
    "Polished 40%",
    "Yamada Nishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -288,7 +281,6 @@
   "added": null,
   "recent": 324,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -329,7 +321,6 @@
    "Polished 70%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/akishika-moto-plus-one-junmai-muroka-nam.webp",
   "label": "img/labels/akishika-moto-plus-one-junmai-muroka-nam.webp",
   "profile": {
@@ -367,7 +358,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/allwright-momo.webp",
   "label": "img/labels/allwright-momo.webp",
   "profile": {
@@ -407,7 +397,6 @@
    "Polished 55%",
    "Kairyo Shinko 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/aramasa-colors-cosmos.webp",
   "label": "img/labels/aramasa-colors-cosmos.webp",
   "profile": {
@@ -444,7 +433,6 @@
    "Single malt",
    "Islay"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ardbeg-smoketrails-cote-rotie-edition.webp",
   "label": "img/labels/ardbeg-smoketrails-cote-rotie-edition.webp",
   "profile": {
@@ -481,7 +469,6 @@
    "Polished 60%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ariiso-akebono-flat.webp",
   "label": "img/labels/ariiso-akebono-flat.webp",
   "profile": {
@@ -518,7 +505,6 @@
    "2020",
    "Wein aus Österreich"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/arndorfer-die-leidenschaft-rot-2020.webp",
   "label": "img/labels/arndorfer-die-leidenschaft-rot-2020.webp",
   "profile": {
@@ -557,7 +543,6 @@
    "Polished 55%",
    "Miyamanishiki, Sakemirai"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/asahitaka-tokusen-honjozo-namazake.webp",
   "label": "img/labels/asahitaka-tokusen-honjozo-namazake.webp",
   "profile": {
@@ -596,7 +581,6 @@
    "Polished 65%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/azumatsuru-minori-kimoto-junmai.webp",
   "label": "img/labels/azumatsuru-minori-kimoto-junmai.webp",
   "profile": {
@@ -635,7 +619,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -672,7 +655,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -708,7 +690,6 @@
   "facts": [
    "Lager"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/carlsberg-smooth-draught.webp",
   "label": "img/labels/carlsberg-smooth-draught.webp",
   "profile": {
@@ -745,7 +726,6 @@
    "2025",
    "Valle de Colchagua"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/casa-silva-merlot-2025.webp",
   "label": "img/labels/casa-silva-merlot-2025.webp",
   "profile": {
@@ -784,7 +764,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/takezumi-bamboo-spring.webp",
   "label": "img/labels/takezumi-bamboo-spring.webp",
   "profile": {
@@ -822,7 +801,6 @@
   "added": null,
   "recent": 315,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/chuai-junmai-ginjo.webp",
   "label": "img/labels/chuai-junmai-ginjo.webp",
   "profile": {
@@ -861,7 +839,6 @@
    "Apple (domestic)",
    "Oak"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/chusa-40.webp",
   "label": "img/labels/chusa-40.webp",
   "profile": {
@@ -895,7 +872,6 @@
   "added": null,
   "recent": 314,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/citrene.webp",
   "label": "img/labels/citrene.webp",
   "profile": {
@@ -932,7 +908,6 @@
    "2023",
    "Wein aus Österreich"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/preisinger-kalkundkiesel-weiss-2023.webp",
   "label": "img/labels/preisinger-kalkundkiesel-weiss-2023.webp",
   "profile": {
@@ -969,7 +944,6 @@
    "Polished 59%",
    "Hitogokochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/daishinshu-chokarakuchi-junmai-ginjo.webp",
   "label": "img/labels/daishinshu-chokarakuchi-junmai-ginjo.webp",
   "profile": {
@@ -1006,7 +980,6 @@
    "Polished 39%",
    "Yamada Nishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -1043,7 +1016,6 @@
    "Polished 39%",
    "Yamada Nishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/dassai-39-junmai-daiginjo-enshin-bunri.webp",
   "label": "img/labels/dassai-39-junmai-daiginjo-enshin-bunri.webp",
   "profile": {
@@ -1080,7 +1052,6 @@
    "Polished 45%",
    "Yamada Nishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/dassai-45-junmai-daiginjo.webp",
   "label": "img/labels/dassai-45-junmai-daiginjo.webp",
   "profile": {
@@ -1118,7 +1089,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/dassai-blue-type-50-junmai-daiginjo.webp",
   "label": "img/labels/dassai-blue-type-50-junmai-daiginjo.webp",
   "profile": {
@@ -1155,7 +1125,6 @@
    "Polished 47%",
    "Yamadanishiki"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/date-seven-season-2-episode-2.webp",
   "label": "img/labels/date-seven-season-2-episode-2.webp",
   "profile": {
@@ -1192,7 +1161,6 @@
    "Polished 50%",
    "Gin no Iroha (koji), Kura no Hana (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/date-seven-season-2-episode-5-koganesawa.webp",
   "label": "img/labels/date-seven-season-2-episode-5-koganesawa.webp",
   "profile": {
@@ -1229,7 +1197,6 @@
    "Polished 50%",
    "Gin no Iroha (koji), Kura no Hana (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/date-seven-season-2-episode-5-yamawa.webp",
   "label": "img/labels/date-seven-season-2-episode-5-yamawa.webp",
   "profile": {
@@ -1266,7 +1233,6 @@
    "Polished 55%",
    "Hanafubuki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -1303,7 +1269,6 @@
    "2023",
    "Macedon Ranges"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/defialy-candlebark-hill-pinot-noir-2023.webp",
   "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp",
   "profile": {
@@ -1340,7 +1305,6 @@
    "2023",
    "Vin de France"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/domaine-la-boheme-gm-2023.webp",
   "label": "img/labels/domaine-la-boheme-gm-2023.webp",
   "profile": {
@@ -1381,7 +1345,6 @@
    "Polished 50%",
    "Dewasansan"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -1418,7 +1381,6 @@
    "Polished 50%",
    "Wakamizu"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -1455,7 +1417,6 @@
    "Polished 55%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/eikun-murasaki-no-eikun-junmai-ginjo.webp",
   "label": "img/labels/eikun-murasaki-no-eikun-junmai-ginjo.webp",
   "profile": {
@@ -1495,7 +1456,6 @@
    "Polished 49%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/endo-daiginjo.webp",
   "label": "img/labels/endo-daiginjo.webp",
   "profile": {
@@ -1533,7 +1493,6 @@
   "facts": [
    "Sparkling"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/fermenteria-sparkling.webp",
   "label": "img/labels/fermenteria-sparkling.webp",
   "profile": {
@@ -1571,7 +1530,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/fermenteria-yeastology-philly-sour.webp",
   "label": "img/labels/fermenteria-yeastology-philly-sour.webp",
   "profile": {
@@ -1605,7 +1563,6 @@
   "added": null,
   "recent": 41,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/fijian-sea-snake-contemporary-gin.webp",
   "label": "img/labels/fijian-sea-snake-contemporary-gin.webp",
   "profile": {
@@ -1643,7 +1600,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/umifudo-sea-food.webp",
   "label": null,
   "profile": {
@@ -1683,7 +1639,6 @@
    "Polished 60%",
    "Hattanso (Takamiya, Akitakata, Hiroshima) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp",
   "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp",
   "profile": {
@@ -1720,7 +1675,6 @@
    "Polished 70%",
    "Kinuhikari"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -1757,7 +1711,6 @@
   "added": null,
   "recent": 44,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/gakki-masamune-junjo.webp",
   "label": "img/labels/gakki-masamune-junjo.webp",
   "profile": {
@@ -1794,7 +1747,6 @@
    "Polished 60%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/gangi-another-omachi.webp",
   "label": "img/labels/gangi-another-omachi.webp",
   "profile": {
@@ -1830,7 +1782,6 @@
   "facts": [
    "IPA"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/garage-project-tutaki-haze.webp",
   "label": null,
   "profile": {
@@ -1864,7 +1815,6 @@
   "added": null,
   "recent": 35,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/gardians-riz-fermente-sec.webp",
   "label": "img/labels/gardians-riz-fermente-sec.webp",
   "profile": {
@@ -1905,7 +1855,6 @@
    "Polished 40%",
    "Dewasansan"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/gasanryu-gokugetsu-junmai-daiginjo.webp",
   "label": "img/labels/gasanryu-gokugetsu-junmai-daiginjo.webp",
   "profile": {
@@ -1939,7 +1888,6 @@
   "added": "2026-10-14",
   "recent": 94,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/gekkeikan-argo.webp",
   "label": "img/labels/gekkeikan-argo.webp",
   "profile": {
@@ -1975,7 +1923,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/gekkeikan-daiginjo.webp",
   "label": "img/labels/gekkeikan-daiginjo.webp",
   "profile": {
@@ -2012,7 +1959,6 @@
    "2015",
    "GI Yamanashi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/grace-cabernet-franc-2015.webp",
   "label": "img/labels/grace-cabernet-franc-2015.webp",
   "profile": {
@@ -2046,7 +1992,6 @@
   "added": null,
   "recent": 298,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/hakugakusen-mufu.webp",
   "label": "img/labels/hakugakusen-mufu.webp",
   "profile": {
@@ -2086,7 +2031,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/haccoba-jam-2025by-no4.webp",
   "label": "img/labels/haccoba-jam-2025by-no4.webp",
   "profile": {
@@ -2124,7 +2068,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/haccoba-secret-spring.webp",
   "label": "img/labels/haccoba-secret-spring.webp",
   "profile": {
@@ -2162,7 +2105,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/haccoba-zairai-sea.webp",
   "label": "img/labels/haccoba-zairai-sea.webp",
   "profile": {
@@ -2199,7 +2141,6 @@
    "Polished 60%",
    "Domestic rice"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/jozen-hachimitsu.webp",
   "label": "img/labels/jozen-hachimitsu.webp",
   "profile": {
@@ -2233,7 +2174,6 @@
   "added": "2026-10-21",
   "recent": 66,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/hagi-no-tsuru-betsu-shikomi.webp",
   "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp",
   "profile": {
@@ -2270,7 +2210,6 @@
    "Polished 40%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp",
   "label": "img/labels/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp",
   "profile": {
@@ -2306,7 +2245,6 @@
   "facts": [
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2344,7 +2282,6 @@
   "facts": [
    "Polished 70%"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/hakushika-namachozou.webp",
   "label": "img/labels/hakushika-namachozou.webp",
   "profile": {
@@ -2380,7 +2317,6 @@
   "added": null,
   "recent": 292,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2416,7 +2352,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2453,7 +2388,6 @@
    "Polished 70%",
    "Hakutsuru Nishiki, Nakate Shinsenbon"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2489,7 +2423,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2523,7 +2456,6 @@
   "added": null,
   "recent": 288,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/hamada-ume-liqueur-gold-leaf.webp",
   "label": "img/labels/hamada-ume-liqueur-gold-leaf.webp",
   "profile": {
@@ -2562,7 +2494,6 @@
    "Polished 65%",
    "Nakate Shinsenbon"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2599,7 +2530,6 @@
    "Polished 50%",
    "Gohyakumangoku, Yumenokaori, Himenomochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hanami-roman.webp",
   "label": "img/labels/hanami-roman.webp",
   "profile": {
@@ -2640,7 +2570,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/harada-junmai-daiginjo-muroka-nama-gensh.webp",
   "label": "img/labels/harada-junmai-daiginjo-muroka-nama-gensh.webp",
   "profile": {
@@ -2681,7 +2610,6 @@
    "Polished 55%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/harada.webp",
   "label": "img/labels/harada.webp",
   "profile": {
@@ -2719,7 +2647,6 @@
   "added": null,
   "recent": 283,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -2760,7 +2687,6 @@
    "Polished 60%",
    "Saito no Shizuku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu.webp",
   "label": "img/labels/harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu.webp",
   "profile": {
@@ -2797,7 +2723,6 @@
    "Polished 55%",
    "Yamadanishiki (Tojo, Hyogo)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hatsukame-junmai-ginjo-tojo-yamadanishiki.webp",
   "label": "img/labels/hatsukame-junmai-ginjo-tojo-yamadanishiki.webp",
   "profile": {
@@ -2837,7 +2762,6 @@
   "facts": [
    "Aiyama 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koueigiku-hello-aiyama-muroka-nama-genshu.webp",
   "label": "img/labels/koueigiku-hello-aiyama-muroka-nama-genshu.webp",
   "profile": {
@@ -2878,7 +2802,6 @@
    "Polished 50%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koueigiku-hello-omachi-sumizake.webp",
   "label": "img/labels/koueigiku-hello-omachi-sumizake.webp",
   "profile": {
@@ -2917,7 +2840,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hikomago-hikozon-junmai-ginjo-funakuchishu-nam.webp",
   "label": "img/labels/hikomago-hikozon-junmai-ginjo-funakuchishu-nam.webp",
   "profile": {
@@ -2953,7 +2875,6 @@
   "facts": [
    "Domestic rice 100% (variety not given)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hinemos-crow-persona-5-royal.webp",
   "label": "img/labels/hinemos-crow-persona-5-royal.webp",
   "profile": {
@@ -2989,7 +2910,6 @@
   "facts": [
    "Domestic rice 100% (variety not given)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hinemos-joker-persona-5-royal.webp",
   "label": "img/labels/hinemos-joker-persona-5-royal.webp",
   "profile": {
@@ -3023,7 +2943,6 @@
   "added": null,
   "recent": 16,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/hinemos-mona-persona-5-royal.webp",
   "label": "img/labels/hinemos-mona-persona-5-royal.webp",
   "profile": {
@@ -3057,7 +2976,6 @@
   "added": null,
   "recent": 280,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3096,7 +3014,6 @@
   "facts": [
    "Polished 70%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3132,7 +3049,6 @@
   "facts": [
    "Domestic rice 100% (variety not given)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hinemos-violet-persona-5-royal.webp",
   "label": "img/labels/hinemos-violet-persona-5-royal.webp",
   "profile": {
@@ -3170,7 +3086,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3208,7 +3123,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3246,7 +3160,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3283,7 +3196,6 @@
    "Polished 55%",
    "Yume no Kaori"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hirotogawa-tokubetsu-junmai.webp",
   "label": "img/labels/hirotogawa-tokubetsu-junmai.webp",
   "profile": {
@@ -3320,7 +3232,6 @@
    "Polished 60%",
    "Hitomebore"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hitakami-chokarakuchi-junmai.webp",
   "label": "img/labels/hitakami-chokarakuchi-junmai.webp",
   "profile": {
@@ -3360,7 +3271,6 @@
    "Polished 50%",
    "Yamadanishiki (Hyogo) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hitakami-aquarium-in-winter.webp",
   "label": "img/labels/hitakami-aquarium-in-winter.webp",
   "profile": {
@@ -3400,7 +3310,6 @@
    "Polished 45%",
    "Aizu-grown rice 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hito-roman.webp",
   "label": "img/labels/hito-roman.webp",
   "profile": {
@@ -3437,7 +3346,6 @@
    "Polished 55%",
    "Yamadanishiki (koji), Gohyakumangoku (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/houou-biden-tsurugi-karakuchi-junmai.webp",
   "label": "img/labels/houou-biden-tsurugi-karakuchi-junmai.webp",
   "profile": {
@@ -3471,7 +3379,6 @@
   "added": null,
   "recent": 270,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/hououbiden-mikumari-junmai-daiginjo.webp",
   "label": null,
   "profile": {
@@ -3508,7 +3415,6 @@
    "Barley",
    "Nuruk"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/hwanggeumbori-jeungryuju-17.webp",
   "label": "img/labels/hwanggeumbori-jeungryuju-17.webp",
   "profile": {
@@ -3544,7 +3450,6 @@
   "facts": [
    "Polished 59%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3583,7 +3488,6 @@
   "facts": [
    "Doburoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ichigoya-hana-strawberry-doburoku.webp",
   "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp",
   "profile": {
@@ -3620,7 +3524,6 @@
    "Polished 40%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3659,7 +3562,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ine-to-agave-hanakaze.webp",
   "label": "img/labels/ine-to-agave-hanakaze.webp",
   "profile": {
@@ -3697,7 +3599,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ine-to-nihoncha.webp",
   "label": "img/labels/ine-to-nihoncha.webp",
   "profile": {
@@ -3733,7 +3634,6 @@
   "facts": [
    "IPA"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3772,7 +3672,6 @@
   "facts": [
    "Glutinous rice (Jeju), rice"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/isibo-wonju.webp",
   "label": "img/labels/isibo-wonju.webp",
   "profile": {
@@ -3809,7 +3708,6 @@
    "Polished 40%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3846,7 +3744,6 @@
    "Polished 47%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3887,7 +3784,6 @@
    "Polished 67%",
    "Yume no Kaori 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/isshou-seishun-shinshu-origarami-honnama.webp",
   "label": "img/labels/isshou-seishun-shinshu-origarami-honnama.webp",
   "profile": {
@@ -3927,7 +3823,6 @@
    "Polished 80%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -3967,7 +3862,6 @@
   "facts": [
    "Polished 55%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/izumibashi-shiboritate.webp",
   "label": "img/labels/izumibashi-shiboritate.webp",
   "profile": {
@@ -4006,7 +3900,6 @@
    "Polished 65%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/izumibashi-aki-tombo-omachi-kimoto-junmai.webp",
   "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp",
   "profile": {
@@ -4040,7 +3933,6 @@
   "facts": [
    "Stout/Porter"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/jeju-beer-barrel-series-blueberry-stout.webp",
   "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp",
   "profile": {
@@ -4077,7 +3969,6 @@
    "Polished 70%",
    "Yume no Kaori (Fukushima) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/jinya-junmai-akiagari.webp",
   "label": "img/labels/jinya-junmai-akiagari.webp",
   "profile": {
@@ -4117,7 +4008,6 @@
    "Polished 59%",
    "Shinkoshu No.557 (Yumeminishiki)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/jukyu-gattolibero-557-white-cat.webp",
   "label": "img/labels/jukyu-gattolibero-557-white-cat.webp",
   "profile": {
@@ -4157,7 +4047,6 @@
    "Polished 40%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/jukyu-hirvi-19.webp",
   "label": "img/labels/jukyu-hirvi-19.webp",
   "profile": {
@@ -4196,7 +4085,6 @@
    "Polished 50%",
    "Hyogo Yumenishiki (Kasai-grown) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/junsei-jd.webp",
   "label": "img/labels/junsei-jd.webp",
   "profile": {
@@ -4236,7 +4124,6 @@
    "Polished 60%",
    "Yumenishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -4272,7 +4159,6 @@
   "added": null,
   "recent": 255,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -4308,7 +4194,6 @@
   "facts": [
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagatobi-junmai-daiginjo.webp",
   "label": "img/labels/kagatobi-junmai-daiginjo.webp",
   "profile": {
@@ -4347,7 +4232,6 @@
    "Polished 50%",
    "Yamadanishiki (Taka, Hyogo) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagatobi-junmai-daiginjo-gokujo-genshu.webp",
   "label": "img/labels/kagatobi-junmai-daiginjo-gokujo-genshu.webp",
   "profile": {
@@ -4388,7 +4272,6 @@
    "Polished 35%",
    "Omachi 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagura-hae.webp",
   "label": "img/labels/kagura-hae.webp",
   "profile": {
@@ -4425,7 +4308,6 @@
    "Sake (made in Kyoto) with kabosu juice",
    "Kabosu juice (Oita); sansho; sugar"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagura-mitsugo-kabosu-japanese-pepper.webp",
   "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp",
   "profile": {
@@ -4466,7 +4348,6 @@
    "Polished 60%",
    "Nojoho (Hyogo-grown) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagura-nojoho-junmai-ginjo.webp",
   "label": "img/labels/kagura-nojoho-junmai-ginjo.webp",
   "profile": {
@@ -4502,7 +4383,6 @@
   "added": null,
   "recent": 251,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagura-sparkling.webp",
   "label": "img/labels/kagura-sparkling.webp",
   "profile": {
@@ -4542,7 +4422,6 @@
    "Polished 35%",
    "Iwai 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kagura-shiro-junmai-daiginjo-ikkabi.webp",
   "label": "img/labels/kagura-shiro-junmai-daiginjo-ikkabi.webp",
   "profile": {
@@ -4579,7 +4458,6 @@
    "Polished 55%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -4619,7 +4497,6 @@
    "Polished 50%",
    "Hattannishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
   "label": "img/labels/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
   "profile": {
@@ -4655,7 +4532,6 @@
   "facts": [
    "Polished 70%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -4696,7 +4572,6 @@
    "Polished 50%",
    "Yamadanishiki & Akaiwa Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kankiku-seijitsu-special-yell-junmai-daiginjo.webp",
   "label": "img/labels/kankiku-seijitsu-special-yell-junmai-daiginjo.webp",
   "profile": {
@@ -4734,7 +4609,6 @@
   "facts": [
    "Polished 85%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kaoruyama.webp",
   "label": "img/labels/kaoruyama.webp",
   "profile": {
@@ -4773,7 +4647,6 @@
    "Polished 60%",
    "Miyamanishiki & Akinosei"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -4809,7 +4682,6 @@
   "facts": [
    "Single cask"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kavalan-distillery-reserve-peated-single-cask-strength.webp",
   "label": "img/labels/kavalan-distillery-reserve-peated-single-cask-strength.webp",
   "profile": {
@@ -4847,7 +4719,6 @@
   "facts": [
    "Kavalan single malt whisky"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kavalan-dry-single-malt-highball.webp",
   "label": "img/labels/kavalan-dry-single-malt-highball.webp",
   "profile": {
@@ -4885,7 +4756,6 @@
   "facts": [
    "Kavalan Classic Single Malt whisky"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kavalan-highball-whisky-soda.webp",
   "label": "img/labels/kavalan-highball-whisky-soda.webp",
   "profile": {
@@ -4924,7 +4794,6 @@
    "Polished 45%",
    "Gin no Yume"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -4961,7 +4830,6 @@
    "Polished 50%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kenkonichi-junmai-ginjo-tejikuri.webp",
   "label": "img/labels/kenkonichi-junmai-ginjo-tejikuri.webp",
   "profile": {
@@ -5000,7 +4868,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
   "label": "img/labels/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
   "profile": {
@@ -5037,7 +4904,6 @@
    "Polished 55%",
    "Sasanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kenkonichi-tokubetsu-junmai-sasanishiki.webp",
   "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp",
   "profile": {
@@ -5073,7 +4939,6 @@
   "facts": [
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kid-natsu-no-hayate-junmai-ginjo.webp",
   "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp",
   "profile": {
@@ -5112,7 +4977,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kid-shibatas-junmai-daiginjo-be-fresh.webp",
   "label": "img/labels/kid-shibatas-junmai-daiginjo-be-fresh.webp",
   "profile": {
@@ -5151,7 +5015,6 @@
   "facts": [
    "Hopped"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5188,7 +5051,6 @@
    "Polished 59%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kiku-masamune-hoken-junmai-ginjo.webp",
   "label": "img/labels/kiku-masamune-hoken-junmai-ginjo.webp",
   "profile": {
@@ -5222,7 +5084,6 @@
   "added": null,
   "recent": 240,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5258,7 +5119,6 @@
   "facts": [
    "Polished 40%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5295,7 +5155,6 @@
    "Polished 60%",
    "Ginginga"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5332,7 +5191,6 @@
    "Polished 50%",
    "Gin Otome"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5368,7 +5226,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kikunotsukasa-winter.webp",
   "label": null,
   "profile": {
@@ -5404,7 +5261,6 @@
   "facts": [
    "Polished 80%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kinoene-junmai-umakara-migaki-hachiwari.webp",
   "label": "img/labels/kinoene-junmai-umakara-migaki-hachiwari.webp",
   "profile": {
@@ -5443,7 +5299,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kirei-mannen-junmai-daiginjo-nama-genshu.webp",
   "label": "img/labels/kirei-mannen-junmai-daiginjo-nama-genshu.webp",
   "profile": {
@@ -5478,7 +5333,6 @@
    "Polished 45%",
    "Gohyakumangoku (Okuaga, Niigata)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kirinzan-nagareboshi-junmai-daiginjo.webp",
   "label": "img/labels/kirinzan-nagareboshi-junmai-daiginjo.webp",
   "profile": {
@@ -5519,7 +5373,6 @@
    "Polished 60%",
    "Yume no Kaori, Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
   "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
   "profile": {
@@ -5555,7 +5408,6 @@
   "facts": [
    "Polished 55%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5592,7 +5444,6 @@
    "Polished 60%",
    "Domestic rice"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/jozen-kiwi-yurai-kobo.webp",
   "label": "img/labels/jozen-kiwi-yurai-kobo.webp",
   "profile": {
@@ -5630,7 +5481,6 @@
   "facts": [
    "Hitomebore"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koganesawa-hitomebore-brut.webp",
   "label": "img/labels/koganesawa-hitomebore-brut.webp",
   "profile": {
@@ -5672,7 +5522,6 @@
    "Polished 60%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koikuma-bear-no-24-and-bear-no-25-kimoto-junma.webp",
   "label": "img/labels/koikuma-bear-no-24-and-bear-no-25-kimoto-junma.webp",
   "profile": {
@@ -5709,7 +5558,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -5746,7 +5594,6 @@
    "Polished 55%",
    "Kitashizuku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kokushimuso-junmai-ginjo-kitashizuku.webp",
   "label": "img/labels/kokushimuso-junmai-ginjo-kitashizuku.webp",
   "profile": {
@@ -5786,7 +5633,6 @@
    "Polished 70%",
    "Gohyakumangoku & Wakamizu"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/komesou-brocken-splash-junmai-muroka-genshu.webp",
   "label": "img/labels/komesou-brocken-splash-junmai-muroka-genshu.webp",
   "profile": {
@@ -5823,7 +5669,6 @@
    "Polished 55%",
    "Gohyakumangoku + Yamada Nishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp",
   "label": "img/labels/koshi-no-kanbai-junmai-ginjo-sai-mikino-.webp",
   "profile": {
@@ -5863,7 +5708,6 @@
    "Polished 65%",
    "Niigata-grown rice (variety not disclosed); white koji"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koshinohomare-qn-matsuri.webp",
   "label": "img/labels/koshinohomare-qn-matsuri.webp",
   "profile": {
@@ -5903,7 +5747,6 @@
    "Polished 65%",
    "Niigata-grown rice (variety not disclosed)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koshinohomare-qn-miton-junmai-muroka-genshu.webp",
   "label": "img/labels/koshinohomare-qn-miton-junmai-muroka-genshu.webp",
   "profile": {
@@ -5940,7 +5783,6 @@
    "Polished 93%",
    "Shinriki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/koueigiku-gekka-burai.webp",
   "label": "img/labels/koueigiku-gekka-burai.webp",
   "profile": {
@@ -5976,7 +5818,6 @@
   "facts": [
    "Wheat"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kronenbourg-1664-blanc.webp",
   "label": "img/labels/kronenbourg-1664-blanc.webp",
   "profile": {
@@ -6013,7 +5854,6 @@
    "Polished 50%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -6050,7 +5890,6 @@
    "Polished 55%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kubota-senju-ginjo.webp",
   "label": "img/labels/kubota-senju-ginjo.webp",
   "profile": {
@@ -6087,7 +5926,6 @@
    "Polished 48%",
    "Dewa no Sato 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kudoki-jozu-juicy-karakuchi-kai.webp",
   "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp",
   "profile": {
@@ -6128,7 +5966,6 @@
    "Polished 80%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp",
   "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp",
   "profile": {
@@ -6165,7 +6002,6 @@
    "Barley",
    "Black"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kujira-no-kuromugi.webp",
   "label": "img/labels/kujira-no-kuromugi.webp",
   "profile": {
@@ -6202,7 +6038,6 @@
    "Polished 67%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/kyo-no-haru-houryou-karakuchi-junmai.webp",
   "label": "img/labels/kyo-no-haru-houryou-karakuchi-junmai.webp",
   "profile": {
@@ -6238,7 +6073,6 @@
   "facts": [
    "Lager"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/leyd-marzen.webp",
   "label": null,
   "profile": {
@@ -6278,7 +6112,6 @@
    "Polished 55%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/machida-jungin-55-omachi.webp",
   "label": "img/labels/machida-jungin-55-omachi.webp",
   "profile": {
@@ -6318,7 +6151,6 @@
    "Polished 55%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/machida-tokubetsu-junmai-55-gohyakumangoku.webp",
   "label": "img/labels/machida-tokubetsu-junmai-55-gohyakumangoku.webp",
   "profile": {
@@ -6355,7 +6187,6 @@
    "Polished 55%",
    "Yamada Nishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/machida-55.webp",
   "label": "img/labels/machida-55.webp",
   "profile": {
@@ -6392,7 +6223,6 @@
   "added": null,
   "recent": 220,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/makihata-bambino.webp",
   "label": "img/labels/makihata-bambino.webp",
   "profile": {
@@ -6430,7 +6260,6 @@
   "facts": [
    "Glutinous rice, rice, buckwheat"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mangwoo-yakbang-memilbogam.webp",
   "label": "img/labels/mangwoo-yakbang-memilbogam.webp",
   "profile": {
@@ -6470,7 +6299,6 @@
    "Polished 45%",
    "Kamenoo"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp",
   "label": "img/labels/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp",
   "profile": {
@@ -6509,7 +6337,6 @@
    "Polished 50%",
    "Akita Sake Komachi 84%, Yamadanishiki 16%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mansakunohana-summer-snowman-junmai-ginjo.webp",
   "label": "img/labels/mansakunohana-summer-snowman-junmai-ginjo.webp",
   "profile": {
@@ -6548,7 +6375,6 @@
    "Polished 60%",
    "Gunma Hitomebore"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/meiho-akagi-junmai-ginjo-nama.webp",
   "label": "img/labels/meiho-akagi-junmai-ginjo-nama.webp",
   "profile": {
@@ -6585,7 +6411,6 @@
    "Polished 55%",
    "Suisei"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/michizakura-junmai-ginjo-suisei-55.webp",
   "label": "img/labels/michizakura-junmai-ginjo-suisei-55.webp",
   "profile": {
@@ -6622,7 +6447,6 @@
    "Polished 50%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -6661,7 +6485,6 @@
   "facts": [
    "Sankei Nishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -6702,7 +6525,6 @@
   "facts": [
    "Miyamanishiki (koji, Suwa-contracted) & Nagano rice blend (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mikotsuru-junmai-muroka-nama-genshu-origarami.webp",
   "label": "img/labels/mikotsuru-junmai-muroka-nama-genshu-origarami.webp",
   "profile": {
@@ -6736,7 +6558,6 @@
   "added": null,
   "recent": 213,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -6775,7 +6596,6 @@
    "Polished 60%",
    "Yamada Nishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mimurosugi-dio-abita.webp",
   "label": "img/labels/mimurosugi-dio-abita.webp",
   "profile": {
@@ -6812,7 +6632,6 @@
    "Polished 35%",
    "Yamadanishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mimurosugi-roman-junmai-daiginjo-35.webp",
   "label": "img/labels/mimurosugi-roman-junmai-daiginjo-35.webp",
   "profile": {
@@ -6849,7 +6668,6 @@
    "Wheat",
    "Weizen yeast"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/minoh-hoppy-weizen.webp",
   "label": null,
   "profile": {
@@ -6887,7 +6705,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -6928,7 +6745,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp",
   "label": "img/labels/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp",
   "profile": {
@@ -6964,7 +6780,6 @@
   "added": null,
   "recent": 20,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-artist-series-dessert-sake-2022.webp",
   "label": "img/labels/mizubasho-artist-series-dessert-sake-2022.webp",
   "profile": {
@@ -7000,7 +6815,6 @@
   "added": null,
   "recent": 209,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-artist-series-floral-sparkling-2023.webp",
   "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp",
   "profile": {
@@ -7036,7 +6850,6 @@
   "facts": [
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7073,7 +6886,6 @@
    "Polished 35%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-junmai-daiginjo-premium.webp",
   "label": "img/labels/mizubasho-junmai-daiginjo-premium.webp",
   "profile": {
@@ -7112,7 +6924,6 @@
    "Polished 60%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-junmai-ginjo-sparkling-dry.webp",
   "label": "img/labels/mizubasho-junmai-ginjo-sparkling-dry.webp",
   "profile": {
@@ -7151,7 +6962,6 @@
    "Polished 60%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mizubasho-natsusake-junmai-ginjo-origarami-namachozo.webp",
   "label": "img/labels/mizubasho-natsusake-junmai-ginjo-origarami-namachozo.webp",
   "profile": {
@@ -7191,7 +7001,6 @@
    "Rice",
    "Yuja juice (Goheung) 3.048%, honey"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/moonlight-yuja.webp",
   "label": "img/labels/moonlight-yuja.webp",
   "profile": {
@@ -7230,7 +7039,6 @@
    "Polished 55%",
    "Hitachinishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/morishima-hitachinishiki.webp",
   "label": "img/labels/morishima-hitachinishiki.webp",
   "profile": {
@@ -7267,7 +7075,6 @@
    "Polished 60%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/mozu-junmai-ginjo.webp",
   "label": "img/labels/mozu-junmai-ginjo.webp",
   "profile": {
@@ -7303,7 +7110,6 @@
   "facts": [
    "Japonica"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7341,7 +7147,6 @@
   "facts": [
    "ST25 (Vietnamese)"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7377,7 +7182,6 @@
   "facts": [
    "ST25 (Vietnamese)"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7414,7 +7218,6 @@
    "Polished 35%",
    "Yamadanishiki (Tojo, special grade) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-the-nabeshima-junmai-daiginjo.webp",
   "label": "img/labels/nabeshima-the-nabeshima-junmai-daiginjo.webp",
   "profile": {
@@ -7454,7 +7257,6 @@
    "Polished 50%",
    "Tajima Gouriki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-blossoms-moon.webp",
   "label": "img/labels/nabeshima-blossoms-moon.webp",
   "profile": {
@@ -7490,7 +7292,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-harvest-moon-classic.webp",
   "label": "img/labels/nabeshima-harvest-moon-classic.webp",
   "profile": {
@@ -7527,7 +7328,6 @@
    "Polished 40%",
    "Aiyama"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-junmai-daiginjo-aiyama.webp",
   "label": "img/labels/nabeshima-junmai-daiginjo-aiyama.webp",
   "profile": {
@@ -7566,7 +7366,6 @@
    "Polished 50%",
    "Omachi (Akaiwa) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-junmai-ginjo-akaiwa-omachi.webp",
   "label": "img/labels/nabeshima-junmai-ginjo-akaiwa-omachi.webp",
   "profile": {
@@ -7605,7 +7404,6 @@
    "Polished 50%",
    "Gohyakumangoku 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-junmai-ginjo-gohyakumangoku.webp",
   "label": "img/labels/nabeshima-junmai-ginjo-gohyakumangoku.webp",
   "profile": {
@@ -7641,7 +7439,6 @@
   "facts": [
    "Polished 55%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nabeshima-tokubetsu-junmai.webp",
   "label": "img/labels/nabeshima-tokubetsu-junmai.webp",
   "profile": {
@@ -7678,7 +7475,6 @@
    "Polished 55%",
    "Gin Otome"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nanbubijin-junmaiginjo-princess-michiko.webp",
   "label": "img/labels/nanbubijin-junmaiginjo-princess-michiko.webp",
   "profile": {
@@ -7715,7 +7511,6 @@
   "added": null,
   "recent": 197,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7752,7 +7547,6 @@
    "Saison",
    "Saison yeast"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nara-eighty-eight.webp",
   "label": null,
   "profile": {
@@ -7792,7 +7586,6 @@
    "Polished 58%",
    "Oseto"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7828,7 +7621,6 @@
   "facts": [
    "Lager"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/nasu-kohgen-ai.webp",
   "label": null,
   "profile": {
@@ -7865,7 +7657,6 @@
    "Polished 60%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/natsu-odayaka.webp",
   "label": "img/labels/natsu-odayaka.webp",
   "profile": {
@@ -7901,7 +7692,6 @@
   "facts": [
    "Polished 75%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -7942,7 +7732,6 @@
   "facts": [
    "Gohyakumangoku (koji), Toyonishiki (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/niida-shizenshu-melon-333.webp",
   "label": "img/labels/niida-shizenshu-melon-333.webp",
   "profile": {
@@ -7980,7 +7769,6 @@
   "facts": [
    "Polished 85%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -8019,7 +7807,6 @@
   "facts": [
    "Gohyakumangoku 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/noguchi-naohiko-natsu-no-namazake-2026.webp",
   "label": "img/labels/noguchi-naohiko-natsu-no-namazake-2026.webp",
   "profile": {
@@ -8060,7 +7847,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/noguchi-naohiko-sake-institute.webp",
   "label": "img/labels/noguchi-naohiko-sake-institute.webp",
   "profile": {
@@ -8097,7 +7883,6 @@
    "2016",
    "Nagano"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/obuse-clos-de-cacteau-chardonnay-2016.webp",
   "label": "img/labels/obuse-clos-de-cacteau-chardonnay-2016.webp",
   "profile": {
@@ -8134,7 +7919,6 @@
    "Polished 59%",
    "Miyama Nishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/obuse-jamais-deux-sans-toi.webp",
   "label": "img/labels/obuse-jamais-deux-sans-toi.webp",
   "profile": {
@@ -8171,7 +7955,6 @@
    "Polished 59%",
    "Miyama Nishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/obuse-numero-six.webp",
   "label": "img/labels/obuse-numero-six.webp",
   "profile": {
@@ -8208,7 +7991,6 @@
    "2016",
    "Nagano"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/obuse-ordinaire-sauvignon-blanc-2016.webp",
   "label": "img/labels/obuse-ordinaire-sauvignon-blanc-2016.webp",
   "profile": {
@@ -8245,7 +8027,6 @@
    "Polished 59%",
    "Miyama Nishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/obuse-trois.webp",
   "label": "img/labels/obuse-trois.webp",
   "profile": {
@@ -8283,7 +8064,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/odayaka-30th.webp",
   "label": "img/labels/odayaka-30th.webp",
   "profile": {
@@ -8319,7 +8099,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/odayaka-junmai-ginjo.webp",
   "label": "img/labels/odayaka-junmai-ginjo.webp",
   "profile": {
@@ -8356,7 +8135,6 @@
   "added": null,
   "recent": 185,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/odayaka-junmai-ginjo-usunigori-nama.webp",
   "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp",
   "profile": {
@@ -8394,7 +8172,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/odayaka-kimoto-junmai-daiginjo.webp",
   "label": "img/labels/odayaka-kimoto-junmai-daiginjo.webp",
   "profile": {
@@ -8432,7 +8209,6 @@
   "facts": [
    "Polished 85%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/odayaka-sparkling.webp",
   "label": "img/labels/odayaka-sparkling.webp",
   "profile": {
@@ -8470,7 +8246,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/okuharima-harumachikogarete.webp",
   "label": "img/labels/okuharima-harumachikogarete.webp",
   "profile": {
@@ -8509,7 +8284,6 @@
    "Polished 70%",
    "Hinohikari"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/okura-junmai-namazake.webp",
   "label": "img/labels/okura-junmai-namazake.webp",
   "profile": {
@@ -8551,7 +8325,6 @@
    "Polished 70%",
    "Hinohikari"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ookura-hinohikari-yamahai-junmai-jikagumi.webp",
   "label": "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp",
   "profile": {
@@ -8589,7 +8362,6 @@
   "facts": [
    "Doburoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/oriental-whey.webp",
   "label": "img/labels/oriental-whey.webp",
   "profile": {
@@ -8625,7 +8397,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/oze-no-yukidoke-junmai-daiginjo-halloween.webp",
   "label": "img/labels/oze-no-yukidoke-junmai-daiginjo-halloween.webp",
   "profile": {
@@ -8663,7 +8434,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/librom-pear-craft-sake.webp",
   "label": "img/labels/librom-pear-craft-sake.webp",
   "profile": {
@@ -8700,7 +8470,6 @@
    "2025",
    "Vin de France"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/pierre-jean-colombard-chardonnay-2025.webp",
   "label": "img/labels/pierre-jean-colombard-chardonnay-2025.webp",
   "profile": {
@@ -8734,7 +8503,6 @@
   "added": null,
   "recent": 42,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/rachelle-the-rabbit-chrysanthemum-mead.webp",
   "label": "img/labels/rachelle-the-rabbit-chrysanthemum-mead.webp",
   "profile": {
@@ -8772,7 +8540,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/raikyo-phoenix-dancong-oolong-craft-sake.webp",
   "label": "img/labels/raikyo-phoenix-dancong-oolong-craft-sake.webp",
   "profile": {
@@ -8810,7 +8577,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/raizin-heart-rock-phoenix-dancong-oolong.webp",
   "label": "img/labels/raizin-heart-rock-phoenix-dancong-oolong.webp",
   "profile": {
@@ -8847,7 +8613,6 @@
    "Polished 55%",
    "Hanasomoi (Aomori) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/rokkon-junmai-ginjo-sapphire.webp",
   "label": "img/labels/rokkon-junmai-ginjo-sapphire.webp",
   "profile": {
@@ -8884,7 +8649,6 @@
    "Polished 55%",
    "Gohyakumangoku, Yumenokaori, Himenomochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/roman-jg.webp",
   "label": "img/labels/roman-jg.webp",
   "profile": {
@@ -8921,7 +8685,6 @@
    "Polished 45%",
    "Gohyakumangoku, Takanemimori, Himenomochi"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -8957,7 +8720,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/ryujin-dragon-god-junmai-daiginjo-namazume.webp",
   "label": "img/labels/ryujin-dragon-god-junmai-daiginjo-namazume.webp",
   "profile": {
@@ -8994,7 +8756,6 @@
    "2025",
    "Wine of Chile"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/santa-helena-varietal-cabernet-sauvignon-2025.webp",
   "label": "img/labels/santa-helena-varietal-cabernet-sauvignon-2025.webp",
   "profile": {
@@ -9031,7 +8792,6 @@
    "Polished 50%",
    "Yamadanishiki (koji), Omachi (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sara-junmai-ginjo.webp",
   "label": "img/labels/sara-junmai-ginjo.webp",
   "profile": {
@@ -9071,7 +8831,6 @@
    "Polished 40%",
    "Hitogokochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sawahime-daiginjo-tobingakoi-origarami-nama.webp",
   "label": "img/labels/sawahime-daiginjo-tobingakoi-origarami-nama.webp",
   "profile": {
@@ -9108,7 +8867,6 @@
    "Polished 50%",
    "Hitogokochi"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -9149,7 +8907,6 @@
    "Polished 65%",
    "Hitomebore"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
   "label": "img/labels/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
   "profile": {
@@ -9186,7 +8943,6 @@
    "Polished 60%",
    "Hitogokochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sawanohana-sasara-super-dry-junmai-ginjo.webp",
   "label": "img/labels/sawanohana-sasara-super-dry-junmai-ginjo.webp",
   "profile": {
@@ -9223,7 +8979,6 @@
    "Polished 50%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/seikoh-junmai-ginjo-omachi.webp",
   "label": "img/labels/seikoh-junmai-ginjo-omachi.webp",
   "profile": {
@@ -9259,7 +9014,6 @@
   "facts": [
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/setoichi-kakupi-junmai-ginjo-omachi.webp",
   "label": "img/labels/setoichi-kakupi-junmai-ginjo-omachi.webp",
   "profile": {
@@ -9296,7 +9050,6 @@
    "Polished 60%",
    "Yumenoka"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -9334,7 +9087,6 @@
    "Polished 60%",
    "Yuinoka"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/shichifukujin-super-dry-junmai.webp",
   "label": "img/labels/shichifukujin-super-dry-junmai.webp",
   "profile": {
@@ -9375,7 +9127,6 @@
    "Polished 65%",
    "Aizan"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/shinomine-aiyama-junmai-murokanamagenshu.webp",
   "label": "img/labels/shinomine-aiyama-junmai-murokanamagenshu.webp",
   "profile": {
@@ -9412,7 +9163,6 @@
    "Polished 60%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/shizenango-bio-tokubetsu-junmai.webp",
   "label": "img/labels/shizenango-bio-tokubetsu-junmai.webp",
   "profile": {
@@ -9449,7 +9199,6 @@
    "Polished 40%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sokuu-junmai-daiginjo-yamadanishiki.webp",
   "label": "img/labels/sokuu-junmai-daiginjo-yamadanishiki.webp",
   "profile": {
@@ -9486,7 +9235,6 @@
    "Polished 55%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sokuu-junmai-ginjoshu-yamadanishiki.webp",
   "label": "img/labels/sokuu-junmai-ginjoshu-yamadanishiki.webp",
   "profile": {
@@ -9523,7 +9271,6 @@
    "Polished 60%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sokuu-junmai-miyamanishiki.webp",
   "label": "img/labels/sokuu-junmai-miyamanishiki.webp",
   "profile": {
@@ -9564,7 +9311,6 @@
    "Polished 40%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-junmai-daiginjo-yamadanishiki-40.webp",
   "label": null,
   "profile": {
@@ -9605,7 +9351,6 @@
    "Polished 40%",
    "Yamada Nishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-flying.webp",
   "label": "img/labels/sugata-flying.webp",
   "profile": {
@@ -9646,7 +9391,6 @@
    "Polished 55%",
    "Aiyama"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-aiyama.webp",
   "label": "img/labels/sugata-aiyama.webp",
   "profile": {
@@ -9687,7 +9431,6 @@
    "Polished 55%",
    "Hitogokochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-hitogokochi.webp",
   "label": "img/labels/sugata-hitogokochi.webp",
   "profile": {
@@ -9728,7 +9471,6 @@
    "Polished 55%",
    "Kitashizuku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-kitashizuku.webp",
   "label": "img/labels/sugata-kitashizuku.webp",
   "profile": {
@@ -9770,7 +9512,6 @@
    "Polished 55%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-omachi.webp",
   "label": "img/labels/sugata-omachi.webp",
   "profile": {
@@ -9811,7 +9552,6 @@
    "Polished 55%",
    "Yumesasara"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/sugata-yumesasara.webp",
   "label": "img/labels/sugata-yumesasara.webp",
   "profile": {
@@ -9850,7 +9590,6 @@
   "facts": [
    "Polished 55%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -9887,7 +9626,6 @@
    "Polished 40%",
    "Hattannishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/suigei-junmai-daiginjo-joh.webp",
   "label": "img/labels/suigei-junmai-daiginjo-joh.webp",
   "profile": {
@@ -9928,7 +9666,6 @@
    "Polished 50%",
    "Akita Sake Komachi"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -9964,7 +9701,6 @@
   "facts": [
    "Suntory Kakubin whisky"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/suntory-kakubin-highball.webp",
   "label": "img/labels/suntory-kakubin-highball.webp",
   "profile": {
@@ -10000,7 +9736,6 @@
   "facts": [
    "Blended"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/suntory-world-whisky-ao.webp",
   "label": "img/labels/suntory-world-whisky-ao.webp",
   "profile": {
@@ -10041,7 +9776,6 @@
    "Polished 60%",
    "Yamadanishiki (Koji) & Hattannishiki (Kakemai)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/suppin-rumiko-no-sake-muroka-nama-genshu-no-6.webp",
   "label": "img/labels/suppin-rumiko-no-sake-muroka-nama-genshu-no-6.webp",
   "profile": {
@@ -10077,7 +9811,6 @@
   "facts": [
    "Pale Ale"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/swanlake-amber-swan-ale.webp",
   "label": null,
   "profile": {
@@ -10113,7 +9846,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/taiheikai-junmai-ginjo-bin-gakoi.webp",
   "label": "img/labels/taiheikai-junmai-ginjo-bin-gakoi.webp",
   "profile": {
@@ -10151,7 +9883,6 @@
   "facts": [
    "Polished 55%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/taiheikai-mukaatsu-junmai-ginjo-nama.webp",
   "label": "img/labels/taiheikai-mukaatsu-junmai-ginjo-nama.webp",
   "profile": {
@@ -10189,7 +9920,6 @@
   "facts": [
    "Wataribune (Tanka Watarabune)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/taiheikai-sparkling.webp",
   "label": "img/labels/taiheikai-sparkling.webp",
   "profile": {
@@ -10226,7 +9956,6 @@
    "Polished 60%",
    "Omachi (Okayama) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/taka-tokubetsu-junmai-fukamari.webp",
   "label": "img/labels/taka-tokubetsu-junmai-fukamari.webp",
   "profile": {
@@ -10266,7 +9995,6 @@
    "Polished 60%",
    "Yamadanishiki (Yamaguchi) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/taka-sparkling.webp",
   "label": "img/labels/taka-sparkling.webp",
   "profile": {
@@ -10303,7 +10031,6 @@
    "Polished 55%",
    "Hitogokochi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/takizawa-junmai-ginjo.webp",
   "label": "img/labels/takizawa-junmai-ginjo.webp",
   "profile": {
@@ -10340,7 +10067,6 @@
    "Polished 70%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/tanzawa-omachi-70.webp",
   "label": "img/labels/tanzawa-omachi-70.webp",
   "profile": {
@@ -10377,7 +10103,6 @@
    "Polished 50%",
    "Dewasansan (Yamagata) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/tatenokawa-malolac-junmai-daiginjo.webp",
   "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp",
   "profile": {
@@ -10417,7 +10142,6 @@
    "Polished 30%",
    "Yamada Nishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenmei-arabashiri.webp",
   "label": "img/labels/tenmei-arabashiri.webp",
   "profile": {
@@ -10457,7 +10181,6 @@
    "Polished 30%",
    "Yamada Nishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -10494,7 +10217,6 @@
    "Polished 65%",
    "Fukunoka 73%, Yumenokaori 26%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -10532,7 +10254,6 @@
    "Polished 57%",
    "Aizu Yamadanishiki 100%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -10572,7 +10293,6 @@
    "Polished 65%",
    "Kamenoo"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenmei-kamenoo-65-kijoshu.webp",
   "label": "img/labels/tenmei-kamenoo-65-kijoshu.webp",
   "profile": {
@@ -10609,7 +10329,6 @@
   "added": null,
   "recent": 140,
   "facts": [],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -10646,7 +10365,6 @@
   "added": null,
   "recent": 139,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenmei-nakadori-nigo-origarami-nama.webp",
   "label": "img/labels/tenmei-nakadori-nigo-origarami-nama.webp",
   "profile": {
@@ -10687,7 +10405,6 @@
    "Polished 77%",
    "Mizuho Ogane (Aizu-grown) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenmei-nakadori-zerogo-origarami-nama.webp",
   "label": "img/labels/tenmei-nakadori-zerogo-origarami-nama.webp",
   "profile": {
@@ -10723,7 +10440,6 @@
   "facts": [
    "Polished 65%"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -10757,7 +10473,6 @@
   "added": null,
   "recent": 136,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenmei-x-machida-shuzo-collaborative-bre.webp",
   "label": "img/labels/tenmei-x-machida-shuzo-collaborative-bre.webp",
   "profile": {
@@ -10798,7 +10513,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenon-harunotsuki-bihappou-junmaiginjou-nigori.webp",
   "label": "img/labels/tenon-harunotsuki-bihappou-junmaiginjou-nigori.webp",
   "profile": {
@@ -10832,7 +10546,6 @@
   "added": null,
   "recent": 134,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/tenranzan-natsu-junmai.webp",
   "label": "img/labels/tenranzan-natsu-junmai.webp",
   "profile": {
@@ -10866,7 +10579,6 @@
   "added": "2026-10-27",
   "recent": 70,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/the-botanist-islay-dry-gin.webp",
   "label": "img/labels/the-botanist-islay-dry-gin.webp",
   "profile": {
@@ -10900,7 +10612,6 @@
   "added": null,
   "recent": 133,
   "facts": [],
-  "hasTasting": false,
   "thumb": "img/thumbs/toko-kenjoshu-junmai-ginjo-tosui.webp",
   "label": "img/labels/toko-kenjoshu-junmai-ginjo-tosui.webp",
   "profile": {
@@ -10937,7 +10648,6 @@
    "Polished 50%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/toyobijin-jundou-ichizu-junmai-ginjo-omachi.webp",
   "label": "img/labels/toyobijin-jundou-ichizu-junmai-ginjo-omachi.webp",
   "profile": {
@@ -10975,7 +10685,6 @@
   "facts": [
    "Rice (imported), puffed rice"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/traditional-jeju-makgeolli.webp",
   "label": "img/labels/traditional-jeju-makgeolli.webp",
   "profile": {
@@ -11014,7 +10723,6 @@
    "Polished 50%",
    "Iwai"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -11052,7 +10760,6 @@
   "facts": [
    "Doburoku"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -11091,7 +10798,6 @@
   "facts": [
    "Polished 55%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/umakara-mansaku-hiyaoroshi.webp",
   "label": "img/labels/umakara-mansaku-hiyaoroshi.webp",
   "profile": {
@@ -11127,7 +10833,6 @@
   "facts": [
    "Pale Ale"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/under-15m.webp",
   "label": "img/labels/under-15m.webp",
   "profile": {
@@ -11164,7 +10869,6 @@
    "Specialty",
    "Sake yeast (Kaze no Mori, Yucho Shuzo)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/underwater-luminous-sake-yeast-beer.webp",
   "label": "img/labels/underwater-luminous-sake-yeast-beer.webp",
   "profile": {
@@ -11201,7 +10905,6 @@
    "Specialty",
    "Kyokai No.7"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/underwater-sake-yeast-beer.webp",
   "label": "img/labels/underwater-sake-yeast-beer.webp",
   "profile": {
@@ -11240,7 +10943,6 @@
    "Polished 50%",
    "Yamada Nishiki + Black Sarawak rice"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -11281,7 +10983,6 @@
    "Polished 55%",
    "Gohyakumangoku"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -11321,7 +11022,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/wakamusume-tropical-bunbun-junmai-ginjo.webp",
   "label": "img/labels/wakamusume-tropical-bunbun-junmai-ginjo.webp",
   "profile": {
@@ -11359,7 +11059,6 @@
   "facts": [
    "Polished 50%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/wakanoi-hanamaru-junmai-ginjo-yukimuro.webp",
   "label": "img/labels/wakanoi-hanamaru-junmai-ginjo-yukimuro.webp",
   "profile": {
@@ -11398,7 +11097,6 @@
   "facts": [
    "Flavoured"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/wakaze-ispahan-rose.webp",
   "label": "img/labels/wakaze-ispahan-rose.webp",
   "profile": {
@@ -11436,7 +11134,6 @@
   "facts": [
    "Cask-aged"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/wakaze-unique.webp",
   "label": "img/labels/wakaze-unique.webp",
   "profile": {
@@ -11472,7 +11169,6 @@
   "facts": [
    "Tanka Watarabune (short-culm)"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/wataibune-terroir-ohta-valley.webp",
   "label": "img/labels/wataibune-terroir-ohta-valley.webp",
   "profile": {
@@ -11512,7 +11208,6 @@
    "Polished 55%",
    "Wataribune (tankan) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/wataribune-shiboritate-namagin-muroka.webp",
   "label": "img/labels/wataribune-shiboritate-namagin-muroka.webp",
   "profile": {
@@ -11549,7 +11244,6 @@
    "Bourbon",
    "Kentucky"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/woodford-reserve-distillers-select.webp",
   "label": "img/labels/woodford-reserve-distillers-select.webp",
   "profile": {
@@ -11585,7 +11279,6 @@
   "facts": [
    "Rice (domestic)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/wry-makgeolli.webp",
   "label": "img/labels/wry-makgeolli.webp",
   "profile": {
@@ -11622,7 +11315,6 @@
    "Polished 50%",
    "Yichuan fragrant rice (Tainong 71)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/wufeng-ji-qing.webp",
   "label": "img/labels/wufeng-ji-qing.webp",
   "profile": {
@@ -11661,7 +11353,6 @@
   "facts": [
    "Doburoku"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yama-no-kami-san-ohara-red-shiso.webp",
   "label": "img/labels/yama-no-kami-san-ohara-red-shiso.webp",
   "profile": {
@@ -11698,7 +11389,6 @@
    "Polished 55%",
    "Akita rice"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-junmai-ginjo-uki-uki.webp",
   "label": "img/labels/yamamoto-junmai-ginjo-uki-uki.webp",
   "profile": {
@@ -11735,7 +11425,6 @@
    "Polished 55%",
    "Gin no Sei"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-junmai-ginjo-wain.webp",
   "label": "img/labels/yamamoto-junmai-ginjo-wain.webp",
   "profile": {
@@ -11775,7 +11464,6 @@
    "Polished 50%",
    "Sakekomachi"
   ],
-  "hasTasting": true,
   "thumb": "img/thumbs/yamamoto-midnight-blue-junmai-ginjo.webp",
   "label": "img/labels/yamamoto-midnight-blue-junmai-ginjo.webp",
   "profile": {
@@ -11815,7 +11503,6 @@
    "Polished 55%",
    "Akita Sake Komachi (koji), Gin no Sei (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-no7-kobo-junmai-ginjo.webp",
   "label": null,
   "profile": {
@@ -11852,7 +11539,6 @@
    "Polished 55%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-sunset-orange-junmai-ginjo.webp",
   "label": "img/labels/yamamoto-sunset-orange-junmai-ginjo.webp",
   "profile": {
@@ -11891,7 +11577,6 @@
    "Polished 55%",
    "Hyakuden"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp",
   "label": "img/labels/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp",
   "profile": {
@@ -11928,7 +11613,6 @@
   "added": null,
   "recent": 115,
   "facts": [],
-  "hasTasting": true,
   "thumb": "img/thumbs/yamashiroya-fuga-junmai-daiginjo.webp",
   "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp",
   "profile": {
@@ -11970,7 +11654,6 @@
    "Polished 70%",
    "Nihonbare"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamato-damashii-mizumoto.webp",
   "label": "img/labels/yamato-damashii-mizumoto.webp",
   "profile": {
@@ -12012,7 +11695,6 @@
    "Polished 50%",
    "Miyamanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yamawa-junmai-ginjo-muroka-nama-genshu.webp",
   "label": "img/labels/yamawa-junmai-ginjo-muroka-nama-genshu.webp",
   "profile": {
@@ -12049,7 +11731,6 @@
    "Polished 50%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yokoyama-junmai-ginjo-silver-choukara7.webp",
   "label": "img/labels/yokoyama-junmai-ginjo-silver-choukara7.webp",
   "profile": {
@@ -12088,7 +11769,6 @@
    "Polished 45%",
    "Hyakumangoku-no-shiro"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows.webp",
   "label": "img/labels/yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows.webp",
   "profile": {
@@ -12125,7 +11805,6 @@
    "Polished 40%",
    "Hyakumangoku-no-shiro"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yoshidagura-u-night-and-dance-junmai.webp",
   "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp",
   "profile": {
@@ -12167,7 +11846,6 @@
    "Polished 62%",
    "Gohyakumangoku (koji), Noto Hikari (kake)"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp",
   "label": "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp",
   "profile": {
@@ -12207,7 +11885,6 @@
    "Polished 60%",
    "Mie no Yume"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {
@@ -12247,7 +11924,6 @@
    "Polished 60%",
    "Mie no Yume"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/zaku-m.webp",
   "label": "img/labels/zaku-m.webp",
   "profile": {
@@ -12284,7 +11960,6 @@
    "Polished 55%",
    "Omachi (Okayama) 100%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/zaku-omachi-2026.webp",
   "label": "img/labels/zaku-omachi-2026.webp",
   "profile": {
@@ -12324,7 +11999,6 @@
    "Polished 40%",
    "Yamadanishiki"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
   "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
   "profile": {
@@ -12361,7 +12035,6 @@
    "Polished 45%",
    "Omachi"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/zao-junmai-daiginjo-k-omachi.webp",
   "label": "img/labels/zao-junmai-daiginjo-k-omachi.webp",
   "profile": {
@@ -12401,7 +12074,6 @@
   "facts": [
    "Polished 60%"
   ],
-  "hasTasting": false,
   "thumb": "img/thumbs/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp",
   "label": "img/labels/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp",
   "profile": {
@@ -12439,7 +12111,6 @@
   "facts": [
    "Doburoku"
   ],
-  "hasTasting": false,
   "thumb": null,
   "label": null,
   "profile": {

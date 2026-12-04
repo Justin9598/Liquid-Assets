@@ -163,6 +163,7 @@ def make_project(root: Path, **kw):
     (ship / "content").mkdir(parents=True, exist_ok=True)
     (ship / "docs").mkdir(parents=True, exist_ok=True)
     (ship / "content" / "photo-map.json").write_text("{}", encoding="utf-8")
+    (ship / "content" / "settings.json").write_text('{"publishTastingNotes": true}', encoding="utf-8")       # the fixture exercises the tasting card; the real site keeps it off
     (ship / "content" / "subcategories.json").write_text('{"sake/junmai-ginjo": {"explainer": "x", "facts": []}, '
                                                           '"sake/zzz-unused": {"explainer": "y", "facts": []}}',
                                                           encoding="utf-8")
