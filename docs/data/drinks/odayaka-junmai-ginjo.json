@@ -12,8 +12,10 @@
   "about": "Niida Honke has brewed in Tamuramachi, on the edge of Koriyama in Fukushima, since 1711. The family that runs it is now in its eighteenth generation.",
   "url": "https://1711.jp/"
  },
- "abv": null,
- "styles": [],
+ "abv": 15,
+ "styles": [
+  "Muroka"
+ ],
  "favourite": false,
  "rating": null,
  "spec": [
@@ -26,6 +28,15 @@
    "value": 60,
    "unit": "%",
    "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Naturally grown rice (variety not given)"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
   },
   {
    "label": "Size",

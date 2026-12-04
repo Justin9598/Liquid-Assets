@@ -50,11 +50,12 @@ export function taste(questions, picks) {
   return { point, net, weight };
 }
 
-/** Weighted distance from the taste point to a drink's profile, plus the estimate penalty. */
+/** Weighted distance from the taste point to a drink's profile, plus the estimate penalty: the weighted mean of the gaps on the six scales.
+ * (A weighted root of squares was tried first; it sent one researched drink to 18 percent of runs, and the plain mean gap spreads the picks.) */
 export function distance(t, d) {
   let sum = 0; let w = 0;
-  for (const s of SCALES) { sum += t.weight[s] * (t.point[s] - d.profile[s]) ** 2; w += t.weight[s]; }
-  return Math.sqrt(sum / w) + (d.profileEstimated ? ESTIMATE_PENALTY : 0);
+  for (const s of SCALES) { sum += t.weight[s] * Math.abs(t.point[s] - d.profile[s]); w += t.weight[s]; }
+  return sum / w + (d.profileEstimated ? ESTIMATE_PENALTY : 0);
 }
 
 /** The archetype whose centre is nearest to the taste point (plain distance; ties go to the earlier one). */

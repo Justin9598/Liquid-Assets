@@ -49,6 +49,13 @@ def main():
                 sb.wait_ready(page)
                 time.sleep(0.8)
                 page.screenshot(str(OUT / f"shared-{w}-{scheme}.png"), full=True)
+                for name, route in (("drink-estimated", "drink/zao-junmai-daiginjo-k-omachi"), ("drink-researched", "drink/wataibune-terroir-ohta-valley")):
+                    page.goto(f"{base}/#/{route}", settle=True)
+                    sb.wait_ready(page)
+                    time.sleep(0.6)
+                    page.eval("document.querySelector('.spec--flavour')?.scrollIntoView({block: 'center'})")
+                    time.sleep(0.4)
+                    page.screenshot(str(OUT / f"{name}-{w}-{scheme}.png"))
                 page.close()
             page = b.page(1000, 900, scheme=scheme)
             page.goto(f"{base}/#/about", settle=True)

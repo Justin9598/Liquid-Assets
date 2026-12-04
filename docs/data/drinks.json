@@ -8086,18 +8086,21 @@
   "producerKey": "niida-honke",
   "origin": "Fukushima",
   "country": "Japan",
-  "abv": null,
+  "abv": 15,
   "sizes": [
    "720ml Bottle"
   ],
   "occasions": 1,
-  "styles": [],
+  "styles": [
+   "Muroka"
+  ],
   "favourite": false,
   "rating": null,
   "added": null,
   "recent": 186,
   "facts": [
-   "Polished 60%"
+   "Polished 60%",
+   "Naturally grown rice (variety not given)"
   ],
   "thumb": "img/thumbs/odayaka-junmai-ginjo.webp",
   "label": "img/labels/odayaka-junmai-ginjo.webp",
@@ -8107,7 +8110,7 @@
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 3
   },
   "profileEstimated": true
  },

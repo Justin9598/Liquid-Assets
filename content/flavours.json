@@ -171,7 +171,7 @@
  "obuse-numero-six": {"sweet": 3, "body": 3, "zing": 3, "aroma": 2, "fizz": 1, "funk": 2, "source": "estimate", "basis": "rule-based estimate from category and grade"},
  "obuse-trois": {"sweet": 3, "body": 3, "zing": 3, "aroma": 2, "fizz": 1, "funk": 2, "source": "estimate", "basis": "rule-based estimate from category and grade"},
  "odayaka-30th": {"sweet": 3, "body": 3, "zing": 4, "aroma": 3, "fizz": 1, "funk": 3, "source": "estimate", "basis": "rule-based estimate from styles kimoto"},
- "odayaka-junmai-ginjo": {"sweet": 3, "body": 3, "zing": 3, "aroma": 2, "fizz": 1, "funk": 2, "source": "estimate", "basis": "rule-based estimate from category and grade"},
+ "odayaka-junmai-ginjo": {"sweet": 3, "body": 3, "zing": 3, "aroma": 2, "fizz": 1, "funk": 3, "source": "estimate", "basis": "rule-based estimate from styles muroka"},
  "odayaka-junmai-ginjo-usunigori-nama": {"sweet": 2, "body": 4, "zing": 4, "aroma": 2, "fizz": 2, "funk": 3, "source": "estimate", "basis": "rule-based estimate from styles nama, nigori"},
  "odayaka-kimoto-junmai-daiginjo": {"sweet": 3, "body": 3, "zing": 4, "aroma": 3, "fizz": 1, "funk": 3, "source": "estimate", "basis": "rule-based estimate from styles kimoto"},
  "odayaka-sparkling": {"sweet": 3, "body": 1, "zing": 4, "aroma": 1, "fizz": 5, "funk": 1, "source": "researched", "basis": "https://hellosake.com/en/products/vDo9E4EYOLc2y6syGVT3; https://sakenowa.com/en/checkin/6T5VTP3"},
