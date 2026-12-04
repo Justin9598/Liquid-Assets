@@ -2,12 +2,14 @@
 //
 // A run is 8 questions drawn from the pool of 12 (every scale nudged by at least 2 of them). Each answer carries hidden nudges. The taste point
 // starts every scale at 3, adds the nudges and clamps to 1 to 5. Drinks are matched by a weighted distance; a scale the answers pushed hard
-// weighs more. A profile that is still an estimate costs 0.15, so researched profiles win a close call.
+// weighs more. A profile that is still an estimate costs 0.15, so researched profiles win a close call. A drink far from the middle of every scale costs up to 0.4
+// (0.2 per point of average distance from 3), so two very bold drinks do not take over the results of every bold visitor.
 
 export const SCALES = ['sweet', 'body', 'zing', 'aroma', 'fizz', 'funk'];
 export const PER_RUN = 8;
 export const MIN_COVER = 2;
 export const ESTIMATE_PENALTY = 0.15;
+export const EDGE_PENALTY = 0.2;
 const clamp = (v) => Math.max(1, Math.min(5, v));
 
 /** Which scales a question can move. */
@@ -50,12 +52,13 @@ export function taste(questions, picks) {
   return { point, net, weight };
 }
 
-/** Weighted distance from the taste point to a drink's profile, plus the estimate penalty: the weighted mean of the gaps on the six scales.
+/** Weighted distance from the taste point to a drink's profile, plus the edge and estimate penalties: the weighted mean of the gaps on the six scales.
  * (A weighted root of squares was tried first; it sent one researched drink to 18 percent of runs, and the plain mean gap spreads the picks.) */
 export function distance(t, d) {
   let sum = 0; let w = 0;
   for (const s of SCALES) { sum += t.weight[s] * Math.abs(t.point[s] - d.profile[s]); w += t.weight[s]; }
-  return sum / w + (d.profileEstimated ? ESTIMATE_PENALTY : 0);
+  const edge = SCALES.reduce((n, s) => n + Math.abs(d.profile[s] - 3), 0) / SCALES.length;     // 0 for a drink at 3 everywhere, 2 at the far edge of all six
+  return sum / w + EDGE_PENALTY * edge + (d.profileEstimated ? ESTIMATE_PENALTY : 0);
 }
 
 /** The archetype whose centre is nearest to the taste point (plain distance; ties go to the earlier one). */

@@ -102,7 +102,7 @@ def test_the_real_file_covers_every_drink_and_the_site_publishes_only_the_number
 def test_batch_1_is_in_as_researched_and_its_basis_is_not_published():
     flav = json.loads((SHIP / "content" / "flavours.json").read_text(encoding="utf-8"))
     researched = {k: v for k, v in flav.items() if isinstance(v, dict) and v.get("source") == "researched"}
-    assert len(researched) == 22
+    assert len(researched) == 47  # batch 1 (22) + batch 2 (25)
     assert all(v["basis"].startswith(("http", "owner notes (private)", "ledger specs", "Sakenowa", "seller", "aroma from", "ledger")) or "http" in v["basis"] for v in researched.values())
     published = {d["id"]: d for d in json.loads((SHIP / "docs" / "data" / "drinks.json").read_text(encoding="utf-8"))}
     for k, v in researched.items():

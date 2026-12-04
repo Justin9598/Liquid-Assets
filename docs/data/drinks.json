@@ -28,14 +28,14 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
-   "body": 4,
+   "sweet": 2,
+   "body": 3,
    "zing": 4,
    "aroma": 3,
-   "fizz": 4,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "wadaya-soda-pop-hop",
@@ -66,14 +66,14 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
-   "body": 5,
+   "sweet": 2,
+   "body": 3,
    "zing": 4,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "93-hwanggeum-gotgan",
@@ -289,9 +289,9 @@
    "zing": 3,
    "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "akishika-moto-plus-one-junmai-muroka-nam",
@@ -622,14 +622,14 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
-   "body": 4,
+   "sweet": 2,
+   "body": 3,
    "zing": 4,
    "aroma": 3,
-   "fizz": 4,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "born-gold-junmai-daiginjo",
@@ -1092,14 +1092,14 @@
   "thumb": "img/thumbs/dassai-blue-type-50-junmai-daiginjo.webp",
   "label": "img/labels/dassai-blue-type-50-junmai-daiginjo.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 2,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "date-seven-season-2-episode-2",
@@ -1606,11 +1606,11 @@
    "sweet": 3,
    "body": 2,
    "zing": 4,
-   "aroma": 4,
-   "fizz": 5,
+   "aroma": 1,
+   "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto",
@@ -2180,11 +2180,11 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 3,
-   "fizz": 1,
-   "funk": 2
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko",
@@ -2806,13 +2806,13 @@
   "label": "img/labels/koueigiku-hello-omachi-sumizake.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
+   "body": 4,
    "zing": 4,
-   "aroma": 5,
-   "fizz": 2,
+   "aroma": 3,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "hikomago-hikozon-junmai-ginjo-funakuchishu-nam",
@@ -3566,13 +3566,13 @@
   "label": "img/labels/ine-to-agave-hanakaze.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 4,
-   "aroma": 3,
-   "fizz": 4,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "ine-to-nihoncha",
@@ -3827,13 +3827,13 @@
   "label": null,
   "profile": {
    "sweet": 2,
-   "body": 4,
+   "body": 3,
    "zing": 4,
-   "aroma": 4,
+   "aroma": 1,
    "fizz": 5,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "izumibashi-shiboritate",
@@ -3936,14 +3936,14 @@
   "thumb": "img/thumbs/jeju-beer-barrel-series-blueberry-stout.webp",
   "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp",
   "profile": {
-   "sweet": 4,
-   "body": 4,
-   "zing": 4,
-   "aroma": 4,
-   "fizz": 4,
-   "funk": 2
+   "sweet": 2,
+   "body": 5,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 3,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "jinya-junmai-akiagari",
@@ -4164,12 +4164,12 @@
   "profile": {
    "sweet": 1,
    "body": 2,
-   "zing": 3,
+   "zing": 4,
    "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "kagatobi-junmai-daiginjo",
@@ -5528,11 +5528,11 @@
    "sweet": 4,
    "body": 4,
    "zing": 5,
-   "aroma": 5,
+   "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "kokuryu-daiginjo",
@@ -5857,14 +5857,14 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 4,
-   "body": 3,
-   "zing": 4,
-   "aroma": 2,
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "kubota-senju-ginjo",
@@ -5893,14 +5893,14 @@
   "thumb": "img/thumbs/kubota-senju-ginjo.webp",
   "label": "img/labels/kubota-senju-ginjo.webp",
   "profile": {
-   "sweet": 5,
-   "body": 3,
-   "zing": 4,
+   "sweet": 4,
+   "body": 2,
+   "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "kudoki-jozu-juicy-karakuchi-kai",
@@ -6450,14 +6450,14 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 4,
-   "aroma": 2,
-   "fizz": 1,
-   "funk": 2
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 2,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "mikotsuru-nigori",
@@ -6530,12 +6530,12 @@
   "profile": {
    "sweet": 4,
    "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "mikotsuru-karakuchi-junmai",
@@ -7262,12 +7262,12 @@
   "profile": {
    "sweet": 3,
    "body": 2,
-   "zing": 4,
-   "aroma": 2,
-   "fizz": 5,
-   "funk": 2
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 3,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "nabeshima-harvest-moon-classic",
@@ -7551,13 +7551,13 @@
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 1,
+   "body": 2,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 3,
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "narutotai-ginjo-shiboritate-nama-genshu",
@@ -7773,13 +7773,13 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 5,
    "zing": 3,
    "aroma": 5,
    "fizz": 1,
-   "funk": 2
+   "funk": 4
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "noguchi-naohiko-natsu-no-namazake-2026",
@@ -8840,11 +8840,11 @@
    "sweet": 3,
    "body": 3,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "sawahime-ginjo",
@@ -8913,14 +8913,14 @@
   "thumb": "img/thumbs/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
   "label": "img/labels/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 4,
    "body": 5,
-   "zing": 5,
-   "aroma": 5,
+   "zing": 4,
+   "aroma": 4,
    "fizz": 2,
-   "funk": 3
+   "funk": 4
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "sawanohana-sasara-super-dry-junmai-ginjo",
@@ -9519,13 +9519,13 @@
   "label": "img/labels/sugata-omachi.webp",
   "profile": {
    "sweet": 2,
-   "body": 5,
-   "zing": 5,
+   "body": 4,
+   "zing": 4,
    "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "sugata-yumesasara",
@@ -10265,9 +10265,9 @@
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "tenmei-kamenoo-65-kijoshu",
@@ -11811,14 +11811,14 @@
   "thumb": "img/thumbs/yoshidagura-u-night-and-dance-junmai.webp",
   "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 2,
    "body": 1,
-   "zing": 3,
-   "aroma": 4,
+   "zing": 4,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false
  },
  {
   "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
