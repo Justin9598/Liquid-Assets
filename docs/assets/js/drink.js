@@ -160,9 +160,10 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
   } else {
     makerInner = `<p class="mono">Maker not recorded${pr.location ? `, ${esc(pr.location)}` : ''}.</p>`;
   }
+  const quizLine = `<p class="quiz-nudge"><a href="#/quiz">Not your thing? Take the quiz ${icon('arrow-right', 16)}</a></p>`;
   const maker = `<section class="block" id="maker" tabindex="-1" aria-labelledby="h-maker"><h2 class="sec-h" id="h-maker">The maker</h2>${makerInner}</section>`;
 
-  root.innerHTML = `${crumbsHTML(crumbs)}<div class="wrap page drink-page">${hero}${specs}${tasting}${story}${tab}${maker}</div>`;
+  root.innerHTML = `${crumbsHTML(crumbs)}<div class="wrap page drink-page">${hero}${specs}${tasting}${story}${tab}${quizLine}${maker}</div>`;
 
   // ---- photo switching and lightbox ------------------------------------------------------------------------------------
   let cur = 0;

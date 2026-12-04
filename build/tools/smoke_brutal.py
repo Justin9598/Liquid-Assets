@@ -197,6 +197,8 @@ def pick_routes(docs):
     routes["maker"] = "producer/akabu-shuzo"
     places = json.loads((docs / "data" / "places.json").read_text(encoding="utf-8"))
     routes["shops"] = "shops"
+    routes["quiz"] = "quiz"                                              # the start screen; the play-through is in smoke_quiz.py
+    routes["quiz-result"] = "quiz/r/61ofCLiG"                            # a fixed set of answers, so the result page is judged at every size
     routes["events"] = "events"                                          # the real list is empty until the owner approves a refresh
     routes["shop"] = f"shop/{places[0]['key']}"                     # the busiest place: a draft, with ledger facts only
     return routes
@@ -311,6 +313,11 @@ def run(docs, shots=None, quick=False):
         problems += check_news(b, dbase, fbase, docs)
         problems += check_real(b, base, docs)
         problems += check_header(b, base)
+        from smoke_quiz import check_quiz, spread
+        problems += check_quiz(b, base, docs, quick)
+        flagged, rows = spread(docs, ROOT)                               # Plan 20 section 4: how often each drink is recommended in 500 random runs
+        problems += flagged
+        print(f"quiz spread: {len(rows)} drinks recommended in 500 runs; the most often: " + ", ".join(f"{k} {v / 5:.1f}%" for k, v in rows[:3]))
         # old addresses open the right new page (Plan 18 section 6)
         page = b.page(1440, 900)
         expect = {"sake": ("list", "Sake"), "sake/junmai": ("list", "Junmai"), "drink/kirei-mannen-junmai-daiginjo-nama-genshu": ("drink", "Kirei Mannen"),

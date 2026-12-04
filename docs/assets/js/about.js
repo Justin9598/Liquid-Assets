@@ -22,6 +22,11 @@ export async function mount(root, ctx) {
         <p class="lede">${line}</p>
         <p>Every drink has a page with its details, tasting notes and a short story of the maker, the brewery or distillery behind it. Sake is most of the log. Makgeolli, umeshu, beer, wine, spirits and cocktails fill the other shelves.</p>
         <p>The details come from my own ledger and the photos are my own. Tasting notes follow the WSET approach to tasting sake.</p>
+        <p>Not sure what to pour? <a href="#/quiz">Take the quiz</a>: eight silly questions, then a flavour personality and a few bottles from the log to match it.</p>
+      </section>
+      <section class="box" id="estimates" aria-labelledby="h-est">
+        <h2 id="h-est">The flavour shapes</h2>
+        <p>Every drink has a flavour shape: six rays for how dry, rich, zingy, savoury, fizzy and funky it is, with five blocks on a ray for a top score. A tag that says Estimated means the shape is a rule-based guess, not a tasting. It is worked out from what the log already holds, such as the SMV, the acidity, the grade, the polishing ratio and the style, and it gets replaced with researched notes in batches.</p>
       </section>
       <div class="facts" aria-label="The log in numbers">
         <div class="fact"><b class="num">${b ? b.drinkCount : ''}</b><span>Drinks</span></div>

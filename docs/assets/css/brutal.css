@@ -769,3 +769,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .spec--flavour:not(.spec--w6) { grid-column: span 2; }
   .matches, .matches--all { grid-template-columns: minmax(0, 1fr); }
 }
+.sticker--quiz { left: auto; right: 2%; top: auto; bottom: 18px; transform: rotate(3deg); background: var(--accent); text-decoration: none; text-align: center; max-width: 190px; }
+.sticker--quiz b { font-size: 22px; margin-top: 4px; }
+.sticker--quiz:hover, .sticker--quiz:focus-visible { box-shadow: calc(var(--off) + 2px) calc(var(--off) + 2px) 0 var(--shadow); }
+.quiz-nudge { margin: 22px 0 0; font: 400 15px/1.4 var(--mono); }
+.quiz-nudge a { color: var(--ink); }
+#estimates { margin-top: 24px; }

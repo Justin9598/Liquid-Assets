@@ -62,8 +62,8 @@ class Page:
         self.eval("document.fonts.ready.then(()=>1)", await_promise=True)
         time.sleep(extra)
 
-    def eval(self, js, await_promise=False):
-        r = self.b._send("Runtime.evaluate", dict(expression=js, returnByValue=True, awaitPromise=await_promise), self.sid, self, timeout=50 if await_promise else 30)
+    def eval(self, js, await_promise=False, timeout=None):
+        r = self.b._send("Runtime.evaluate", dict(expression=js, returnByValue=True, awaitPromise=await_promise), self.sid, self, timeout=timeout or (50 if await_promise else 30))
         if "exceptionDetails" in r:
             d = r["exceptionDetails"]
             raise RuntimeError(d.get("exception", {}).get("description") or d.get("text"))
