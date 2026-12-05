@@ -108,7 +108,7 @@ def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
     assert len(aliases) == 35 and "Unknown" not in aliases and "Gift" not in aliases
     assert not [p for p in places if p["status"] == "draft"]                                  # every place now shows more than its ledger facts
     listed = {p["name"] for p in places if p["status"] == "listed"}
-    assert listed == {"Sake Hub", "Space Box", "魚光る | SAKANAHIKARU"}, listed                  # no write-up was researched for these: links only
+    assert listed == {"Space Box", "魚光る | SAKANAHIKARU"}, listed                  # no write-up was researched for these: links only (Sake Hub was approved on 2026-12-05)
     assert all(p["status"] in ("draft", "listed", "approved") for p in places)
     for p in places:
         links = [p["website"], p["maps"]] + [s["url"] for s in p["socials"]]

@@ -47,7 +47,7 @@ def check_real(b, base, docs=None):
             problems.append(f"real draft shop page {d0['key']}: {d}")
     # the map buttons: Google Maps first, then Naver; a venue with only an address gets a Google search; an event or an online shop gets none
     mapbtn = "[...document.querySelectorAll('.place-address a')].map((a) => [a.textContent.trim().replace(' (opens in a new tab)', ''), a.href])"
-    # listed places (step 5): kind, place and links, but never a write-up; Sake Hub is a shop
+    # listed places (step 5): kind, place and links, but never a write-up (Sake Hub was one until the owner approved its blurb on 2026-12-05)
     for p in listed:
         _open(sb, page, base, f"shop/{p['key']}")
         d = page.eval("({ blurb: document.querySelectorAll('.titleblock .blurb').length, kind: (document.querySelector('.titleblock .kind') || {}).textContent || '', count: document.querySelector('.titleblock .count').textContent, btns: document.querySelectorAll('.place-btns a, .place-address a').length })")
@@ -56,8 +56,8 @@ def check_real(b, base, docs=None):
             problems.append(f"real listed place {p['key']}: {d} (wanted kind {want_kind!r}, {p['country']})")
     _open(sb, page, base, "shops")
     d = page.eval("({ kinds: [...document.querySelectorAll('#kind-row .tag')].map((a) => a.textContent), hub: [...document.querySelectorAll('.place')].filter((c) => c.dataset.key === 'sake-hub').map((c) => [c.querySelectorAll('.kind').length, c.querySelectorAll('.icon-link').length, c.querySelectorAll('.place-intro').length]) })")
-    if d["hub"] != [[1, 1, 0]] or "All" + str(len(places)) != d["kinds"][0]:
-        problems.append(f"real shops: the Sake Hub card is {d['hub']} (wanted a Shop chip, its website icon, no write-up)")
+    if d["hub"] != [[1, 1, 1]] or "All" + str(len(places)) != d["kinds"][0]:
+        problems.append(f"real shops: the Sake Hub card is {d['hub']} (wanted a Shop chip, its website icon and, now it is approved, its write-up)")
     _open(sb, page, base, "shop/sukseongdo")
     got = page.eval(mapbtn)
     if [g[0] for g in got] != ["Open in Google Maps", "Open in Naver Map"] or got[1][1] != "https://naver.me/IFEoWAgt" or "api=1&query=Sukseongdo" not in got[0][1]:
