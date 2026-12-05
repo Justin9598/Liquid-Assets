@@ -59,8 +59,23 @@ def overrides(docs, with_id, text):
 
 
 def pick_without(docs, avoid):
+    """A drink to show with no write-up. Once every drink has one (Plan 21 section 3), the test server serves this drink without its story."""
     idx = json.loads((Path(docs) / "data" / "drinks.json").read_text(encoding="utf-8"))
-    return next(x["id"] for x in idx if x["id"] != avoid and x["thumb"] and x["category"] == "sake" and not x.get("story"))
+    pool = [x for x in idx if x["id"] != avoid and x["thumb"] and x["category"] == "sake"]
+    return next((x["id"] for x in pool if not x.get("story")), pool[0]["id"])
+
+
+def strip_story(docs, did, over):
+    """Add to the overrides a copy of drink `did` with no write-up (in the page data and in the index record)."""
+    d = json.loads((Path(docs) / "data" / "drinks" / f"{did}.json").read_text(encoding="utf-8"))
+    d["story"] = None
+    over[f"/data/drinks/{did}.json"] = json.dumps(d, ensure_ascii=False)
+    idx = json.loads(over["/data/drinks.json"])
+    for x in idx:
+        if x["id"] == did:
+            x.pop("story", None)
+    over["/data/drinks.json"] = json.dumps(idx, ensure_ascii=False)
+    return over
 
 
 def lum(rgb):
@@ -84,7 +99,7 @@ def contrast(a, b):
 def check_story(b, docs, shots_dir=None, with_id=WITH, text=FIXTURE, shot_ids=()):
     problems = []
     without = pick_without(docs, with_id)
-    srv, base = sb.serve(docs, overrides(docs, with_id, text))
+    srv, base = sb.serve(docs, strip_story(docs, without, overrides(docs, with_id, text)))
     try:
         for w, h in SIZES:
             for scheme in ("light", "dark"):

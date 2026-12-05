@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:44:25Z",
+ "generated": "2026-12-05T04:13:12Z",
  "categories": [
   {
    "key": "sake",
@@ -266,7 +266,7 @@
       },
       {
        "id": "kankiku-seijitsu-special-yell-junmai-daiginjo",
-       "name": "Kankiku \"Seijistu -Special Yell-\" Junmai Daiginjo Muroka Nama Genshu",
+       "name": "Kankiku \"Seijitsu -Special Yell-\" Junmai Daiginjo Muroka Nama Genshu",
        "shell": "sake-black",
        "label": "img/labels/kankiku-seijitsu-special-yell-junmai-daiginjo.webp"
       },
@@ -1639,6 +1639,12 @@
      ],
      "drinks": [
       {
+       "id": "ichigoya-hana-strawberry-doburoku",
+       "name": "Ichigoya Hana Strawberry Doburoku",
+       "shell": "sake-frosted",
+       "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp"
+      },
+      {
        "id": "gardians-riz-fermente-sec",
        "name": "Gardian's Riz Fermenté Sec",
        "shell": "sake-cobalt",
@@ -1745,12 +1751,6 @@
        "name": "Ine to Agave Hanakaze",
        "shell": "sake-brown",
        "label": "img/labels/ine-to-agave-hanakaze.webp"
-      },
-      {
-       "id": "ichigoya-hana-strawberry-doburoku",
-       "name": "Ichigoya Hana Strawberry Doburoku",
-       "shell": "sake-frosted",
-       "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp"
       },
       {
        "id": "hiraroku-layer-pear-craft-sake",
@@ -2119,6 +2119,14 @@
        "label": null
       },
       {
+       "id": "kid-natsu-no-hayate-junmai-ginjo",
+       "name": "Kid Natsu no Hayate Junmai Ginjo",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-frosted",
+       "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp"
+      },
+      {
        "id": "fermenteria-sparkling",
        "name": "Fermenteria Sparkling",
        "category": "sake",
@@ -2127,23 +2135,39 @@
        "label": "img/labels/fermenteria-sparkling.webp"
       },
       {
-       "id": "taiheikai-sparkling",
-       "name": "Taiheikai Sparkling",
+       "id": "noguchi-naohiko-natsu-no-namazake-2026",
+       "name": "Noguchi Naohiko Natsu no Namazake 2026",
        "category": "sake",
        "sub": "ungraded",
-       "shell": "sake-green",
-       "label": "img/labels/taiheikai-sparkling.webp"
-      },
-      {
-       "id": "mizubasho-artist-series-floral-sparkling-2023",
-       "name": "Mizubasho Artist Series Floral Sparkling 2023",
-       "category": "sake",
-       "sub": "ungraded",
-       "shell": "sake-sparkling",
-       "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp"
+       "shell": "sake-cobalt",
+       "label": "img/labels/noguchi-naohiko-natsu-no-namazake-2026.webp"
       }
      ],
      "autumn": [
+      {
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+      },
+      {
+       "id": "jinya-junmai-akiagari",
+       "name": "Jinya Junmai Akiagari",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/jinya-junmai-akiagari.webp"
+      },
       {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
@@ -2159,30 +2183,6 @@
        "sub": "junmai",
        "shell": "sake-frosted",
        "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": null
-      },
-      {
-       "id": "akishika-moto-plus-one-junmai-muroka-nam",
-       "name": "Akishika Moto Plus One Junmai Muroka Nama",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": "img/labels/akishika-moto-plus-one-junmai-muroka-nam.webp"
-      },
-      {
-       "id": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
-       "name": "Aiyama 'Galaxy' Kimoto Junmai Ginjo Origarami Nama",
-       "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-green",
-       "label": null
       }
      ],
      "winter": [
@@ -2552,6 +2552,14 @@
        "label": "img/labels/kronenbourg-1664-blanc.webp"
       },
       {
+       "id": "nasu-kohgen-ai",
+       "name": "Nasu Kohgen Ai",
+       "category": "fermented",
+       "sub": "lager",
+       "shell": "beer-pint",
+       "label": null
+      },
+      {
        "id": "moonlight-yuja",
        "name": "Moonlight Yuja",
        "category": "fermented",
@@ -2564,14 +2572,6 @@
        "name": "Garage Project Tutaki Haze",
        "category": "fermented",
        "sub": "ipa",
-       "shell": "beer-pint",
-       "label": null
-      },
-      {
-       "id": "nasu-kohgen-ai",
-       "name": "Nasu Kohgen Ai",
-       "category": "fermented",
-       "sub": "lager",
        "shell": "beer-pint",
        "label": null
       }
@@ -2594,28 +2594,28 @@
        "label": "img/labels/under-15m.webp"
       },
       {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+      },
+      {
+       "id": "jinya-junmai-akiagari",
+       "name": "Jinya Junmai Akiagari",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
-      },
-      {
-       "id": "noguchi-naohiko-sake-institute",
-       "name": "Noguchi Naohiko Sake Institute",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-frosted",
-       "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": null
+       "label": "img/labels/jinya-junmai-akiagari.webp"
       }
      ],
      "winter": [
@@ -2824,6 +2824,14 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
+       "id": "kagura-mitsugo-kabosu-japanese-pepper",
+       "name": "Kagura Mitsugo Kabosu & Japanese Pepper",
+       "category": "liqueur",
+       "sub": "fruit-liqueur",
+       "shell": "sake-green",
+       "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
+      },
+      {
        "id": "kronenbourg-1664-blanc",
        "name": "Kronenbourg 1664 Blanc",
        "category": "fermented",
@@ -2838,24 +2846,32 @@
        "sub": "highball",
        "shell": "cocktail-can",
        "label": "img/labels/kavalan-highball-whisky-soda.webp"
-      },
-      {
-       "id": "kavalan-dry-single-malt-highball",
-       "name": "Kavalan Dry Single Malt Highball",
-       "category": "cocktails",
-       "sub": "highball",
-       "shell": "cocktail-can",
-       "label": "img/labels/kavalan-dry-single-malt-highball.webp"
       }
      ],
      "autumn": [
       {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+      },
+      {
+       "id": "jinya-junmai-akiagari",
+       "name": "Jinya Junmai Akiagari",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+       "label": "img/labels/jinya-junmai-akiagari.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -2866,28 +2882,12 @@
        "label": null
       },
       {
-       "id": "noguchi-naohiko-sake-institute",
-       "name": "Noguchi Naohiko Sake Institute",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-frosted",
-       "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": null
-      },
-      {
-       "id": "domaine-la-boheme-gm-2023",
-       "name": "Domaine La Boheme G&M 2023",
+       "id": "grace-cabernet-franc-2015",
+       "name": "Grace Cabernet Franc 2015",
        "category": "wine",
-       "sub": "other",
-       "shell": "wine-white",
-       "label": "img/labels/domaine-la-boheme-gm-2023.webp"
+       "sub": "cabernet-franc",
+       "shell": "wine-red",
+       "label": "img/labels/grace-cabernet-franc-2015.webp"
       }
      ],
      "winter": [
@@ -3096,12 +3096,28 @@
      ],
      "autumn": [
       {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+      },
+      {
+       "id": "jinya-junmai-akiagari",
+       "name": "Jinya Junmai Akiagari",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+       "label": "img/labels/jinya-junmai-akiagari.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -3112,28 +3128,12 @@
        "label": null
       },
       {
-       "id": "noguchi-naohiko-sake-institute",
-       "name": "Noguchi Naohiko Sake Institute",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-frosted",
-       "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": null
-      },
-      {
-       "id": "domaine-la-boheme-gm-2023",
-       "name": "Domaine La Boheme G&M 2023",
+       "id": "grace-cabernet-franc-2015",
+       "name": "Grace Cabernet Franc 2015",
        "category": "wine",
-       "sub": "other",
-       "shell": "wine-white",
-       "label": "img/labels/domaine-la-boheme-gm-2023.webp"
+       "sub": "cabernet-franc",
+       "shell": "wine-red",
+       "label": "img/labels/grace-cabernet-franc-2015.webp"
       }
      ],
      "winter": [
@@ -3492,6 +3492,14 @@
      ],
      "autumn": [
       {
+       "id": "grace-cabernet-franc-2015",
+       "name": "Grace Cabernet Franc 2015",
+       "category": "wine",
+       "sub": "cabernet-franc",
+       "shell": "wine-red",
+       "label": "img/labels/grace-cabernet-franc-2015.webp"
+      },
+      {
        "id": "domaine-la-boheme-gm-2023",
        "name": "Domaine La Boheme G&M 2023",
        "category": "wine",
@@ -3508,28 +3516,20 @@
        "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp"
       },
       {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
-       "sub": "junmai",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
        "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
-      },
-      {
-       "id": "swanlake-amber-swan-ale",
-       "name": "Swanlake Amber Swan Ale",
-       "category": "fermented",
-       "sub": "pale-ale",
-       "shell": "beer-pint",
-       "label": null
-      },
-      {
-       "id": "noguchi-naohiko-sake-institute",
-       "name": "Noguchi Naohiko Sake Institute",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-frosted",
-       "label": "img/labels/noguchi-naohiko-sake-institute.webp"
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
       }
      ],
      "winter": [
@@ -3800,6 +3800,14 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
+       "id": "kagura-mitsugo-kabosu-japanese-pepper",
+       "name": "Kagura Mitsugo Kabosu & Japanese Pepper",
+       "category": "liqueur",
+       "sub": "fruit-liqueur",
+       "shell": "sake-green",
+       "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
+      },
+      {
        "id": "kronenbourg-1664-blanc",
        "name": "Kronenbourg 1664 Blanc",
        "category": "fermented",
@@ -3822,14 +3830,6 @@
        "sub": "highball",
        "shell": "cocktail-can",
        "label": "img/labels/kavalan-dry-single-malt-highball.webp"
-      },
-      {
-       "id": "odayaka-sparkling",
-       "name": "Odayaka Sparkling",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-sparkling",
-       "label": "img/labels/odayaka-sparkling.webp"
       }
      ],
      "autumn": [
@@ -3842,12 +3842,28 @@
        "label": "img/labels/chusa-40.webp"
       },
       {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+      },
+      {
+       "id": "jinya-junmai-akiagari",
+       "name": "Jinya Junmai Akiagari",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+       "label": "img/labels/jinya-junmai-akiagari.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -3855,22 +3871,6 @@
        "category": "fermented",
        "sub": "pale-ale",
        "shell": "beer-pint",
-       "label": null
-      },
-      {
-       "id": "noguchi-naohiko-sake-institute",
-       "name": "Noguchi Naohiko Sake Institute",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-frosted",
-       "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
        "label": null
       }
      ],
@@ -4084,22 +4084,38 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
-       "id": "kronenbourg-1664-blanc",
-       "name": "Kronenbourg 1664 Blanc",
-       "category": "fermented",
-       "sub": "wheat",
-       "shell": "beer-bottle",
-       "label": "img/labels/kronenbourg-1664-blanc.webp"
+       "id": "kagura-mitsugo-kabosu-japanese-pepper",
+       "name": "Kagura Mitsugo Kabosu & Japanese Pepper",
+       "category": "liqueur",
+       "sub": "fruit-liqueur",
+       "shell": "sake-green",
+       "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
       }
      ],
      "autumn": [
       {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+      },
+      {
+       "id": "nabeshima-harvest-moon-classic",
+       "name": "Nabeshima Harvest Moon Classic",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+      },
+      {
+       "id": "jinya-junmai-akiagari",
+       "name": "Jinya Junmai Akiagari",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+       "label": "img/labels/jinya-junmai-akiagari.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -4110,28 +4126,12 @@
        "label": null
       },
       {
-       "id": "noguchi-naohiko-sake-institute",
-       "name": "Noguchi Naohiko Sake Institute",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-frosted",
-       "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": null
-      },
-      {
-       "id": "domaine-la-boheme-gm-2023",
-       "name": "Domaine La Boheme G&M 2023",
+       "id": "grace-cabernet-franc-2015",
+       "name": "Grace Cabernet Franc 2015",
        "category": "wine",
-       "sub": "other",
-       "shell": "wine-white",
-       "label": "img/labels/domaine-la-boheme-gm-2023.webp"
+       "sub": "cabernet-franc",
+       "shell": "wine-red",
+       "label": "img/labels/grace-cabernet-franc-2015.webp"
       }
      ],
      "winter": [
@@ -4152,6 +4152,14 @@
        "label": "img/labels/kavalan-highball-whisky-soda.webp"
       },
       {
+       "id": "kavalan-dry-single-malt-highball",
+       "name": "Kavalan Dry Single Malt Highball",
+       "category": "cocktails",
+       "sub": "highball",
+       "shell": "cocktail-can",
+       "label": "img/labels/kavalan-dry-single-malt-highball.webp"
+      },
+      {
        "id": "izumibashi-shiboritate",
        "name": "Izumibashi Shiboritate",
        "category": "sake",
@@ -4166,14 +4174,6 @@
        "sub": "junmai",
        "shell": "sake-frosted",
        "label": "img/labels/noguchi-naohiko-sake-institute.webp"
-      },
-      {
-       "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
-       "name": "Yuho UFO Kioke Junmai Muroka Nama Genshu Kimoto",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp"
       }
      ]
     },
@@ -4448,6 +4448,14 @@
      "label": null
     },
     {
+     "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
+     "name": "Kenkonichi Tokubetsu Junmai Sasanishiki",
+     "category": "sake",
+     "sub": "tokubetsu-junmai",
+     "shell": "sake-black",
+     "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp"
+    },
+    {
      "id": "fermenteria-sparkling",
      "name": "Fermenteria Sparkling",
      "category": "sake",
@@ -4566,14 +4574,6 @@
      "sub": "ungraded",
      "shell": "sake-green",
      "label": "img/labels/takezumi-bamboo-spring.webp"
-    },
-    {
-     "id": "tsuki-no-katsura-junmai-daiginjo-nigori",
-     "name": "TSUKI NO KATSURA Junmai Daiginjo Nigori",
-     "category": "sake",
-     "sub": "junmai-daiginjo",
-     "shell": "sake-green",
-     "label": null
     }
    ],
    "summer": [
@@ -4584,6 +4584,14 @@
      "sub": "lager",
      "shell": "beer-bottle",
      "label": "img/labels/carlsberg-smooth-draught.webp"
+    },
+    {
+     "id": "kagura-mitsugo-kabosu-japanese-pepper",
+     "name": "Kagura Mitsugo Kabosu & Japanese Pepper",
+     "category": "liqueur",
+     "sub": "fruit-liqueur",
+     "shell": "sake-green",
+     "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
     },
     {
      "id": "kronenbourg-1664-blanc",
@@ -4610,6 +4618,14 @@
      "label": "img/labels/kavalan-dry-single-malt-highball.webp"
     },
     {
+     "id": "nasu-kohgen-ai",
+     "name": "Nasu Kohgen Ai",
+     "category": "fermented",
+     "sub": "lager",
+     "shell": "beer-pint",
+     "label": null
+    },
+    {
      "id": "odayaka-sparkling",
      "name": "Odayaka Sparkling",
      "category": "sake",
@@ -4624,6 +4640,14 @@
      "sub": "junmai",
      "shell": "sake-green",
      "label": null
+    },
+    {
+     "id": "kid-natsu-no-hayate-junmai-ginjo",
+     "name": "Kid Natsu no Hayate Junmai Ginjo",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-frosted",
+     "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp"
     },
     {
      "id": "suntory-kakubin-highball",
@@ -4650,12 +4674,36 @@
      "label": "img/labels/moonlight-yuja.webp"
     },
     {
+     "id": "noguchi-naohiko-natsu-no-namazake-2026",
+     "name": "Noguchi Naohiko Natsu no Namazake 2026",
+     "category": "sake",
+     "sub": "ungraded",
+     "shell": "sake-cobalt",
+     "label": "img/labels/noguchi-naohiko-natsu-no-namazake-2026.webp"
+    },
+    {
+     "id": "tenranzan-natsu-junmai",
+     "name": "Tenranzan Natsu Junmai",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-brown",
+     "label": "img/labels/tenranzan-natsu-junmai.webp"
+    },
+    {
      "id": "taiheikai-sparkling",
      "name": "Taiheikai Sparkling",
      "category": "sake",
      "sub": "ungraded",
      "shell": "sake-green",
      "label": "img/labels/taiheikai-sparkling.webp"
+    },
+    {
+     "id": "natsu-odayaka",
+     "name": "Natsu no Odayaka Junmai Ginjo",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-green",
+     "label": "img/labels/natsu-odayaka.webp"
     },
     {
      "id": "mizubasho-artist-series-floral-sparkling-2023",
@@ -4682,14 +4730,6 @@
      "label": "img/labels/kagura-sparkling.webp"
     },
     {
-     "id": "umifudo-sea-food",
-     "name": "Fukucho \"Seafood\" Junmai Genshu",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-clear",
-     "label": null
-    },
-    {
      "id": "garage-project-tutaki-haze",
      "name": "Garage Project Tutaki Haze",
      "category": "fermented",
@@ -4698,12 +4738,12 @@
      "label": null
     },
     {
-     "id": "nasu-kohgen-ai",
-     "name": "Nasu Kohgen Ai",
-     "category": "fermented",
-     "sub": "lager",
-     "shell": "beer-pint",
-     "label": null
+     "id": "ichigoya-hana-strawberry-doburoku",
+     "name": "Ichigoya Hana Strawberry Doburoku",
+     "category": "sake",
+     "sub": "craft-sake",
+     "shell": "sake-frosted",
+     "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp"
     },
     {
      "id": "minoh-hoppy-weizen",
@@ -4728,56 +4768,32 @@
      "sub": "all",
      "shell": "umeshu",
      "label": null
-    },
-    {
-     "id": "izumibashi-natsu-yago-sparkling",
-     "name": "Izumibashi Natsu Yago Sparkling",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-green",
-     "label": null
-    },
-    {
-     "id": "ichigoya-hana-strawberry-doburoku",
-     "name": "Ichigoya Hana Strawberry Doburoku",
-     "category": "sake",
-     "sub": "craft-sake",
-     "shell": "sake-frosted",
-     "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp"
-    },
-    {
-     "id": "hinemos-shichiji",
-     "name": "HINEMOS Shichiji",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-green",
-     "label": null
-    },
-    {
-     "id": "hakutsuru-awayuki-sparkling",
-     "name": "Hakutsuru Awayuki Sparkling",
-     "category": "sake",
-     "sub": "ungraded",
-     "shell": "sake-green",
-     "label": null
-    },
-    {
-     "id": "jozen-kiwi-yurai-kobo",
-     "name": "Kiwi Yurai Kobo by Jozen Junmai (Kiwi-Yeast)",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-clear",
-     "label": "img/labels/jozen-kiwi-yurai-kobo.webp"
     }
    ],
    "autumn": [
     {
-     "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-     "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+     "id": "umakara-mansaku-hiyaoroshi",
+     "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+     "category": "sake",
+     "sub": "tokubetsu-junmai",
+     "shell": "sake-green",
+     "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+    },
+    {
+     "id": "nabeshima-harvest-moon-classic",
+     "name": "Nabeshima Harvest Moon Classic",
+     "category": "sake",
+     "sub": "tokubetsu-junmai",
+     "shell": "sake-brown",
+     "label": "img/labels/nabeshima-harvest-moon-classic.webp"
+    },
+    {
+     "id": "jinya-junmai-akiagari",
+     "name": "Jinya Junmai Akiagari",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-brown",
-     "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+     "label": "img/labels/jinya-junmai-akiagari.webp"
     },
     {
      "id": "swanlake-amber-swan-ale",
@@ -4786,6 +4802,22 @@
      "sub": "pale-ale",
      "shell": "beer-pint",
      "label": null
+    },
+    {
+     "id": "grace-cabernet-franc-2015",
+     "name": "Grace Cabernet Franc 2015",
+     "category": "wine",
+     "sub": "cabernet-franc",
+     "shell": "wine-red",
+     "label": "img/labels/grace-cabernet-franc-2015.webp"
+    },
+    {
+     "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
+     "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-brown",
+     "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
     },
     {
      "id": "noguchi-naohiko-sake-institute",
@@ -4804,14 +4836,6 @@
      "label": null
     },
     {
-     "id": "domaine-la-boheme-gm-2023",
-     "name": "Domaine La Boheme G&M 2023",
-     "category": "wine",
-     "sub": "other",
-     "shell": "wine-white",
-     "label": "img/labels/domaine-la-boheme-gm-2023.webp"
-    },
-    {
      "id": "akishika-moto-plus-one-junmai-muroka-nam",
      "name": "Akishika Moto Plus One Junmai Muroka Nama",
      "category": "sake",
@@ -4828,12 +4852,12 @@
      "label": null
     },
     {
-     "id": "umakara-mansaku-hiyaoroshi",
-     "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+     "id": "mansakunohana-summer-snowman-junmai-ginjo",
+     "name": "Mansakunohana Summer Snowman Junmai Ginjo",
      "category": "sake",
-     "sub": "tokubetsu-junmai",
+     "sub": "junmai-ginjo",
      "shell": "sake-green",
-     "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+     "label": "img/labels/mansakunohana-summer-snowman-junmai-ginjo.webp"
     },
     {
      "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
@@ -4850,6 +4874,14 @@
      "sub": "junmai-ginjo",
      "shell": "sake-green",
      "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp"
+    },
+    {
+     "id": "domaine-la-boheme-gm-2023",
+     "name": "Domaine La Boheme G&M 2023",
+     "category": "wine",
+     "sub": "other",
+     "shell": "wine-white",
+     "label": "img/labels/domaine-la-boheme-gm-2023.webp"
     },
     {
      "id": "defialy-candlebark-hill-pinot-noir-2023",
@@ -4892,14 +4924,6 @@
      "label": "img/labels/oze-no-yukidoke-junmai-daiginjo-halloween.webp"
     },
     {
-     "id": "jinya-junmai-akiagari",
-     "name": "Jinya Junmai Akiagari",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-brown",
-     "label": "img/labels/jinya-junmai-akiagari.webp"
-    },
-    {
      "id": "under-15m",
      "name": "Under 15M",
      "category": "fermented",
@@ -4938,30 +4962,6 @@
      "sub": "craft-sake",
      "shell": "sake-black",
      "label": "img/labels/wakaze-unique.webp"
-    },
-    {
-     "id": "sawahime-yamahai-junmai-shin-jizake-sengen",
-     "name": "Sawahime Yamahai Junmai Shin Jizake Sengen",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-brown",
-     "label": "img/labels/sawahime-yamahai-junmai-shin-jizake-sengen.webp"
-    },
-    {
-     "id": "ookura-hinohikari-yamahai-junmai-jikagumi",
-     "name": "Ookura Hinohikari Yamahai Junmai Jukadumi Seiryuu-Nama-Genshu",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-brown",
-     "label": "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp"
-    },
-    {
-     "id": "odayaka-kimoto-junmai-daiginjo",
-     "name": "Odayaka Kimoto Junmai Daiginjo",
-     "category": "sake",
-     "sub": "junmai-daiginjo",
-     "shell": "sake-black",
-     "label": "img/labels/odayaka-kimoto-junmai-daiginjo.webp"
     }
    ],
    "winter": [

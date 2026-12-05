@@ -30,6 +30,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Hattanso"
+  },
+  {
    "label": "ABV",
    "value": 13,
    "unit": "%"
@@ -39,7 +43,7 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai from Imada Shuzo in Hiroshima, brewed with rice milled to 70 percent and bottled at 13 percent, with white koji for a citrus-like acidity. Made as a partner for seafood, it is described as fresh and lemony, with a sharp, clean acidity, and it suits chilling and a wine glass.",
+ "story": "A junmai genshu from Imada Shuzo in Hiroshima, brewed with Hattanso rice milled to 70 percent and bottled at 13 percent. Soft Hiroshima water and white koji give a fresh, light profile with lemony notes. It is served chilled with seafood, and also suits creamy cheeses and fruit desserts.",
  "visits": [
   {
    "date": null,

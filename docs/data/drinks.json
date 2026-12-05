@@ -60,7 +60,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 127,
+  "recent": 128,
   "facts": [
    "Hopped"
   ],
@@ -98,7 +98,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 96,
+  "recent": 97,
   "facts": [
    "Glutinous rice (Nonghyup), rice flour"
   ],
@@ -227,7 +227,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A daiginjo from Homare Shuzo in Fukushima, made with Yamada Nishiki milled to 40 percent, rated +3 with an acidity of 1.4 and bottled at 16.5 percent. At that rating and acidity it sits as a clean, moderately dry style."
  },
  {
   "id": "akabu-junmai-daiginjo-red-emblem",
@@ -258,12 +259,13 @@
   "profile": {
    "sweet": 3,
    "body": 2,
-   "zing": 3,
-   "aroma": 2,
+   "zing": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Akabu Shuzo in Iwate, milled to 40 percent, brewed with Iwate yeast and bottled at 16 percent. Notes include melon and white flowers, with a clear, fruity flavour that is very slightly off-dry. It is mild on the palate with umami behind the fruit."
  },
  {
   "id": "akebono-color-umeshu-brown-label",
@@ -437,7 +439,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 74,
+  "recent": 75,
   "facts": [
    "Single malt",
    "Islay"
@@ -589,7 +591,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 55,
+  "recent": 56,
   "facts": [
    "Polished 65%",
    "Omachi"
@@ -702,7 +704,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 59,
+  "recent": 60,
   "facts": [
    "Lager"
   ],
@@ -738,7 +740,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 87,
+  "recent": 88,
   "facts": [
    "2025",
    "Valle de Colchagua"
@@ -854,7 +856,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 95,
+  "recent": 96,
   "facts": [
    "Apple (domestic)",
    "Oak"
@@ -1270,11 +1272,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Nishida Shuzoten in Aomori, made with Hanafubuki rice milled to 55 percent. Rated around the middle of the dry to sweet range, it shows tree fruit and dark fruit with a mellow umami and is often poured with sashimi."
  },
  {
   "id": "defialy-candlebark-hill-pinot-noir-2023",
@@ -1382,13 +1385,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo muroka nama genshu from Fuji Shuzo in Yamagata, made with Dewasansan rice milled to 50 percent. Other bottlings in the brewery's muroka nama genshu junmai daiginjo line are described with ripe banana, pineapple and green apple, or mango and ripe banana, with a soft sweetness and a clean, crisp finish."
  },
  {
   "id": "eiko-fuji-snake-eye-junmai-daiginjo",
@@ -1417,14 +1421,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Fuji Shuzo in Yamagata, brewed with Wakamizu rice milled to 50 percent and fermented with a wine yeast, at 16.9 percent. It is bright and acidic in the manner of a white wine, with white grape notes. Drinkers find a strong aftertaste where sourness and bitterness build a deep flavour."
  },
  {
   "id": "eikun-murasaki-no-eikun-junmai-ginjo",
@@ -1445,7 +1450,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 45,
+  "recent": 46,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -1524,7 +1529,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 83,
+  "recent": 84,
   "facts": [
    "Sparkling"
   ],
@@ -1562,7 +1567,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 82,
+  "recent": 83,
   "facts": [
    "Hopped"
   ],
@@ -1576,7 +1581,8 @@
    "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A hopped craft sake from Sendai Station Brewery Fermenteria in Miyagi, milled to 60 percent, in a 375ml bottle at 5 percent. The name marks it as a sour made with a Philadelphia-style yeast."
  },
  {
   "id": "fijian-sea-snake-contemporary-gin",
@@ -1597,7 +1603,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 41,
+  "recent": 42,
   "facts": [],
   "thumb": "img/thumbs/fijian-sea-snake-contemporary-gin.webp",
   "label": "img/labels/fijian-sea-snake-contemporary-gin.webp",
@@ -1609,7 +1615,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A contemporary gin from Vodco Pacific in Sabeto, Fiji, in a 1 litre bottle at 43 percent."
  },
  {
   "id": "umifudo-sea-food",
@@ -1634,20 +1641,21 @@
   "added": null,
   "recent": 5,
   "facts": [
-   "Polished 70%"
+   "Polished 70%",
+   "Hattanso"
   ],
   "thumb": "img/thumbs/umifudo-sea-food.webp",
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 3,
-   "zing": 4,
+   "body": 2,
+   "zing": 3,
    "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
   "profileEstimated": false,
-  "story": "A junmai from Imada Shuzo in Hiroshima, brewed with rice milled to 70 percent and bottled at 13 percent, with white koji for a citrus-like acidity. Made as a partner for seafood, it is described as fresh and lemony, with a sharp, clean acidity, and it suits chilling and a wine glass."
+  "story": "A junmai genshu from Imada Shuzo in Hiroshima, brewed with Hattanso rice milled to 70 percent and bottled at 13 percent. Soft Hiroshima water and white koji give a fresh, light profile with lemony notes. It is served chilled with seafood, and also suits creamy cheeses and fruit desserts."
  },
  {
   "id": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto",
@@ -1716,14 +1724,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 3,
-   "body": 3,
+   "sweet": 2,
+   "body": 2,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A low-alcohol junmai from Fukunishiki in Hyogo, made with Kinuhikari rice grown in Kasai and milled to 70 percent, at 8 percent. It is slightly sweet, with floral and earthy aromas, and a fruity, lactic character."
  },
  {
   "id": "gakki-masamune-junjo",
@@ -1747,7 +1756,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 44,
+  "recent": 45,
   "facts": [],
   "thumb": "img/thumbs/gakki-masamune-junjo.webp",
   "label": "img/labels/gakki-masamune-junjo.webp",
@@ -1759,7 +1768,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A muroka genshu junmai from Ohki Daikichi Honten in Fukushima, at 13 percent, in the Gakki Masamune line."
  },
  {
   "id": "gangi-another-omachi",
@@ -1791,11 +1801,12 @@
    "sweet": 3,
    "body": 4,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Yaoshin Shuzo in Yamaguchi, made with Omachi rice. It belongs to the brewery's Another series, which changes the rice or polishing to try new directions. Retailers describe the plump, round flavour of Omachi with a crisp acidity, and a drinker adds a smooth mouthfeel, a full rice flavour and a subtle aftertaste."
  },
  {
   "id": "garage-project-tutaki-haze",
@@ -1852,7 +1863,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 35,
+  "recent": 36,
   "facts": [],
   "thumb": "img/thumbs/gardians-riz-fermente-sec.webp",
   "label": "img/labels/gardians-riz-fermente-sec.webp",
@@ -1864,7 +1875,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A craft sake from Le Guishu in the Camargue, France, made with Camargue rice from the 2019 harvest and bottled at 12 percent."
  },
  {
   "id": "gasanryu-gokugetsu-junmai-daiginjo",
@@ -1889,7 +1901,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 46,
+  "recent": 47,
   "facts": [
    "Polished 40%",
    "Dewasansan"
@@ -1898,13 +1910,14 @@
   "label": "img/labels/gasanryu-gokugetsu-junmai-daiginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 2,
+   "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 3
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka, shizukudori nama-zume junmai daiginjo from Shindo Shuzoten in Yamagata, made with Dewasansan rice milled to 40 percent and bottled at 16 percent. Brewed with the National New Sake Appraisal in mind, it is described with rose, blueberry and ripe melon, bright and lively, with the fullness typical of a Yamagata junmai daiginjo."
  },
  {
   "id": "gekkeikan-argo",
@@ -1925,7 +1938,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 94,
+  "recent": 95,
   "facts": [],
   "thumb": "img/thumbs/gekkeikan-argo.webp",
   "label": "img/labels/gekkeikan-argo.webp",
@@ -1937,7 +1950,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 300ml bottle of Gekkeikan Argo from Gekkeikan in Kyoto, bottled at 5 percent, a low-strength bottling."
  },
  {
   "id": "gekkeikan-daiginjo",
@@ -2009,7 +2023,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 2015 Cabernet Franc from Grace Wine in Yamanashi, sorted by hand twice and aged for 18 months in French oak, around 15 percent of it new."
  },
  {
   "id": "hakugakusen-mufu",
@@ -2042,7 +2057,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from Gyokusendo Shuzo in Gifu, in the Mukaze range and made as a betsukoshirae, a specially prepared batch."
  },
  {
   "id": "haccoba-jam-2025by-no4",
@@ -2081,7 +2097,8 @@
    "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama, hopped and flavoured craft sake from Haccoba in Fukushima, made with Fukushima-grown organic rice milled to 90 percent and bottled at 12 percent. It is the fourth Jam release of the 2025 brewing year."
  },
  {
   "id": "haccoba-secret-spring",
@@ -2142,7 +2159,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 57,
+  "recent": 58,
   "facts": [
    "Flavoured"
   ],
@@ -2156,7 +2173,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A flavoured craft sake from Haccoba in Fukushima, in the brewery's Zairai Sea release."
  },
  {
   "id": "jozen-hachimitsu",
@@ -2192,7 +2210,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a honey-derived yeast, made with domestic rice milled to 60 percent and bottled at 8 percent. It belongs to the brewery's Yurai Kobo line of sake fermented with yeasts from foods."
  },
  {
   "id": "hagi-no-tsuru-betsu-shikomi",
@@ -2213,7 +2232,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 66,
+  "recent": 67,
   "facts": [],
   "thumb": "img/thumbs/hagi-no-tsuru-betsu-shikomi.webp",
   "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp",
@@ -2247,7 +2266,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 34,
+  "recent": 35,
   "facts": [
    "Polished 40%",
    "Miyamanishiki"
@@ -2255,14 +2274,15 @@
   "thumb": "img/thumbs/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp",
   "label": "img/labels/hagi-no-tsuru-junmai-daiginjo-miyamanishiki-singapore-kuroneko.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 2,
    "body": 2,
-   "zing": 3,
+   "zing": 2,
    "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Hagino Shuzo in Miyagi, made with Miyamanishiki milled to 40 percent and bottled at 15 percent. A retailer describes an elegant, fairly sweet taste, a smooth throat and a pleasant, moist aroma."
  },
  {
   "id": "hakushika-nada-jikomi-karakuchi",
@@ -2514,7 +2534,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "An umeshu from Hamada Shoten in Wakayama, in a 1 litre bottle at 13.5 percent, finished with gold leaf."
  },
  {
   "id": "hanahato-kijoshu-8-years",
@@ -2548,11 +2569,12 @@
    "sweet": 1,
    "body": 5,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 5,
    "fizz": 1,
-   "funk": 2
+   "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kijoshu from Enoki Shuzo in Hiroshima, made with Nakate Shinsenbon rice milled to 65 percent and aged for eight years in tank. Kijoshu is brewed with sake in place of some of the water, which makes it rich and sweet. Tasters compare it to an oloroso sherry, with molasses, dried fruit, miso and burnt toffee and a long, savoury finish."
  },
  {
   "id": "hanami-roman",
@@ -2588,7 +2610,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Hanaizumi Shuzo in Fukushima, milled to 50 percent and bottled at 13 percent, made with Gohyakumangoku, Yume no Kaori and Himenomochi and fermented with Utsukushima Yume yeast. A related Roman junmai ginjo is described with a soft, sweet aroma and a very soft mouthfeel."
  },
  {
   "id": "harada-junmai-daiginjo-muroka-nama-gensh",
@@ -2622,13 +2645,14 @@
   "label": "img/labels/harada-junmai-daiginjo-muroka-nama-gensh.webp",
   "profile": {
    "sweet": 2,
-   "body": 4,
-   "zing": 4,
+   "body": 3,
+   "zing": 3,
    "aroma": 2,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo muroka nama genshu from Hatsumomiji in Yamaguchi, made with Yamada Nishiki milled to 50 percent, rated -3.4 and bottled at 16.6 percent. The brewery's standard Harada junmai daiginjo is described with a floral aroma, sweet rice confectionery, blood orange and a creamy finish."
  },
  {
   "id": "harada",
@@ -2663,12 +2687,13 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 4,
-   "aroma": 2,
+   "zing": 3,
+   "aroma": 1,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An unfiltered, unpasteurised and undiluted junmai ginjo from Hatsumomiji in Yamaguchi, made with Yamadanishiki milled to 55 percent and bottled at 16 percent. Related Harada junmai ginjos are described with apple and pear, a honeyed red apple palate and a finish of umami and fruit."
  },
  {
   "id": "harada-natsu",
@@ -2740,13 +2765,14 @@
   "label": "img/labels/harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An unfiltered, unpasteurised and undiluted tokubetsu junmai from Hatsumomiji in Yamaguchi, made with Saito no Shizuku rice milled to 60 percent and bottled at 16 percent. Drinkers describe a beautiful aroma, a fluffy sweetness softer than Yamadanishiki, a rich, mellow rice flavour and a clean, slightly sharp finish, in a balanced, refreshing style."
  },
  {
   "id": "hatsukame-junmai-ginjo-tojo-yamadanishiki",
@@ -2778,11 +2804,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Hatsukame Shuzo in Shizuoka, made with Yamadanishiki from Tojo in Hyogo milled to 55 percent and bottled at 15 percent. Judges noted kiwi, strawberry, pineapple and banana aromas with rice mochi and pear skin, and a smooth texture. Drinkers add a mellow palate with sweet, sour and bitter notes and a refreshing finish."
  },
  {
   "id": "koueigiku-hello-aiyama-muroka-nama-genshu",
@@ -2821,7 +2848,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A muroka nama genshu from Koueigiku Shuzo in Saga, made with 100 percent Aiyama rice and bottled at 13 percent."
  },
  {
   "id": "koueigiku-hello-omachi-sumizake",
@@ -2900,7 +2928,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama genshu junmai ginjo from Shinkame Shuzo in Saitama, milled to 50 percent and bottled at 16 percent as a funakuchi release, drawn straight from the press. Shinkame's Hikomago junmai ginjo is described as having a fresh, unpasteurised aroma more than a perfumed one, a palate less sweet than a typical ginjo and a slightly tangy edge."
  },
  {
   "id": "hinemos-crow-persona-5-royal",
@@ -2935,7 +2964,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 500ml sake from RiceWine K.K. in Kanagawa, made with 100 percent domestic rice and bottled at 13 percent, in the Crow edition of the Persona 5 The Royal collaboration."
  },
  {
   "id": "hinemos-joker-persona-5-royal",
@@ -2970,7 +3000,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 500ml sake from RiceWine K.K. in Kanagawa, made with 100 percent domestic rice and bottled at 15 percent, in the Joker edition of the Persona 5 The Royal collaboration."
  },
  {
   "id": "hinemos-mona-persona-5-royal",
@@ -3003,7 +3034,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 170ml sake from RiceWine K.K. in Kanagawa, bottled at 13 percent, in the Mona edition of the Persona 5 The Royal collaboration."
  },
  {
   "id": "hinemos-sanji",
@@ -3029,14 +3061,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 3,
-   "body": 3,
+   "sweet": 4,
+   "body": 2,
    "zing": 3,
    "aroma": 4,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A cedar-barrel-aged junmai from RiceWine in Kanagawa, brewed with a blend of sake yeast and wine yeast and bottled at 15 percent. It is the 3 o'clock bottle in the Hinemos line, described as dry but lighter and less sake-like, made to go with Western food."
  },
  {
   "id": "hinemos-shichiji",
@@ -3069,12 +3102,13 @@
   "profile": {
    "sweet": 3,
    "body": 2,
-   "zing": 5,
-   "aroma": 4,
-   "fizz": 5,
+   "zing": 3,
+   "aroma": 3,
+   "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sparkling nama junmai from RiceWine in Kanagawa, milled to 70 percent and bottled at 5 percent, the 7 o'clock bottle in the Hinemos line. A second fermentation in the bottle leaves it slightly cloudy. It is effervescent with a sweet-and-sour fruit character, sweetness and umami in balance and a light, dry finish, with aromas of rice flour, mochi and lactic creaminess."
  },
  {
   "id": "hinemos-violet-persona-5-royal",
@@ -3109,7 +3143,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 500ml sake from RiceWine K.K. in Kanagawa, made with 100 percent domestic rice and bottled at 13 percent, in the Violet edition of the Persona 5 The Royal collaboration."
  },
  {
   "id": "hiraroku-layer-apple-craft-sake",
@@ -3139,14 +3174,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
+   "sweet": 2,
    "body": 3,
-   "zing": 3,
+   "zing": 4,
    "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A craft sake from Hiraroku Jozo in Iwate, milled to 50 percent and bottled at 14 percent, part of the Layer series in which fruit is fermented together with the rice. A drinker describes the apple version as sweet and sour and refreshing through the throat, with a clear apple character."
  },
  {
   "id": "hiraroku-layer-grape-craft-sake",
@@ -3176,14 +3212,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
+   "sweet": 2,
    "body": 3,
    "zing": 3,
-   "aroma": 1,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A craft sake from Hiraroku Jozo in Iwate, part of the brewery's Layer series, in which fruit is fermented together with the rice. The grape version uses grape juice and is described with a strong grape aroma and a taste that still shows the rice."
  },
  {
   "id": "hiraroku-layer-pear-craft-sake",
@@ -3213,14 +3250,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
+   "sweet": 2,
    "body": 3,
    "zing": 3,
    "aroma": 1,
-   "fizz": 1,
+   "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A craft sake from Hiraroku Jozo in Iwate, brewed with rice, rice malt and germinated brown rice and fermented with local pear, milled to 50 percent and bottled at 14 percent. Drinkers describe a sweet pear fruitiness, a mild ginjo aroma and a refreshing, slightly carbonated texture."
  },
  {
   "id": "hirotogawa-tokubetsu-junmai",
@@ -3249,14 +3287,15 @@
   "thumb": "img/thumbs/hirotogawa-tokubetsu-junmai.webp",
   "label": "img/labels/hirotogawa-tokubetsu-junmai.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Matsuzaki Shuzo in Fukushima, made with Yume no Kaori rice milled to 55 percent, rated +3 and bottled at 15 percent. The aroma is subtle, opening into delicate sweetness with melon, white peach and banana, and the palate is soft, balanced and moderately sweet, a style retailers call easy to drink."
  },
  {
   "id": "hitakami-chokarakuchi-junmai",
@@ -3287,12 +3326,13 @@
   "profile": {
    "sweet": 5,
    "body": 3,
-   "zing": 3,
-   "aroma": 4,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A very dry junmai from Hirako Shuzo in Ishinomaki, Miyagi, made with Hitomebore rice milled to 60 percent and rated +11. It is crisp and structured, with bright acidity, layered umami and a clean, sharp finish, and aromas of yellow apple and pineapple over wet leaves and a little mushroom."
  },
  {
   "id": "hitakami-aquarium-in-winter",
@@ -3325,13 +3365,14 @@
   "label": "img/labels/hitakami-aquarium-in-winter.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 4,
+   "body": 3,
+   "zing": 3,
    "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A winter-season, lightly cloudy junmai ginjo from Hirako Shuzo in Miyagi, made with Yamadanishiki from Hyogo milled to 50 percent and bottled unpasteurised at 16 percent. Drinkers describe a light nigori that does not push koji or rice, a fresh texture with a slight fizz and the full flavour of the rice."
  },
  {
   "id": "hito-roman",
@@ -3370,7 +3411,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo nama genshu from Hanaizumi Shuzo in Fukushima, made with 100 percent Aizu rice milled to 45 percent, fermented with Utsukushima Yume yeast and bottled at 16 percent. The Roman junmai daiginjo genshu is described with honey, melon and cucumber aromas and a balanced, clean finish."
  },
  {
   "id": "houou-biden-tsurugi-karakuchi-junmai",
@@ -3401,12 +3443,13 @@
   "profile": {
    "sweet": 4,
    "body": 3,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A karakuchi (dry) junmai from Kobayashi Shuzo in Tochigi, made with Yamadanishiki for the koji and Gohyakumangoku for the main mash, milled to 55 percent and bottled at 16 percent. Hououbiden's dry bottlings are described as opening with melon and banana, with a lively, subtly youthful dryness and a crisp, light character."
  },
  {
   "id": "hououbiden-mikumari-junmai-daiginjo",
@@ -3439,7 +3482,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Kobayashi Shuzo in Tochigi, bottled at 16 percent, in the Hououbiden Mikumari line."
  },
  {
   "id": "hwanggeumbori-jeungryuju-17",
@@ -3460,7 +3504,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 93,
+  "recent": 94,
   "facts": [
    "Barley",
    "Nuruk"
@@ -3468,14 +3512,15 @@
   "thumb": "img/thumbs/hwanggeumbori-jeungryuju-17.webp",
   "label": "img/labels/hwanggeumbori-jeungryuju-17.webp",
   "profile": {
-   "sweet": 4,
-   "body": 3,
-   "zing": 4,
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
    "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A distilled soju from Hwanggeumbori Brewery in Chungcheongnam-do, reduced to 17 percent for an approachable, sessionable strength. The importer describes crisp plum and a gingerbread finish, and suggests serving it chilled, neat or on the rocks."
  },
  {
   "id": "iamnishiki-tokubetsu-junmai",
@@ -3510,7 +3555,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A tokubetsu junmai from Nagano, milled to 59 percent and bottled at 16 percent, sold under the Iamnishiki name."
  },
  {
   "id": "ichigoya-hana-strawberry-doburoku",
@@ -3526,7 +3572,7 @@
   "sizes": [
    "480ml Bottle"
   ],
-  "occasions": 1,
+  "occasions": 2,
   "styles": [
    "Doburoku",
    "Flavoured"
@@ -3534,7 +3580,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 268,
+  "recent": 33,
   "facts": [
    "Doburoku"
   ],
@@ -3570,7 +3616,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 267,
+  "recent": 268,
   "facts": [
    "Polished 40%",
    "Omachi"
@@ -3585,7 +3631,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A collaboration junmai daiginjo from Niizawa Brewery in Miyagi, made with Omachi milled to 40 percent, rated +5 with an acidity of 1.6 and bottled at 16.5 percent."
  },
  {
   "id": "ine-to-agave-hanakaze",
@@ -3609,7 +3656,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 266,
+  "recent": 267,
   "facts": [
    "Hopped"
   ],
@@ -3647,7 +3694,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 265,
+  "recent": 266,
   "facts": [
    "Flavoured"
   ],
@@ -3661,7 +3708,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A craft sake from Ine to Agave in Akita, brewed from rice with Japanese tea as a flavouring."
  },
  {
   "id": "isekado-mr-dank",
@@ -3682,7 +3730,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 60,
+  "recent": 61,
   "facts": [
    "IPA"
   ],
@@ -3696,7 +3744,8 @@
    "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A beer from Isekado brewery in Mie prefecture, sold under the name Mr. DANK and brewed to 7 percent ABV."
  },
  {
   "id": "isibo-wonju",
@@ -3720,7 +3769,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 92,
+  "recent": 93,
   "facts": [
    "Glutinous rice (Jeju), rice"
   ],
@@ -3734,7 +3783,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama genshu makgeolli from Isibo Brewery on Jeju, in a 330ml bottle at 15.5 percent. Wonju is the strong, undiluted ferment from which makgeolli is made, usually 15 to 19 percent, and typically thicker and sweeter than diluted makgeolli."
  },
  {
   "id": "isshou-seishun-bessen-junmai-daiginjo",
@@ -3755,7 +3805,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 264,
+  "recent": 265,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -3766,11 +3816,12 @@
    "sweet": 3,
    "body": 2,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Akebono Shuzo in Fukushima, made with Yamadanishiki milled to 40 percent. Rated +2 with an acidity of 1.4, the Bessen line is described as floral and balanced, with peach, honey and white-flower aromas and a clean, long finish."
  },
  {
   "id": "isshou-seishun",
@@ -3791,7 +3842,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 263,
+  "recent": 264,
   "facts": [
    "Polished 47%",
    "Yamadanishiki"
@@ -3806,7 +3857,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Akebono Shuzo in Fukushima, made with Yamada Nishiki milled to 47 percent."
  },
  {
   "id": "isshou-seishun-shinshu-origarami-honnama",
@@ -3831,7 +3883,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 53,
+  "recent": 54,
   "facts": [
    "Polished 67%",
    "Yume no Kaori 100%"
@@ -3846,7 +3898,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama, muroka origarami junmai from Akebono Shuzo in Fukushima, made with 100 percent Yume no Kaori milled to 67 percent and bottled at 14 percent."
  },
  {
   "id": "izumibashi-natsu-yago-sparkling",
@@ -3870,7 +3923,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 262,
+  "recent": 263,
   "facts": [
    "Polished 80%",
    "Yamadanishiki"
@@ -3911,7 +3964,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 261,
+  "recent": 262,
   "facts": [
    "Polished 55%"
   ],
@@ -3925,7 +3978,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A kimoto junmai ginjo nama genshu from Izumibashi Shuzo in Kanagawa, milled to 55 percent and bottled at 17 percent. Its name marks it as a freshly pressed bottling."
  },
  {
   "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
@@ -3948,7 +4002,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 260,
+  "recent": 261,
   "facts": [
    "Polished 65%",
    "Omachi"
@@ -3957,13 +4011,14 @@
   "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
+   "body": 4,
    "zing": 4,
-   "aroma": 5,
+   "aroma": 4,
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kimoto junmai from Izumibashi in Kanagawa, made with Omachi rice milled to 65 percent. Izumibashi's kimoto sakes from this series are described as gutsy, with a lactic acidity and a hint of spice, and Omachi is known as a deep, full-flavoured rice."
  },
  {
   "id": "jeju-beer-barrel-series-blueberry-stout",
@@ -3982,7 +4037,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 33,
+  "recent": 34,
   "facts": [
    "Stout/Porter"
   ],
@@ -4018,7 +4073,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 81,
+  "recent": 82,
   "facts": [
    "Polished 70%",
    "Yume no Kaori (Fukushima) 100%"
@@ -4027,13 +4082,14 @@
   "label": "img/labels/jinya-junmai-akiagari.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 2,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An autumn-matured (akiagari) junmai from Ariga Jozo in Fukushima, made with Fukushima-grown Yume no Kaori rice milled to 70 percent and bottled at 15 percent. It is light in body with a subdued aroma and a slight sense of maturity, and its flavour profile is floral, dry and acidic with a touch of bitterness and sweetness."
  },
  {
   "id": "jukyu-gattolibero-557-white-cat",
@@ -4057,7 +4113,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 259,
+  "recent": 260,
   "facts": [
    "Polished 59%",
    "Shinkoshu No.557 (Yumeminishiki)"
@@ -4072,7 +4128,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama genshu from Ozawa Shuzojo in Nagano, made with the new Shinkoshu No. 557 rice (Yumeminishiki) milled to 59 percent, fermented with Kyokai No. 6 yeast, rated +3.7 with an acidity of 2.6 and bottled at 16 percent."
  },
  {
   "id": "jukyu-hirvi-19",
@@ -4096,7 +4153,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 258,
+  "recent": 259,
   "facts": [
    "Polished 40%",
    "Miyamanishiki"
@@ -4107,11 +4164,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 4,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama genshu from Ozawa Shuzojo in Nagano, made with Miyamanishiki milled to 40 percent and bottled at 16 percent. Other bottles in the Jukyu line are described with a fruity aroma and a light aftertaste, or a sweet, concentrated texture with a raw tingle."
  },
  {
   "id": "junsei-jd",
@@ -4134,7 +4192,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 257,
+  "recent": 258,
   "facts": [
    "Polished 50%",
    "Hyogo Yumenishiki (Kasai-grown) 100%"
@@ -4144,12 +4202,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 4,
+   "zing": 3,
    "aroma": 3,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kimoto junmai daiginjo from Fukunishiki in Hyogo, made with Hyogo Yumenishiki grown in Kasai, milled to 50 percent, with Kyokai No.9 yeast and a lower strength, at 14 percent. It is made to go with meals rather than as a showpiece, so it aims for balance over perfume."
  },
  {
   "id": "junsei-jg",
@@ -4173,7 +4232,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 256,
+  "recent": 257,
   "facts": [
    "Polished 60%",
    "Yumenishiki"
@@ -4188,7 +4247,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A kimoto junmai ginjo muroka from Fukunishiki in Hyogo, made with Yumenishiki rice milled to 60 percent and bottled at 17 percent. The brewery's kimoto junmai made with the same rice is described as fruity, acidic and umami, in a dry, light style."
  },
  {
   "id": "kabosu-umeshu-sakurayama",
@@ -4211,7 +4271,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 255,
+  "recent": 256,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -4245,7 +4305,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 254,
+  "recent": 255,
   "facts": [
    "Yamadanishiki"
   ],
@@ -4259,7 +4319,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Fukumitsuya in Ishikawa, made with Yamadanishiki, rated +4 with an acidity of 1.7 and bottled at 15 percent. Kagatobi's junmai daiginjo releases are described as light and crisp with floral notes, and are best served cold."
  },
  {
   "id": "kagatobi-junmai-daiginjo-gokujo-genshu",
@@ -4282,7 +4343,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-26",
-  "recent": 76,
+  "recent": 77,
   "facts": [
    "Polished 50%",
    "Yamadanishiki (Taka, Hyogo) 100%"
@@ -4323,7 +4384,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 253,
+  "recent": 254,
   "facts": [
    "Polished 35%",
    "Omachi 100%"
@@ -4360,7 +4421,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 39,
+  "recent": 40,
   "facts": [
    "Sake (made in Kyoto) with kabosu juice",
    "Kabosu juice (Oita); sansho; sugar"
@@ -4375,7 +4436,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A liqueur from Matsui Shuzo in Kyoto, in a 710ml bottle at 10 percent, flavoured with kabosu citrus and Japanese pepper. It belongs to the brewery's Kagura Mitsugo line of flavoured sake, which also includes yuzu and shiso versions."
  },
  {
   "id": "kagura-nojoho-junmai-ginjo",
@@ -4400,7 +4462,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 252,
+  "recent": 253,
   "facts": [
    "Polished 60%",
    "Nojoho (Hyogo-grown) 100%"
@@ -4410,12 +4472,13 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 4,
+   "zing": 3,
    "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An unfiltered, unpasteurised and undiluted junmai ginjo from Matsui Shuzo in Kyoto, made with Nojoho rice grown in Hyogo, milled to 60 percent and bottled at 15 percent. Drinkers describe light notes of grape skin and peach, a richer flavour and a sweet, rice-soup character."
  },
  {
   "id": "kagura-sparkling",
@@ -4438,7 +4501,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 251,
+  "recent": 252,
   "facts": [],
   "thumb": "img/thumbs/kagura-sparkling.webp",
   "label": "img/labels/kagura-sparkling.webp",
@@ -4475,7 +4538,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 250,
+  "recent": 251,
   "facts": [
    "Polished 35%",
    "Iwai 100%"
@@ -4483,14 +4546,15 @@
   "thumb": "img/thumbs/kagura-shiro-junmai-daiginjo-ikkabi.webp",
   "label": "img/labels/kagura-shiro-junmai-daiginjo-ikkabi.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 2,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Matsui Shuzo in Kyoto, made with Iwai rice milled to 35 percent and bottled unfiltered and undiluted at 15 percent. The white-label bottling is described as sweeter than its black-label sibling, with tropical fruit and a smooth texture."
  },
  {
   "id": "kaiun-iwaizake-tokubetsu-junmai",
@@ -4511,7 +4575,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 249,
+  "recent": 250,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -4526,7 +4590,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A tokubetsu junmai from Doi Shuzojo in Shizuoka, made with Yamada Nishiki milled to 55 percent and bottled at 16 percent in a 360ml bottle."
  },
  {
   "id": "kameizumi-junmai-ginjo-nama-genshu-cel-24",
@@ -4550,7 +4615,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 248,
+  "recent": 249,
   "facts": [
    "Polished 50%",
    "Hattannishiki"
@@ -4558,14 +4623,15 @@
   "thumb": "img/thumbs/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
   "label": "img/labels/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
   "profile": {
-   "sweet": 1,
-   "body": 4,
-   "zing": 5,
-   "aroma": 2,
+   "sweet": 2,
+   "body": 3,
+   "zing": 4,
+   "aroma": 1,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama genshu junmai ginjo from Kameizumi Shuzo in Kochi, made with Hattannishiki rice milled to 50 percent and fermented with the CEL-24 yeast, at 14 percent. Rated -11 with an acidity of 1.8, it is sweet but held in balance by acidity in the manner of a white wine. The aroma is ripe pineapple and melon, with banana, pear and a light citrus edge on the palate."
  },
  {
   "id": "kamikawa-taisetsu-tokachi-blue",
@@ -4586,7 +4652,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 247,
+  "recent": 248,
   "facts": [
    "Polished 70%"
   ],
@@ -4594,17 +4660,18 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 3,
+   "body": 3,
+   "zing": 4,
    "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sake from Kamikawa Taisetsu Shuzo in Hokkaido, milled to 70 percent and bottled at 15 percent. The name refers to blue steel, and it is described as sharp and cool with a smooth texture, balancing umami with crispness."
  },
  {
   "id": "kankiku-seijitsu-special-yell-junmai-daiginjo",
-  "name": "Kankiku \"Seijistu -Special Yell-\" Junmai Daiginjo Muroka Nama Genshu",
+  "name": "Kankiku \"Seijitsu -Special Yell-\" Junmai Daiginjo Muroka Nama Genshu",
   "category": "sake",
   "sub": "junmai-daiginjo",
   "shell": "sake-black",
@@ -4625,7 +4692,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 246,
+  "recent": 247,
   "facts": [
    "Polished 50%",
    "Yamadanishiki & Akaiwa Omachi"
@@ -4634,13 +4701,14 @@
   "label": "img/labels/kankiku-seijitsu-special-yell-junmai-daiginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
+   "body": 3,
    "zing": 4,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama genshu junmai daiginjo from Kankiku Meijo in Chiba, made with Yamadanishiki and Akaiwa Omachi milled to 50 percent and bottled at 15 percent. Drinkers find a restrained aroma for a daiginjo, with pineapple and tangerine-like citrus, then muscat, apple and grape on the palate with crisp acidity. It is less sweet than expected, with a pleasantly bitter aftertaste typical of the brewery."
  },
  {
   "id": "kaoruyama",
@@ -4663,7 +4731,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 245,
+  "recent": 246,
   "facts": [
    "Polished 85%"
   ],
@@ -4671,13 +4739,14 @@
   "label": "img/labels/kaoruyama.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 3,
-   "aroma": 5,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A cask-aged junmai from Niida Honke in Fukushima, milled to 85 percent and brewed with white koji and a multi-acid house yeast for a white-wine style. The sake is rested in barrels that previously held red wine."
  },
  {
   "id": "kariho-junmai-yamahai-choukarakuchi",
@@ -4700,7 +4769,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 244,
+  "recent": 245,
   "facts": [
    "Polished 60%",
    "Miyamanishiki & Akinosei"
@@ -4715,7 +4784,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A yamahai junmai from Akita Seishu in Akita, brewed with Miyamanishiki and Akinosei rice milled to 60 percent and rated +12. Reviewers describe a very dry, rice-forward sake with savoury umami, a spicy, earthy nose and a smoky, grilled-fish character, and it is often served warm."
  },
  {
   "id": "kavalan-distillery-reserve-peated-single-cask-strength",
@@ -4736,21 +4806,22 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 73,
+  "recent": 74,
   "facts": [
    "Single cask"
   ],
   "thumb": "img/thumbs/kavalan-distillery-reserve-peated-single-cask-strength.webp",
   "label": "img/labels/kavalan-distillery-reserve-peated-single-cask-strength.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 4,
-   "zing": 4,
+   "zing": 3,
    "aroma": 4,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A peated single malt from Kavalan in Yilan, Taiwan, bottled at cask strength of 54 percent in a 300ml bottle. Reviews describe subtle cigar smoke and caramelised tropical fruit, a gently peated character and a long, sweet finish."
  },
  {
   "id": "kavalan-dry-single-malt-highball",
@@ -4773,7 +4844,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 86,
+  "recent": 87,
   "facts": [
    "Kavalan single malt whisky"
   ],
@@ -4787,7 +4858,8 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A canned highball from Kavalan in Yilan, Taiwan, made with single malt whisky and soda, 320ml at 6 percent."
  },
  {
   "id": "kavalan-highball-whisky-soda",
@@ -4810,7 +4882,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 85,
+  "recent": 86,
   "facts": [
    "Kavalan Classic Single Malt whisky"
   ],
@@ -4824,7 +4896,8 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A canned whisky and soda highball from Kavalan in Yilan, Taiwan, 320ml at 5 percent."
  },
  {
   "id": "keigetsu-junmai-daiginjo-sparkling-hao",
@@ -4847,7 +4920,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 243,
+  "recent": 244,
   "facts": [
    "Polished 45%",
    "Gin no Yume"
@@ -4856,13 +4929,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 1,
-   "zing": 4,
-   "aroma": 2,
-   "fizz": 5,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sparkling junmai daiginjo from Tosa Shuzo in Kochi, made with Gin no Yume rice milled to 45 percent and bottled at 15 percent. The aroma is fresh white peach with yeast, white flowers and melon, and ripe fruit sweetness is balanced by lively effervescence. It is served chilled as an aperitif or with a meal."
  },
  {
   "id": "kenkonichi-junmai-ginjo-tejikuri",
@@ -4883,7 +4957,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 242,
+  "recent": 243,
   "facts": [
    "Polished 50%",
    "Miyamanishiki"
@@ -4898,7 +4972,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Onuma Shuzoten in Miyagi, made with Miyamanishiki milled to 50 percent, rated -1 with an acidity of 1.5 and bottled at 16 percent."
  },
  {
   "id": "kenkonichi-ryu-ryu-shinka-junmai-daiginjo",
@@ -4921,7 +4996,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 49,
+  "recent": 50,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -4931,12 +5006,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 2,
+   "zing": 4,
+   "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Onuma Shuzoten in Miyagi, made with Yamadanishiki milled to 50 percent, pasteurised once and bottled at 16 percent. A drinker finds it clean when well chilled, then apple and pineapple in the ginjo aroma, a fuller umami and a hint of brown-sugar richness as it warms, with a sharp edge."
  },
  {
   "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
@@ -4957,7 +5033,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 48,
+  "recent": 49,
   "facts": [
    "Polished 55%",
    "Sasanishiki"
@@ -4972,7 +5048,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A tokubetsu junmai from Onuma Shuzoten in Miyagi, made with Sasanishiki rice milled to 55 percent and bottled at 16 percent. The brewery is known for its usu-nigori sake made from freshly harvested Sasanishiki."
  },
  {
   "id": "kid-natsu-no-hayate-junmai-ginjo",
@@ -4993,21 +5070,22 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 50,
+  "recent": 51,
   "facts": [
    "Gohyakumangoku"
   ],
   "thumb": "img/thumbs/kid-natsu-no-hayate-junmai-ginjo.webp",
   "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 4,
-   "aroma": 2,
+   "zing": 3,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A summer-release junmai ginjo from Heiwa Shuzo in Wakayama, made with Gohyakumangoku rice and bottled at 15 percent. The koji rice is milled to 50 percent and the rest to 55 percent. It is described as juicy and fruity with an apple note, in a light, elegant style."
  },
  {
   "id": "kid-shibatas-junmai-daiginjo-be-fresh",
@@ -5045,7 +5123,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama junmai daiginjo from Heiwa Shuzo in Wakayama, made with Yamadanishiki milled to 50 percent and bottled at 16 percent, a limited bottling brewed as a toji's special. The brewery's standard Kid junmai daiginjo is described with white flowers, juicy guava and peach, and a bright acidity."
  },
  {
   "id": "kikiki-hopped-sour",
@@ -5069,7 +5148,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 241,
+  "recent": 242,
   "facts": [
    "Hopped"
   ],
@@ -5083,7 +5162,8 @@
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A hopped doburoku-style craft sake from Puku Puku Brewing in Fukushima, brewed with Aikoku rice."
  },
  {
   "id": "kiku-masamune-hoken-junmai-ginjo",
@@ -5104,7 +5184,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 43,
+  "recent": 44,
   "facts": [
    "Polished 59%",
    "Yamadanishiki"
@@ -5119,7 +5199,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Kiku-Masamune Shuzo in Hyogo, made with Yamadanishiki milled to 59 percent and bottled at 15 percent. Kiku-Masamune is an old Nada brewery, and its junmai ginjo line is described as light and dry with pear, apricot and peach notes."
  },
  {
   "id": "kiku-masamune-kasen",
@@ -5140,7 +5221,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 240,
+  "recent": 241,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -5174,7 +5255,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 239,
+  "recent": 240,
   "facts": [
    "Polished 40%"
   ],
@@ -5210,7 +5291,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 238,
+  "recent": 239,
   "facts": [
    "Polished 60%",
    "Ginginga"
@@ -5221,11 +5302,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Kikunotsukasa in Iwate, made with Ginginga rice milled to 60 percent and bottled at 14 percent. Drinkers describe a fresh, fruity aroma with a crisp acidity, and it is the 60 percent bottle in a line that also has a 40 and a 50."
  },
  {
   "id": "kikunotsukasa-shinboshi-junmai-ginjo",
@@ -5246,7 +5328,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 237,
+  "recent": 238,
   "facts": [
    "Polished 50%",
    "Gin Otome"
@@ -5257,11 +5339,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Kikunotsukasa in Iwate, made with Gin Otome rice milled to 50 percent and bottled at 14 percent. It has a refined aroma of melon and strawberry, a fresh, fruity palate with faint grassy and grain notes, and is best served chilled."
  },
  {
   "id": "kikunotsukasa-winter",
@@ -5282,7 +5365,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 236,
+  "recent": 237,
   "facts": [
    "Polished 60%"
   ],
@@ -5291,12 +5374,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 4,
+   "zing": 4,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A winter-season junmai from Kikunotsukasa in Iwate, milled to 60 percent and bottled at 15 percent. The seasonal release is described as fresh, with a refreshing rice flavour and the cool acidity typical of new sake."
  },
  {
   "id": "kinoene-junmai-umakara-migaki-hachiwari",
@@ -5317,7 +5401,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-04",
-  "recent": 97,
+  "recent": 98,
   "facts": [
    "Polished 80%"
   ],
@@ -5331,7 +5415,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from Iinuma Honke in Chiba, milled to 80 percent and bottled at 15 percent. The name marks it as a dry, umakara style."
  },
  {
   "id": "kirei-mannen-junmai-daiginjo-nama-genshu",
@@ -5364,12 +5449,13 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 5,
+   "zing": 4,
    "aroma": 2,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama genshu junmai daiginjo from Kirei Shuzo in Hiroshima, milled to 50 percent with Akita No.4 yeast, rated +2 with an acidity of 1.9 and bottled at 17.5 percent. The yeast produces malic acid for a fresh green apple note. Reviewers describe ripe pear with lactic and faint chocolate notes, a creamy, full-bodied, viscous palate and a refreshing acidity."
  },
  {
   "id": "kirinzan-nagareboshi-junmai-daiginjo",
@@ -5397,13 +5483,14 @@
   "label": "img/labels/kirinzan-nagareboshi-junmai-daiginjo.webp",
   "profile": {
    "sweet": 4,
-   "body": 2,
-   "zing": 4,
+   "body": 3,
+   "zing": 3,
    "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Kirinzan Shuzo in Niigata, made with Gohyakumangoku rice from Okuaga milled to 45 percent and bottled at 15 percent. It is described as elegant and restrained, with melon, white flowers, a little chocolate and light salted caramel. The texture turns silkier as it warms, and it is not a sweet sake."
  },
  {
   "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
@@ -5428,7 +5515,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 235,
+  "recent": 236,
   "facts": [
    "Polished 60%",
    "Yume no Kaori, Gohyakumangoku"
@@ -5436,14 +5523,15 @@
   "thumb": "img/thumbs/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
   "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 2,
    "body": 2,
-   "zing": 5,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 5,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An active nigori junmai from Ariga Jozo in Fukushima, made with Yume no Kaori and Gohyakumangoku milled to 60 percent and bottled at 12 percent. It is described as very carbonated, with sweetness and bitterness that pass quickly, and a low alcohol that makes it easy to drink."
  },
  {
   "id": "kiubijin-junmai-ginjo-yunagi",
@@ -5464,7 +5552,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 234,
+  "recent": 235,
   "facts": [
    "Polished 55%"
   ],
@@ -5478,7 +5566,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Fukuoka, milled to 55 percent and bottled at 15 percent, sold under the Kiubijin name."
  },
  {
   "id": "jozen-kiwi-yurai-kobo",
@@ -5514,7 +5603,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a kiwi-derived yeast, made with domestic rice milled to 60 percent and bottled at 8 percent. It belongs to the brewery's Yurai Kobo line of sake fermented with yeasts from foods."
  },
  {
   "id": "koganesawa-hitomebore-brut",
@@ -5537,21 +5627,22 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 233,
+  "recent": 234,
   "facts": [
    "Hitomebore"
   ],
   "thumb": "img/thumbs/koganesawa-hitomebore-brut.webp",
   "label": "img/labels/koganesawa-hitomebore-brut.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 4,
    "body": 2,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 3,
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sparkling junmai ginjo from Kawakei Shoten in Miyagi, made with Hitomebore rice. Drinkers say the Brut label signals dryness while the aroma is mildly sweet, and that its sourness and bitterness make it taste drier than the nose suggests, with a strong kick."
  },
  {
   "id": "koikuma-bear-no-24-and-bear-no-25-kimoto-junma",
@@ -5577,7 +5668,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 232,
+  "recent": 233,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -5614,7 +5705,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 231,
+  "recent": 232,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -5651,7 +5742,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 230,
+  "recent": 231,
   "facts": [
    "Polished 55%",
    "Kitashizuku"
@@ -5666,7 +5757,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Takasago Shuzo in Hokkaido, made with Kitashizuku rice milled to 55 percent, rated +2 with an acidity of 1.5. Drinkers describe a fresh aroma with fullness, a balance of rice umami, richness and acidity, and a clean, gentle finish where the rice scent comes through after opening."
  },
  {
   "id": "komesou-brocken-splash-junmai-muroka-genshu",
@@ -5690,7 +5782,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 229,
+  "recent": 230,
   "facts": [
    "Polished 70%",
    "Gohyakumangoku & Wakamizu"
@@ -5727,7 +5819,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 228,
+  "recent": 229,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku + Yamada Nishiki"
@@ -5767,7 +5859,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 56,
+  "recent": 57,
   "facts": [
    "Polished 65%",
    "Niigata-grown rice (variety not disclosed); white koji"
@@ -5776,13 +5868,14 @@
   "label": "img/labels/koshinohomare-qn-matsuri.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 3,
-   "aroma": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Hara Shuzo in Niigata, milled to 65 percent from Niigata-grown rice and made with white koji. It is bottled unfiltered and undiluted at 13 percent. The Qn line is described as having a clean sweetness and a grapefruit-like acidity, in a light, smooth style."
  },
  {
   "id": "koshinohomare-qn-miton-junmai-muroka-genshu",
@@ -5806,7 +5899,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 38,
+  "recent": 39,
   "facts": [
    "Polished 65%",
    "Niigata-grown rice (variety not disclosed)"
@@ -5821,7 +5914,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A muroka genshu junmai from Hara Shuzo in Niigata, made with Niigata-grown rice milled to 65 percent and bottled at 13 percent."
  },
  {
   "id": "koueigiku-gekka-burai",
@@ -5842,7 +5936,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 54,
+  "recent": 55,
   "facts": [
    "Polished 93%",
    "Shinriki"
@@ -5850,14 +5944,15 @@
   "thumb": "img/thumbs/koueigiku-gekka-burai.webp",
   "label": "img/labels/koueigiku-gekka-burai.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 4,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A futsushu from Koueigiku Shuzo in Saga, milled to 93 percent with Shinriki rice and bottled at 17 percent. Check-ins describe a rugged texture, a heavy body and a strong, refreshing acidity, a contrast to the brewery's usual lighter, acidic style."
  },
  {
   "id": "kronenbourg-1664-blanc",
@@ -5878,7 +5973,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 58,
+  "recent": 59,
   "facts": [
    "Wheat"
   ],
@@ -5914,7 +6009,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 227,
+  "recent": 228,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku"
@@ -5951,7 +6046,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 40,
+  "recent": 41,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku"
@@ -5988,7 +6083,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 226,
+  "recent": 227,
   "facts": [
    "Polished 48%",
    "Dewa no Sato 100%"
@@ -6003,7 +6098,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Kamenoi Shuzo in Yamagata, made with Dewa no Sato rice milled to 48 percent and bottled at 15 percent, with M-310 and Ogawa yeasts. Kudoki Jozu sakes are generally described as soft and clean with green apple, pear and floral notes, and the brewery's junmai daiginjo releases as juicy with a tangy, dry finish."
  },
  {
   "id": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
@@ -6028,7 +6124,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 225,
+  "recent": 226,
   "facts": [
    "Polished 80%",
    "Yamadanishiki"
@@ -6037,13 +6133,14 @@
   "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 5,
-   "aroma": 5,
+   "body": 4,
+   "zing": 4,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kimoto nama genshu junmai from Chiyo Shuzo in Nara, made with Yamadanishiki milled to only 80 percent and bottled at 14.8 percent. At that milling the rice shows through strongly, with the sharp edge typical of the brewery, and tasters also find it bright, clean and fruity, lighter and milder than the brewery's Shinomine line."
  },
  {
   "id": "kujira-no-kuromugi",
@@ -6064,7 +6161,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 72,
+  "recent": 73,
   "facts": [
    "Barley",
    "Black"
@@ -6079,7 +6176,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A shochu from Taikai Shuzo in Kagoshima, in a 720ml bottle at 25 percent, sold under the Kujira no Kuromugi name."
  },
  {
   "id": "kyo-no-haru-houryou-karakuchi-junmai",
@@ -6100,7 +6198,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 224,
+  "recent": 225,
   "facts": [
    "Polished 67%",
    "Yamadanishiki"
@@ -6108,14 +6206,15 @@
   "thumb": "img/thumbs/kyo-no-haru-houryou-karakuchi-junmai.webp",
   "label": "img/labels/kyo-no-haru-houryou-karakuchi-junmai.webp",
   "profile": {
-   "sweet": 3,
-   "body": 4,
+   "sweet": 4,
+   "body": 3,
    "zing": 3,
    "aroma": 4,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A karakuchi junmai from Mukai Shuzo in Kyoto, made with Yamada Nishiki milled to 67 percent and bottled at 15 percent. The brewery in Ine, Tango, makes the Kyo no Haru brand, and another Kyo no Haru junmai is described with a strong rice flavour and a hint of cereal grain."
  },
  {
   "id": "leyd-marzen",
@@ -6150,7 +6249,8 @@
    "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A Marzen beer from Leyd Brewing Co., a craft brewery in Sibu in the Malaysian state of Sarawak."
  },
  {
   "id": "machida-jungin-55-omachi",
@@ -6174,7 +6274,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 223,
+  "recent": 224,
   "facts": [
    "Polished 55%",
    "Omachi"
@@ -6183,13 +6283,14 @@
   "label": "img/labels/machida-jungin-55-omachi.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 4,
-   "aroma": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama junmai ginjo from Machida Shuzoten in Gunma, made entirely with Omachi rice milled to 55 percent, rated -1 and bottled at 16 percent. It is fresh and lightly fizzy, with a sweet, aromatic ginjo nose, mild sweetness, juicy fruit, a lively acidity and the richer character of Omachi, and the finish is clean."
  },
  {
   "id": "machida-tokubetsu-junmai-55-gohyakumangoku",
@@ -6213,7 +6314,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 222,
+  "recent": 223,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku"
@@ -6221,14 +6322,15 @@
   "thumb": "img/thumbs/machida-tokubetsu-junmai-55-gohyakumangoku.webp",
   "label": "img/labels/machida-tokubetsu-junmai-55-gohyakumangoku.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 5,
-   "aroma": 4,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Machida Shuzoten in Gunma, made with Gohyakumangoku rice milled to 55 percent, rated -1 with an acidity of 1.4 and bottled at 16 percent. The brewery's Omachi version of the 55 line is described as fresh and slightly fizzy, with gentle sweetness, juicy fruit and lively acidity."
  },
  {
   "id": "machida-55",
@@ -6249,7 +6351,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 221,
+  "recent": 222,
   "facts": [
    "Polished 55%",
    "Yamada Nishiki"
@@ -6264,7 +6366,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Machida Shuzoten in Gunma, made with Yamada Nishiki milled to 55 percent, jikagumi style, rated -1 and bottled at 16 percent. A drinker's note describes an elegant Yamada Nishiki sake with gentle sweetness on opening and a light acidity that leaves a clean finish."
  },
  {
   "id": "makihata-bambino",
@@ -6288,7 +6391,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 220,
+  "recent": 221,
   "facts": [],
   "thumb": "img/thumbs/makihata-bambino.webp",
   "label": "img/labels/makihata-bambino.webp",
@@ -6296,11 +6399,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 4,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama junmai from Takachiyo Shuzo in Niigata, bottled at 14 percent. A drinker describes a fruity aroma with a hint of banana, and a fairly dry body with the sourness typical of nama sake balanced by fruitiness, which makes it easy to drink."
  },
  {
   "id": "mangwoo-yakbang-memilbogam",
@@ -6323,7 +6427,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 91,
+  "recent": 92,
   "facts": [
    "Glutinous rice, rice, buckwheat"
   ],
@@ -6337,7 +6441,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama makgeolli from Hamahama Brewery on Jeju, in a 600ml bottle at 8 percent, sold under the Mangwoo Yakbang name."
  },
  {
   "id": "mansakunohana-junmai-daiginjo-nama-genshu-kame",
@@ -6361,7 +6466,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 219,
+  "recent": 220,
   "facts": [
    "Polished 45%",
    "Kamenoo"
@@ -6370,13 +6475,14 @@
   "label": "img/labels/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp",
   "profile": {
    "sweet": 3,
-   "body": 3,
+   "body": 4,
    "zing": 4,
    "aroma": 2,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo nama genshu from Hinomaru Jozo in Akita, made with Kamenoo rice milled to 45 percent, with an acidity of 1.4 and bottled at 16 percent. It is described as having a fresh, clear body with deep acidity and umami, and the unfiltered, unpasteurised bottling keeps a full-bodied, fresh flavour."
  },
  {
   "id": "mansakunohana-summer-snowman-junmai-ginjo",
@@ -6408,13 +6514,14 @@
   "label": "img/labels/mansakunohana-summer-snowman-junmai-ginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 3,
-   "aroma": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A summer genshu junmai ginjo from Hinomaru Jozo in Akita, made with Akita Sake Komachi and Yamadanishiki milled to 50 percent, bottled at 16 percent and aged cold at snow-cellar temperature. Rated +0.5 with an acidity of 1.5, it is smooth and slightly fruity with a tropical feel and a crisp acidity, and its rice flavour is not heavy."
  },
  {
   "id": "meiho-akagi-junmai-ginjo-nama",
@@ -6437,7 +6544,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 218,
+  "recent": 219,
   "facts": [
    "Polished 60%",
    "Gunma Hitomebore"
@@ -6447,12 +6554,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 4,
+   "zing": 3,
    "aroma": 2,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama junmai ginjo from Hijiri Shuzo in Gunma, made with Gunma-grown Hitomebore milled to 60 percent and bottled at 16 percent. A drinker describes a fruity, gorgeous aroma."
  },
  {
   "id": "michizakura-junmai-ginjo-suisei-55",
@@ -6473,7 +6581,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 217,
+  "recent": 218,
   "facts": [
    "Polished 55%",
    "Suisei"
@@ -6484,11 +6592,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Michizakura Shuzo, made with Suisei rice milled to 55 percent. Drinkers describe a sweet pear character at first, a juicy sweet and sour palate and a clean, dry aftertaste."
  },
  {
   "id": "mikotsuru-junmai-ginjo-gohakyu-mangoku",
@@ -6509,7 +6618,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 216,
+  "recent": 217,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku"
@@ -6549,21 +6658,22 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 215,
+  "recent": 216,
   "facts": [
    "Sankei Nishiki"
   ],
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 2,
+   "sweet": 3,
    "body": 4,
    "zing": 4,
-   "aroma": 2,
-   "fizz": 2,
+   "aroma": 3,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo nigori nama from Suwa Mikotsuru Shuzojo in Nagano, made with Sankei Nishiki, a rice developed in Nagano. The brewery's active nigori bottlings are described with a rich nigori flavour, a fresh gassy lift, restrained sweetness, umami and some bitterness."
  },
  {
   "id": "mikotsuru-junmai-muroka-nama-genshu-origarami",
@@ -6589,7 +6699,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 214,
+  "recent": 215,
   "facts": [
    "Miyamanishiki (koji, Suwa-contracted) & Nagano rice blend (kake)"
   ],
@@ -6625,7 +6735,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 213,
+  "recent": 214,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -6633,11 +6743,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A dry-style junmai (karakuchi) from Suwa Mikotsuru Shuzojo in Nagano. It is described as mild and fruity, with a gentle sweetness from the rice and a good acidity."
  },
  {
   "id": "mimurosugi-dio-abita",
@@ -6660,7 +6771,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 212,
+  "recent": 213,
   "facts": [
    "Polished 60%",
    "Yamada Nishiki 100%"
@@ -6670,12 +6781,13 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 3,
-   "aroma": 3,
+   "zing": 4,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A Mimurosugi sake from Imanishi Shuzo in Nara, made with Yamada Nishiki milled to 60 percent and bottled undiluted at 13 percent, using water from beneath Mount Miwa. It is crisp with a noticeable acidity and a restrained aroma, and savoury umami builds through the mid-palate."
  },
  {
   "id": "mimurosugi-roman-junmai-daiginjo-35",
@@ -6696,7 +6808,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 108,
+  "recent": 109,
   "facts": [
    "Polished 35%",
    "Yamadanishiki 100%"
@@ -6711,7 +6823,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Imanishi Shuzo in Nara, made with 100 percent Yamada Nishiki milled to 35 percent and bottled at 15 percent. It is the top bottling of the Mimurosugi Roman line, and a retailer suggests pairing it with delicate dishes that bring out ingredient flavour and sweetness."
  },
  {
   "id": "minoh-hoppy-weizen",
@@ -6732,7 +6845,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 63,
+  "recent": 64,
   "facts": [
    "Wheat",
    "Weizen yeast"
@@ -6740,14 +6853,15 @@
   "thumb": "img/thumbs/minoh-hoppy-weizen.webp",
   "label": null,
   "profile": {
-   "sweet": 4,
-   "body": 1,
-   "zing": 4,
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
    "aroma": 2,
-   "fizz": 4,
+   "fizz": 3,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A hopped wheat beer from Minoh Beer in Osaka, brewed with wheat and barley malt and Nelson Sauvin hops and fermented with weizen yeast, at 5 percent. Minoh's Weizen is known for banana and clove aromas and a strong wheaty taste, and the hops add a fruity edge."
  },
  {
   "id": "miyakanbai-strawberry",
@@ -6770,7 +6884,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 211,
+  "recent": 212,
   "facts": [
    "Flavoured"
   ],
@@ -6784,7 +6898,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A craft sake from Kanbai Shuzo in Miyagi, brewed from rice with strawberry as a flavouring."
  },
  {
   "id": "miyoshino-jozo-hanatomoe-jundaidai-junmai-daig",
@@ -6810,7 +6925,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 210,
+  "recent": 211,
   "facts": [
    "Polished 50%"
   ],
@@ -6818,13 +6933,14 @@
   "label": "img/labels/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 5,
+   "body": 3,
+   "zing": 4,
    "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Miyoshino Jozo in Nara, milled to 50 percent and bottled at 16 percent. The brewery's Hanatomoe line is brewed by the yamahai method, and a sibling junmai daiginjo is described with bright citrus-like acidity, gentle bitterness and soft, fruity sweetness."
  },
  {
   "id": "mizubasho-artist-series-dessert-sake-2022",
@@ -6859,7 +6975,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 2022 dessert sake from Nagai Shuzo in Gunma, in a 300ml bottle at 12 percent, from the brewery's Artist Series."
  },
  {
   "id": "mizubasho-artist-series-floral-sparkling-2023",
@@ -6882,19 +6999,20 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 209,
+  "recent": 210,
   "facts": [],
   "thumb": "img/thumbs/mizubasho-artist-series-floral-sparkling-2023.webp",
   "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp",
   "profile": {
    "sweet": 3,
-   "body": 1,
-   "zing": 4,
-   "aroma": 3,
-   "fizz": 5,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sparkling sake from Nagai Shuzo in Gunma, bottled at 12 percent, from the brewery's Artist Series, whose labels carry paintings of the mizubasho flower. It is described as peach-scented with a silky effervescence, and as suited to relaxed occasions and to spicy or meat dishes."
  },
  {
   "id": "mizubasho-junmai-daiginjo",
@@ -6915,7 +7033,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 208,
+  "recent": 209,
   "facts": [
    "Yamadanishiki"
   ],
@@ -6951,7 +7069,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 107,
+  "recent": 108,
   "facts": [
    "Polished 35%",
    "Yamadanishiki"
@@ -6960,13 +7078,14 @@
   "label": "img/labels/mizubasho-junmai-daiginjo-premium.webp",
   "profile": {
    "sweet": 3,
-   "body": 2,
+   "body": 3,
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Nagai Shuzo in Gunma, made with Yamada Nishiki milled to 35 percent and bottled at 16 percent. The brewery's standard junmai daiginjo is described with a creamy texture, good acidity, light citrus and a clean, dry finish."
  },
  {
   "id": "mizubasho-junmai-ginjo-sparkling-dry",
@@ -6989,7 +7108,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 207,
+  "recent": 208,
   "facts": [
    "Polished 60%",
    "Yamadanishiki"
@@ -7004,7 +7123,8 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sparkling junmai ginjo from Nagai Shuzo in Gunma, made with Yamada Nishiki milled to 60 percent and bottled at 15 percent. The name marks it as the dry sparkling style."
  },
  {
   "id": "mizubasho-natsusake-junmai-ginjo-origarami-namachozo",
@@ -7027,7 +7147,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 206,
+  "recent": 207,
   "facts": [
    "Polished 60%",
    "Yamadanishiki"
@@ -7042,7 +7162,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A summer origarami junmai ginjo from Nagai Shuzo in Gunma, made with Yamadanishiki milled to 60 percent, rated +2 with an acidity of 1.5 and bottled at 15 percent. Origarami keeps a little fine rice sediment in the bottle for a slight haze and fuller texture. Mizubasho's junmai ginjo is fruity, with white melon and a crisp, rounded palate."
  },
  {
   "id": "moonlight-yuja",
@@ -7066,7 +7187,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 90,
+  "recent": 91,
   "facts": [
    "Rice",
    "Yuja juice (Goheung) 3.048%, honey"
@@ -7081,7 +7202,8 @@
    "fizz": 5,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sparkling, yuja-flavoured makgeolli from Seoul Jangsu Brewery in Chungcheongbuk-do, in a 750ml bottle at 5 percent."
  },
  {
   "id": "morishima-hitachinishiki",
@@ -7104,7 +7226,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 205,
+  "recent": 206,
   "facts": [
    "Polished 55%",
    "Hitachinishiki"
@@ -7112,14 +7234,15 @@
   "thumb": "img/thumbs/morishima-hitachinishiki.webp",
   "label": "img/labels/morishima-hitachinishiki.webp",
   "profile": {
-   "sweet": 5,
+   "sweet": 4,
    "body": 3,
-   "zing": 5,
+   "zing": 4,
    "aroma": 2,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama junmai ginjo from Morishima Shuzo in Ibaraki, made with Hitachinishiki rice milled to 55 percent and fermented with yeast no. 901, rated +7 with an acidity of 1.7 and bottled at 15 percent. A drinker describes a rising, slightly muscat-like aroma that lingers in the mouth."
  },
  {
   "id": "mozu-junmai-ginjo",
@@ -7140,7 +7263,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 204,
+  "recent": 205,
   "facts": [
    "Polished 60%",
    "Yamadanishiki"
@@ -7155,7 +7278,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Rikyugura in Osaka, made with Yamada Nishiki milled to 60 percent and bottled at 16 percent in a 180ml bottle."
  },
  {
   "id": "mua-classic",
@@ -7176,7 +7300,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 203,
+  "recent": 204,
   "facts": [
    "Japonica"
   ],
@@ -7190,7 +7314,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sake from Mua Craft Sake in Ho Chi Minh City, made with Japonica rice, rated -8 with an acidity of 2 and bottled at 14 percent."
  },
  {
   "id": "mua-pineapple-chili",
@@ -7213,7 +7338,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 202,
+  "recent": 203,
   "facts": [
    "ST25 (Vietnamese)"
   ],
@@ -7222,12 +7347,13 @@
   "profile": {
    "sweet": 1,
    "body": 2,
-   "zing": 4,
-   "aroma": 1,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A flavoured sake from Mua Craft Sake in Ho Chi Minh City, made with Vietnamese ST25 rice and pineapple and bottled at 8 percent. Reviews describe a mild nose of guava syrup and ripe pineapple, a canned-pineapple palate with hibiscus behind it, and a chili heat that is noticeable but not overpowering."
  },
  {
   "id": "mua-pure-rice",
@@ -7248,7 +7374,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 201,
+  "recent": 202,
   "facts": [
    "ST25 (Vietnamese)"
   ],
@@ -7257,12 +7383,13 @@
   "profile": {
    "sweet": 4,
    "body": 3,
-   "zing": 4,
+   "zing": 3,
    "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sake from Mua Craft Sake in Ho Chi Minh City, made with Vietnamese ST25 rice and bottled at 15 percent. Reviews describe coconut aromas and the sweetness of steamed jasmine rice, with a light pepperiness and lemon-peel zest, and a smoothness that hides the strength."
  },
  {
   "id": "nabeshima-the-nabeshima-junmai-daiginjo",
@@ -7283,7 +7410,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 106,
+  "recent": 107,
   "facts": [
    "Polished 35%",
    "Yamadanishiki (Tojo, special grade) 100%"
@@ -7292,13 +7419,14 @@
   "label": "img/labels/nabeshima-the-nabeshima-junmai-daiginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 2,
+   "body": 3,
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Fukuchiyo Shuzo in Saga, made with 100 percent special-grade Tojo Yamada Nishiki milled to 35 percent and bottled at 16 percent. The brewery's Aiyama junmai daiginjo is described as rich yet clean, with peach and sweet rice."
  },
  {
   "id": "nabeshima-blossoms-moon",
@@ -7320,7 +7448,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 200,
+  "recent": 201,
   "facts": [
    "Polished 50%",
    "Tajima Gouriki"
@@ -7357,7 +7485,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 80,
+  "recent": 81,
   "facts": [
    "Polished 60%"
   ],
@@ -7367,11 +7495,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai hiyaoroshi from Fukuchiyo Shuzo in Saga, milled to 60 percent and bottled at 15 percent. Hiyaoroshi is sake rested through the summer and released in autumn. Drinkers describe ripe rice flavour with grapefruit, pear and herbal tea notes, a smooth texture, a tangy acidity and a dry finish."
  },
  {
   "id": "nabeshima-junmai-daiginjo-aiyama",
@@ -7392,7 +7521,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 199,
+  "recent": 200,
   "facts": [
    "Polished 40%",
    "Aiyama"
@@ -7431,7 +7560,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 105,
+  "recent": 106,
   "facts": [
    "Polished 50%",
    "Omachi (Akaiwa) 100%"
@@ -7440,13 +7569,14 @@
   "label": "img/labels/nabeshima-junmai-ginjo-akaiwa-omachi.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 4,
-   "aroma": 3,
-   "fizz": 2,
-   "funk": 2
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 1,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Fukuchiyo Shuzo in Saga, made with Omachi rice grown in Akaiwa, Okayama, milled to 50 percent and bottled at 16 percent. It has a fruity nose of muscat, melon and a little banana, a clear lemon-green colour and a strong rice umami on the palate."
  },
  {
   "id": "nabeshima-junmai-ginjo-gohyakumangoku",
@@ -7469,7 +7599,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 104,
+  "recent": 105,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku 100%"
@@ -7477,14 +7607,15 @@
   "thumb": "img/thumbs/nabeshima-junmai-ginjo-gohyakumangoku.webp",
   "label": "img/labels/nabeshima-junmai-ginjo-gohyakumangoku.webp",
   "profile": {
-   "sweet": 4,
-   "body": 3,
-   "zing": 5,
-   "aroma": 2,
+   "sweet": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama junmai ginjo from Fukuchiyo Shuzo in Saga, made with Gohyakumangoku rice milled to 50 percent and bottled at 16 percent. A retailer describes a balance of ripe fruit and subtle earthy notes with a rich but smooth texture, and presents it as a food-friendly sake."
  },
  {
   "id": "nabeshima-tokubetsu-junmai",
@@ -7541,7 +7672,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 198,
+  "recent": 199,
   "facts": [
    "Polished 55%",
    "Gin Otome"
@@ -7556,7 +7687,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Nanbu Bijin in Iwate, made with Gin Otome rice milled to 55 percent and bottled at 16 percent. The brewery's Gin Otome bottlings are described with apple, pear and floral notes."
  },
  {
   "id": "naotora",
@@ -7580,7 +7712,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 197,
+  "recent": 198,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -7592,7 +7724,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama genshu junmai daiginjo from Endo Shuzojo in Nagano, sold as the Extra grade of the Naotora line."
  },
  {
   "id": "nara-eighty-eight",
@@ -7613,7 +7746,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 64,
+  "recent": 65,
   "facts": [
    "Saison",
    "Saison yeast"
@@ -7653,7 +7786,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 196,
+  "recent": 197,
   "facts": [
    "Polished 58%",
    "Oseto"
@@ -7662,13 +7795,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 4,
-   "aroma": 2,
+   "body": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama genshu ginjo from Honke Matsuura in Tokushima, made with Oseto rice milled to 58 percent. The related Narutotai ginjo nama genshu is described as rich and full-bodied, with melon, pear and citrus alongside nutty, herbaceous notes of cashew and fennel and a rice-pudding sweetness."
  },
  {
   "id": "nasu-kohgen-ai",
@@ -7689,7 +7823,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 62,
+  "recent": 63,
   "facts": [
    "Lager"
   ],
@@ -7697,13 +7831,14 @@
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 1,
-   "zing": 4,
+   "body": 2,
+   "zing": 3,
    "aroma": 3,
-   "fizz": 4,
-   "funk": 2
+   "fizz": 3,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A pilsner-style lager from Nasu Kohgen Beer in Tochigi, brewed at 5 percent with water from melted mountain snow and sold year-round. It is described as clean and easy to drink, in the style of a mainstream dry lager."
  },
  {
   "id": "natsu-odayaka",
@@ -7724,7 +7859,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 195,
+  "recent": 196,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -7739,7 +7874,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A summer junmai ginjo from Niida Honke in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16.5 percent. The brewery's standard Odayaka junmai ginjo is described with honeydew melon and lemon zest and a clean, rounded palate."
  },
  {
   "id": "nihonsakari-nigiwai",
@@ -7760,21 +7896,22 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 194,
+  "recent": 195,
   "facts": [
    "Polished 75%"
   ],
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 4,
+   "zing": 2,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A futsushu from Nihonsakari in Hyogo, milled to 75 percent and bottled at 13 percent. Nihonsakari's table sakes are generally described as smooth and even, and Nigiwai is listed as slightly sweet with a mild acidity."
  },
  {
   "id": "niida-shizenshu-melon-333",
@@ -7800,21 +7937,22 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 193,
+  "recent": 194,
   "facts": [
    "Gohyakumangoku (koji), Toyonishiki (kake)"
   ],
   "thumb": "img/thumbs/niida-shizenshu-melon-333.webp",
   "label": "img/labels/niida-shizenshu-melon-333.webp",
   "profile": {
-   "sweet": 4,
-   "body": 4,
-   "zing": 5,
-   "aroma": 3,
-   "fizz": 2,
+   "sweet": 3,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kimoto junmai ginjo muroka nama genshu from Niida Honke in Fukushima, brewed with naturally grown rice, with Gohyakumangoku for the koji and Toyonishiki for the kake. Drinkers describe a melon aroma, a gassy, fruity sweetness and acidity, and a melon taste that is not too sweet, with sour, umami and bitter notes in balance and a clean aftertaste."
  },
  {
   "id": "niida-taruzake",
@@ -7837,7 +7975,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 192,
+  "recent": 193,
   "facts": [
    "Polished 85%"
   ],
@@ -7876,7 +8014,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 103,
+  "recent": 104,
   "facts": [
    "Gohyakumangoku 100%"
   ],
@@ -7885,12 +8023,13 @@
   "profile": {
    "sweet": 4,
    "body": 3,
-   "zing": 5,
+   "zing": 4,
    "aroma": 3,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A summer namazake from Noguchi Naohiko Sake Institute in Ishikawa, made with 100 percent Gohyakumangoku and bottled at 17 percent. It is described as milder and more transparent than the brewery's other bottlings, with hints of Asian pear, bitter greens and green tea, and a crisp, clean, dry finish."
  },
  {
   "id": "noguchi-naohiko-sake-institute",
@@ -7916,7 +8055,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 191,
+  "recent": 192,
   "facts": [
    "Polished 50%"
   ],
@@ -7967,7 +8106,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 2016 Chardonnay from Obuse Winery in Nagano, at 12 percent, from its Clos de Cacteau range."
  },
  {
   "id": "obuse-jamais-deux-sans-toi",
@@ -7988,7 +8128,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 190,
+  "recent": 191,
   "facts": [
    "Polished 59%",
    "Miyama Nishiki"
@@ -8003,7 +8143,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Obuse Winery in Nagano, sold under the Sogga Pere et Fils label, made with Miyama Nishiki rice milled to 59 percent and bottled at 14 percent. The winery traces its origins to the Obuse Shuzo brewery, founded in 1867."
  },
  {
   "id": "obuse-numero-six",
@@ -8024,7 +8165,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 189,
+  "recent": 190,
   "facts": [
    "Polished 59%",
    "Miyama Nishiki"
@@ -8035,11 +8176,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo made by Obuse Winery in Nagano, with Miyama Nishiki rice milled to 59 percent. Produced in small quantities, it shows fresh melon and banana sweetness and apple and muscat top notes, with a lactic, cream and yogurt character that makes it read like a white wine at first."
  },
  {
   "id": "obuse-ordinaire-sauvignon-blanc-2016",
@@ -8075,7 +8217,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 2016 Sauvignon Blanc from Obuse Winery in Nagano, at 12 percent, from its Ordinaire range."
  },
  {
   "id": "obuse-trois",
@@ -8096,7 +8239,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 188,
+  "recent": 189,
   "facts": [
    "Polished 59%",
    "Miyama Nishiki"
@@ -8111,7 +8254,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Obuse Winery in Nagano, sold under the Sogga Pere et Fils label, made with Miyama Nishiki rice milled to 59 percent and bottled at 16 percent. The winery traces its origins to the Obuse Shuzo brewery, founded in 1867."
  },
  {
   "id": "odayaka-30th",
@@ -8134,7 +8278,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 187,
+  "recent": 188,
   "facts": [
    "Polished 50%"
   ],
@@ -8142,13 +8286,14 @@
   "label": "img/labels/odayaka-30th.webp",
   "profile": {
    "sweet": 3,
-   "body": 3,
-   "zing": 4,
-   "aroma": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Niida Honke in Fukushima, a 30th anniversary bottling, milled to 50 percent, fermented with the brewery's own yeast and bottled at 14 percent. The standard Odayaka junmai daiginjo is described with a floral aroma and a delicate, refreshing profile."
  },
  {
   "id": "odayaka-junmai-ginjo",
@@ -8171,7 +8316,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 186,
+  "recent": 187,
   "facts": [
    "Polished 60%",
    "Naturally grown rice (variety not given)"
@@ -8182,11 +8327,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka junmai ginjo from Niida Honke in Fukushima, made with naturally grown rice milled to 60 percent and bottled at 15 percent. The aroma opens with honeydew melon and lemon zest, clean and fruity. The palate is soft melon with a hint of rice and mild sweetness, rounded and full of umami, with tart pear skin and a mineral crispness."
  },
  {
   "id": "odayaka-junmai-ginjo-usunigori-nama",
@@ -8210,7 +8356,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 185,
+  "recent": 186,
   "facts": [],
   "thumb": "img/thumbs/odayaka-junmai-ginjo-usunigori-nama.webp",
   "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp",
@@ -8218,11 +8364,12 @@
    "sweet": 2,
    "body": 4,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A lightly cloudy nama junmai ginjo from Niida Honke in Fukushima. The freshly opened bottle is described as smelling of melon in yogurt, a fruity, lactic aroma, in line with the soft melon character of the brewery's standard Odayaka junmai ginjo."
  },
  {
   "id": "odayaka-kimoto-junmai-daiginjo",
@@ -8245,7 +8392,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 184,
+  "recent": 185,
   "facts": [
    "Polished 50%"
   ],
@@ -8254,12 +8401,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 4,
-   "aroma": 3,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kimoto junmai daiginjo from Niida Honke in Fukushima, milled to 50 percent and bottled at 15 percent. The brewery's Odayaka junmai daiginjo is described as brewed without added lactic acid, with a floral aroma and a delicate, refreshing profile."
  },
  {
   "id": "odayaka-sparkling",
@@ -8282,7 +8430,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 183,
+  "recent": 184,
   "facts": [
    "Polished 85%"
   ],
@@ -8320,7 +8468,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 182,
+  "recent": 183,
   "facts": [
    "Polished 60%"
   ],
@@ -8334,7 +8482,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama junmai ginjo from Shimomura Shuzoten in Hyogo, milled to 60 percent, brewed under the Okuharima name."
  },
  {
   "id": "okura-junmai-namazake",
@@ -8357,7 +8506,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 181,
+  "recent": 182,
   "facts": [
    "Polished 70%",
    "Hinohikari"
@@ -8372,7 +8521,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai namazake from Okura Honke in Nara, made with Hinohikari rice milled to 70 percent, rated +2.5 and bottled at 16 percent. The brewery, founded in 1896, is known for sake with a bright acidity, much of it brewed by the yamahai method."
  },
  {
   "id": "ookura-hinohikari-yamahai-junmai-jikagumi",
@@ -8398,7 +8548,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 180,
+  "recent": 181,
   "facts": [
    "Polished 70%",
    "Hinohikari"
@@ -8407,13 +8557,14 @@
   "label": "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 5,
-   "aroma": 5,
+   "body": 4,
+   "zing": 4,
+   "aroma": 4,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A yamahai junmai from Okura Honke in Nara, made with Hinohikari rice milled to 70 percent and bottled unfiltered, unpasteurised and undiluted at 17 percent. Okura's Hinohikari junmai is described as a balance of sweetness and umami with notes of chocolate, fruit and acidity, and as improving the longer it breathes."
  },
  {
   "id": "oriental-whey",
@@ -8436,7 +8587,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 179,
+  "recent": 180,
   "facts": [
    "Doburoku"
   ],
@@ -8450,7 +8601,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle."
  },
  {
   "id": "oze-no-yukidoke-junmai-daiginjo-halloween",
@@ -8471,7 +8623,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 67,
+  "recent": 68,
   "facts": [
    "Polished 50%"
   ],
@@ -8485,7 +8637,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Ryujin Shuzo in Gunma, milled to 50 percent and bottled at 15 percent, in a Halloween edition."
  },
  {
   "id": "librom-pear-craft-sake",
@@ -8508,7 +8661,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 178,
+  "recent": 179,
   "facts": [
    "Flavoured"
   ],
@@ -8522,7 +8675,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A pear-flavoured craft sake from Librom Craft Sake Brewery in Fukuoka, made as a fruit-flavoured style of sake."
  },
  {
   "id": "pierre-jean-colombard-chardonnay-2025",
@@ -8543,7 +8697,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 84,
+  "recent": 85,
   "facts": [
    "2025",
    "Vin de France"
@@ -8558,7 +8712,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A 2025 Chardonnay from Freixenet Gratien in Bordeaux, in a 750ml bottle at 11 percent."
  },
  {
   "id": "rachelle-the-rabbit-chrysanthemum-mead",
@@ -8579,7 +8734,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 42,
+  "recent": 43,
   "facts": [],
   "thumb": "img/thumbs/rachelle-the-rabbit-chrysanthemum-mead.webp",
   "label": "img/labels/rachelle-the-rabbit-chrysanthemum-mead.webp",
@@ -8591,7 +8746,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A chrysanthemum mead from Rachelle the Rabbit Distillery in Singapore, in a 500ml bottle at 10 percent."
  },
  {
   "id": "raikyo-phoenix-dancong-oolong-craft-sake",
@@ -8614,7 +8770,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 177,
+  "recent": 178,
   "facts": [
    "Flavoured"
   ],
@@ -8628,7 +8784,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A craft sake from Akiu Heart Rock Sake in Miyagi, flavoured with Phoenix Dancong oolong tea."
  },
  {
   "id": "raizin-heart-rock-phoenix-dancong-oolong",
@@ -8651,7 +8808,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 79,
+  "recent": 80,
   "facts": [
    "Flavoured"
   ],
@@ -8665,7 +8822,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A prototype craft sake from Akiu Heart Rock Sake in Miyagi, flavoured with Phoenix Dancong oolong tea, milled to 60 percent and bottled at 9 percent."
  },
  {
   "id": "rokkon-junmai-ginjo-sapphire",
@@ -8696,12 +8854,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 2,
+   "zing": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Matsumidori Shuzo in Aomori, made with Hanasomoi rice milled to 55 percent and bottled at 16 percent. Judges noted stone fruit, flowers, golden delicious apple, peach, apricot and melon, with rich fruit and umami, a soft texture and a long finish. Some drinkers find it moderately dry with a slight bitterness late in the palate."
  },
  {
   "id": "roman-jg",
@@ -8722,7 +8881,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 176,
+  "recent": 177,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku, Yumenokaori, Himenomochi"
@@ -8737,7 +8896,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Hanaizumi Shuzo in Fukushima, made with Gohyakumangoku, Yume no Kaori and Himenomochi, milled to 55 percent, fermented with Utsukushima Yume yeast and bottled at 15 percent. A check-in on the Roman junmai ginjo describes a soft, sweet aroma and a very soft mouthfeel."
  },
  {
   "id": "roman-satsuki-junmai-daiginjo-ikkai-hi-i",
@@ -8758,7 +8918,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 175,
+  "recent": 176,
   "facts": [
    "Polished 45%",
    "Gohyakumangoku, Takanemimori, Himenomochi"
@@ -8795,7 +8955,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 102,
+  "recent": 103,
   "facts": [
    "Polished 50%"
   ],
@@ -8805,11 +8965,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A namazume junmai daiginjo from Ryujin Shuzo in Gunma, milled to 50 percent and bottled at 16 percent. The aroma is subtle and floral with citrus, and the flavour shows white flowers, muscat grape and pineapple-like juiciness with a dash of bitterness."
  },
  {
   "id": "santa-helena-varietal-cabernet-sauvignon-2025",
@@ -8830,7 +8991,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-26",
-  "recent": 75,
+  "recent": 76,
   "facts": [
    "2025",
    "Wine of Chile"
@@ -8867,7 +9028,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 174,
+  "recent": 175,
   "facts": [
    "Polished 50%",
    "Yamadanishiki (koji), Omachi (kake)"
@@ -8876,13 +9037,14 @@
   "label": "img/labels/sara-junmai-ginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Kitanishi Shuzo in Saitama, made with Yamada Nishiki for the koji and Omachi for the kake, milled to 50 percent and bottled at 16 percent. A drinker finds the standard junmai ginjo a little more acidic and refreshing than the brewery's special junmai."
  },
  {
   "id": "sawahime-daiginjo-tobingakoi-origarami-nama",
@@ -8906,7 +9068,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 173,
+  "recent": 174,
   "facts": [
    "Polished 40%",
    "Hitogokochi"
@@ -8943,7 +9105,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 172,
+  "recent": 173,
   "facts": [
    "Polished 50%",
    "Hitogokochi"
@@ -8952,13 +9114,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 3,
-   "zing": 3,
-   "aroma": 2,
+   "body": 4,
+   "zing": 4,
+   "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A ginjo from Inoue Seikichi Shoten in Tochigi, brewed with Hitogokochi rice milled to 50 percent, fermented with Tochigi yeast T-ND-6 and bottled at 16.5 percent. A competition note for the bottling lists pear, apricot and elderflower on the nose, then candied pineapple, passion fruit, kiwi and mango, with a full body, strong acidity and a long finish."
  },
  {
   "id": "sawahime-yamahai-junmai-shin-jizake-sengen",
@@ -8983,7 +9146,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 171,
+  "recent": 172,
   "facts": [
    "Polished 65%",
    "Hitomebore"
@@ -9020,7 +9183,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 170,
+  "recent": 171,
   "facts": [
    "Polished 60%",
    "Hitogokochi"
@@ -9029,13 +9192,14 @@
   "label": "img/labels/sawanohana-sasara-super-dry-junmai-ginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 3,
+   "body": 2,
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Banno Shuzo in Tochigi, made with Hitogokochi rice milled to 60 percent. Though labelled super dry, drinkers find it soft and fluffy, with a faint rice aroma, moderate sweetness and a gentle, dry finish."
  },
  {
   "id": "seikoh-junmai-ginjo-omachi",
@@ -9056,7 +9220,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 169,
+  "recent": 170,
   "facts": [
    "Polished 50%",
    "Omachi"
@@ -9064,14 +9228,15 @@
   "thumb": "img/thumbs/seikoh-junmai-ginjo-omachi.webp",
   "label": "img/labels/seikoh-junmai-ginjo-omachi.webp",
   "profile": {
-   "sweet": 3,
-   "body": 4,
+   "sweet": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Takenoi Shuzo in Yamanashi, made with Omachi rice milled to 50 percent and Tsurubara rose yeast, at 15 percent. A drinker finds a light rice aroma with a floral note from the rose yeast, a clear, dry palate with a hint of acidity and a distinctive yeast character."
  },
  {
   "id": "setoichi-kakupi-junmai-ginjo-omachi",
@@ -9092,7 +9257,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 168,
+  "recent": 169,
   "facts": [
    "Omachi"
   ],
@@ -9100,13 +9265,14 @@
   "label": "img/labels/setoichi-kakupi-junmai-ginjo-omachi.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 3,
-   "aroma": 3,
-   "fizz": 1,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Seto Shuzoten in Kanagawa, made with Omachi rice. Drinkers describe a clear, refreshing aroma on the Omachi bottling and a fruity ginjo aroma followed by a tingling, sharp spiciness on the Kakupi."
  },
  {
   "id": "sharaku-junmaishu",
@@ -9127,7 +9293,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 167,
+  "recent": 168,
   "facts": [
    "Polished 60%",
    "Yumenoka"
@@ -9136,13 +9302,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 3,
+   "body": 2,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Miyaizumi Meijo in Fukushima, made with Yumenoka rice milled to 60 percent, rated +1 with an acidity of 1.3 and bottled at 16 percent. It is light and dry with a gentle sweetness and subtle floral and fruit notes, including banana and pear, and a crisp, clean finish with a slight richness from the rice."
  },
  {
   "id": "shichifukujin-super-dry-junmai",
@@ -9164,7 +9331,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 166,
+  "recent": 167,
   "facts": [
    "Polished 60%",
    "Yuinoka"
@@ -9205,7 +9372,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 165,
+  "recent": 166,
   "facts": [
    "Polished 65%",
    "Aizan"
@@ -9214,13 +9381,14 @@
   "label": "img/labels/shinomine-aiyama-junmai-murokanamagenshu.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 5,
-   "aroma": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama genshu junmai from Chiyo Shuzo in Nara, made with Aizan rice milled to 65 percent, with an acidity of 1.8, at 15 percent. The brewery's Aiyama junmai daiginjo is described with apple and apricot, a juicy sweet attack and crisp acidity, and its unfiltered sakes are bracing with a dry spiciness."
  },
  {
   "id": "shizenango-bio-tokubetsu-junmai",
@@ -9241,7 +9409,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 164,
+  "recent": 165,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -9249,14 +9417,15 @@
   "thumb": "img/thumbs/shizenango-bio-tokubetsu-junmai.webp",
   "label": "img/labels/shizenango-bio-tokubetsu-junmai.webp",
   "profile": {
-   "sweet": 4,
-   "body": 3,
+   "sweet": 3,
+   "body": 4,
    "zing": 4,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Ohki Daikichi Honten in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16 percent. It is described as a modern pure-rice sake in the lactic-acid-cultured namahashimoto style, fresh and light yet full-bodied, with melon, banana, acidity and umami."
  },
  {
   "id": "sokuu-junmai-daiginjo-yamadanishiki",
@@ -9277,7 +9446,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 163,
+  "recent": 164,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -9292,7 +9461,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Fujioka Shuzo in Kyoto, made with Yamada Nishiki milled to 40 percent and bottled at 15.5 percent."
  },
  {
   "id": "sokuu-junmai-ginjoshu-yamadanishiki",
@@ -9313,7 +9483,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 162,
+  "recent": 163,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -9350,7 +9520,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 161,
+  "recent": 162,
   "facts": [
    "Polished 60%",
    "Miyamanishiki"
@@ -9365,7 +9535,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from Fujioka Shuzo in Kyoto, made with Miyamanishiki milled to 60 percent, rated 0 and bottled at 16 percent."
  },
  {
   "id": "sugata-junmai-daiginjo-yamadanishiki-40",
@@ -9390,7 +9561,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 159,
+  "recent": 160,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -9405,7 +9576,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yamada Nishiki milled to 40 percent, rated -3 with an acidity of 1.6 and bottled at 17.3 percent. The brewery's Kitashizuku bottling is described as fruity, with grape, melon and white peach and a creamy texture."
  },
  {
   "id": "sugata-flying",
@@ -9430,7 +9602,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 158,
+  "recent": 159,
   "facts": [
    "Polished 40%",
    "Yamada Nishiki"
@@ -9445,7 +9617,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yamada Nishiki milled to 40 percent. The brewery's Kitashizuku bottling is described as fruity, with grape, melon and white peach and a creamy texture."
  },
  {
   "id": "sugata-aiyama",
@@ -9470,7 +9643,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 157,
+  "recent": 158,
   "facts": [
    "Polished 55%",
    "Aiyama"
@@ -9485,7 +9658,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made with Aiyama rice milled to 55 percent, rated -2 and bottled at 17.5 percent. The Sugata line is known for rich, expressive flavour, and its Kitashizuku sibling is described as creamy and full-bodied with steady umami and faint lactic notes."
  },
  {
   "id": "sugata-hitogokochi",
@@ -9510,7 +9684,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 156,
+  "recent": 157,
   "facts": [
    "Polished 55%",
    "Hitogokochi"
@@ -9525,7 +9699,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Hitogokochi rice milled to 55 percent, rated -2 with an acidity of 1.5 and bottled at 15.5 percent. The brewery's Kitashizuku bottling is described as fruity, with grape, melon and white peach, a creamy texture and a full body."
  },
  {
   "id": "sugata-kitashizuku",
@@ -9550,7 +9725,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 155,
+  "recent": 156,
   "facts": [
    "Polished 55%",
    "Kitashizuku"
@@ -9560,12 +9735,13 @@
   "profile": {
    "sweet": 3,
    "body": 4,
-   "zing": 4,
-   "aroma": 2,
+   "zing": 3,
+   "aroma": 1,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made entirely from Kitashizuku rice milled to 55 percent, rated +2 and bottled at 17.7 percent. The aroma suggests grape, melon and white peach with a hint of fresh grass, and the palate is creamy and full-bodied with steady umami, faint lactic notes and a clean, medium-length finish with a bitter-sour edge."
  },
  {
   "id": "sugata-omachi",
@@ -9591,7 +9767,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 154,
+  "recent": 155,
   "facts": [
    "Polished 55%",
    "Omachi"
@@ -9632,7 +9808,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 153,
+  "recent": 154,
   "facts": [
    "Polished 55%",
    "Yumesasara"
@@ -9641,13 +9817,14 @@
   "label": "img/labels/sugata-yumesasara.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
-   "zing": 4,
+   "body": 3,
+   "zing": 3,
    "aroma": 2,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yumesasara rice milled to 55 percent, rated 0 with an acidity of 1.6. A drinker describes a refreshing ginjo aroma and a slightly sweet, smooth taste that is easy to drink."
  },
  {
   "id": "sugata-sparkling",
@@ -9671,7 +9848,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 152,
+  "recent": 153,
   "facts": [
    "Polished 55%"
   ],
@@ -9685,7 +9862,8 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sparkling nama junmai ginjo from Iinuma Meijo in Tochigi, milled to 55 percent. The brewery's muroka nama genshu bottlings are described as fruity, with grape, melon and white peach and a creamy texture."
  },
  {
   "id": "suigei-junmai-daiginjo-joh",
@@ -9706,7 +9884,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 151,
+  "recent": 152,
   "facts": [
    "Polished 40%",
    "Hattannishiki"
@@ -9721,7 +9899,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai daiginjo from Suigei Shuzo in Kochi, made with Hattannishiki rice milled to 40 percent and bottled at 16 percent. Suigei also makes its Sho junmai daiginjo with Hattannishiki, which shows melon, apricot and rice pudding notes."
  },
  {
   "id": "suigyoku-junmai-ginjo-muroka-nama-genshu",
@@ -9746,7 +9925,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 150,
+  "recent": 151,
   "facts": [
    "Polished 50%",
    "Akita Sake Komachi"
@@ -9761,7 +9940,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo muroka nama genshu from Ryozeki Shuzo in Akita, made with Akita Sake Komachi rice milled to 50 percent, rated -6.9 with an acidity of 1.6 and bottled at 16 percent. The negative rating marks it as a sweet style."
  },
  {
   "id": "suntory-kakubin-highball",
@@ -9782,7 +9962,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 51,
+  "recent": 52,
   "facts": [
    "Suntory Kakubin whisky"
   ],
@@ -9818,7 +9998,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 71,
+  "recent": 72,
   "facts": [
    "Blended"
   ],
@@ -9858,7 +10038,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 149,
+  "recent": 150,
   "facts": [
    "Polished 60%",
    "Yamadanishiki (Koji) & Hattannishiki (Kakemai)"
@@ -9873,7 +10053,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A muroka nama genshu from Moriki Shuzojo in Mie, brewed with No. 6 yeast, using Yamada Nishiki for the koji and Hattannishiki for the kake, milled to 60 percent. It is No. 6 in the Rumiko no Sake series."
  },
  {
   "id": "swanlake-amber-swan-ale",
@@ -9894,21 +10075,22 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 61,
+  "recent": 62,
   "facts": [
    "Pale Ale"
   ],
   "thumb": "img/thumbs/swanlake-amber-swan-ale.webp",
   "label": null,
   "profile": {
-   "sweet": 4,
-   "body": 1,
-   "zing": 4,
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
    "aroma": 3,
-   "fizz": 4,
+   "fizz": 3,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An amber ale from Swan Lake Beer in Niigata, brewed year-round. It has a caramel malt body and a firm hop bitterness that fades without lingering, with a hint of ginger-like spice. Some drinkers find it light, with apple and floral notes and a mild bitterness."
  },
  {
   "id": "taiheikai-junmai-ginjo-bin-gakoi",
@@ -9929,7 +10111,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 78,
+  "recent": 79,
   "facts": [
    "Polished 50%"
   ],
@@ -9937,13 +10119,14 @@
   "label": "img/labels/taiheikai-junmai-ginjo-bin-gakoi.webp",
   "profile": {
    "sweet": 3,
-   "body": 3,
+   "body": 2,
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Fuchu Homare in Ibaraki, milled to 50 percent and bottled at 15 percent, in the brewery's bottle-enclosed style. A drinker describes a subtle, fruity and sweet aroma, a mild texture and a sharp finish."
  },
  {
   "id": "taiheikai-mukaatsu-junmai-ginjo-nama",
@@ -9966,7 +10149,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 101,
+  "recent": 102,
   "facts": [
    "Polished 55%"
   ],
@@ -9980,7 +10163,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama junmai ginjo from Fuchu Homare in Ibaraki, milled to 55 percent and bottled at 15 percent. The brewery's Taiheikai sakes are described as soft and round, with honeydew, pear, blueberry and mineral notes."
  },
  {
   "id": "taiheikai-sparkling",
@@ -10003,7 +10187,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 148,
+  "recent": 149,
   "facts": [
    "Wataribune (Tanka Watarabune)"
   ],
@@ -10017,7 +10201,8 @@
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sparkling sake from Fuchu Homare in Ibaraki, made with Wataribune rice and bottled at 12 percent."
  },
  {
   "id": "taka-tokubetsu-junmai-fukamari",
@@ -10038,7 +10223,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 77,
+  "recent": 78,
   "facts": [
    "Polished 60%",
    "Omachi (Okayama) 100%"
@@ -10047,13 +10232,14 @@
   "label": "img/labels/taka-tokubetsu-junmai-fukamari.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 5,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Nagayama Honke Shuzojo in Yamaguchi, made with Omachi rice milled to 60 percent and bottled at 15 percent. It leans savoury and dry, with acidity, a light bitterness and a crisp edge, and some sweetness underneath."
  },
  {
   "id": "taka-sparkling",
@@ -10077,7 +10263,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 100,
+  "recent": 101,
   "facts": [
    "Polished 60%",
    "Yamadanishiki (Yamaguchi) 100%"
@@ -10087,12 +10273,13 @@
   "profile": {
    "sweet": 3,
    "body": 2,
-   "zing": 5,
-   "aroma": 4,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A sparkling junmai from Nagayama Honke Shuzojo in Yamaguchi, made with 100 percent Yamaguchi Yamada Nishiki milled to 60 percent. A drinker notes very lively bubbles when it is opened. The brewery's sake is generally described as light, crisp and dry."
  },
  {
   "id": "takizawa-junmai-ginjo",
@@ -10113,7 +10300,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 147,
+  "recent": 148,
   "facts": [
    "Polished 55%",
    "Hitogokochi"
@@ -10123,12 +10310,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 2,
+   "zing": 2,
+   "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Shinshu Meijo in Nagano, made with Hitogokochi rice milled to 55 percent and bottled at 16 percent. A retailer describes a nose of blueberry, plum, pineapple, vanilla and cinnamon with creamy, nutty notes, and a soft, juicy palate."
  },
  {
   "id": "tanzawa-omachi-70",
@@ -10149,7 +10337,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 146,
+  "recent": 147,
   "facts": [
    "Polished 70%",
    "Omachi"
@@ -10164,7 +10352,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from Kawanishiya Shuzoten in Kanagawa, made with Omachi rice milled to 70 percent and bottled at 16 percent."
  },
  {
   "id": "tatenokawa-malolac-junmai-daiginjo",
@@ -10195,12 +10384,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
+   "zing": 4,
    "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Tatenokawa Shuzo in Yamagata, made with Dewasansan rice milled to 50 percent and bottled at 13 percent. It is brewed with a yeast that produces a lot of malic acid, giving a high acidity of 2.6 and a yogurt-like character, and a drinker suggests soft cheeses and pork with it."
  },
  {
   "id": "tenmei-arabashiri",
@@ -10224,7 +10414,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 145,
+  "recent": 146,
   "facts": [
    "Polished 30%",
    "Yamada Nishiki 100%"
@@ -10239,7 +10429,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama origarami junmai daiginjo from Akebono Shuzo in Fukushima, made with 100 percent Yamada Nishiki milled to 30 percent. It is the arabashiri, the first run of the press, in the brewery's Leap-Year edition."
  },
  {
   "id": "tenmei-nakadori-urugo",
@@ -10263,7 +10454,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 144,
+  "recent": 145,
   "facts": [
    "Polished 30%",
    "Yamada Nishiki 100%"
@@ -10300,7 +10491,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 143,
+  "recent": 144,
   "facts": [
    "Polished 65%",
    "Fukunoka 73%, Yumenokaori 26%"
@@ -10309,13 +10500,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Akebono Shuzo in Fukushima, made mostly with Fukunoka rice and some Yume no Kaori, milled to 65 percent, fermented with Utsukushima Yume F701 yeast and bottled at 15 percent. The brewery's multi-rice Orange Label junmai is described with blackberry, peach, apricot, blueberry and steamed rice, with Yume no Kaori added to soften and sweeten the flavour."
  },
  {
   "id": "tenmei-junmai-ginjo-hiire-black-label",
@@ -10337,7 +10529,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 142,
+  "recent": 143,
   "facts": [
    "Polished 57%",
    "Aizu Yamadanishiki 100%"
@@ -10377,7 +10569,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 141,
+  "recent": 142,
   "facts": [
    "Polished 65%",
    "Kamenoo"
@@ -10385,14 +10577,15 @@
   "thumb": "img/thumbs/tenmei-kamenoo-65-kijoshu.webp",
   "label": "img/labels/tenmei-kamenoo-65-kijoshu.webp",
   "profile": {
-   "sweet": 1,
-   "body": 5,
-   "zing": 4,
+   "sweet": 2,
+   "body": 4,
+   "zing": 3,
    "aroma": 3,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kijoshu nama re-preparation sake from Akebono Shuzo in Fukushima, made with Kamenoo rice milled to 65 percent. The unpasteurised re-preparation is described as light, sweet and refreshing."
  },
  {
   "id": "tenmei-origarami",
@@ -10416,7 +10609,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 140,
+  "recent": 141,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -10428,7 +10621,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama origarami junmai from Akebono Shuzo in Fukushima, the Nakadori Gogou bottling in the brewery's numbered Nakadori series."
  },
  {
   "id": "tenmei-nakadori-nigo-origarami-nama",
@@ -10452,7 +10646,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 139,
+  "recent": 140,
   "facts": [],
   "thumb": "img/thumbs/tenmei-nakadori-nigo-origarami-nama.webp",
   "label": "img/labels/tenmei-nakadori-nigo-origarami-nama.webp",
@@ -10464,7 +10658,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama origarami sake from Akebono Shuzo in Fukushima, the Nakadori Nigo bottling in the brewery's numbered Nakadori series."
  },
  {
   "id": "tenmei-nakadori-zerogo-origarami-nama",
@@ -10489,7 +10684,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 138,
+  "recent": 139,
   "facts": [
    "Polished 77%",
    "Mizuho Ogane (Aizu-grown) 100%"
@@ -10498,13 +10693,14 @@
   "label": "img/labels/tenmei-nakadori-zerogo-origarami-nama.webp",
   "profile": {
    "sweet": 2,
-   "body": 4,
-   "zing": 5,
-   "aroma": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama origarami junmai from Akebono Shuzo in Fukushima, made entirely with Aizu-grown Mizuho Ogane rice milled to 77 percent, rated -5 with an acidity of 1.8 and bottled at 14.5 percent. It is the first new sake of the season, with a fresh, gentle ginjo-like aroma with a hint of green and a soft sweetness balanced by the nakadori style."
  },
  {
   "id": "tenmei-sarasara-junmai-lovely-summer",
@@ -10525,7 +10721,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 137,
+  "recent": 138,
   "facts": [
    "Polished 65%"
   ],
@@ -10533,13 +10729,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 2,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A light summer junmai from Akebono Shuzo in Fukushima, milled to 65 percent. Drinkers describe a fresh, peach-like nose with grape and melon, a soft sweetness with a hint of sourness and a low-alcohol, smooth texture, though some find the acidity stronger than the sweetness."
  },
  {
   "id": "tenmei-x-machida-shuzo-collaborative-bre",
@@ -10560,7 +10757,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 136,
+  "recent": 137,
   "facts": [],
   "thumb": "img/thumbs/tenmei-x-machida-shuzo-collaborative-bre.webp",
   "label": "img/labels/tenmei-x-machida-shuzo-collaborative-bre.webp",
@@ -10572,7 +10769,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai from a collaborative brewing between Akebono Shuzo and Machida Shuzo in Gunma, sold as a Tenmei and Machida collaboration."
  },
  {
   "id": "tenon-harunotsuki-bihappou-junmaiginjou-nigori",
@@ -10598,7 +10796,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 135,
+  "recent": 136,
   "facts": [
    "Polished 60%"
   ],
@@ -10612,7 +10810,8 @@
    "fizz": 5,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sparkling nigori nama genshu junmai ginjo from Itakura Shuzo in Shimane, milled to 60 percent and bottled at 17 percent."
  },
  {
   "id": "tenranzan-natsu-junmai",
@@ -10633,7 +10832,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 134,
+  "recent": 135,
   "facts": [],
   "thumb": "img/thumbs/tenranzan-natsu-junmai.webp",
   "label": "img/labels/tenranzan-natsu-junmai.webp",
@@ -10645,7 +10844,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A summer junmai from Igarashi Shuzo in Saitama, brewed under the Tenranzan brand. Drinkers describe the brand with a muscat-like aroma, acidity up front and a typical bitterness, and a summer unfiltered release as smooth with a less bitter finish."
  },
  {
   "id": "the-botanist-islay-dry-gin",
@@ -10666,7 +10866,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 70,
+  "recent": 71,
   "facts": [],
   "thumb": "img/thumbs/the-botanist-islay-dry-gin.webp",
   "label": "img/labels/the-botanist-islay-dry-gin.webp",
@@ -10700,7 +10900,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 133,
+  "recent": 134,
   "facts": [],
   "thumb": "img/thumbs/toko-kenjoshu-junmai-ginjo-tosui.webp",
   "label": "img/labels/toko-kenjoshu-junmai-ginjo-tosui.webp",
@@ -10712,7 +10912,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Kojima Sohonten in Yamagata, a brewery founded in 1597 that brews the Toko brand. The brewery's junmai ginjo genshu is described with ripe banana, apple and peach, a delicate, creamy delivery and a refreshing finish."
  },
  {
   "id": "toyobijin-jundou-ichizu-junmai-ginjo-omachi",
@@ -10733,7 +10934,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 132,
+  "recent": 133,
   "facts": [
    "Polished 50%",
    "Omachi"
@@ -10742,13 +10943,14 @@
   "label": "img/labels/toyobijin-jundou-ichizu-junmai-ginjo-omachi.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Sumikawa Shuzojo in Yamaguchi, made with Omachi rice milled to 50 percent and bottled at 14 percent. Other bottles in the Jundo Ichizu series are described as fruity and juicy, with citrus, melon and pear aromas balanced by acidity and a touch of bitterness."
  },
  {
   "id": "traditional-jeju-makgeolli",
@@ -10771,7 +10973,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 89,
+  "recent": 90,
   "facts": [
    "Rice (imported), puffed rice"
   ],
@@ -10785,7 +10987,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama makgeolli from Jeju Makgeolli on Jeju, in a 750ml bottle at 6 percent, sold as a traditional Jeju makgeolli."
  },
  {
   "id": "tsuki-no-katsura-junmai-daiginjo-nigori",
@@ -10808,7 +11011,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 131,
+  "recent": 132,
   "facts": [
    "Polished 50%",
    "Iwai"
@@ -10817,13 +11020,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nigori junmai daiginjo from Masuda Tokubee Shoten in Kyoto, made with Kyoto-grown Iwai rice milled to 50 percent and bottled at 17.2 percent. The cloudy sake is nutty and smooth, with cashew, peach and coconut notes, a rice sweetness and a gentle but deliberate grip."
  },
  {
   "id": "ukiuki-hops",
@@ -10846,7 +11050,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 130,
+  "recent": 131,
   "facts": [
    "Doburoku"
   ],
@@ -10860,7 +11064,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle, made with hops."
  },
  {
   "id": "umakara-mansaku-hiyaoroshi",
@@ -10893,12 +11098,13 @@
   "profile": {
    "sweet": 5,
    "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An autumn-aged (hiyaoroshi) genshu tokubetsu junmai from Hinomaru Jozo in Akita, milled to 55 percent with Kyokai No.9 yeast, rated +9 with an acidity of 1.7 and bottled at 16 percent. Drinkers describe a dry, spicy, full-bodied sake with a slightly long aftertaste, the fuller body tied to its autumn ageing."
  },
  {
   "id": "under-15m",
@@ -10919,7 +11125,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 88,
+  "recent": 89,
   "facts": [
    "Pale Ale"
   ],
@@ -10933,7 +11139,8 @@
    "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A beer from Jeju Beer Company on Jeju, in a 500ml bottle at 5 percent, sold as Under 15M."
  },
  {
   "id": "underwater-luminous-sake-yeast-beer",
@@ -10954,7 +11161,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 65,
+  "recent": 66,
   "facts": [
    "Specialty",
    "Sake yeast (Kaze no Mori, Yucho Shuzo)"
@@ -10969,7 +11176,8 @@
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A beer brewed with sake yeast from Nara Brewing Co. in Nara, in a 350ml can at 6 percent."
  },
  {
   "id": "underwater-sake-yeast-beer",
@@ -10990,7 +11198,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 129,
+  "recent": 130,
   "facts": [
    "Specialty",
    "Kyokai No.7"
@@ -11029,7 +11237,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 128,
+  "recent": 129,
   "facts": [
    "Polished 50%",
    "Yamada Nishiki + Black Sarawak rice"
@@ -11039,12 +11247,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama tokubetsu junmai from Orchid Sake Brewery in Singapore, made with Yamadanishiki and Black Sarawak rice milled to 50 percent and bottled at 15 percent. It shows the sweetness of pulot hitam, black glutinous rice, with a mix of fruit and koji sweetness, berries, a coconut-like note and a light roasty character, and it drinks like a high-quality junmai."
  },
  {
   "id": "wakakoma-carnival",
@@ -11069,7 +11278,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 126,
+  "recent": 127,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku"
@@ -11079,12 +11288,13 @@
   "profile": {
    "sweet": 4,
    "body": 4,
-   "zing": 5,
+   "zing": 4,
    "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama genshu from Wakakoma Shuzo in Tochigi, made with Gohyakumangoku rice milled to 55 percent and bottled at 16.5 percent. It is a summer release that pours cloudy, with a colour like a sports drink, and is described as not very sweet, with umami, a little astringency and a bitter aftertaste."
  },
  {
   "id": "wakamusume-tropical-bunbun-junmai-ginjo",
@@ -11109,7 +11319,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 125,
+  "recent": 126,
   "facts": [
    "Polished 60%"
   ],
@@ -11117,13 +11327,14 @@
   "label": "img/labels/wakamusume-tropical-bunbun-junmai-ginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 4,
-   "aroma": 2,
-   "fizz": 2,
-   "funk": 3
+   "aroma": 1,
+   "fizz": 3,
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A limited-edition junmai ginjo from Shintani Shuzo in Yamaguchi, milled to 60 percent and bottled unfiltered, unpasteurised and undiluted at 14 percent. It has a fresh pineapple-like aroma, a gassy mouthfeel and a refreshing sweet and sour taste that recalls passion fruit, with a clean, lively finish."
  },
  {
   "id": "wakanoi-hanamaru-junmai-ginjo-yukimuro",
@@ -11146,7 +11357,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 47,
+  "recent": 48,
   "facts": [
    "Polished 50%"
   ],
@@ -11160,7 +11371,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A snow-room aged junmai ginjo from Wakanoi Shuzo in Yamagata, milled to 50 percent, rated +3 with an acidity of 1.4."
  },
  {
   "id": "wakaze-ispahan-rose",
@@ -11184,7 +11396,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 124,
+  "recent": 125,
   "facts": [
    "Flavoured"
   ],
@@ -11222,7 +11434,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 123,
+  "recent": 124,
   "facts": [
    "Cask-aged"
   ],
@@ -11258,7 +11470,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 122,
+  "recent": 123,
   "facts": [
    "Tanka Watarabune (short-culm)"
   ],
@@ -11297,7 +11509,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 99,
+  "recent": 100,
   "facts": [
    "Polished 55%",
    "Wataribune (tankan) 100%"
@@ -11310,9 +11522,10 @@
    "zing": 4,
    "aroma": 2,
    "fizz": 2,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka nama junmai ginjo from Fuchu Homare in Ibaraki, made with Wataribune rice milled to 55 percent and bottled at 15 percent. It is described as fresh and juicy, with a fruity aroma and a balance of umami, sweetness and acidity, and some tasters note melon and a mushroom-like savour with a long finish."
  },
  {
   "id": "woodford-reserve-distillers-select",
@@ -11333,7 +11546,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 69,
+  "recent": 70,
   "facts": [
    "Bourbon",
    "Kentucky"
@@ -11384,7 +11597,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A makgeolli from WRY Brewery in Seoul, bottled at 9 percent and sold under the brewery's own name."
  },
  {
   "id": "wufeng-ji-qing",
@@ -11405,7 +11619,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 121,
+  "recent": 122,
   "facts": [
    "Polished 50%",
    "Yichuan fragrant rice (Tainong 71)"
@@ -11420,7 +11634,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A sake from Wufeng Farmers' Association Winery in Taichung, Taiwan, made with Yichuan fragrant rice (Tainong 71) milled to 50 percent."
  },
  {
   "id": "yama-no-kami-san-ohara-red-shiso",
@@ -11444,7 +11659,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 52,
+  "recent": 53,
   "facts": [
    "Doburoku"
   ],
@@ -11458,7 +11673,8 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A flavoured doburoku-style craft sake from Happy Taro Brewery in Shiga, made with naturally grown rice (Shiga Asahi, Arigatou-mai and Kame no O No. 4) and red shiso from Ohara, bottled at 7 percent."
  },
  {
   "id": "yamamoto-junmai-ginjo-uki-uki",
@@ -11479,7 +11695,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 120,
+  "recent": 121,
   "facts": [
    "Polished 55%",
    "Akita rice"
@@ -11491,10 +11707,11 @@
    "body": 3,
    "zing": 3,
    "aroma": 2,
-   "fizz": 1,
-   "funk": 2
+   "fizz": 2,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Yamamoto Shuzoten in Akita, made with Akita rice milled to 55 percent and bottled at 14 percent. It is described as light and fresh, with fruity and citrus notes, a refreshing aroma that is subdued when cold, a pleasant fine effervescence and a clean, balanced flavour with crisp acidity and a little bitterness."
  },
  {
   "id": "yamamoto-junmai-ginjo-wain",
@@ -11515,7 +11732,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 119,
+  "recent": 120,
   "facts": [
    "Polished 55%",
    "Gin no Sei"
@@ -11523,14 +11740,15 @@
   "thumb": "img/thumbs/yamamoto-junmai-ginjo-wain.webp",
   "label": "img/labels/yamamoto-junmai-ginjo-wain.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 2,
    "body": 3,
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Yamamoto Gomei Kaisha in Akita, made with Gin no Sei rice milled to 55 percent and bottled at 15 percent, brewed with a Chardonnay wine yeast alongside Kyokai No.6. A drinker compares it to a fine, slightly sweet white wine with a hint of cheese, while it still reads clearly as a junmai ginjo."
  },
  {
   "id": "yamamoto-midnight-blue-junmai-ginjo",
@@ -11554,7 +11772,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 118,
+  "recent": 119,
   "facts": [
    "Polished 50%",
    "Sakekomachi"
@@ -11594,7 +11812,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 117,
+  "recent": 118,
   "facts": [
    "Polished 55%",
    "Akita Sake Komachi (koji), Gin no Sei (kake)"
@@ -11603,13 +11821,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 4,
-   "aroma": 3,
+   "body": 4,
+   "zing": 3,
+   "aroma": 1,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A nama genshu junmai ginjo from Yamamoto Gomei Kaisha in Akita, made with Akita Sake Komachi for the koji and Gin no Sei for the main mash, milled to 55 percent and fermented with Kyokai No.7 yeast, at 15 percent. Drinkers describe a clear, bright nose with citrus and melon-like sweetness over a slightly green top note, which they call typical of the No.7 yeast."
  },
  {
   "id": "yamamoto-sunset-orange-junmai-ginjo",
@@ -11630,7 +11849,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 68,
+  "recent": 69,
   "facts": [
    "Polished 55%",
    "Miyamanishiki"
@@ -11642,10 +11861,11 @@
    "body": 3,
    "zing": 3,
    "aroma": 2,
-   "fizz": 1,
+   "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Yamamoto Shuzoten in Akita, made with Miyamanishiki milled to 55 percent and Kyokai No.6 yeast. A retailer describes big flavours of red orange, apple, lemon and orange sherbet, with a slight tingle from dissolved carbon dioxide, and drinkers add a light lactic acidity. The aroma is fairly muted, so the palate carries the flavour."
  },
  {
   "id": "yamamoto-sunshine-yellow-yamahai-junmai-ginjo",
@@ -11668,7 +11888,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 116,
+  "recent": 117,
   "facts": [
    "Polished 55%",
    "Hyakuden"
@@ -11676,14 +11896,15 @@
   "thumb": "img/thumbs/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp",
   "label": "img/labels/yamamoto-sunshine-yellow-yamahai-junmai-ginjo.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 3,
    "zing": 4,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A yamahai junmai ginjo from Yamamoto Gomei Kaisha in Akita, made with Hyakuden rice milled to 55 percent and bottled at 15 percent. It is brewed to be served chilled, with a fresher, malic-led acidity rather than the heavy body often linked to yamahai. Drinkers describe a slightly floral nose with a yogurt hint, banana on the first sip and a crisp, refreshingly sour finish."
  },
  {
   "id": "yamashiroya-fuga-junmai-daiginjo",
@@ -11707,7 +11928,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 115,
+  "recent": 116,
   "facts": [],
   "thumb": "img/thumbs/yamashiroya-fuga-junmai-daiginjo.webp",
   "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp",
@@ -11746,7 +11967,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 114,
+  "recent": 115,
   "facts": [
    "Polished 70%",
    "Nihonbare"
@@ -11755,13 +11976,14 @@
   "label": "img/labels/yamato-damashii-mizumoto.webp",
   "profile": {
    "sweet": 3,
-   "body": 5,
-   "zing": 5,
-   "aroma": 4,
+   "body": 4,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Eigashima Shuzo in Hyogo, made with Nihonbare rice milled to 70 percent and fermented with yeast no. 601 by the mizumoto method, bottled at 17 percent. A retailer note describes ripe grapefruit and pear, with sweetness balanced by a touch of bitterness and acidity, and an importer note credits lactic acid for depth and roundness."
  },
  {
   "id": "yamawa-junmai-ginjo-muroka-nama-genshu",
@@ -11787,7 +12009,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 98,
+  "recent": 99,
   "facts": [
    "Polished 50%",
    "Miyamanishiki"
@@ -11802,7 +12024,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A muroka nama genshu junmai ginjo with origarami from Yamawa Shuzoten in Miyagi, made with Miyamanishiki milled to 50 percent, rated +2 with an acidity of 1.7 and bottled at 16 percent."
  },
  {
   "id": "yokoyama-junmai-ginjo-silver-choukara7",
@@ -11823,7 +12046,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 113,
+  "recent": 114,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -11838,7 +12061,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo from Omoya Shuzo on Iki Island, Nagasaki, made with Yamadanishiki milled to 50 percent and Kyokai No.7 yeast, rated +7 and bottled at 16 percent. The Silver 7 name refers to the yeast and the dryness rating. Drinkers of the Yokoyama Silver describe a fruity pear aroma, then sweetness from the rice, sourness and bitterness in turn."
  },
  {
   "id": "yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows",
@@ -11861,7 +12085,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 37,
+  "recent": 38,
   "facts": [
    "Polished 45%",
    "Hyakumangoku-no-shiro"
@@ -11876,7 +12100,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A genshu sake from Yoshida Sake Brewery in Ishikawa, made with Hyakumangoku-no-shiro milled to 45 percent and bottled at 8 percent, as a collaboration edition."
  },
  {
   "id": "yoshidagura-u-night-and-dance-junmai",
@@ -11897,7 +12122,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 36,
+  "recent": 37,
   "facts": [
    "Polished 40%",
    "Hyakumangoku-no-shiro"
@@ -11949,12 +12174,13 @@
   "profile": {
    "sweet": 4,
    "body": 4,
-   "zing": 5,
-   "aroma": 5,
+   "zing": 4,
+   "aroma": 4,
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A kimoto junmai from Mioya Shuzo in Ishikawa, made with Gohyakumangoku for the koji and Noto Hikari for the main mash, milled to 62 percent and bottled unfiltered, unpasteurised and undiluted at 17 percent. Fermented with natural yeast, Yuho's kimoto sakes are known for earthy, wild notes and a lactic tang, and the unpasteurised bottlings add ripe fruit."
  },
  {
   "id": "zaku-g",
@@ -11978,7 +12204,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 112,
+  "recent": 113,
   "facts": [
    "Polished 60%",
    "Mie no Yume"
@@ -11987,13 +12213,14 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Shimizu Seizaburo Shoten in Mie, bottled unfiltered and undiluted in the Impression series, which is bottled directly from freshly pressed sake. Type G is brewed with Mie no Yume rice milled to 60 percent and Kyokai No.7 yeast, and is described as having an expressive aroma."
  },
  {
   "id": "zaku-m",
@@ -12017,7 +12244,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 111,
+  "recent": 112,
   "facts": [
    "Polished 60%",
    "Mie no Yume"
@@ -12026,13 +12253,14 @@
   "label": "img/labels/zaku-m.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 2,
-   "fizz": 1,
-   "funk": 3
+   "aroma": 1,
+   "fizz": 2,
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka genshu junmai ginjo from Shimizu Seizaburo Shoten in Mie, made with Mie no Yume rice milled to 60 percent and bottled at 16 percent. Drinkers describe sweet floral and fruity aromas of pear, green apple and melon with muscat and lychee, and a light micro-foam fizz that makes it drink like cider when well chilled. The finish is slightly spicy, and a wine glass is recommended."
  },
  {
   "id": "zaku-omachi-2026",
@@ -12053,7 +12281,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 110,
+  "recent": 111,
   "facts": [
    "Polished 55%",
    "Omachi (Okayama) 100%"
@@ -12064,11 +12292,12 @@
    "sweet": 3,
    "body": 4,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Shimizu Seizaburo Shoten in Mie, made with 100 percent Okayama Omachi rice milled to 55 percent and bottled at 15 percent. Notes for the Omachi bottling describe a pineapple aroma with apple and grapefruit, then apple, white peach and strawberry on a juicy, rich palate with a smooth finish."
  },
  {
   "id": "zao-junmai-daiginjo-k-arabashiri-yamadanishiki",
@@ -12107,7 +12336,8 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A nama arabashiri junmai daiginjo from Zao Shuzo in Miyagi, made with Yamada Nishiki milled to 40 percent and bottled at 16 percent."
  },
  {
   "id": "zao-junmai-daiginjo-k-omachi",
@@ -12139,11 +12369,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Zao Shuzo in Miyagi, made with Omachi rice milled to 45 percent and bottled at 16 percent. Zao's Yamadanishiki junmai daiginjo is described with melon, fruit and umami and a crisp finish, and Omachi is known for a deep, full-flavoured rice."
  },
  {
   "id": "zaruso-hourai-junmai-ginjo-oringo-kudasai",
@@ -12168,7 +12399,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 109,
+  "recent": 110,
   "facts": [
    "Polished 60%"
   ],
@@ -12182,7 +12413,8 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A junmai ginjo muroka nama genshu from Oya Takashi Shuzo in Kanagawa, milled to 60 percent and bottled at 15 percent, in the brewery's Hourai range. A tank-side bottling of the range is described with a subdued fizz on opening and a slightly smoky, tangy taste in harmony with the fruit typical of Hourai."
  },
  {
   "id": "something-happy-fresh-herb-tea",
@@ -12205,7 +12437,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 160,
+  "recent": 161,
   "facts": [
    "Doburoku"
   ],
@@ -12219,6 +12451,7 @@
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle, flavoured with fresh herb tea."
  }
 ]

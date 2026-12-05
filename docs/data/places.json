@@ -830,8 +830,12 @@
   "address": "302 Beach Road #01-08, Concourse Skyline, Singapore 199600",
   "drinkCount": 22,
   "first": "2026-11-05",
-  "last": "2026-11-05",
+  "last": "2026-11-15",
   "visits": [
+   {
+    "id": "ichigoya-hana-strawberry-doburoku",
+    "date": "2026-11-15"
+   },
    {
     "id": "azumatsuru-minori-kimoto-junmai",
     "date": "2026-11-05"
