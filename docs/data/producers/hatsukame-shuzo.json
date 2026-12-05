@@ -1,16 +1,26 @@
 {
  "key": "hatsukame-shuzo",
  "name": "Hatsukame Shuzo",
- "native": null,
+ "native": "初亀醸造",
  "location": "Fujieda, Shizuoka",
  "region": "Shizuoka",
  "country": "Japan",
- "founded": null,
+ "founded": 1636,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://www.hatsukame.jp/",
+ "brands": [
+  "Hatsukame",
+  "初亀"
+ ],
+ "about": [
+  "Hatsukame is a sake brewery in Okabe, Fujieda, in Shizuoka. It dates its start to 1636, when its founder traded under the name Ashinaya near Sunpu Castle, and it calls itself the oldest brewery in Shizuoka. A retailer page says it opened a second brewery in Okabe in 1876, which later became its only site.",
+  "It was one of the first breweries to take up ginjo brewing, and in 1967 it won all three major sake competitions. The name is a wish that the sake will shine like the first sunrise and flourish like a long-lived tortoise."
+ ],
+ "sources": [
+  "https://www.hatsukame.jp/",
+  "https://www.hatsukame.jp/history.html",
+  "https://www.sakenomy.jp/en/brewery/K01N022009"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

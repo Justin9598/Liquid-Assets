@@ -1,16 +1,26 @@
 {
  "key": "matsumidori-shuzo",
  "name": "Matsumidori Shuzo",
- "native": null,
+ "native": "松緑酒造",
  "location": "Hirosaki, Aomori",
  "region": "Aomori",
  "country": "Japan",
- "founded": null,
+ "founded": 1904,
  "master": null,
  "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "brands": [
+  "Matsumidori",
+  "Rokkon"
+ ],
+ "about": [
+  "Matsumidori Shuzo is a sake brewery in Komagoshi, Hirosaki, in Aomori. Before the Meiji period the family made sake starter for Tsugaru brewers, and in 1904 it moved into brewing sake itself. Its name comes from several pines of 300 to 400 years old on the grounds.",
+  "Its main label is Matsumidori. The Rokkon series, released in 2020, was brewed by an employee master brewer, Takashi Goda. A brick chimney from the late Edo period buildings is the site's landmark."
+ ],
+ "sources": [
+  "https://www.city.hirosaki.aomori.jp/jouhou/keikaku/files/osakemapver2naka.pdf",
+  "https://www.pref.aomori.lg.jp/soshiki/kendo/toshikei/files/matumidori.pdf",
+  "https://www.nta.go.jp/about/organization/sendai/sake/sakagura/pdf/jpn/02_aos_ja.pdf"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

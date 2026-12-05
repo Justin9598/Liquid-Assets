@@ -1,16 +1,26 @@
 {
  "key": "grace-wine",
  "name": "Grace Wine",
- "native": null,
+ "native": "中央葡萄酒株式会社 / グレイスワイン",
  "location": "Katsunuma, Koshu, Yamanashi",
  "region": "Yamanashi",
  "country": "Japan",
- "founded": null,
+ "founded": 1923,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://www.grace-wine.com/",
+ "brands": [
+  "Grace",
+  "GRACE WINE"
+ ],
+ "about": [
+  "Grace Wine is the brand of Chuo Budoshu, a winery founded in 1923 in Katsunuma, Yamanashi, by Chotaro Misawa and still run by the family. Its own history page says the first GRACE wine was released in 1957 by the third generation; one UK retailer gives 1953.",
+  "Shigekazu Misawa, the fourth generation, is president, and his daughter Ayana Misawa is a winemaker there. The winery made Japan's first wine with a Geographical Indication, Katsunuma, in 1983, and its Koshu has won Decanter medals."
+ ],
+ "sources": [
+  "https://www.grace-wine.com/en/history/",
+  "https://www.grace-wine.com/en/vineyard/",
+  "https://www.grace-wine.com/en/message/"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

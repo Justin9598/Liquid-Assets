@@ -1,16 +1,26 @@
 {
  "key": "kirinzan-shuzo",
  "name": "Kirinzan Shuzo",
- "native": null,
+ "native": "麒麟山酒造",
  "location": "Aga, Niigata",
  "region": "Niigata",
  "country": "Japan",
- "founded": null,
+ "founded": 1843,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://kirinzan.co.jp/",
+ "brands": [
+  "Kirinzan",
+  "麒麟山"
+ ],
+ "about": [
+  "Kirinzan is a sake brewery in Tsugawa, in the town of Aga in Niigata, below Mount Kirin. Sources give its start as 1843, though one article says the second head changed the family business to sake in 1842. It describes its sake as light and dry, in the Niigata style, and brews with very soft water from the Tokonami River.",
+  "Almost all of its rice is grown within 10 km of the brewery by about 55 contract farmers and the brewery's own staff, in three varieties: Gohyakumangoku, Koshitanrei and Takane-nishiki."
+ ],
+ "sources": [
+  "https://kirinzan.co.jp/about/",
+  "https://en.sake-times.com/breweries/kirinzan-brewery",
+  "https://www.jetro.go.jp/en/discoveryniigata/food/060.html"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

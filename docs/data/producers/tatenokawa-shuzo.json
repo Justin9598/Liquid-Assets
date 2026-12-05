@@ -1,16 +1,27 @@
 {
  "key": "tatenokawa-shuzo",
  "name": "Tatenokawa Shuzo",
- "native": null,
+ "native": "楯の川酒造",
  "location": "Sakata, Yamagata",
  "region": "Yamagata",
  "country": "Japan",
- "founded": null,
+ "founded": 1832,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://shop.tatenokawa.com/",
+ "brands": [
+  "Tatenokawa",
+  "楯野川",
+  "Malolac"
+ ],
+ "about": [
+  "Tatenokawa Shuzo was founded in 1832 in Sakata, in the Shonai area of Yamagata, a port town that grew as a stop on the Kitamae-bune trading route. The present head is the sixth generation, Junpei Sato.",
+  "In 2011 the brewery dropped its other grades and made every sake a junmai daiginjo. Its Tatenokawa range uses Shonai-grown rice such as Dewasansan and Miyama Nishiki."
+ ],
+ "sources": [
+  "https://www.furusato-tax.jp/feature/a/series_ultimatechoice_tatenokawa-shuzo",
+  "https://forbesjapan.com/articles/detail/20721",
+  "https://www.saketime.jp/brands/247/"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

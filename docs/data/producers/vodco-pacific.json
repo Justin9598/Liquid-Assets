@@ -8,9 +8,16 @@
  "founded": null,
  "master": null,
  "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "brands": [
+  "Fijian Sea Snake"
+ ],
+ "about": [
+  "Vodco Pacific Pte Limited is a Fijian distiller on Waimalika Road at Sabeto, in western Viti Levu near Nadi. It makes Fijian Sea Snake Contemporary Gin, whose label says it is distilled in the shadow of the Sleeping Giant.",
+  "A hotel press release names Peter Ovenden as its director and says it also made a small-batch gin for a Fijian resort. It is a separate business from The Distillery Co. Fiji."
+ ],
+ "sources": [
+  "https://insights.ehotelier.com/?p=470570"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

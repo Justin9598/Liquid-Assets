@@ -1,6 +1,6 @@
 {
  "id": "umifudo-sea-food",
- "name": "Fukucho \"Seafood\" Sparkling",
+ "name": "Fukucho \"Seafood\" Junmai Genshu",
  "category": "sake",
  "sub": "junmai",
  "producer": {
@@ -14,7 +14,7 @@
  },
  "abv": 13,
  "styles": [
-  "Sparkling"
+  "Genshu"
  ],
  "favourite": false,
  "rating": null,
@@ -25,7 +25,7 @@
   },
   {
    "label": "Polishing ratio",
-   "value": 60,
+   "value": 70,
    "unit": "%",
    "viz": "polish"
   },
@@ -39,7 +39,7 @@
    "value": "720ml Bottle"
   }
  ],
- "story": null,
+ "story": "A junmai from Imada Shuzo in Hiroshima, brewed with rice milled to 70 percent and bottled at 13 percent, with white koji for a citrus-like acidity. Made as a partner for seafood, it is described as fresh and lemony, with a sharp, clean acidity, and it suits chilling and a wine glass.",
  "visits": [
   {
    "date": null,

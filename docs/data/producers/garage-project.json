@@ -5,12 +5,21 @@
  "location": "Aro Valley, Wellington",
  "region": "Wellington",
  "country": "New Zealand",
- "founded": null,
+ "founded": 2011,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://garageproject.co.nz/",
+ "brands": [
+  "Garage Project"
+ ],
+ "about": [
+  "Garage Project is a brewery in Wellington, New Zealand. It began in 2011 in a former petrol station in the Aro Valley, started by brothers Pete and Ian Gillespie and Jos Ruffell, with a 50 litre set-up. A run of 24 beers over 24 weeks at the Hashigo Zake bar helped it secure the Aro Street site.",
+  "It now brews at three sites: the original Aro Valley garage, the Wild Workshop in central Wellington and a plant in Hawke's Bay."
+ ],
+ "sources": [
+  "https://garageproject.co.nz/about",
+  "https://en.wikipedia.org/wiki/Garage_Project",
+  "https://hoppiness.co.nz/listing/garage-project"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

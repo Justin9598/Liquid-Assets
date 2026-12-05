@@ -676,11 +676,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A muroka (unfiltered) junmai daiginjo from Katoukichibee Shoten in Fukui, made with Yamada Nishiki milled to 50 percent. At about +1 it sits just off dry, with apple, peach and honeydew melon aromas and a smooth, rounded palate."
  },
  {
   "id": "carlsberg-smooth-draught",
@@ -1009,11 +1010,12 @@
    "sweet": 3,
    "body": 2,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Asahi Shuzo in Yamaguchi, brewed with Yamada Nishiki rice milled to 39 percent. Retailers describe a clean, fruit-led profile of melon, pineapple and pear, with a light body, gentle sweetness and a fresh acidity. The brewery does not publish SMV or acidity."
  },
  {
   "id": "dassai-39-junmai-daiginjo-enshin-bunri",
@@ -1611,7 +1613,7 @@
  },
  {
   "id": "umifudo-sea-food",
-  "name": "Fukucho \"Seafood\" Sparkling",
+  "name": "Fukucho \"Seafood\" Junmai Genshu",
   "category": "sake",
   "sub": "junmai",
   "shell": "sake-clear",
@@ -1625,26 +1627,27 @@
   ],
   "occasions": 2,
   "styles": [
-   "Sparkling"
+   "Genshu"
   ],
   "favourite": false,
   "rating": null,
   "added": null,
   "recent": 5,
   "facts": [
-   "Polished 60%"
+   "Polished 70%"
   ],
   "thumb": "img/thumbs/umifudo-sea-food.webp",
   "label": null,
   "profile": {
-   "sweet": 3,
-   "body": 2,
+   "sweet": 4,
+   "body": 3,
    "zing": 4,
    "aroma": 1,
-   "fizz": 4,
+   "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A junmai from Imada Shuzo in Hiroshima, brewed with rice milled to 70 percent and bottled at 13 percent, with white koji for a citrus-like acidity. Made as a partner for seafood, it is described as fresh and lemony, with a sharp, clean acidity, and it suits chilling and a wine glass."
  },
  {
   "id": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto",
@@ -1677,13 +1680,14 @@
   "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp",
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 4,
    "aroma": 3,
-   "fizz": 1,
+   "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A hybrid kimoto junmai ginjo from Imada Shuzo in Hiroshima, made with local Hattanso rice and bottled undiluted at 14 percent. Releases of this line are described as lively and slightly fizzy, with lemon zest, grapefruit and wild herbs over a savoury, mineral finish."
  },
  {
   "id": "fukunishiki-low-alcohol-junmai",
@@ -1819,14 +1823,15 @@
   "thumb": "img/thumbs/garage-project-tutaki-haze.webp",
   "label": null,
   "profile": {
-   "sweet": 4,
-   "body": 1,
-   "zing": 5,
-   "aroma": 3,
-   "fizz": 4,
-   "funk": 2
+   "sweet": 3,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 3,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A 7 percent hazy IPA from Garage Project in Wellington, brewed with barley, wheat and oats and hopped with Nelson Sauvin, Motueka and Riwaka. It is juicy and smooth, with mango, passionfruit and lime, a touch of gooseberry and a balanced, gently zesty bitterness."
  },
  {
   "id": "gardians-riz-fermente-sec",
@@ -1961,13 +1966,14 @@
   "label": "img/labels/gekkeikan-daiginjo.webp",
   "profile": {
    "sweet": 3,
-   "body": 3,
+   "body": 2,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A daiginjo from Gekkeikan in Kyoto, made with Fushimi water and rice milled to 50 percent, with added brewer's alcohol. The brewery rates it at about +2.5 with a medium-light body, showing apple, pear and melon fruit and a crisp acidity."
  },
  {
   "id": "grace-cabernet-franc-2015",
@@ -2112,7 +2118,8 @@
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": true,
+  "story": "A one-off experimental brew from Haccoba in Fukushima, made from rice and koji milled to 90 percent with Oshima cherry blossom and chuhicha tea, at 13 percent. The yeast is still active in the bottle."
  },
  {
   "id": "haccoba-zairai-sea",
@@ -2283,14 +2290,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 5,
+   "sweet": 4,
    "body": 2,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A futsushu from Hakushika in Nishinomiya, brewed with local Miyamizu water and rated +4 by the brewery. It is crisp and clean, with a gentle ginjo-style fragrance, and is served at room temperature or gently warmed, which opens the aroma."
  },
  {
   "id": "hakushika-namachozou",
@@ -2356,14 +2364,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
+   "sweet": 2,
    "body": 1,
-   "zing": 5,
-   "aroma": 3,
-   "fizz": 5,
-   "funk": 2
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 4,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A gently sparkling, low-alcohol sake from Hakutsuru in Hyogo, at around 5 percent. It is lightly sweet and floral, with tropical fruit, banana cream and a touch of vanilla, lifted by bright acidity and a fine fizz."
  },
  {
   "id": "hakutsuru-junmai-daiginjo",
@@ -2393,12 +2402,13 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 2,
+   "zing": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "Hakutsuru's junmai daiginjo, brewed in the Nada district of Hyogo with rice milled to 50 percent. At about +1 it is gently off dry, with apple and pear aromas and a rounded, smooth junmai fullness."
  },
  {
   "id": "hakutsuru-junmaishu",
@@ -2428,13 +2438,14 @@
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai from Hakutsuru in Hyogo, made with Hakutsuru Nishiki and Nakate Shinsenbon rice milled to 70 percent. At +4 it is fairly dry, with mellow rice sweetness, a clean aroma and a crisp finish."
  },
  {
   "id": "hakutsuru-tokusen-daiginjo",
@@ -2463,13 +2474,14 @@
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 3,
+   "body": 2,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A daiginjo from Hakutsuru in Hyogo, milled to 50 percent and made with added brewer's alcohol for a light, fragrant finish. Recorded at about +3 with moderate acidity, it reads fairly dry and clean."
  },
  {
   "id": "hamada-ume-liqueur-gold-leaf",
@@ -4283,9 +4295,10 @@
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A genshu junmai daiginjo from Fukumitsuya in Ishikawa, made with Yamada Nishiki grown in Hyogo and milled to 50 percent. Bottled undiluted at 17 percent and recorded at +4, it is dry and full, and took a gold medal at Kura Master 2023."
  },
  {
   "id": "kagura-hae",
@@ -4432,12 +4445,13 @@
   "profile": {
    "sweet": 3,
    "body": 1,
-   "zing": 4,
-   "aroma": 2,
-   "fizz": 5,
-   "funk": 2
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 4,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A bottle-fermented sparkling sake from Matsui Shuzo in Kyoto, at 7 percent. It is light and gently sweet, with floral pear and green apple aromas, a fine bead of bubbles and a clean, youthful finish."
  },
  {
   "id": "kagura-shiro-junmai-daiginjo-ikkabi",
@@ -5131,14 +5145,15 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 5,
+   "sweet": 3,
    "body": 2,
-   "zing": 3,
-   "aroma": 4,
+   "zing": 2,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "An everyday futsushu from Kiku-Masamune in Hyogo, rated around +2.5. It is made in the brewery's soft, mild house style and works either chilled or warmed."
  },
  {
   "id": "kikunotsukasa-innocent-40-junmai-daiginj",
@@ -5169,11 +5184,12 @@
    "sweet": 3,
    "body": 2,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Kikunotsukasa in Iwate, made with Iwate sake rice milled to 40 percent and bottled undiluted at 14 percent. Drinkers describe apple, pear and strawberry aromas with floral lift, and a palate that balances gentle sweetness with fresh acidity."
  },
  {
   "id": "kikunotsukasa-innocent-60-junmai",
@@ -5611,9 +5627,10 @@
    "zing": 3,
    "aroma": 2,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A daiginjo from Kokuryu in Fukui, made with Yamada Nishiki milled to 50 percent. At about +4 it is crisp and fairly dry, with a fruity, full aroma that suits chilling and a rounder, fuller character when warmed."
  },
  {
   "id": "kokushimuso-junmai-ginjo-kitashizuku",
@@ -5868,14 +5885,15 @@
   "thumb": "img/thumbs/kronenbourg-1664-blanc.webp",
   "label": "img/labels/kronenbourg-1664-blanc.webp",
   "profile": {
-   "sweet": 4,
-   "body": 1,
-   "zing": 4,
+   "sweet": 3,
+   "body": 2,
+   "zing": 2,
    "aroma": 2,
-   "fizz": 4,
-   "funk": 2
+   "fizz": 3,
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A French wheat beer from Kronenbourg, brewed with malted barley and wheat and spiced with orange peel and coriander, at about 5 percent. It is pale and refreshing, with citrus, soft wheat and a gentle coriander bitterness."
  },
  {
   "id": "kubota-junmai-daiginjo",
@@ -6907,11 +6925,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A junmai daiginjo from Nagai Shuzo in Gunma, made with Yamada Nishiki milled to 50 percent and a local Gunma yeast. It is gently sweet with a soft, creamy texture, showing strawberry, watermelon and tangerine fruit."
  },
  {
   "id": "mizubasho-junmai-daiginjo-premium",
@@ -7297,9 +7316,7 @@
    "720ml Bottle"
   ],
   "occasions": 2,
-  "styles": [
-   "Sparkling"
-  ],
+  "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
@@ -7315,7 +7332,7 @@
    "body": 2,
    "zing": 3,
    "aroma": 1,
-   "fizz": 3,
+   "fizz": 1,
    "funk": 1
   },
   "profileEstimated": false,
@@ -7498,11 +7515,12 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 2,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A tokubetsu junmai from Fukuchiyo in Saga, made with rice milled to 55 percent. Listings give it a sake meter of about +2, with melon aromas and a savoury umami character at moderate strength."
  },
  {
   "id": "nanbubijin-junmaiginjo-princess-michiko",
@@ -8820,14 +8838,15 @@
   "thumb": "img/thumbs/santa-helena-varietal-cabernet-sauvignon-2025.webp",
   "label": "img/labels/santa-helena-varietal-cabernet-sauvignon-2025.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 4,
    "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A Cabernet Sauvignon from Santa Helena in Chile, labelled Wine of Chile and bottled at 13 percent. Earlier vintages of the range are described as fruity, with blackcurrant, raspberry, fresh herbs and liquorice on a medium-full, dry frame."
  },
  {
   "id": "sara-junmai-ginjo",
@@ -9770,14 +9789,15 @@
   "thumb": "img/thumbs/suntory-kakubin-highball.webp",
   "label": "img/labels/suntory-kakubin-highball.webp",
   "profile": {
-   "sweet": 3,
-   "body": 2,
-   "zing": 4,
-   "aroma": 3,
+   "sweet": 4,
+   "body": 1,
+   "zing": 3,
+   "aroma": 2,
    "fizz": 5,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A canned highball of Suntory Kakubin whisky and soda, sold at 7 percent. It carries the whisky's sweet, honeyed aroma and finishes dry and light, with a lively fizz."
  },
  {
   "id": "suntory-world-whisky-ao",
@@ -9805,14 +9825,15 @@
   "thumb": "img/thumbs/suntory-world-whisky-ao.webp",
   "label": "img/labels/suntory-world-whisky-ao.webp",
   "profile": {
-   "sweet": 4,
-   "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "sweet": 3,
+   "body": 3,
+   "zing": 2,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A blend of five whiskies from Ireland, Scotland, the USA, Canada and Japan, put together by Suntory's blenders in Japan and bottled at 43 percent. The nose is sweet and tropical, with pineapple, honey and herbs, leading to a smooth, spiced palate and a long, smoky finish."
  },
  {
   "id": "suppin-rumiko-no-sake-muroka-nama-genshu-no-6",
@@ -10650,14 +10671,15 @@
   "thumb": "img/thumbs/the-botanist-islay-dry-gin.webp",
   "label": "img/labels/the-botanist-islay-dry-gin.webp",
   "profile": {
-   "sweet": 4,
-   "body": 4,
-   "zing": 5,
-   "aroma": 2,
+   "sweet": 5,
+   "body": 3,
+   "zing": 4,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 2
+   "funk": 1
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A juniper-led dry gin from Bruichladdich on Islay, made with nine classic botanicals plus 22 herbs and flowers foraged on the island. Bottled at 46 percent, it is crisp and clean, with lemon and orange zest, coriander and peppery herbal notes through a dry finish."
  },
  {
   "id": "toko-kenjoshu-junmai-ginjo-tosui",
@@ -10976,14 +10998,15 @@
   "thumb": "img/thumbs/underwater-sake-yeast-beer.webp",
   "label": "img/labels/underwater-sake-yeast-beer.webp",
   "profile": {
-   "sweet": 4,
-   "body": 1,
-   "zing": 4,
-   "aroma": 3,
-   "fizz": 4,
+   "sweet": 3,
+   "body": 2,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A beer brewed in Nara with No.7 sake yeast and koji, a yearly collaboration between Nara Brewing and a sake brewery in Gose. It uses no hops and is described as dry like a beer yet sweet like a sake, with white wine, pineapple and berry notes and a yoghurt-like lift from soyashi water."
  },
  {
   "id": "utama-native-tokubetsu-junmai",
@@ -11206,14 +11229,15 @@
   "thumb": "img/thumbs/wakaze-unique.webp",
   "label": "img/labels/wakaze-unique.webp",
   "profile": {
-   "sweet": 3,
-   "body": 4,
+   "sweet": 4,
+   "body": 3,
    "zing": 3,
-   "aroma": 4,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 4
+   "funk": 2
   },
-  "profileEstimated": false
+  "profileEstimated": false,
+  "story": "A cask-aged sake from Wakaze, the Paris brewery, brewed on Camargue rice and rested for about two and a half months in barrels from a Paris whisky distillery. It is transparent with a delicate aroma from a long, cool fermentation, and the barrel is meant to support the sake rather than overpower it. A feature on the release compares its balance to a crisp white Burgundy."
  },
  {
   "id": "wataibune-terroir-ohta-valley",
@@ -11317,14 +11341,15 @@
   "thumb": "img/thumbs/woodford-reserve-distillers-select.webp",
   "label": "img/labels/woodford-reserve-distillers-select.webp",
   "profile": {
-   "sweet": 4,
+   "sweet": 3,
    "body": 4,
-   "zing": 4,
-   "aroma": 4,
+   "zing": 3,
+   "aroma": 3,
    "fizz": 1,
-   "funk": 3
+   "funk": 2
   },
-  "profileEstimated": true
+  "profileEstimated": false,
+  "story": "A Kentucky straight bourbon from Woodford Reserve, made from a corn-led mash with rye and malted barley and matured in new charred oak. It is balanced and lightly sweet, with toffee, honey and vanilla over spice, oak and a dry, peppery finish."
  },
  {
   "id": "wry-makgeolli",

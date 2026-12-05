@@ -1,16 +1,26 @@
 {
  "key": "kirei-shuzo",
  "name": "Kirei Shuzo",
- "native": null,
+ "native": "亀齢酒造",
  "location": "Saijo, Higashihiroshima, Hiroshima",
  "region": "Hiroshima",
  "country": "Japan",
- "founded": null,
- "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "founded": 1868,
+ "master": "Masahiro Nishigaki",
+ "website": "https://kireikireikirei.jimdo.com/",
+ "brands": [
+  "Kirei",
+  "Mannen"
+ ],
+ "about": [
+  "Kirei Shuzo is a sake brewery in Saijo, Higashihiroshima, one of Japan's three great sake districts with Fushimi and Nada. A magazine feature dates it to 1868, and its name, 亀齢, comes from the saying that the crane lives a thousand years and the tortoise ten thousand.",
+  "Its brewing water is groundwater from Mount Ryuo, drawn from a well in front of the brewery. In 1917 it won the first Honor Prize at the national new sake competition. Masahiro Nishigaki is its master brewer, and its Mannen sake is brewed at low temperatures with long ferments."
+ ],
+ "sources": [
+  "https://getnavi.jp/cuisine/951910/",
+  "https://en.sake-times.com/breweries/kirei-shuzo",
+  "https://kireikireikirei.jimdo.com/"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

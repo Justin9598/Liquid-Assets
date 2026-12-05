@@ -1,16 +1,25 @@
 {
  "key": "zao-shuzo",
  "name": "Zao Shuzo",
- "native": null,
+ "native": "蔵王酒造",
  "location": "Shiroishi, Miyagi",
  "region": "Miyagi",
  "country": "Japan",
- "founded": null,
+ "founded": 1873,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://zaoshuzo.com/",
+ "brands": [
+  "Zao"
+ ],
+ "about": [
+  "Zao Shuzo is a sake brewery in Shiroishi, Miyagi, founded in 1873 at the foot of the Zao mountains. The Tohoku tourism board describes it as the only sake brewery in Shiroishi city. Its sake is sold as Zao, and some listings spell it Zaou.",
+  "It has a small exhibition hall of old tools and brewing panels, with tastings and sales, and brewery tours by appointment from December to February. It marked its 150th anniversary in 2023 and has a young brewing team."
+ ],
+ "sources": [
+  "https://tohokukanko.jp/en/attractions/detail_1009336.html",
+  "https://www.sakenomy.jp/en/brewery/K01N004024/",
+  "https://hellosake.com/en/breweries/iFapQOzGzcXWr2ZW7QFh"
+ ],
  "related": [],
  "tally": {
   "drinks": 2,

@@ -6,11 +6,21 @@
  "region": "Burgenland",
  "country": "Austria",
  "founded": null,
- "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "master": "Claus Preisinger",
+ "website": "https://www.clauspreisinger.at/",
+ "brands": [
+  "Claus Preisinger",
+  "Kalkundkiesel"
+ ],
+ "about": [
+  "Claus Preisinger makes wine in Gols, on the northern shore of Lake Neusiedl in Burgenland, Austria. He was born in 1980, made his first wine at twenty, and has farmed his vineyards biodynamically since 2006. The estate is a member of the Respekt-Biodyn group.",
+  "He moved into a new winery building above his vines in 2009 and farms about 19 hectares, mainly Blaufränkisch and Zweigelt, fermented with natural yeasts. The Kalkundkiesel wines are named for the limestone and gravel soils of their vineyards."
+ ],
+ "sources": [
+  "https://www.clauspreisinger.at/",
+  "https://burgenland.info/en/dc/detail/POI/winery-claus-preisinger",
+  "https://primalwine.com/blogs/natural-wine-producers-primal-wine/claus-preisinger"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

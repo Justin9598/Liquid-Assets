@@ -6,11 +6,11 @@
  "producer": {
   "key": "kirei-shuzo",
   "name": "Kirei Shuzo",
-  "native": null,
+  "native": "亀齢酒造",
   "location": "Saijo, Higashihiroshima, Hiroshima, Japan",
-  "founded": null,
-  "about": null,
-  "url": null
+  "founded": 1868,
+  "about": "Kirei Shuzo is a sake brewery in Saijo, Higashihiroshima, one of Japan's three great sake districts with Fushimi and Nada. A magazine feature dates it to 1868, and its name, 亀齢, comes from the saying that the crane lives a thousand years and the tortoise ten thousand.",
+  "url": "https://kireikireikirei.jimdo.com/"
  },
  "abv": 17.5,
  "styles": [

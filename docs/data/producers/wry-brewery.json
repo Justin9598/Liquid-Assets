@@ -1,15 +1,21 @@
 {
  "key": "wry-brewery",
  "name": "WRY Brewery",
- "native": null,
+ "native": "우리서막",
  "location": "Seongsu, Seongdong-gu, Seoul",
  "region": "Seoul",
  "country": "South Korea",
  "founded": null,
  "master": null,
  "website": null,
- "brands": [],
- "about": [],
+ "brands": [
+  "WRY",
+  "우리막걸리"
+ ],
+ "about": [
+  "WRY Brewery, 우리서막 in Korean, makes makgeolli in Seongsu, in the Seongdong district of eastern Seoul. Its bottle has a plain black label with the WRY monogram.",
+  "Its 9 percent makgeolli lists water, rice and nuruk with yeast on the front label, and the Korean back label gives a registered address on Seongsu-ilro and storage advice of 10 degrees C or below."
+ ],
  "sources": [],
  "related": [],
  "tally": {

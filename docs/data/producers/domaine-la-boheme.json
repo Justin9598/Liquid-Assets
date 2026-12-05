@@ -5,12 +5,23 @@
  "location": "Saint-Georges-sur-Allier, Auvergne",
  "region": "Auvergne",
  "country": "France",
- "founded": null,
- "master": null,
+ "founded": 2004,
+ "master": "Patrick Bouju",
  "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "brands": [
+  "Domaine la Bohème",
+  "Patrick Bouju",
+  "G&M"
+ ],
+ "about": [
+  "Domaine la Bohème is the estate of Patrick Bouju and Justine Loiseau at Saint-Georges-sur-Allier, near the Puy-de-Dôme in Auvergne. Bouju turned to natural wine after finding he was allergic to sulphur, and most sources date the domaine to 2004, though he settled there full time only in 2008.",
+  "The estate farms between five and nine hectares, including old Gamay vines at about 450 metres, and also buys grapes from other growers for its négociant wines. G&M is one of these."
+ ],
+ "sources": [
+  "https://primalwine.com/blogs/natural-wine-producers-primal-wine/domaine-la-boheme-patrick-boujus-volcanic-auvergne-wines",
+  "https://drops.wine/en/collections/justine-patrick-bouju",
+  "https://www.lesgrappes.com/en/products/g-m-2023-domaine-la-boheme"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

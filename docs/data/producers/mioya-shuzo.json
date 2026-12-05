@@ -1,16 +1,26 @@
 {
  "key": "mioya-shuzo",
  "name": "Mioya Shuzo",
- "native": null,
+ "native": "御祖酒造",
  "location": "Hakui, Ishikawa",
  "region": "Ishikawa",
  "country": "Japan",
  "founded": null,
  "master": null,
  "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "brands": [
+  "Yuho",
+  "遊穂"
+ ],
+ "about": [
+  "Mioya Shuzo is a sake brewery in Hakui, on the Noto Peninsula in Ishikawa, a city known for UFO sightings. Its brand Yuho, written 遊穂, was launched in 2005, and the name is read as U-Fo, a joke the brewery carries into its unidentified-flying-yeast sake brewed in a wooden barrel.",
+  "Sources disagree on its start: a 1921 press release and a 1897 brand page, which says it began under the village's old name, Goso."
+ ],
+ "sources": [
+  "https://www.sakenomy.jp/en/brewery/K01N017022/",
+  "https://www.saketime.jp/brands/1018/",
+  "https://koubo.jp/press-release/prtimes/c150930_r6"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

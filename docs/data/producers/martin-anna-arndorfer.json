@@ -6,11 +6,22 @@
  "region": "Kamptal",
  "country": "Austria",
  "founded": null,
- "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "master": "Martin Arndorfer",
+ "website": "https://www.ma-arndorfer.at/",
+ "brands": [
+  "M & A Arndorfer",
+  "Arndorfer",
+  "Die Leidenschaft"
+ ],
+ "about": [
+  "Martin and Anna Arndorfer make wine at Straß im Straßertale, in the southern Kamptal in Austria. Martin grew up in his parents' vineyards and cellar there, and the couple began their own M & A Arndorfer label after he returned from Italy. Anna is the daughter of the winemaker Karl Steininger.",
+  "Their website groups the wines into family estate wines, character wines under their own names, and natural wines. Die Leidenschaft, meaning passion, is one of the character lines."
+ ],
+ "sources": [
+  "https://www.ma-arndorfer.at/",
+  "https://www.ma-arndorfer.at/charakterweine",
+  "https://chambersstwines.com/blogs/articles/the-kids-are-alright-part-one-martin-and-anna-arndorfer"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

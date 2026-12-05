@@ -5,12 +5,22 @@
  "location": "Sibu, Sarawak",
  "region": "Sarawak",
  "country": "Malaysia",
- "founded": null,
+ "founded": 2023,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://leydbeer.com/",
+ "brands": [
+  "Leyd",
+  "Leyd Beer"
+ ],
+ "about": [
+  "Leyd Brewing Co. is a craft brewery in Sibu, Sarawak, in Malaysian Borneo. It began as a project among friends and launched in 2023, becoming the third craft beer producer to operate in Malaysia after 1602 and PaperKite.",
+  "It was the first Sarawak brewery to reach the Peninsular Malaysian market, with a launch event in Kuala Lumpur, and its beers are sold in venues across KL, Melaka, Johor, Miri and Kuching. Its core range is a stout, a pilsner, a pale ale and an amber lager."
+ ],
+ "sources": [
+  "https://leydbeer.com/",
+  "https://says.com/my/eats/homegrown-craft-beer-brands-brewing-up-malaysian-pride",
+  "https://beerasia.net/craft-beer-guides/east-malaysia-borneo-beer-guide/"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

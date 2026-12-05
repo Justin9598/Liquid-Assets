@@ -8,9 +8,18 @@
  "founded": null,
  "master": null,
  "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "brands": [
+  "Rachelle the Rabbit"
+ ],
+ "about": [
+  "Rachelle the Rabbit Distillery is at 6 Chin Bee Crescent in Jurong, Singapore. It began as Singapore's first licensed meadery, later sold spirits under the Compendium Spirits name, and in 2025 took the Rachelle the Rabbit name for the whole business as it marked ten years.",
+  "Its range includes meads, a Chendol Gin, a Rojak Gin and a Hom Mali rice whisky, and it makes spirits with Southeast Asian flavours."
+ ],
+ "sources": [
+  "https://www.marketing-interactive.com/rachelle-the-rabbit-distillery-marks-10-years-with-bold-rebrand",
+  "https://timeout.com/singapore/bars-and-pubs/singapores-first-meadery-rachelle-the-rabbit",
+  "https://mustsharenews.com/rachelle-the-rabbit-distillery/"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

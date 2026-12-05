@@ -5,12 +5,22 @@
  "location": "Macedon, Victoria",
  "region": "Macedon Ranges",
  "country": "Australia",
- "founded": null,
- "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "founded": 2020,
+ "master": "Micah Hewitt",
+ "website": "https://defialy.com/",
+ "brands": [
+  "Defialy",
+  "Domaine Defialy"
+ ],
+ "about": [
+  "Domaine Defialy is a small winery at Macedon, in the Macedon Ranges of Victoria, run by Micah Hewitt, who farms and makes the wines himself. His first Defialy label appeared in 2020 and used bought fruit, and the Domaine label followed in 2022.",
+  "The Domaine wines come from the Candlebark Hill vineyard at Kyneton, which Hewitt farms organically. Listings give its area as between 3.5 and 4 hectares, planted to pinot noir, chardonnay and other varieties, and the Domaine favours single-variety wines."
+ ],
+ "sources": [
+  "https://winecompanion.com.au/wineries/victoria/macedon-ranges/domaine-defialy",
+  "https://younggunofwine.com/winemaker/defialy-micah-hewitt/",
+  "https://defialy.com/"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

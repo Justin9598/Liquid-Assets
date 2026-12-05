@@ -1,16 +1,25 @@
 {
  "key": "yaoshin-shuzo",
  "name": "Yaoshin Shuzo",
- "native": null,
+ "native": "八百新酒造",
  "location": "Iwakuni, Yamaguchi",
  "region": "Yamaguchi",
  "country": "Japan",
- "founded": null,
+ "founded": 1877,
  "master": null,
  "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "brands": [
+  "Gangi"
+ ],
+ "about": [
+  "Yaoshin Shuzo is a sake brewery in Imazu-machi, Iwakuni, Yamaguchi, near the Nishiki River and Kintai Bridge. Most sources give its start as 1877, when the founding family converted a rice granary into a brewery alongside a soy sauce and ice business.",
+  "Its main label is Gangi, the stepped stone river pier where boats once unloaded rice at the brewery's side. Saketime lists a fifth-generation head, Hisashige Kobayashi, as kuramoto and toji, and its standard sakes are all junmai. A 2018 crowdfunding project aimed to save its brick chimney."
+ ],
+ "sources": [
+  "https://en.sake-times.com/breweries/yaoshin-shuzo",
+  "https://www.saketime.jp/brands/1825/",
+  "https://www.sakenomy.jp/en/brewery/K01N035004"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,

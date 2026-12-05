@@ -6,10 +6,10 @@
  "producer": {
   "key": "matsumidori-shuzo",
   "name": "Matsumidori Shuzo",
-  "native": null,
+  "native": "松緑酒造",
   "location": "Hirosaki, Aomori, Japan",
-  "founded": null,
-  "about": null,
+  "founded": 1904,
+  "about": "Matsumidori Shuzo is a sake brewery in Komagoshi, Hirosaki, in Aomori. Before the Meiji period the family made sake starter for Tsugaru brewers, and in 1904 it moved into brewing sake itself. Its name comes from several pines of 300 to 400 years old on the grounds.",
   "url": null
  },
  "abv": 16,

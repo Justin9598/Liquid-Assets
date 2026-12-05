@@ -8,9 +8,9 @@
   "name": "Garage Project",
   "native": null,
   "location": "Aro Valley, Wellington, New Zealand",
-  "founded": null,
-  "about": null,
-  "url": null
+  "founded": 2011,
+  "about": "Garage Project is a brewery in Wellington, New Zealand. It began in 2011 in a former petrol station in the Aro Valley, started by brothers Pete and Ian Gillespie and Jos Ruffell, with a 50 litre set-up. A run of 24 beers over 24 weeks at the Hashigo Zake bar helped it secure the Aro Street site.",
+  "url": "https://garageproject.co.nz/"
  },
  "abv": 7,
  "styles": [],
@@ -35,7 +35,7 @@
    "value": "Pint"
   }
  ],
- "story": null,
+ "story": "A 7 percent hazy IPA from Garage Project in Wellington, brewed with barley, wheat and oats and hopped with Nelson Sauvin, Motueka and Riwaka. It is juicy and smooth, with mango, passionfruit and lime, a touch of gooseberry and a balanced, gently zesty bitterness.",
  "visits": [
   {
    "date": "2026-11-22",

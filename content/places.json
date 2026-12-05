@@ -111,7 +111,7 @@
    "kind": "shop",
    "city": "Singapore",
    "country": "Singapore",
-   "blurb": null,
+   "blurb": "Sake Hub (清酒匯) is a Japanese sake shop on Geylang Road in Singapore, selling bottles in its store and online with island-wide delivery. It stocks a range of Japanese sake, with a seasonal pick featured on its homepage.",
    "website": "https://www.sake-hub.com/",
    "maps": "https://maps.app.goo.gl/RvKGcA4J7dYNhQTMA",
    "socials": [],
@@ -119,7 +119,7 @@
    "aliases": [
     "Sake Hub"
    ],
-   "status": "listed"
+   "status": "approved"
   },
   {
    "key": "omu-nomu",

@@ -6,10 +6,10 @@
  "producer": {
   "key": "yaoshin-shuzo",
   "name": "Yaoshin Shuzo",
-  "native": null,
+  "native": "八百新酒造",
   "location": "Iwakuni, Yamaguchi, Japan",
-  "founded": null,
-  "about": null,
+  "founded": 1877,
+  "about": "Yaoshin Shuzo is a sake brewery in Imazu-machi, Iwakuni, Yamaguchi, near the Nishiki River and Kintai Bridge. Most sources give its start as 1877, when the founding family converted a rice granary into a brewery alongside a soy sauce and ice business.",
   "url": null
  },
  "abv": 15,

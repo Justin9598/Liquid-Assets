@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:26:32Z",
+ "generated": "2026-12-04T23:44:25Z",
  "categories": [
   {
    "key": "sake",
@@ -1151,7 +1151,7 @@
       },
       {
        "id": "umifudo-sea-food",
-       "name": "Fukucho \"Seafood\" Sparkling",
+       "name": "Fukucho \"Seafood\" Junmai Genshu",
        "shell": "sake-clear",
        "label": null
       },
@@ -2077,14 +2077,6 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "nabeshima-blossoms-moon",
-       "name": "Nabeshima Blossoms Moon",
-       "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-black",
-       "label": "img/labels/nabeshima-blossoms-moon.webp"
-      },
-      {
        "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
        "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
@@ -2099,6 +2091,14 @@
        "sub": "junmai-ginjo",
        "shell": "sake-clear",
        "label": "img/labels/hitakami-aquarium-in-winter.webp"
+      },
+      {
+       "id": "odayaka-sparkling",
+       "name": "Odayaka Sparkling",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-sparkling",
+       "label": "img/labels/odayaka-sparkling.webp"
       }
      ],
      "summer": [
@@ -2518,12 +2518,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "nabeshima-blossoms-moon",
-       "name": "Nabeshima Blossoms Moon",
+       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-black",
-       "label": "img/labels/nabeshima-blossoms-moon.webp"
+       "sub": "junmai",
+       "shell": "sake-clear",
+       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -2560,19 +2560,19 @@
        "label": "img/labels/moonlight-yuja.webp"
       },
       {
+       "id": "garage-project-tutaki-haze",
+       "name": "Garage Project Tutaki Haze",
+       "category": "fermented",
+       "sub": "ipa",
+       "shell": "beer-pint",
+       "label": null
+      },
+      {
        "id": "nasu-kohgen-ai",
        "name": "Nasu Kohgen Ai",
        "category": "fermented",
        "sub": "lager",
        "shell": "beer-pint",
-       "label": null
-      },
-      {
-       "id": "minoh-hoppy-weizen",
-       "name": "Minoh Hoppy Weizen",
-       "category": "fermented",
-       "sub": "wheat",
-       "shell": "beer-weizen",
        "label": null
       }
      ],
@@ -2782,12 +2782,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "nabeshima-blossoms-moon",
-       "name": "Nabeshima Blossoms Moon",
+       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-black",
-       "label": "img/labels/nabeshima-blossoms-moon.webp"
+       "sub": "junmai",
+       "shell": "sake-clear",
+       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -2824,6 +2824,14 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
+       "id": "kronenbourg-1664-blanc",
+       "name": "Kronenbourg 1664 Blanc",
+       "category": "fermented",
+       "sub": "wheat",
+       "shell": "beer-bottle",
+       "label": "img/labels/kronenbourg-1664-blanc.webp"
+      },
+      {
        "id": "kavalan-highball-whisky-soda",
        "name": "Kavalan Highball Whisky Soda",
        "category": "cocktails",
@@ -2838,14 +2846,6 @@
        "sub": "highball",
        "shell": "cocktail-can",
        "label": "img/labels/kavalan-dry-single-malt-highball.webp"
-      },
-      {
-       "id": "odayaka-sparkling",
-       "name": "Odayaka Sparkling",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-sparkling",
-       "label": "img/labels/odayaka-sparkling.webp"
       }
      ],
      "autumn": [
@@ -2924,12 +2924,12 @@
        "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
       },
       {
-       "id": "suntory-world-whisky-ao",
-       "name": "Suntory World Whisky Ao",
-       "category": "spirits",
-       "sub": "whisky",
-       "shell": "whisky",
-       "label": "img/labels/suntory-world-whisky-ao.webp"
+       "id": "suntory-kakubin-highball",
+       "name": "Suntory Kakubin Highball",
+       "category": "cocktails",
+       "sub": "highball",
+       "shell": "cocktail-highball",
+       "label": "img/labels/suntory-kakubin-highball.webp"
       }
      ]
     },
@@ -3028,12 +3028,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "nabeshima-blossoms-moon",
-       "name": "Nabeshima Blossoms Moon",
+       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-black",
-       "label": "img/labels/nabeshima-blossoms-moon.webp"
+       "sub": "junmai",
+       "shell": "sake-clear",
+       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -3070,6 +3070,14 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
+       "id": "kronenbourg-1664-blanc",
+       "name": "Kronenbourg 1664 Blanc",
+       "category": "fermented",
+       "sub": "wheat",
+       "shell": "beer-bottle",
+       "label": "img/labels/kronenbourg-1664-blanc.webp"
+      },
+      {
        "id": "kavalan-highball-whisky-soda",
        "name": "Kavalan Highball Whisky Soda",
        "category": "cocktails",
@@ -3084,14 +3092,6 @@
        "sub": "highball",
        "shell": "cocktail-can",
        "label": "img/labels/kavalan-dry-single-malt-highball.webp"
-      },
-      {
-       "id": "odayaka-sparkling",
-       "name": "Odayaka Sparkling",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-sparkling",
-       "label": "img/labels/odayaka-sparkling.webp"
       }
      ],
      "autumn": [
@@ -3170,12 +3170,12 @@
        "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
       },
       {
-       "id": "suntory-world-whisky-ao",
-       "name": "Suntory World Whisky Ao",
-       "category": "spirits",
-       "sub": "whisky",
-       "shell": "whisky",
-       "label": "img/labels/suntory-world-whisky-ao.webp"
+       "id": "suntory-kakubin-highball",
+       "name": "Suntory Kakubin Highball",
+       "category": "cocktails",
+       "sub": "highball",
+       "shell": "cocktail-highball",
+       "label": "img/labels/suntory-kakubin-highball.webp"
       }
      ]
     },
@@ -3424,12 +3424,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "nabeshima-blossoms-moon",
-       "name": "Nabeshima Blossoms Moon",
+       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-black",
-       "label": "img/labels/nabeshima-blossoms-moon.webp"
+       "sub": "junmai",
+       "shell": "sake-clear",
+       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -3566,12 +3566,12 @@
        "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
       },
       {
-       "id": "suntory-world-whisky-ao",
-       "name": "Suntory World Whisky Ao",
-       "category": "spirits",
-       "sub": "whisky",
-       "shell": "whisky",
-       "label": "img/labels/suntory-world-whisky-ao.webp"
+       "id": "suntory-kakubin-highball",
+       "name": "Suntory Kakubin Highball",
+       "category": "cocktails",
+       "sub": "highball",
+       "shell": "cocktail-highball",
+       "label": "img/labels/suntory-kakubin-highball.webp"
       }
      ]
     },
@@ -3766,12 +3766,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "nabeshima-blossoms-moon",
-       "name": "Nabeshima Blossoms Moon",
+       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-black",
-       "label": "img/labels/nabeshima-blossoms-moon.webp"
+       "sub": "junmai",
+       "shell": "sake-clear",
+       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -3800,6 +3800,14 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
+       "id": "kronenbourg-1664-blanc",
+       "name": "Kronenbourg 1664 Blanc",
+       "category": "fermented",
+       "sub": "wheat",
+       "shell": "beer-bottle",
+       "label": "img/labels/kronenbourg-1664-blanc.webp"
+      },
+      {
        "id": "kavalan-highball-whisky-soda",
        "name": "Kavalan Highball Whisky Soda",
        "category": "cocktails",
@@ -3822,14 +3830,6 @@
        "sub": "junmai",
        "shell": "sake-sparkling",
        "label": "img/labels/odayaka-sparkling.webp"
-      },
-      {
-       "id": "harada-natsu",
-       "name": "Harada Natsu Summer Junmai Muroka Nama Genshu",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": null
       }
      ],
      "autumn": [
@@ -4084,12 +4084,12 @@
        "label": "img/labels/carlsberg-smooth-draught.webp"
       },
       {
-       "id": "odayaka-sparkling",
-       "name": "Odayaka Sparkling",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-sparkling",
-       "label": "img/labels/odayaka-sparkling.webp"
+       "id": "kronenbourg-1664-blanc",
+       "name": "Kronenbourg 1664 Blanc",
+       "category": "fermented",
+       "sub": "wheat",
+       "shell": "beer-bottle",
+       "label": "img/labels/kronenbourg-1664-blanc.webp"
       }
      ],
      "autumn": [
@@ -4136,6 +4136,14 @@
      ],
      "winter": [
       {
+       "id": "suntory-kakubin-highball",
+       "name": "Suntory Kakubin Highball",
+       "category": "cocktails",
+       "sub": "highball",
+       "shell": "cocktail-highball",
+       "label": "img/labels/suntory-kakubin-highball.webp"
+      },
+      {
        "id": "kavalan-highball-whisky-soda",
        "name": "Kavalan Highball Whisky Soda",
        "category": "cocktails",
@@ -4166,14 +4174,6 @@
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp"
-      },
-      {
-       "id": "jeju-beer-barrel-series-blueberry-stout",
-       "name": "Jeju Beer The Barrel Series Blueberry Stout",
-       "category": "fermented",
-       "sub": "stout-porter",
-       "shell": "beer-bottle",
-       "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
       }
      ]
     },
@@ -4230,7 +4230,7 @@
    },
    {
     "id": "umifudo-sea-food",
-    "name": "Fukucho \"Seafood\" Sparkling",
+    "name": "Fukucho \"Seafood\" Junmai Genshu",
     "category": "sake",
     "sub": "junmai",
     "shell": "sake-clear",
@@ -4400,12 +4400,12 @@
      "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
     },
     {
-     "id": "nabeshima-blossoms-moon",
-     "name": "Nabeshima Blossoms Moon",
+     "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+     "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
      "category": "sake",
-     "sub": "junmai-ginjo",
-     "shell": "sake-black",
-     "label": "img/labels/nabeshima-blossoms-moon.webp"
+     "sub": "junmai",
+     "shell": "sake-clear",
+     "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
     },
     {
      "id": "suntory-kakubin-highball",
@@ -4422,14 +4422,6 @@
      "sub": "highball",
      "shell": "cocktail-can",
      "label": "img/labels/kavalan-highball-whisky-soda.webp"
-    },
-    {
-     "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-     "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-clear",
-     "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
     },
     {
      "id": "hitakami-aquarium-in-winter",
@@ -4504,6 +4496,14 @@
      "label": "img/labels/taiheikai-sparkling.webp"
     },
     {
+     "id": "nabeshima-blossoms-moon",
+     "name": "Nabeshima Blossoms Moon",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-black",
+     "label": "img/labels/nabeshima-blossoms-moon.webp"
+    },
+    {
      "id": "mizubasho-junmai-ginjo-sparkling-dry",
      "name": "Mizubasho Junmai Ginjo Sparkling Dry",
      "category": "sake",
@@ -4568,11 +4568,11 @@
      "label": "img/labels/takezumi-bamboo-spring.webp"
     },
     {
-     "id": "umifudo-sea-food",
-     "name": "Fukucho \"Seafood\" Sparkling",
+     "id": "tsuki-no-katsura-junmai-daiginjo-nigori",
+     "name": "TSUKI NO KATSURA Junmai Daiginjo Nigori",
      "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-clear",
+     "sub": "junmai-daiginjo",
+     "shell": "sake-green",
      "label": null
     }
    ],
@@ -4584,6 +4584,14 @@
      "sub": "lager",
      "shell": "beer-bottle",
      "label": "img/labels/carlsberg-smooth-draught.webp"
+    },
+    {
+     "id": "kronenbourg-1664-blanc",
+     "name": "Kronenbourg 1664 Blanc",
+     "category": "fermented",
+     "sub": "wheat",
+     "shell": "beer-bottle",
+     "label": "img/labels/kronenbourg-1664-blanc.webp"
     },
     {
      "id": "kavalan-highball-whisky-soda",
@@ -4624,14 +4632,6 @@
      "sub": "highball",
      "shell": "cocktail-highball",
      "label": "img/labels/suntory-kakubin-highball.webp"
-    },
-    {
-     "id": "kronenbourg-1664-blanc",
-     "name": "Kronenbourg 1664 Blanc",
-     "category": "fermented",
-     "sub": "wheat",
-     "shell": "beer-bottle",
-     "label": "img/labels/kronenbourg-1664-blanc.webp"
     },
     {
      "id": "fermenteria-sparkling",
@@ -4683,10 +4683,18 @@
     },
     {
      "id": "umifudo-sea-food",
-     "name": "Fukucho \"Seafood\" Sparkling",
+     "name": "Fukucho \"Seafood\" Junmai Genshu",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-clear",
+     "label": null
+    },
+    {
+     "id": "garage-project-tutaki-haze",
+     "name": "Garage Project Tutaki Haze",
+     "category": "fermented",
+     "sub": "ipa",
+     "shell": "beer-pint",
      "label": null
     },
     {
@@ -4760,14 +4768,6 @@
      "sub": "junmai",
      "shell": "sake-clear",
      "label": "img/labels/jozen-kiwi-yurai-kobo.webp"
-    },
-    {
-     "id": "tatenokawa-malolac-junmai-daiginjo",
-     "name": "Tatenokawa Malolac Junmai Daiginjo",
-     "category": "sake",
-     "sub": "junmai-daiginjo",
-     "shell": "sake-sparkling",
-     "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp"
     }
    ],
    "autumn": [
@@ -4998,12 +4998,12 @@
      "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
     },
     {
-     "id": "suntory-world-whisky-ao",
-     "name": "Suntory World Whisky Ao",
-     "category": "spirits",
-     "sub": "whisky",
-     "shell": "whisky",
-     "label": "img/labels/suntory-world-whisky-ao.webp"
+     "id": "suntory-kakubin-highball",
+     "name": "Suntory Kakubin Highball",
+     "category": "cocktails",
+     "sub": "highball",
+     "shell": "cocktail-highball",
+     "label": "img/labels/suntory-kakubin-highball.webp"
     },
     {
      "id": "yamashiroya-fuga-junmai-daiginjo",

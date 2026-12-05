@@ -6,11 +6,11 @@
  "producer": {
   "key": "tatenokawa-shuzo",
   "name": "Tatenokawa Shuzo",
-  "native": null,
+  "native": "楯の川酒造",
   "location": "Sakata, Yamagata, Japan",
-  "founded": null,
-  "about": null,
-  "url": null
+  "founded": 1832,
+  "about": "Tatenokawa Shuzo was founded in 1832 in Sakata, in the Shonai area of Yamagata, a port town that grew as a stop on the Kitamae-bune trading route. The present head is the sixth generation, Junpei Sato.",
+  "url": "https://shop.tatenokawa.com/"
  },
  "abv": 13,
  "styles": [],

@@ -6,11 +6,11 @@
  "producer": {
   "key": "hatsukame-shuzo",
   "name": "Hatsukame Shuzo",
-  "native": null,
+  "native": "初亀醸造",
   "location": "Fujieda, Shizuoka, Japan",
-  "founded": null,
-  "about": null,
-  "url": null
+  "founded": 1636,
+  "about": "Hatsukame is a sake brewery in Okabe, Fujieda, in Shizuoka. It dates its start to 1636, when its founder traded under the name Ashinaya near Sunpu Castle, and it calls itself the oldest brewery in Shizuoka. A retailer page says it opened a second brewery in Okabe in 1876, which later became its only site.",
+  "url": "https://www.hatsukame.jp/"
  },
  "abv": 15,
  "styles": [],
