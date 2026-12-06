@@ -157,7 +157,7 @@ def test_drink_details_combination_and_photos(project):
     smv = [s for s in b["spec"] if s["label"] == "SMV"][0]
     assert smv["value"] == -20 and smv["viz"] == "smv"
     idx = {d["id"]: d for d in load(ship, "drinks.json")}
-    assert idx["sake-a"]["occasions"] == 2 and idx["sake-a"]["sizes"] == ["60ml Tasting", "720ml Bottle"]
+    assert idx["sake-a"]["occasions"] == 2 and idx["sake-a"]["sizes"] == ["Taster", "720ml Bottle"]
     assert idx["sake-b"]["hasTasting"] and idx["sake-b"]["thumb"] == "img/thumbs/sake-b.webp"
     assert idx["sake-c"]["thumb"] is None and idx["wine-e"]["sub"] == "blend"
     assert idx["sake-l"]["thumb"] and idx["craft-d"]["thumb"]      # Unicode name and bracketed name matched

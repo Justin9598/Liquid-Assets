@@ -25,14 +25,14 @@ def D(cat, sub, sizes=(), country="Japan", wine=None, did="x"):
     (D("fermented", "makgeolli"), "makgeolli"),
     (D("fermented", "lager", ["Pint"]), "beer-pint"),
     (D("fermented", "wheat", ["Pint"]), "beer-weizen"),
-    (D("fermented", "ipa", ["90ml Pour"]), "beer-tulip"),
+    (D("fermented", "ipa", ["Glass"]), "beer-tulip"),
     (D("fermented", "stout-porter", ["Pint"]), "beer-stout"),
     (D("fermented", "lager", ["Pint", "330ml Bottle"]), "beer-bottle"),
     (D("fermented", "lager", ["350ml Can"]), "beer-can"),
     (D("fermented", "lager", ["500ml Can"]), "beer-can-tall"),
     (D("fermented", "lager", ["400ml Can"]), "beer-can-tall"),
     (D("fermented", "lager", ["350ml Can", "330ml Bottle"]), "beer-can"),     # the largest container decides
-    (D("fermented", "lager", ["60ml Tasting", "Bottle"]), "beer-bottle"),
+    (D("fermented", "lager", ["Taster", "Bottle"]), "beer-bottle"),
     (D("wine", "merlot", wine="Red"), "wine-red"),
     (D("wine", "x", wine="White"), "wine-white"),
     (D("wine", "x", wine="Orange"), "wine-white"),   # a skin-contact white gets a pale bottle

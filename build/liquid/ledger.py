@@ -212,7 +212,7 @@ _SIZE_RE = re.compile(r"^\s*(\d+(?:\.\d+)?)\s*(ml|l)\b", re.I)
 
 
 def size_ml(label):
-    """Volume in ml from a size label ('1.8L Magnum' = 1800), or None when unknown ('Bottle')."""
+    """Volume in ml from a size label ('1.8L Bottle' = 1800), or None when there is none ('Bottle', 'Taster', 'Glass')."""
     if not label:
         return None
     m = _SIZE_RE.match(label)
@@ -221,6 +221,17 @@ def size_ml(label):
     n = float(m.group(1))
     ml = n * 1000 if m.group(2).lower() == "l" else n
     return int(round(ml))
+
+
+def size_rank(label):
+    """Sort key for a drink's sizes: a Taster, then a Glass (neither has a volume), then by volume, then anything without one."""
+    low = str(label or "").strip().casefold()
+    if low == "taster":
+        return (0, 0, low)
+    if low == "glass":
+        return (0, 1, low)
+    ml = size_ml(label)
+    return (1, ml, str(label)) if ml is not None else (2, 0, str(label))
 
 
 def split_styles(value):

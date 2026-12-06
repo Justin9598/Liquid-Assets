@@ -17,13 +17,13 @@ PRIVATE_NOTE = "Invoice 4471 from Supplier X. Sweep batch 3, converted at 1 SGD 
 
 # id, name, category, size, abv, producer, origin, country, styles, bought, price, fav, notes, added, public, visit
 CORE_ROWS = [
-    ["sake-a", "Alpha Junmai Ginjo Nama", "Sake", "60ml Tasting", 16.2, "Alpha Shuzo", "Fukushima", "Japan",
+    ["sake-a", "Alpha Junmai Ginjo Nama", "Sake", "Taster", 16.2, "Alpha Shuzo", "Fukushima", "Japan",
      "Nama, Genshu", "Sake Hub", None, None, PRIVATE_NOTE, "2026-10-01 12:00", "A bright, fruity pour.", "Tasting event"],
     ["sake-a", "Alpha Junmai Ginjo Nama", "Sake", "720ml Bottle", 16.2, "Alpha Shuzo", "Fukushima", "Japan",
      "Nama, Genshu", "Unknown", 58, "★", PRIVATE_NOTE, "2026-10-09", None, None],
     ["sake-b", "Beta Daiginjo", "Sake", "720ml Bottle", 16, "Beta Brewery", "Hyogo", "Japan", None,
      "Shop One", 120.5, None, PRIVATE_NOTE, None, None, None],
-    ["sake-c", "Gamma Sake", "Sake", "1.8L Magnum", None, "Alpha Shuzo", "Fukushima", "Japan", None,
+    ["sake-c", "Gamma Sake", "Sake", "1.8L Bottle", None, "Alpha Shuzo", "Fukushima", "Japan", None,
      "Shop Two", 99, None, None, None, None, None],
     ["craft-d", "Delta (Honey-Yeast) Craft Sake", "Craft Sake", "720ml Bottle", 12, "Delta KK (Honey)", "Tochigi",
      "Japan", "Flavoured", "Shop One", 40, None, None, None, None, None],

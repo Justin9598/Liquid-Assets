@@ -29,7 +29,7 @@ USA = {"usa", "us", "u.s.a.", "united states", "united states of america"}
 
 
 def _containers(sizes):
-    """The bottles and cans among a drink's sizes as (kind, ml) pairs. A 60 ml tasting, a pour or a pint is never one."""
+    """The bottles and cans among a drink's sizes as (kind, ml) pairs. A taster, a glass, a carafe or a pint is never one."""
     out = []
     for s in sizes or []:
         low = str(s).casefold()

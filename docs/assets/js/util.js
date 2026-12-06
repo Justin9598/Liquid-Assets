@@ -37,8 +37,8 @@ export function replaceHash(hash) {
   if (location.hash !== hash) history.replaceState(null, '', hash);
 }
 
-const SIZE_SHORT = { '60ml Tasting': 'Tasting', '90ml Pour': 'Pour', '180ml Carafe': 'Carafe' };
-export const sizeShort = (s) => SIZE_SHORT[s] || s;
+/** A size as shown to the visitor: a Taster and a Glass have no volume, a carafe drops its volume, anything else is as written. */
+export const sizeShort = (s) => (/^\d+(\.\d+)?\s*ml carafe$/i.test(s || '') ? 'Carafe' : s);
 
 
 export function fmtDate(iso) {

@@ -9,7 +9,7 @@ import re
 
 from . import taxonomy as T
 from .common import clean, norm_key, slugify, sort_key
-from .ledger import size_ml, split_styles, to_date, to_number, to_price
+from .ledger import size_rank, split_styles, to_date, to_number, to_price
 
 COMPARE_FIELDS = ["Name", "Category", "ABV %", "Producer", "Origin", "Country", "Style(s)"]
 
@@ -72,7 +72,7 @@ def combine_drinks(ledger, issues):
                 "note": row.get("Visit Note"),
                 "_row": rownum,
             })
-        sizes = sorted(set(sizes), key=lambda s: (size_ml(s) is None, size_ml(s) or 0, s))
+        sizes = sorted(set(sizes), key=size_rank)       # Taster, Glass, then by volume
         story = next((r.get("Public Notes") for _, r in rows if r.get("Public Notes")), None)
         ctx = {"sheet": "Core", "row": first_num, "drink": name}
         drinks.append({

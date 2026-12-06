@@ -9,9 +9,10 @@ from liquid.ledger import Ledger, size_ml, split_styles, to_date, to_number, to_
 
 # ---------------------------------------------------------------- normalise
 def test_size_ml():
-    assert size_ml("1.8L Magnum") == 1800
+    assert size_ml("1.8L Bottle") == 1800
+    assert size_ml("Taster") is None and size_ml("Glass") is None and size_ml("300ml Carafe") == 300
     assert size_ml("1L Bottle") == 1000
-    assert size_ml("60ml Tasting") == 60
+    assert size_ml("60ml Tasting") == 60          # an old label still parses
     assert size_ml("720ml Bottle") == 720
     assert size_ml("Bottle") is None
 
@@ -60,15 +61,15 @@ def row(**kw):
 def test_combine_star_on_one_row_only_and_sizes_sorted():
     issues = Issues()
     L = _ledger([row(Size="720ml Bottle"),
-                 row(**{"Size": "60ml Tasting", "Favourite": "★", "Bought From": "Unknown"}),
-                 row(Size="1.8L Magnum", Added="2026-10-02 10:00"), row(Size="Bottle", Added="2026-09-01")])
+                 row(**{"Size": "Taster", "Favourite": "★", "Bought From": "Unknown"}),
+                 row(Size="1.8L Bottle", Added="2026-10-02 10:00"), row(Size="Glass"), row(Size="Bottle", Added="2026-09-01")])
     drinks = model.combine_drinks(L, issues)
     assert len(drinks) == 1
     d = drinks[0]
     assert d["favourite"] is True
-    assert d["sizes"] == ["60ml Tasting", "720ml Bottle", "1.8L Magnum", "Bottle"]
+    assert d["sizes"] == ["Taster", "Glass", "720ml Bottle", "1.8L Bottle", "Bottle"]        # a Taster, a Glass, then by volume
     assert d["added"] == "2026-10-02"
-    assert len(d["visits"]) == 4 and d["visits"][1]["where"] is None  # "Unknown" venue removed
+    assert len(d["visits"]) == 5 and d["visits"][1]["where"] is None  # "Unknown" venue removed
     assert not issues.warnings
 
 
