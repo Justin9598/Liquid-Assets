@@ -36,11 +36,18 @@
   },
   {
    "label": "Size",
-   "value": "720ml Bottle"
+   "value": "Taster, 720ml Bottle"
   }
  ],
  "story": "A cedar-cask junmai from Niida Honke in Fukushima, made by the kimoto method with the brewery's own wild yeast and aged in barrels cut from cedar grown on its mountain. Sellers describe earthy, mushroom and umami notes in a full, mellow body, with caramel and chocolate from ageing.",
  "visits": [
+  {
+   "date": "2026-12-05",
+   "size": "Taster",
+   "where": "Shu Kuu Izakaya",
+   "place": "shukuu-izakaya",
+   "note": null
+  },
   {
    "date": null,
    "size": "720ml Bottle",
@@ -56,7 +63,15 @@
    "note": null
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/niida-taruzake-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
  "moreFromProducer": [
   "kaoruyama",
   "natsu-odayaka",

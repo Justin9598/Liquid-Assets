@@ -28,13 +28,17 @@
   {
    "label": "Flavouring or botanicals",
    "value": "Blueberry, raspberry and strawberry concentrates; vanilla bean and flavouring; US hop pellets"
+  },
+  {
+   "label": "Size",
+   "value": "Glass"
   }
  ],
  "story": "A fruit stout from Jeju Beer Company on Jeju, part of its Barrel Series, brewed with barley and wheat malt, blueberry, raspberry and strawberry concentrates, vanilla bean and US hops.",
  "visits": [
   {
    "date": "2026-11-15",
-   "size": null,
+   "size": "Glass",
    "where": "Jeju Beer Brewery 제주맥주 양조장",
    "place": "jeju-beer-brewery",
    "note": null

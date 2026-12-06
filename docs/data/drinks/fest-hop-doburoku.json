@@ -22,14 +22,14 @@
  "spec": [
   {
    "label": "Size",
-   "value": "60ml Tasting"
+   "value": "Glass"
   }
  ],
  "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima.",
  "visits": [
   {
    "date": null,
-   "size": "60ml Tasting",
+   "size": "Glass",
    "where": "Sakerama",
    "place": "sakerama",
    "note": null

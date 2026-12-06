@@ -44,14 +44,14 @@
   },
   {
    "label": "Size",
-   "value": "100ml Pour"
+   "value": "Glass"
   }
  ],
  "story": "A 2016 Chardonnay from Obuse Winery in Nagano, at 12 percent, from its Clos de Cacteau range.",
  "visits": [
   {
    "date": "2026-11-27",
-   "size": "100ml Pour",
+   "size": "Glass",
    "where": "Fermenteria by Sake Mama",
    "place": "fermenteria-sake-mama",
    "note": null

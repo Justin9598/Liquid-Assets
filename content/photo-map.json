@@ -2568,5 +2568,38 @@
   "labelStatus": "ok",
   "cropBy": "shipper",
   "cropCheck": "passed"
+ },
+ "eiko-fuji-ryugin-kosho-2026": {
+  "labelCrop": [
+   0.27,
+   0.558,
+   0.455,
+   0.355
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "fudoh-suisei-karakuchi": {
+  "labelCrop": [
+   0.285,
+   0.595,
+   0.45,
+   0.335
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "niida-taruzake": {
+  "labelCrop": [
+   0.33,
+   0.63,
+   0.4,
+   0.31
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "unsure"
  }
 }

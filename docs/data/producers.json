@@ -754,7 +754,7 @@
   "brands": [
    "Eikofuji"
   ],
-  "drinkCount": 2,
+  "drinkCount": 3,
   "favourites": 0,
   "hasStory": true,
   "lat": 38.753,
@@ -2821,6 +2821,31 @@
   "prov": "kyoto",
   "provName": "Kyoto",
   "area": "kansai",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": true
+ },
+ {
+  "key": "nabedana",
+  "name": "Nabedana",
+  "native": "鍋店",
+  "region": "Chiba",
+  "country": "Japan",
+  "location": "Kozaki, Chiba",
+  "brands": [
+   "Fudoh",
+   "Jinyu"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 35.895,
+  "lon": 140.411,
+  "cid": "japan",
+  "prov": "chiba",
+  "provName": "Chiba",
+  "area": "kanto",
   "cont": "Asia",
   "reg": "East Asia",
   "main": "sake",

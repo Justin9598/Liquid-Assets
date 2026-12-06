@@ -1,0 +1,70 @@
+{
+ "id": "fudoh-suisei-karakuchi",
+ "name": "Fudoh Suisei Karakuchi Junmai Ginjo Muroka Nama Genshu",
+ "category": "sake",
+ "sub": "junmai-ginjo",
+ "producer": {
+  "key": "nabedana",
+  "name": "Nabedana",
+  "native": "鍋店",
+  "location": "Kozaki, Chiba, Japan",
+  "founded": 1689,
+  "about": "Nabedana is a sake brewery in Chiba whose family began brewing in Narita, in front of the Naritasan temple, in the Edo period. Its official site dates brewing to 1689, and the family says its motto of never compromising has passed down through more than nineteen generations.",
+  "url": "https://www.nabedana.co.jp/"
+ },
+ "abv": 16,
+ "styles": [
+  "Muroka",
+  "Nama",
+  "Genshu"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Ginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Suisei (Hokkaido) 100%"
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "360ml Carafe"
+  }
+ ],
+ "story": "A seasonal, limited junmai ginjo muroka nama genshu from Nabedana in Chiba, brewed at its Kozaki brewery under the Fudoh brand. It is made with 100 percent Hokkaido Suisei rice milled to 60 percent for both the koji and kake rice, and bottled at 16 percent. The label calls it karakuchi, meaning dry. Other Fudoh nama bottlings are described with lychee and pear.",
+ "visits": [
+  {
+   "date": "2026-12-05",
+   "size": "360ml Carafe",
+   "where": "Shu Kuu Izakaya",
+   "place": "shukuu-izakaya",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/fudoh-suisei-karakuchi-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "eikun-murasaki-no-eikun-junmai-ginjo",
+ "next": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto"
+}

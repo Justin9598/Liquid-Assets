@@ -21,14 +21,14 @@
  "spec": [
   {
    "label": "Size",
-   "value": "60ml Tasting"
+   "value": "Glass"
   }
  ],
  "story": "A pear-flavoured craft sake from Librom Craft Sake Brewery in Fukuoka, made as a fruit-flavoured style of sake.",
  "visits": [
   {
    "date": null,
-   "size": "60ml Tasting",
+   "size": "Glass",
    "where": "Omu Nomu",
    "place": "omu-nomu",
    "note": null

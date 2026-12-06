@@ -11,7 +11,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -21,7 +21,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 301,
+  "recent": 303,
   "facts": [
    "Hopped"
   ],
@@ -50,7 +50,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -60,7 +60,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 128,
+  "recent": 131,
   "facts": [
    "Hopped"
   ],
@@ -98,7 +98,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 97,
+  "recent": 100,
   "facts": [
    "Glutinous rice (Nonghyup), rice flour"
   ],
@@ -134,7 +134,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 328,
+  "recent": 330,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku 25%, Tsukiakari 75%"
@@ -175,7 +175,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 327,
+  "recent": 329,
   "facts": [
    "Polished 60%",
    "Aiyama"
@@ -205,14 +205,14 @@
   "country": "Japan",
   "abv": 16.5,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 326,
+  "recent": 328,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -242,14 +242,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 325,
+  "recent": 327,
   "facts": [
    "Polished 40%",
    "Yamada Nishiki"
@@ -286,7 +286,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 324,
+  "recent": 326,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -324,7 +324,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 323,
+  "recent": 325,
   "facts": [
    "Polished 70%",
    "Yamadanishiki"
@@ -363,7 +363,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 322,
+  "recent": 324,
   "facts": [
    "Flavoured"
   ],
@@ -402,7 +402,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 321,
+  "recent": 323,
   "facts": [
    "Polished 55%",
    "Kairyo Shinko 100%"
@@ -439,7 +439,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 75,
+  "recent": 78,
   "facts": [
    "Single malt",
    "Islay"
@@ -476,7 +476,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 320,
+  "recent": 322,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -513,7 +513,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 28,
+  "recent": 31,
   "facts": [
    "2020",
    "Wein aus Österreich"
@@ -552,7 +552,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 319,
+  "recent": 321,
   "facts": [
    "Polished 55%",
    "Miyamanishiki, Sakemirai"
@@ -582,7 +582,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "90ml Pour"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -591,7 +591,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 56,
+  "recent": 59,
   "facts": [
    "Polished 65%",
    "Omachi"
@@ -621,7 +621,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -631,7 +631,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 318,
+  "recent": 320,
   "facts": [
    "Hopped"
   ],
@@ -667,7 +667,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 317,
+  "recent": 319,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -704,7 +704,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 60,
+  "recent": 63,
   "facts": [
    "Lager"
   ],
@@ -740,7 +740,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 88,
+  "recent": 91,
   "facts": [
    "2025",
    "Valle de Colchagua"
@@ -770,7 +770,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -780,7 +780,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 316,
+  "recent": 318,
   "facts": [
    "Polished 60%"
   ],
@@ -809,7 +809,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "360ml Bottle"
+   "360ml Carafe"
   ],
   "occasions": 1,
   "styles": [
@@ -820,7 +820,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 315,
+  "recent": 317,
   "facts": [],
   "thumb": "img/thumbs/chuai-junmai-ginjo.webp",
   "label": "img/labels/chuai-junmai-ginjo.webp",
@@ -856,7 +856,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 96,
+  "recent": 99,
   "facts": [
    "Apple (domestic)",
    "Oak"
@@ -886,14 +886,14 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 314,
+  "recent": 316,
   "facts": [],
   "thumb": "img/thumbs/citrene.webp",
   "label": "img/labels/citrene.webp",
@@ -927,7 +927,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 26,
+  "recent": 29,
   "facts": [
    "2023",
    "Wein aus Österreich"
@@ -957,14 +957,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 313,
+  "recent": 315,
   "facts": [
    "Polished 59%",
    "Hitogokochi"
@@ -1001,7 +1001,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 312,
+  "recent": 314,
   "facts": [
    "Polished 39%",
    "Yamada Nishiki 100%"
@@ -1038,7 +1038,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 311,
+  "recent": 313,
   "facts": [
    "Polished 39%",
    "Yamada Nishiki 100%"
@@ -1075,7 +1075,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 310,
+  "recent": 312,
   "facts": [
    "Polished 45%",
    "Yamada Nishiki 100%"
@@ -1105,7 +1105,7 @@
   "country": "USA",
   "abv": 14,
   "sizes": [
-   "60ml Tasting",
+   "Glass",
    "720ml Bottle"
   ],
   "occasions": 2,
@@ -1113,7 +1113,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 309,
+  "recent": 311,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -1143,14 +1143,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 308,
+  "recent": 310,
   "facts": [
    "Polished 47%",
    "Yamadanishiki"
@@ -1187,7 +1187,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 307,
+  "recent": 309,
   "facts": [
    "Polished 50%",
    "Gin no Iroha (koji), Kura no Hana (kake)"
@@ -1224,7 +1224,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 306,
+  "recent": 308,
   "facts": [
    "Polished 50%",
    "Gin no Iroha (koji), Kura no Hana (kake)"
@@ -1254,14 +1254,14 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 305,
+  "recent": 307,
   "facts": [
    "Polished 55%",
    "Hanafubuki"
@@ -1298,7 +1298,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 27,
+  "recent": 30,
   "facts": [
    "2023",
    "Macedon Ranges"
@@ -1335,7 +1335,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 25,
+  "recent": 28,
   "facts": [
    "2023",
    "Vin de France"
@@ -1376,7 +1376,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 304,
+  "recent": 306,
   "facts": [
    "Polished 50%",
    "Dewasansan"
@@ -1395,6 +1395,47 @@
   "story": "A junmai daiginjo muroka nama genshu from Fuji Shuzo in Yamagata, made with Dewasansan rice milled to 50 percent. Other bottlings in the brewery's muroka nama genshu junmai daiginjo line are described with ripe banana, pineapple and green apple, or mango and ripe banana, with a soft sweetness and a clean, crisp finish."
  },
  {
+  "id": "eiko-fuji-ryugin-kosho-2026",
+  "name": "Eiko Fuji Junmai Daiginjo Muroka Nama Genshu Ryugin Kosho 2026",
+  "category": "sake",
+  "sub": "junmai-daiginjo",
+  "shell": "sake-green",
+  "producer": "Fuji Shuzo",
+  "producerKey": "fuji-shuzo",
+  "origin": "Yamagata",
+  "country": "Japan",
+  "abv": 16.4,
+  "sizes": [
+   "360ml Carafe"
+  ],
+  "occasions": 1,
+  "styles": [
+   "Muroka",
+   "Nama",
+   "Genshu"
+  ],
+  "favourite": false,
+  "rating": null,
+  "added": null,
+  "recent": 2,
+  "facts": [
+   "Polished 50%",
+   "Hashu Homare"
+  ],
+  "thumb": "img/thumbs/eiko-fuji-ryugin-kosho-2026.webp",
+  "label": "img/labels/eiko-fuji-ryugin-kosho-2026.webp",
+  "profile": {
+   "sweet": 2,
+   "body": 3,
+   "zing": 3,
+   "aroma": 1,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": false,
+  "story": "A junmai daiginjo muroka nama genshu from Fuji Shuzo in Yamagata, made with 100 percent Hashu Homare and fermented with Yamagata yeast. It is rated -10 with an acidity of 1.6, bottled at 16.4 percent and dated January 2026. A related Eiko Fuji junmai daiginjo is described with ripe banana, pineapple and green apple and a clean, crisp finish."
+ },
+ {
   "id": "eiko-fuji-snake-eye-junmai-daiginjo",
   "name": "Eiko Fuji Snake Eye Junmai Daiginjo",
   "category": "sake",
@@ -1406,14 +1447,14 @@
   "country": "Japan",
   "abv": 16.9,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 303,
+  "recent": 305,
   "facts": [
    "Polished 50%",
    "Wakamizu"
@@ -1443,14 +1484,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 46,
+  "recent": 49,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -1490,7 +1531,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 302,
+  "recent": 304,
   "facts": [
    "Polished 49%",
    "Miyamanishiki"
@@ -1529,7 +1570,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 84,
+  "recent": 87,
   "facts": [
    "Sparkling"
   ],
@@ -1567,7 +1608,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 83,
+  "recent": 86,
   "facts": [
    "Hopped"
   ],
@@ -1603,7 +1644,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 42,
+  "recent": 45,
   "facts": [],
   "thumb": "img/thumbs/fijian-sea-snake-contemporary-gin.webp",
   "label": "img/labels/fijian-sea-snake-contemporary-gin.webp",
@@ -1617,6 +1658,47 @@
   },
   "profileEstimated": true,
   "story": "A contemporary gin from Vodco Pacific in Sabeto, Fiji, in a 1 litre bottle at 43 percent."
+ },
+ {
+  "id": "fudoh-suisei-karakuchi",
+  "name": "Fudoh Suisei Karakuchi Junmai Ginjo Muroka Nama Genshu",
+  "category": "sake",
+  "sub": "junmai-ginjo",
+  "shell": "sake-green",
+  "producer": "Nabedana",
+  "producerKey": "nabedana",
+  "origin": "Chiba",
+  "country": "Japan",
+  "abv": 16,
+  "sizes": [
+   "360ml Carafe"
+  ],
+  "occasions": 1,
+  "styles": [
+   "Muroka",
+   "Nama",
+   "Genshu"
+  ],
+  "favourite": false,
+  "rating": null,
+  "added": null,
+  "recent": 1,
+  "facts": [
+   "Polished 60%",
+   "Suisei (Hokkaido) 100%"
+  ],
+  "thumb": "img/thumbs/fudoh-suisei-karakuchi.webp",
+  "label": "img/labels/fudoh-suisei-karakuchi.webp",
+  "profile": {
+   "sweet": 4,
+   "body": 3,
+   "zing": 4,
+   "aroma": 2,
+   "fizz": 2,
+   "funk": 2
+  },
+  "profileEstimated": false,
+  "story": "A seasonal, limited junmai ginjo muroka nama genshu from Nabedana in Chiba, brewed at its Kozaki brewery under the Fudoh brand. It is made with 100 percent Hokkaido Suisei rice milled to 60 percent for both the koji and kake rice, and bottled at 16 percent. The label calls it karakuchi, meaning dry. Other Fudoh nama bottlings are described with lychee and pear."
  },
  {
   "id": "umifudo-sea-food",
@@ -1639,7 +1721,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 5,
+  "recent": 8,
   "facts": [
    "Polished 70%",
    "Hattanso"
@@ -1679,7 +1761,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 14,
+  "recent": 17,
   "facts": [
    "Polished 60%",
    "Hattanso (Takamiya, Akitakata, Hiroshima) 100%"
@@ -1716,7 +1798,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 300,
+  "recent": 302,
   "facts": [
    "Polished 70%",
    "Kinuhikari"
@@ -1756,7 +1838,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 45,
+  "recent": 48,
   "facts": [],
   "thumb": "img/thumbs/gakki-masamune-junjo.webp",
   "label": "img/labels/gakki-masamune-junjo.webp",
@@ -1783,14 +1865,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 1,
+  "recent": 4,
   "facts": [
    "Polished 60%",
    "Omachi"
@@ -1827,7 +1909,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 29,
+  "recent": 32,
   "facts": [
    "IPA"
   ],
@@ -1863,7 +1945,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 36,
+  "recent": 39,
   "facts": [],
   "thumb": "img/thumbs/gardians-riz-fermente-sec.webp",
   "label": "img/labels/gardians-riz-fermente-sec.webp",
@@ -1890,7 +1972,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -1901,7 +1983,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 47,
+  "recent": 50,
   "facts": [
    "Polished 40%",
    "Dewasansan"
@@ -1938,7 +2020,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 95,
+  "recent": 98,
   "facts": [],
   "thumb": "img/thumbs/gekkeikan-argo.webp",
   "label": "img/labels/gekkeikan-argo.webp",
@@ -1972,7 +2054,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 299,
+  "recent": 301,
   "facts": [
    "Polished 50%"
   ],
@@ -2001,14 +2083,14 @@
   "country": "Japan",
   "abv": 13,
   "sizes": [
-   "100ml Pour"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 23,
+  "recent": 26,
   "facts": [
    "2015",
    "GI Yamanashi"
@@ -2045,7 +2127,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 298,
+  "recent": 300,
   "facts": [],
   "thumb": "img/thumbs/hakugakusen-mufu.webp",
   "label": "img/labels/hakugakusen-mufu.webp",
@@ -2083,7 +2165,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 297,
+  "recent": 299,
   "facts": [
    "Hopped"
   ],
@@ -2121,7 +2203,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 296,
+  "recent": 298,
   "facts": [
    "Flavoured"
   ],
@@ -2150,7 +2232,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "90ml Pour"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -2159,7 +2241,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 58,
+  "recent": 61,
   "facts": [
    "Flavoured"
   ],
@@ -2195,7 +2277,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 295,
+  "recent": 297,
   "facts": [
    "Polished 60%",
    "Domestic rice"
@@ -2225,14 +2307,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 2,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 67,
+  "recent": 70,
   "facts": [],
   "thumb": "img/thumbs/hagi-no-tsuru-betsu-shikomi.webp",
   "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp",
@@ -2266,7 +2348,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 35,
+  "recent": 38,
   "facts": [
    "Polished 40%",
    "Miyamanishiki"
@@ -2296,14 +2378,14 @@
   "country": "Japan",
   "abv": 14.5,
   "sizes": [
-   "1.8L Magnum"
+   "1.8L Bottle"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 294,
+  "recent": 296,
   "facts": [
    "Yamadanishiki"
   ],
@@ -2341,7 +2423,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 293,
+  "recent": 295,
   "facts": [
    "Polished 70%"
   ],
@@ -2379,7 +2461,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 292,
+  "recent": 294,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -2413,7 +2495,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 291,
+  "recent": 293,
   "facts": [
    "Polished 50%"
   ],
@@ -2449,7 +2531,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 290,
+  "recent": 292,
   "facts": [
    "Polished 70%",
    "Hakutsuru Nishiki, Nakate Shinsenbon"
@@ -2486,7 +2568,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 289,
+  "recent": 291,
   "facts": [
    "Polished 50%"
   ],
@@ -2522,7 +2604,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 288,
+  "recent": 290,
   "facts": [],
   "thumb": "img/thumbs/hamada-ume-liqueur-gold-leaf.webp",
   "label": "img/labels/hamada-ume-liqueur-gold-leaf.webp",
@@ -2549,7 +2631,7 @@
   "country": "Japan",
   "abv": 16.5,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -2558,7 +2640,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 287,
+  "recent": 289,
   "facts": [
    "Polished 65%",
    "Nakate Shinsenbon"
@@ -2595,7 +2677,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 286,
+  "recent": 288,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku, Yumenokaori, Himenomochi"
@@ -2636,7 +2718,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 285,
+  "recent": 287,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -2677,7 +2759,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 284,
+  "recent": 286,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -2718,7 +2800,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 283,
+  "recent": 285,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -2756,7 +2838,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 282,
+  "recent": 284,
   "facts": [
    "Polished 60%",
    "Saito no Shizuku"
@@ -2793,7 +2875,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 32,
+  "recent": 35,
   "facts": [
    "Polished 55%",
    "Yamadanishiki (Tojo, Hyogo)"
@@ -2823,7 +2905,7 @@
   "country": "Japan",
   "abv": 13,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -2834,7 +2916,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 8,
+  "recent": 11,
   "facts": [
    "Aiyama 100%"
   ],
@@ -2863,7 +2945,8 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Taster",
+   "Glass"
   ],
   "occasions": 2,
   "styles": [
@@ -2874,7 +2957,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 4,
+  "recent": 7,
   "facts": [
    "Polished 50%",
    "Omachi"
@@ -2904,7 +2987,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -2914,7 +2997,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 281,
+  "recent": 283,
   "facts": [
    "Polished 50%"
   ],
@@ -2950,7 +3033,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 17,
+  "recent": 20,
   "facts": [
    "Domestic rice 100% (variety not given)"
   ],
@@ -2986,7 +3069,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 19,
+  "recent": 22,
   "facts": [
    "Domestic rice 100% (variety not given)"
   ],
@@ -3022,7 +3105,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 16,
+  "recent": 19,
   "facts": [],
   "thumb": "img/thumbs/hinemos-mona-persona-5-royal.webp",
   "label": "img/labels/hinemos-mona-persona-5-royal.webp",
@@ -3056,7 +3139,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 280,
+  "recent": 282,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -3093,7 +3176,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 279,
+  "recent": 281,
   "facts": [
    "Polished 70%"
   ],
@@ -3129,7 +3212,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 18,
+  "recent": 21,
   "facts": [
    "Domestic rice 100% (variety not given)"
   ],
@@ -3167,7 +3250,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 278,
+  "recent": 280,
   "facts": [
    "Flavoured"
   ],
@@ -3205,7 +3288,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 277,
+  "recent": 279,
   "facts": [
    "Flavoured"
   ],
@@ -3243,7 +3326,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 276,
+  "recent": 278,
   "facts": [
    "Flavoured"
   ],
@@ -3272,14 +3355,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 275,
+  "recent": 277,
   "facts": [
    "Polished 55%",
    "Yume no Kaori"
@@ -3309,14 +3392,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "360ml Bottle"
+   "360ml Carafe"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 274,
+  "recent": 276,
   "facts": [
    "Polished 60%",
    "Hitomebore"
@@ -3356,7 +3439,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 273,
+  "recent": 275,
   "facts": [
    "Polished 50%",
    "Yamadanishiki (Hyogo) 100%"
@@ -3396,7 +3479,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 272,
+  "recent": 274,
   "facts": [
    "Polished 45%",
    "Aizu-grown rice 100%"
@@ -3426,14 +3509,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 271,
+  "recent": 273,
   "facts": [
    "Polished 55%",
    "Yamadanishiki (koji), Gohyakumangoku (kake)"
@@ -3470,7 +3553,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 270,
+  "recent": 272,
   "facts": [],
   "thumb": "img/thumbs/hououbiden-mikumari-junmai-daiginjo.webp",
   "label": null,
@@ -3504,7 +3587,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 94,
+  "recent": 97,
   "facts": [
    "Barley",
    "Nuruk"
@@ -3534,14 +3617,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 269,
+  "recent": 271,
   "facts": [
    "Polished 59%"
   ],
@@ -3580,7 +3663,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 33,
+  "recent": 36,
   "facts": [
    "Doburoku"
   ],
@@ -3609,14 +3692,14 @@
   "country": "Japan",
   "abv": 16.5,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 268,
+  "recent": 270,
   "facts": [
    "Polished 40%",
    "Omachi"
@@ -3646,7 +3729,7 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting",
+   "Glass",
    "720ml Bottle"
   ],
   "occasions": 2,
@@ -3656,7 +3739,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 267,
+  "recent": 269,
   "facts": [
    "Hopped"
   ],
@@ -3685,7 +3768,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -3694,7 +3777,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 266,
+  "recent": 268,
   "facts": [
    "Flavoured"
   ],
@@ -3730,7 +3813,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 61,
+  "recent": 64,
   "facts": [
    "IPA"
   ],
@@ -3769,7 +3852,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 93,
+  "recent": 96,
   "facts": [
    "Glutinous rice (Jeju), rice"
   ],
@@ -3805,7 +3888,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 265,
+  "recent": 267,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -3842,7 +3925,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 264,
+  "recent": 266,
   "facts": [
    "Polished 47%",
    "Yamadanishiki"
@@ -3872,7 +3955,7 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -3883,7 +3966,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 54,
+  "recent": 57,
   "facts": [
    "Polished 67%",
    "Yume no Kaori 100%"
@@ -3913,7 +3996,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -3923,7 +4006,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 263,
+  "recent": 265,
   "facts": [
    "Polished 80%",
    "Yamadanishiki"
@@ -3953,7 +4036,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -3964,7 +4047,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 262,
+  "recent": 264,
   "facts": [
    "Polished 55%"
   ],
@@ -3993,7 +4076,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -4002,7 +4085,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 261,
+  "recent": 263,
   "facts": [
    "Polished 65%",
    "Omachi"
@@ -4031,13 +4114,15 @@
   "origin": "Jeju",
   "country": "South Korea",
   "abv": null,
-  "sizes": [],
+  "sizes": [
+   "Glass"
+  ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 34,
+  "recent": 37,
   "facts": [
    "Stout/Porter"
   ],
@@ -4066,14 +4151,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 82,
+  "recent": 85,
   "facts": [
    "Polished 70%",
    "Yume no Kaori (Fukushima) 100%"
@@ -4113,7 +4198,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 260,
+  "recent": 262,
   "facts": [
    "Polished 59%",
    "Shinkoshu No.557 (Yumeminishiki)"
@@ -4153,7 +4238,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 259,
+  "recent": 261,
   "facts": [
    "Polished 40%",
    "Miyamanishiki"
@@ -4192,7 +4277,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 258,
+  "recent": 260,
   "facts": [
    "Polished 50%",
    "Hyogo Yumenishiki (Kasai-grown) 100%"
@@ -4232,7 +4317,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 257,
+  "recent": 259,
   "facts": [
    "Polished 60%",
    "Yumenishiki"
@@ -4271,7 +4356,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 256,
+  "recent": 258,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -4305,7 +4390,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 255,
+  "recent": 257,
   "facts": [
    "Yamadanishiki"
   ],
@@ -4343,7 +4428,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-26",
-  "recent": 77,
+  "recent": 80,
   "facts": [
    "Polished 50%",
    "Yamadanishiki (Taka, Hyogo) 100%"
@@ -4384,7 +4469,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 254,
+  "recent": 256,
   "facts": [
    "Polished 35%",
    "Omachi 100%"
@@ -4421,7 +4506,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 40,
+  "recent": 43,
   "facts": [
    "Sake (made in Kyoto) with kabosu juice",
    "Kabosu juice (Oita); sansho; sugar"
@@ -4462,7 +4547,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 253,
+  "recent": 255,
   "facts": [
    "Polished 60%",
    "Nojoho (Hyogo-grown) 100%"
@@ -4501,7 +4586,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 252,
+  "recent": 254,
   "facts": [],
   "thumb": "img/thumbs/kagura-sparkling.webp",
   "label": "img/labels/kagura-sparkling.webp",
@@ -4538,7 +4623,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 251,
+  "recent": 253,
   "facts": [
    "Polished 35%",
    "Iwai 100%"
@@ -4575,7 +4660,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 250,
+  "recent": 252,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -4605,7 +4690,7 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -4615,7 +4700,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 249,
+  "recent": 251,
   "facts": [
    "Polished 50%",
    "Hattannishiki"
@@ -4645,14 +4730,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 248,
+  "recent": 250,
   "facts": [
    "Polished 70%"
   ],
@@ -4681,7 +4766,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -4692,7 +4777,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 247,
+  "recent": 249,
   "facts": [
    "Polished 50%",
    "Yamadanishiki & Akaiwa Omachi"
@@ -4731,7 +4816,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 246,
+  "recent": 248,
   "facts": [
    "Polished 85%"
   ],
@@ -4769,7 +4854,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 245,
+  "recent": 247,
   "facts": [
    "Polished 60%",
    "Miyamanishiki & Akinosei"
@@ -4806,7 +4891,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 74,
+  "recent": 77,
   "facts": [
    "Single cask"
   ],
@@ -4844,7 +4929,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 87,
+  "recent": 90,
   "facts": [
    "Kavalan single malt whisky"
   ],
@@ -4882,7 +4967,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 86,
+  "recent": 89,
   "facts": [
    "Kavalan Classic Single Malt whisky"
   ],
@@ -4911,7 +4996,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -4920,7 +5005,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 244,
+  "recent": 246,
   "facts": [
    "Polished 45%",
    "Gin no Yume"
@@ -4950,14 +5035,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 243,
+  "recent": 245,
   "facts": [
    "Polished 50%",
    "Miyamanishiki"
@@ -4987,7 +5072,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -4996,7 +5081,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 50,
+  "recent": 53,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -5026,14 +5111,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 49,
+  "recent": 52,
   "facts": [
    "Polished 55%",
    "Sasanishiki"
@@ -5063,14 +5148,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 51,
+  "recent": 54,
   "facts": [
    "Gohyakumangoku"
   ],
@@ -5099,7 +5184,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -5108,7 +5193,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 0,
+  "recent": 3,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -5138,7 +5223,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -5148,7 +5233,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 242,
+  "recent": 244,
   "facts": [
    "Hopped"
   ],
@@ -5184,7 +5269,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 44,
+  "recent": 47,
   "facts": [
    "Polished 59%",
    "Yamadanishiki"
@@ -5214,14 +5299,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "1.8L Magnum"
+   "1.8L Bottle"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 241,
+  "recent": 243,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -5255,7 +5340,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 240,
+  "recent": 242,
   "facts": [
    "Polished 40%"
   ],
@@ -5291,7 +5376,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 239,
+  "recent": 241,
   "facts": [
    "Polished 60%",
    "Ginginga"
@@ -5328,7 +5413,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 238,
+  "recent": 240,
   "facts": [
    "Polished 50%",
    "Gin Otome"
@@ -5365,7 +5450,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 237,
+  "recent": 239,
   "facts": [
    "Polished 60%"
   ],
@@ -5401,7 +5486,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-04",
-  "recent": 98,
+  "recent": 101,
   "facts": [
    "Polished 80%"
   ],
@@ -5430,7 +5515,7 @@
   "country": "Japan",
   "abv": 17.5,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -5440,7 +5525,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 11,
+  "recent": 14,
   "facts": [
    "Polished 50%"
   ],
@@ -5468,13 +5553,15 @@
   "origin": "Niigata",
   "country": "Japan",
   "abv": 15,
-  "sizes": [],
+  "sizes": [
+   "Taster"
+  ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 31,
+  "recent": 34,
   "facts": [
    "Polished 45%",
    "Gohyakumangoku (Okuaga, Niigata)"
@@ -5504,7 +5591,7 @@
   "country": "Japan",
   "abv": 12,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -5515,7 +5602,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 236,
+  "recent": 238,
   "facts": [
    "Polished 60%",
    "Yume no Kaori, Gohyakumangoku"
@@ -5545,14 +5632,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 235,
+  "recent": 237,
   "facts": [
    "Polished 55%"
   ],
@@ -5581,14 +5668,14 @@
   "country": "Japan",
   "abv": 8,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 6,
+  "recent": 9,
   "facts": [
    "Polished 60%",
    "Domestic rice"
@@ -5627,7 +5714,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 234,
+  "recent": 236,
   "facts": [
    "Hitomebore"
   ],
@@ -5656,7 +5743,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -5668,7 +5755,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 233,
+  "recent": 235,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -5705,7 +5792,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 232,
+  "recent": 234,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -5735,14 +5822,14 @@
   "country": "Japan",
   "abv": 15.5,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 231,
+  "recent": 233,
   "facts": [
    "Polished 55%",
    "Kitashizuku"
@@ -5772,7 +5859,7 @@
   "country": "Japan",
   "abv": 21,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -5782,7 +5869,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 230,
+  "recent": 232,
   "facts": [
    "Polished 70%",
    "Gohyakumangoku & Wakamizu"
@@ -5819,7 +5906,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 229,
+  "recent": 231,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku + Yamada Nishiki"
@@ -5849,7 +5936,7 @@
   "country": "Japan",
   "abv": 13,
   "sizes": [
-   "90ml Pour"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -5859,7 +5946,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 57,
+  "recent": 60,
   "facts": [
    "Polished 65%",
    "Niigata-grown rice (variety not disclosed); white koji"
@@ -5899,7 +5986,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 39,
+  "recent": 42,
   "facts": [
    "Polished 65%",
    "Niigata-grown rice (variety not disclosed)"
@@ -5929,14 +6016,14 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 55,
+  "recent": 58,
   "facts": [
    "Polished 93%",
    "Shinriki"
@@ -5973,7 +6060,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 59,
+  "recent": 62,
   "facts": [
    "Wheat"
   ],
@@ -6009,7 +6096,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 228,
+  "recent": 230,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku"
@@ -6046,7 +6133,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 41,
+  "recent": 44,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku"
@@ -6083,7 +6170,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 227,
+  "recent": 229,
   "facts": [
    "Polished 48%",
    "Dewa no Sato 100%"
@@ -6113,7 +6200,7 @@
   "country": "Japan",
   "abv": 14.8,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -6124,7 +6211,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 226,
+  "recent": 228,
   "facts": [
    "Polished 80%",
    "Yamadanishiki"
@@ -6161,7 +6248,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 73,
+  "recent": 76,
   "facts": [
    "Barley",
    "Black"
@@ -6191,14 +6278,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 225,
+  "recent": 227,
   "facts": [
    "Polished 67%",
    "Yamadanishiki"
@@ -6235,7 +6322,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 30,
+  "recent": 33,
   "facts": [
    "Lager"
   ],
@@ -6274,7 +6361,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 224,
+  "recent": 226,
   "facts": [
    "Polished 55%",
    "Omachi"
@@ -6314,7 +6401,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 223,
+  "recent": 225,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku"
@@ -6351,7 +6438,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 222,
+  "recent": 224,
   "facts": [
    "Polished 55%",
    "Yamada Nishiki"
@@ -6391,7 +6478,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 221,
+  "recent": 223,
   "facts": [],
   "thumb": "img/thumbs/makihata-bambino.webp",
   "label": "img/labels/makihata-bambino.webp",
@@ -6427,7 +6514,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 92,
+  "recent": 95,
   "facts": [
    "Glutinous rice, rice, buckwheat"
   ],
@@ -6456,7 +6543,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -6466,7 +6553,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 220,
+  "recent": 222,
   "facts": [
    "Polished 45%",
    "Kamenoo"
@@ -6496,7 +6583,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -6505,7 +6592,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 10,
+  "recent": 13,
   "facts": [
    "Polished 50%",
    "Akita Sake Komachi 84%, Yamadanishiki 16%"
@@ -6535,7 +6622,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -6544,7 +6631,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 219,
+  "recent": 221,
   "facts": [
    "Polished 60%",
    "Gunma Hitomebore"
@@ -6574,14 +6661,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 218,
+  "recent": 220,
   "facts": [
    "Polished 55%",
    "Suisei"
@@ -6618,7 +6705,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 217,
+  "recent": 219,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku"
@@ -6658,7 +6745,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 216,
+  "recent": 218,
   "facts": [
    "Sankei Nishiki"
   ],
@@ -6699,7 +6786,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 215,
+  "recent": 217,
   "facts": [
    "Miyamanishiki (koji, Suwa-contracted) & Nagano rice blend (kake)"
   ],
@@ -6735,7 +6822,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 214,
+  "recent": 216,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -6771,7 +6858,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 213,
+  "recent": 215,
   "facts": [
    "Polished 60%",
    "Yamada Nishiki 100%"
@@ -6801,14 +6888,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 109,
+  "recent": 112,
   "facts": [
    "Polished 35%",
    "Yamadanishiki 100%"
@@ -6845,7 +6932,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 64,
+  "recent": 67,
   "facts": [
    "Wheat",
    "Weizen yeast"
@@ -6884,7 +6971,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 212,
+  "recent": 214,
   "facts": [
    "Flavoured"
   ],
@@ -6913,7 +7000,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -6925,7 +7012,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 211,
+  "recent": 213,
   "facts": [
    "Polished 50%"
   ],
@@ -6963,7 +7050,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 20,
+  "recent": 23,
   "facts": [],
   "thumb": "img/thumbs/mizubasho-artist-series-dessert-sake-2022.webp",
   "label": "img/labels/mizubasho-artist-series-dessert-sake-2022.webp",
@@ -6990,7 +7077,7 @@
   "country": "Japan",
   "abv": 12,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -6999,7 +7086,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 210,
+  "recent": 212,
   "facts": [],
   "thumb": "img/thumbs/mizubasho-artist-series-floral-sparkling-2023.webp",
   "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp",
@@ -7033,7 +7120,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 209,
+  "recent": 211,
   "facts": [
    "Yamadanishiki"
   ],
@@ -7062,14 +7149,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 108,
+  "recent": 111,
   "facts": [
    "Polished 35%",
    "Yamadanishiki"
@@ -7108,7 +7195,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 208,
+  "recent": 210,
   "facts": [
    "Polished 60%",
    "Yamadanishiki"
@@ -7138,7 +7225,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -7147,7 +7234,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 207,
+  "recent": 209,
   "facts": [
    "Polished 60%",
    "Yamadanishiki"
@@ -7187,7 +7274,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 91,
+  "recent": 94,
   "facts": [
    "Rice",
    "Yuja juice (Goheung) 3.048%, honey"
@@ -7217,7 +7304,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -7226,7 +7313,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 206,
+  "recent": 208,
   "facts": [
    "Polished 55%",
    "Hitachinishiki"
@@ -7263,7 +7350,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 205,
+  "recent": 207,
   "facts": [
    "Polished 60%",
    "Yamadanishiki"
@@ -7293,14 +7380,14 @@
   "country": "Vietnam",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 204,
+  "recent": 206,
   "facts": [
    "Japonica"
   ],
@@ -7329,7 +7416,7 @@
   "country": "Vietnam",
   "abv": 8,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -7338,7 +7425,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 203,
+  "recent": 205,
   "facts": [
    "ST25 (Vietnamese)"
   ],
@@ -7367,14 +7454,14 @@
   "country": "Vietnam",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 202,
+  "recent": 204,
   "facts": [
    "ST25 (Vietnamese)"
   ],
@@ -7403,14 +7490,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 107,
+  "recent": 110,
   "facts": [
    "Polished 35%",
    "Yamadanishiki (Tojo, special grade) 100%"
@@ -7440,7 +7527,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting",
+   "Glass",
    "720ml Bottle"
   ],
   "occasions": 2,
@@ -7448,7 +7535,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 201,
+  "recent": 203,
   "facts": [
    "Polished 50%",
    "Tajima Gouriki"
@@ -7478,14 +7565,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 81,
+  "recent": 84,
   "facts": [
    "Polished 60%"
   ],
@@ -7514,14 +7601,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 200,
+  "recent": 202,
   "facts": [
    "Polished 40%",
    "Aiyama"
@@ -7551,7 +7638,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -7560,7 +7647,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 106,
+  "recent": 109,
   "facts": [
    "Polished 50%",
    "Omachi (Akaiwa) 100%"
@@ -7590,7 +7677,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -7599,7 +7686,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 105,
+  "recent": 108,
   "facts": [
    "Polished 50%",
    "Gohyakumangoku 100%"
@@ -7629,14 +7716,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 24,
+  "recent": 27,
   "facts": [
    "Polished 55%"
   ],
@@ -7665,14 +7752,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 199,
+  "recent": 201,
   "facts": [
    "Polished 55%",
    "Gin Otome"
@@ -7712,7 +7799,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 198,
+  "recent": 200,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -7746,7 +7833,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 65,
+  "recent": 68,
   "facts": [
    "Saison",
    "Saison yeast"
@@ -7776,7 +7863,7 @@
   "country": "Japan",
   "abv": 18.5,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -7786,7 +7873,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 197,
+  "recent": 199,
   "facts": [
    "Polished 58%",
    "Oseto"
@@ -7823,7 +7910,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 63,
+  "recent": 66,
   "facts": [
    "Lager"
   ],
@@ -7859,7 +7946,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 196,
+  "recent": 198,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -7889,14 +7976,14 @@
   "country": "Japan",
   "abv": 13,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 195,
+  "recent": 197,
   "facts": [
    "Polished 75%"
   ],
@@ -7937,7 +8024,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 194,
+  "recent": 196,
   "facts": [
    "Gohyakumangoku (koji), Toyonishiki (kake)"
   ],
@@ -7966,21 +8053,22 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
+   "Taster",
    "720ml Bottle"
   ],
-  "occasions": 2,
+  "occasions": 3,
   "styles": [
    "Taruzake"
   ],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 193,
+  "recent": 0,
   "facts": [
    "Polished 85%"
   ],
-  "thumb": null,
-  "label": null,
+  "thumb": "img/thumbs/niida-taruzake.webp",
+  "label": "img/labels/niida-taruzake.webp",
   "profile": {
    "sweet": 3,
    "body": 5,
@@ -8004,7 +8092,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8014,7 +8102,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 104,
+  "recent": 107,
   "facts": [
    "Gohyakumangoku 100%"
   ],
@@ -8043,7 +8131,7 @@
   "country": "Japan",
   "abv": 19,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8055,7 +8143,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 192,
+  "recent": 195,
   "facts": [
    "Polished 50%"
   ],
@@ -8084,14 +8172,14 @@
   "country": "Japan",
   "abv": 12,
   "sizes": [
-   "100ml Pour"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 21,
+  "recent": 24,
   "facts": [
    "2016",
    "Nagano"
@@ -8128,7 +8216,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 191,
+  "recent": 194,
   "facts": [
    "Polished 59%",
    "Miyama Nishiki"
@@ -8165,7 +8253,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 190,
+  "recent": 193,
   "facts": [
    "Polished 59%",
    "Miyama Nishiki"
@@ -8195,14 +8283,14 @@
   "country": "Japan",
   "abv": 12,
   "sizes": [
-   "100ml Pour"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 22,
+  "recent": 25,
   "facts": [
    "2016",
    "Nagano"
@@ -8239,7 +8327,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 189,
+  "recent": 192,
   "facts": [
    "Polished 59%",
    "Miyama Nishiki"
@@ -8278,7 +8366,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 188,
+  "recent": 191,
   "facts": [
    "Polished 50%"
   ],
@@ -8316,7 +8404,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 187,
+  "recent": 190,
   "facts": [
    "Polished 60%",
    "Naturally grown rice (variety not given)"
@@ -8346,7 +8434,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "360ml Bottle"
+   "360ml Carafe"
   ],
   "occasions": 1,
   "styles": [
@@ -8356,7 +8444,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 186,
+  "recent": 189,
   "facts": [],
   "thumb": "img/thumbs/odayaka-junmai-ginjo-usunigori-nama.webp",
   "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp",
@@ -8392,7 +8480,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 185,
+  "recent": 188,
   "facts": [
    "Polished 50%"
   ],
@@ -8430,7 +8518,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 184,
+  "recent": 187,
   "facts": [
    "Polished 85%"
   ],
@@ -8459,7 +8547,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8468,7 +8556,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 183,
+  "recent": 186,
   "facts": [
    "Polished 60%"
   ],
@@ -8497,7 +8585,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8506,7 +8594,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 182,
+  "recent": 185,
   "facts": [
    "Polished 70%",
    "Hinohikari"
@@ -8536,7 +8624,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8548,7 +8636,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 181,
+  "recent": 184,
   "facts": [
    "Polished 70%",
    "Hinohikari"
@@ -8587,7 +8675,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 180,
+  "recent": 183,
   "facts": [
    "Doburoku"
   ],
@@ -8616,14 +8704,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 68,
+  "recent": 71,
   "facts": [
    "Polished 50%"
   ],
@@ -8652,7 +8740,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8661,7 +8749,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 179,
+  "recent": 182,
   "facts": [
    "Flavoured"
   ],
@@ -8697,7 +8785,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-17",
-  "recent": 85,
+  "recent": 88,
   "facts": [
    "2025",
    "Vin de France"
@@ -8734,7 +8822,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 43,
+  "recent": 46,
   "facts": [],
   "thumb": "img/thumbs/rachelle-the-rabbit-chrysanthemum-mead.webp",
   "label": "img/labels/rachelle-the-rabbit-chrysanthemum-mead.webp",
@@ -8761,7 +8849,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8770,7 +8858,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 178,
+  "recent": 181,
   "facts": [
    "Flavoured"
   ],
@@ -8799,7 +8887,7 @@
   "country": "Japan",
   "abv": 9,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -8808,7 +8896,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 80,
+  "recent": 83,
   "facts": [
    "Flavoured"
   ],
@@ -8844,7 +8932,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 13,
+  "recent": 16,
   "facts": [
    "Polished 55%",
    "Hanasomoi (Aomori) 100%"
@@ -8881,7 +8969,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 177,
+  "recent": 180,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku, Yumenokaori, Himenomochi"
@@ -8918,7 +9006,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 176,
+  "recent": 179,
   "facts": [
    "Polished 45%",
    "Gohyakumangoku, Takanemimori, Himenomochi"
@@ -8948,14 +9036,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 103,
+  "recent": 106,
   "facts": [
    "Polished 50%"
   ],
@@ -8991,7 +9079,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-26",
-  "recent": 76,
+  "recent": 79,
   "facts": [
    "2025",
    "Wine of Chile"
@@ -9021,14 +9109,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 175,
+  "recent": 178,
   "facts": [
    "Polished 50%",
    "Yamadanishiki (koji), Omachi (kake)"
@@ -9058,7 +9146,7 @@
   "country": "Japan",
   "abv": 18,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 2,
   "styles": [
@@ -9068,7 +9156,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 174,
+  "recent": 177,
   "facts": [
    "Polished 40%",
    "Hitogokochi"
@@ -9098,14 +9186,14 @@
   "country": "Japan",
   "abv": 16.5,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 173,
+  "recent": 176,
   "facts": [
    "Polished 50%",
    "Hitogokochi"
@@ -9135,7 +9223,7 @@
   "country": "Japan",
   "abv": 18,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 2,
   "styles": [
@@ -9146,7 +9234,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 172,
+  "recent": 175,
   "facts": [
    "Polished 65%",
    "Hitomebore"
@@ -9176,14 +9264,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 171,
+  "recent": 174,
   "facts": [
    "Polished 60%",
    "Hitogokochi"
@@ -9220,7 +9308,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 170,
+  "recent": 173,
   "facts": [
    "Polished 50%",
    "Omachi"
@@ -9257,7 +9345,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 169,
+  "recent": 172,
   "facts": [
    "Omachi"
   ],
@@ -9286,14 +9374,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 168,
+  "recent": 171,
   "facts": [
    "Polished 60%",
    "Yumenoka"
@@ -9324,14 +9412,14 @@
   "abv": 17,
   "sizes": [
    "720ml Bottle",
-   "1.8L Magnum"
+   "1.8L Bottle"
   ],
   "occasions": 2,
   "styles": [],
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 167,
+  "recent": 170,
   "facts": [
    "Polished 60%",
    "Yuinoka"
@@ -9361,7 +9449,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -9372,7 +9460,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 166,
+  "recent": 169,
   "facts": [
    "Polished 65%",
    "Aizan"
@@ -9409,7 +9497,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 165,
+  "recent": 168,
   "facts": [
    "Polished 60%",
    "Gohyakumangoku"
@@ -9446,7 +9534,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 164,
+  "recent": 167,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -9483,7 +9571,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 163,
+  "recent": 166,
   "facts": [
    "Polished 55%",
    "Yamadanishiki"
@@ -9520,7 +9608,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 162,
+  "recent": 165,
   "facts": [
    "Polished 60%",
    "Miyamanishiki"
@@ -9561,7 +9649,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 160,
+  "recent": 163,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -9602,7 +9690,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 159,
+  "recent": 162,
   "facts": [
    "Polished 40%",
    "Yamada Nishiki"
@@ -9643,7 +9731,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 158,
+  "recent": 161,
   "facts": [
    "Polished 55%",
    "Aiyama"
@@ -9684,7 +9772,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 157,
+  "recent": 160,
   "facts": [
    "Polished 55%",
    "Hitogokochi"
@@ -9725,7 +9813,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 156,
+  "recent": 159,
   "facts": [
    "Polished 55%",
    "Kitashizuku"
@@ -9756,7 +9844,7 @@
   "abv": 17,
   "sizes": [
    "720ml Bottle",
-   "1.8L Magnum"
+   "1.8L Bottle"
   ],
   "occasions": 4,
   "styles": [
@@ -9767,7 +9855,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 155,
+  "recent": 158,
   "facts": [
    "Polished 55%",
    "Omachi"
@@ -9808,7 +9896,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 154,
+  "recent": 157,
   "facts": [
    "Polished 55%",
    "Yumesasara"
@@ -9848,7 +9936,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 153,
+  "recent": 156,
   "facts": [
    "Polished 55%"
   ],
@@ -9877,14 +9965,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 152,
+  "recent": 155,
   "facts": [
    "Polished 40%",
    "Hattannishiki"
@@ -9914,7 +10002,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -9925,7 +10013,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 151,
+  "recent": 154,
   "facts": [
    "Polished 50%",
    "Akita Sake Komachi"
@@ -9954,7 +10042,9 @@
   "origin": "Osaka",
   "country": "Japan",
   "abv": null,
-  "sizes": [],
+  "sizes": [
+   "Glass"
+  ],
   "occasions": 1,
   "styles": [
    "Sparkling"
@@ -9962,7 +10052,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 52,
+  "recent": 55,
   "facts": [
    "Suntory Kakubin whisky"
   ],
@@ -9998,7 +10088,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 72,
+  "recent": 75,
   "facts": [
    "Blended"
   ],
@@ -10027,7 +10117,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -10038,7 +10128,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 150,
+  "recent": 153,
   "facts": [
    "Polished 60%",
    "Yamadanishiki (Koji) & Hattannishiki (Kakemai)"
@@ -10075,7 +10165,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 62,
+  "recent": 65,
   "facts": [
    "Pale Ale"
   ],
@@ -10104,14 +10194,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 79,
+  "recent": 82,
   "facts": [
    "Polished 50%"
   ],
@@ -10140,7 +10230,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -10149,7 +10239,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 102,
+  "recent": 105,
   "facts": [
    "Polished 55%"
   ],
@@ -10187,7 +10277,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 149,
+  "recent": 152,
   "facts": [
    "Wataribune (Tanka Watarabune)"
   ],
@@ -10216,14 +10306,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": "2026-10-21",
-  "recent": 78,
+  "recent": 81,
   "facts": [
    "Polished 60%",
    "Omachi (Okayama) 100%"
@@ -10253,7 +10343,7 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -10263,7 +10353,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 101,
+  "recent": 104,
   "facts": [
    "Polished 60%",
    "Yamadanishiki (Yamaguchi) 100%"
@@ -10300,7 +10390,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 148,
+  "recent": 151,
   "facts": [
    "Polished 55%",
    "Hitogokochi"
@@ -10330,14 +10420,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 147,
+  "recent": 150,
   "facts": [
    "Polished 70%",
    "Omachi"
@@ -10367,14 +10457,14 @@
   "country": "Japan",
   "abv": 13,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 7,
+  "recent": 10,
   "facts": [
    "Polished 50%",
    "Dewasansan (Yamagata) 100%"
@@ -10414,7 +10504,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 146,
+  "recent": 149,
   "facts": [
    "Polished 30%",
    "Yamada Nishiki 100%"
@@ -10454,7 +10544,7 @@
   "favourite": true,
   "rating": null,
   "added": null,
-  "recent": 145,
+  "recent": 148,
   "facts": [
    "Polished 30%",
    "Yamada Nishiki 100%"
@@ -10491,7 +10581,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 144,
+  "recent": 147,
   "facts": [
    "Polished 65%",
    "Fukunoka 73%, Yumenokaori 26%"
@@ -10522,14 +10612,14 @@
   "abv": 15,
   "sizes": [
    "720ml Bottle",
-   "1.8L Magnum"
+   "1.8L Bottle"
   ],
   "occasions": 3,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 143,
+  "recent": 146,
   "facts": [
    "Polished 57%",
    "Aizu Yamadanishiki 100%"
@@ -10569,7 +10659,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 142,
+  "recent": 145,
   "facts": [
    "Polished 65%",
    "Kamenoo"
@@ -10609,7 +10699,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 141,
+  "recent": 144,
   "facts": [],
   "thumb": null,
   "label": null,
@@ -10636,7 +10726,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -10646,7 +10736,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 140,
+  "recent": 143,
   "facts": [],
   "thumb": "img/thumbs/tenmei-nakadori-nigo-origarami-nama.webp",
   "label": "img/labels/tenmei-nakadori-nigo-origarami-nama.webp",
@@ -10684,7 +10774,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 139,
+  "recent": 142,
   "facts": [
    "Polished 77%",
    "Mizuho Ogane (Aizu-grown) 100%"
@@ -10721,7 +10811,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 138,
+  "recent": 141,
   "facts": [
    "Polished 65%"
   ],
@@ -10757,7 +10847,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 137,
+  "recent": 140,
   "facts": [],
   "thumb": "img/thumbs/tenmei-x-machida-shuzo-collaborative-bre.webp",
   "label": "img/labels/tenmei-x-machida-shuzo-collaborative-bre.webp",
@@ -10784,7 +10874,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -10796,7 +10886,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 136,
+  "recent": 139,
   "facts": [
    "Polished 60%"
   ],
@@ -10832,7 +10922,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 135,
+  "recent": 138,
   "facts": [],
   "thumb": "img/thumbs/tenranzan-natsu-junmai.webp",
   "label": "img/labels/tenranzan-natsu-junmai.webp",
@@ -10866,7 +10956,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 71,
+  "recent": 74,
   "facts": [],
   "thumb": "img/thumbs/the-botanist-islay-dry-gin.webp",
   "label": "img/labels/the-botanist-islay-dry-gin.webp",
@@ -10900,7 +10990,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 134,
+  "recent": 137,
   "facts": [],
   "thumb": "img/thumbs/toko-kenjoshu-junmai-ginjo-tosui.webp",
   "label": "img/labels/toko-kenjoshu-junmai-ginjo-tosui.webp",
@@ -10934,7 +11024,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 133,
+  "recent": 136,
   "facts": [
    "Polished 50%",
    "Omachi"
@@ -10973,7 +11063,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 90,
+  "recent": 93,
   "facts": [
    "Rice (imported), puffed rice"
   ],
@@ -11002,7 +11092,7 @@
   "country": "Japan",
   "abv": 17.2,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -11011,7 +11101,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 132,
+  "recent": 135,
   "facts": [
    "Polished 50%",
    "Iwai"
@@ -11050,7 +11140,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 131,
+  "recent": 134,
   "facts": [
    "Doburoku"
   ],
@@ -11079,7 +11169,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -11089,7 +11179,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 9,
+  "recent": 12,
   "facts": [
    "Polished 55%"
   ],
@@ -11125,7 +11215,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-14",
-  "recent": 89,
+  "recent": 92,
   "facts": [
    "Pale Ale"
   ],
@@ -11161,7 +11251,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 66,
+  "recent": 69,
   "facts": [
    "Specialty",
    "Sake yeast (Kaze no Mori, Yucho Shuzo)"
@@ -11198,7 +11288,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 130,
+  "recent": 133,
   "facts": [
    "Specialty",
    "Kyokai No.7"
@@ -11237,7 +11327,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 129,
+  "recent": 132,
   "facts": [
    "Polished 50%",
    "Yamada Nishiki + Black Sarawak rice"
@@ -11278,7 +11368,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 127,
+  "recent": 130,
   "facts": [
    "Polished 55%",
    "Gohyakumangoku"
@@ -11308,7 +11398,7 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11319,7 +11409,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 126,
+  "recent": 129,
   "facts": [
    "Polished 60%"
   ],
@@ -11348,7 +11438,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -11357,7 +11447,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 48,
+  "recent": 51,
   "facts": [
    "Polished 50%"
   ],
@@ -11386,7 +11476,7 @@
   "country": "France",
   "abv": 13,
   "sizes": [
-   "Bottle"
+   "750ml Bottle"
   ],
   "occasions": 1,
   "styles": [
@@ -11396,7 +11486,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 125,
+  "recent": 128,
   "facts": [
    "Flavoured"
   ],
@@ -11425,7 +11515,7 @@
   "country": "France",
   "abv": null,
   "sizes": [
-   "Bottle"
+   "750ml Bottle"
   ],
   "occasions": 1,
   "styles": [
@@ -11434,7 +11524,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 124,
+  "recent": 127,
   "facts": [
    "Cask-aged"
   ],
@@ -11463,14 +11553,14 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 123,
+  "recent": 126,
   "facts": [
    "Tanka Watarabune (short-culm)"
   ],
@@ -11499,7 +11589,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11509,7 +11599,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 100,
+  "recent": 103,
   "facts": [
    "Polished 55%",
    "Wataribune (tankan) 100%"
@@ -11546,7 +11636,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-27",
-  "recent": 70,
+  "recent": 73,
   "facts": [
    "Bourbon",
    "Kentucky"
@@ -11576,14 +11666,14 @@
   "country": "South Korea",
   "abv": 9,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 15,
+  "recent": 18,
   "facts": [
    "Rice (domestic)"
   ],
@@ -11612,14 +11702,14 @@
   "country": "Taiwan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 122,
+  "recent": 125,
   "facts": [
    "Polished 50%",
    "Yichuan fragrant rice (Tainong 71)"
@@ -11649,7 +11739,7 @@
   "country": "Japan",
   "abv": 7,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11659,7 +11749,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 53,
+  "recent": 56,
   "facts": [
    "Doburoku"
   ],
@@ -11688,14 +11778,14 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 121,
+  "recent": 124,
   "facts": [
    "Polished 55%",
    "Akita rice"
@@ -11725,14 +11815,14 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 120,
+  "recent": 123,
   "facts": [
    "Polished 55%",
    "Gin no Sei"
@@ -11762,7 +11852,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11772,7 +11862,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 119,
+  "recent": 122,
   "facts": [
    "Polished 50%",
    "Sakekomachi"
@@ -11802,7 +11892,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11812,7 +11902,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 118,
+  "recent": 121,
   "facts": [
    "Polished 55%",
    "Akita Sake Komachi (koji), Gin no Sei (kake)"
@@ -11842,14 +11932,14 @@
   "country": "Japan",
   "abv": 14,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 69,
+  "recent": 72,
   "facts": [
    "Polished 55%",
    "Miyamanishiki"
@@ -11879,7 +11969,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11888,7 +11978,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 117,
+  "recent": 120,
   "facts": [
    "Polished 55%",
    "Hyakuden"
@@ -11918,7 +12008,7 @@
   "country": "Japan",
   "abv": null,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11928,7 +12018,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 116,
+  "recent": 119,
   "facts": [],
   "thumb": "img/thumbs/yamashiroya-fuga-junmai-daiginjo.webp",
   "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp",
@@ -11955,7 +12045,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -11967,7 +12057,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 115,
+  "recent": 118,
   "facts": [
    "Polished 70%",
    "Nihonbare"
@@ -11997,7 +12087,7 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -12009,7 +12099,7 @@
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
-  "recent": 99,
+  "recent": 102,
   "facts": [
    "Polished 50%",
    "Miyamanishiki"
@@ -12039,14 +12129,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 114,
+  "recent": 117,
   "facts": [
    "Polished 50%",
    "Yamadanishiki"
@@ -12085,7 +12175,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 38,
+  "recent": 41,
   "facts": [
    "Polished 45%",
    "Hyakumangoku-no-shiro"
@@ -12122,7 +12212,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 37,
+  "recent": 40,
   "facts": [
    "Polished 40%",
    "Hyakumangoku-no-shiro"
@@ -12152,7 +12242,7 @@
   "country": "Japan",
   "abv": 17,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [
@@ -12164,7 +12254,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 12,
+  "recent": 15,
   "facts": [
    "Polished 62%",
    "Gohyakumangoku (koji), Noto Hikari (kake)"
@@ -12204,7 +12294,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 113,
+  "recent": 116,
   "facts": [
    "Polished 60%",
    "Mie no Yume"
@@ -12244,7 +12334,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 112,
+  "recent": 115,
   "facts": [
    "Polished 60%",
    "Mie no Yume"
@@ -12281,7 +12371,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 111,
+  "recent": 114,
   "facts": [
    "Polished 55%",
    "Omachi (Okayama) 100%"
@@ -12321,7 +12411,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 3,
+  "recent": 6,
   "facts": [
    "Polished 40%",
    "Yamadanishiki"
@@ -12351,14 +12441,14 @@
   "country": "Japan",
   "abv": 16,
   "sizes": [
-   "60ml Tasting"
+   "Taster"
   ],
   "occasions": 1,
   "styles": [],
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 2,
+  "recent": 5,
   "facts": [
    "Polished 45%",
    "Omachi"
@@ -12388,7 +12478,7 @@
   "country": "Japan",
   "abv": 15,
   "sizes": [
-   "60ml Tasting"
+   "Glass"
   ],
   "occasions": 1,
   "styles": [
@@ -12399,7 +12489,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 110,
+  "recent": 113,
   "facts": [
    "Polished 60%"
   ],
@@ -12437,7 +12527,7 @@
   "favourite": false,
   "rating": null,
   "added": null,
-  "recent": 161,
+  "recent": 164,
   "facts": [
    "Doburoku"
   ],

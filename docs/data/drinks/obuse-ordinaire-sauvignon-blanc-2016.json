@@ -40,14 +40,14 @@
   },
   {
    "label": "Size",
-   "value": "100ml Pour"
+   "value": "Glass"
   }
  ],
  "story": "A 2016 Sauvignon Blanc from Obuse Winery in Nagano, at 12 percent, from its Ordinaire range.",
  "visits": [
   {
    "date": "2026-11-27",
-   "size": "100ml Pour",
+   "size": "Glass",
    "where": "Fermenteria by Sake Mama",
    "place": "fermenteria-sake-mama",
    "note": null

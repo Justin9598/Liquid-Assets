@@ -1,0 +1,86 @@
+{
+ "id": "eiko-fuji-ryugin-kosho-2026",
+ "name": "Eiko Fuji Junmai Daiginjo Muroka Nama Genshu Ryugin Kosho 2026",
+ "category": "sake",
+ "sub": "junmai-daiginjo",
+ "producer": {
+  "key": "fuji-shuzo",
+  "name": "Fuji Shuzo",
+  "native": "冨士酒造",
+  "location": "Tsuruoka, Yamagata, Japan",
+  "founded": 1778,
+  "about": "Fuji Shuzo is a brewery in Oyama, Tsuruoka, on the Shonai plain of Yamagata. It dates from 1778 and is run by the 13th generation of the Kato family. Its main brand, Eikofuji, adds the character for glory to Fuji.",
+  "url": "https://www.e-sakenom.com/"
+ },
+ "abv": 16.4,
+ "styles": [
+  "Muroka",
+  "Nama",
+  "Genshu"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Hashu Homare"
+  },
+  {
+   "label": "Yeast",
+   "value": "Yamagata yeast"
+  },
+  {
+   "label": "SMV",
+   "value": -10,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.6
+  },
+  {
+   "label": "ABV",
+   "value": 16.4,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "360ml Carafe"
+  }
+ ],
+ "story": "A junmai daiginjo muroka nama genshu from Fuji Shuzo in Yamagata, made with 100 percent Hashu Homare and fermented with Yamagata yeast. It is rated -10 with an acidity of 1.6, bottled at 16.4 percent and dated January 2026. A related Eiko Fuji junmai daiginjo is described with ripe banana, pineapple and green apple and a clean, crisp finish.",
+ "visits": [
+  {
+   "date": "2026-12-05",
+   "size": "360ml Carafe",
+   "where": "Shu Kuu Izakaya",
+   "place": "shukuu-izakaya",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/eiko-fuji-ryugin-kosho-2026-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "eiko-fuji-koh-rin",
+  "eiko-fuji-snake-eye-junmai-daiginjo"
+ ],
+ "prev": "eiko-fuji-koh-rin",
+ "next": "eiko-fuji-snake-eye-junmai-daiginjo"
+}

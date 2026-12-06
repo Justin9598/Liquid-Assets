@@ -26,13 +26,17 @@
   {
    "label": "Base",
    "value": "Suntory Kakubin whisky"
+  },
+  {
+   "label": "Size",
+   "value": "Glass"
   }
  ],
  "story": "A canned highball of Suntory Kakubin whisky and soda, sold at 7 percent. It carries the whisky's sweet, honeyed aroma and finishes dry and light, with a lively fizz.",
  "visits": [
   {
    "date": "2026-11-07",
-   "size": null,
+   "size": "Glass",
    "where": "魚光る | SAKANAHIKARU",
    "place": "sakanahikari",
    "note": null

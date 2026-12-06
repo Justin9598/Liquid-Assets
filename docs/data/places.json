@@ -687,10 +687,22 @@
   ],
   "socials": [],
   "address": "8 Stanley Street, Singapore 068727",
-  "drinkCount": 25,
+  "drinkCount": 27,
   "first": "2026-11-07",
-  "last": "2026-12-03",
+  "last": "2026-12-05",
   "visits": [
+   {
+    "id": "eiko-fuji-ryugin-kosho-2026",
+    "date": "2026-12-05"
+   },
+   {
+    "id": "fudoh-suisei-karakuchi",
+    "date": "2026-12-05"
+   },
+   {
+    "id": "niida-taruzake",
+    "date": "2026-12-05"
+   },
    {
     "id": "gangi-another-omachi",
     "date": "2026-12-03"

@@ -1,0 +1,54 @@
+{
+ "key": "nabedana",
+ "name": "Nabedana",
+ "native": "鍋店",
+ "location": "Kozaki, Chiba",
+ "region": "Chiba",
+ "country": "Japan",
+ "founded": 1689,
+ "master": null,
+ "website": "https://www.nabedana.co.jp/",
+ "brands": [
+  "Fudoh",
+  "Jinyu"
+ ],
+ "about": [
+  "Nabedana is a sake brewery in Chiba whose family began brewing in Narita, in front of the Naritasan temple, in the Edo period. Its official site dates brewing to 1689, and the family says its motto of never compromising has passed down through more than nineteen generations.",
+  "The company once ran four sites, including one in Kobe, and bought the Kozaki brewery in 1897. Wartime rice shortages forced it to close all but one, and it kept Kozaki, the largest, for its water and access to rice. The brewery stands in Kozaki, in Katori District.",
+  "Its main brands are Jinyu, a food friendly style, and Fudoh, launched in 2004 and named after a deity enshrined at Naritasan."
+ ],
+ "sources": [
+  "https://www.nabedana.co.jp/english.html",
+  "https://palateproject.co/pages/brewery/nabedana",
+  "https://visitchiba.jp/spot/nabedana-kozaki-sake-brewery",
+  "https://www.tippsysake.com/collections/nabedana"
+ ],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "fudoh-suisei-karakuchi",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "iinuma-honke",
+  "kankiku-meijo"
+ ],
+ "lat": 35.895,
+ "lon": 140.411,
+ "cid": "japan",
+ "prov": "chiba",
+ "provName": "Chiba",
+ "area": "kanto",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": true
+}

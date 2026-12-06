@@ -21,14 +21,14 @@
  "spec": [
   {
    "label": "Size",
-   "value": "90ml Pour"
+   "value": "Glass"
   }
  ],
  "story": "A flavoured craft sake from Haccoba in Fukushima, in the brewery's Zairai Sea release.",
  "visits": [
   {
    "date": "2026-11-05",
-   "size": "90ml Pour",
+   "size": "Glass",
    "where": "Omu Nomu",
    "place": "omu-nomu",
    "note": null

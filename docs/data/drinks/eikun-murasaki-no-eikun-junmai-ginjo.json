@@ -47,14 +47,14 @@
   },
   {
    "label": "Size",
-   "value": "60ml Tasting"
+   "value": "Taster"
   }
  ],
  "story": "A junmai ginjo from Eikun Shuzo in Shizuoka, brewed from Yamadanishiki milled to 55%. A distributor describes a refined ginjo aroma with a hint of sweetness, notes of apple and pear, a juicy grape-like palate and a clean, crisp finish. The ledger lists SMV +1 and acidity 1.8.",
  "visits": [
   {
    "date": "2026-11-07",
-   "size": "60ml Tasting",
+   "size": "Taster",
    "where": "Shu Kuu Izakaya",
    "place": "shukuu-izakaya",
    "note": null
@@ -71,5 +71,5 @@
  ],
  "moreFromProducer": [],
  "prev": "daishinshu-chokarakuchi-junmai-ginjo",
- "next": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto"
+ "next": "fudoh-suisei-karakuchi"
 }
