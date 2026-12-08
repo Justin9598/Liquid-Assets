@@ -246,6 +246,8 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
 
     if not check and not issues.errors:
         assets_mod.stamp(docs)                                  # Plan 06 section 7
+        for problem in assets_mod.verify_csp(docs):             # Plan 23 section 3
+            issues.error("E17", problem)
         og_mod.generate(docs, root / "build" / "fonts")   # Plan 06 section 8
 
     extras = {"counter": counter_report, "bottles": bottle_report}

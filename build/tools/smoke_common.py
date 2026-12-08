@@ -97,8 +97,9 @@ def go(page, hash_):
 
 def wait_for(page, js, timeout=15.0):
     """Wait for a condition inside the page (it is evaluated in the page, polling every animation frame)."""
-    return bool(page.eval("""(async (expr, ms) => { const t0 = performance.now();
-      while (performance.now() - t0 < ms) { if (eval(expr)) return true; await new Promise((r) => setTimeout(r, 20)); } return false; })(%s, %d)""" % (json.dumps(js), int(timeout * 1000)), await_promise=True))
+    # the condition is written into the source (not eval()ed in the page), because the page's Content-Security-Policy refuses eval (Plan 23)
+    return bool(page.eval("""(async (ms) => { const t0 = performance.now();
+      while (performance.now() - t0 < ms) { if (%s) return true; await new Promise((r) => setTimeout(r, 20)); } return false; })(%d)""" % (js, int(timeout * 1000)), await_promise=True))
 
 
 def load(page, base, route):
@@ -127,8 +128,9 @@ def vclick(page, sel):
 
 def wait_for(page, js, timeout=15.0):
     """Wait for a condition inside the page (it is evaluated in the page, polling every animation frame)."""
-    return bool(page.eval("""(async (expr, ms) => { const t0 = performance.now();
-      while (performance.now() - t0 < ms) { if (eval(expr)) return true; await new Promise((r) => setTimeout(r, 20)); } return false; })(%s, %d)""" % (json.dumps(js), int(timeout * 1000)), await_promise=True))
+    # the condition is written into the source (not eval()ed in the page), because the page's Content-Security-Policy refuses eval (Plan 23)
+    return bool(page.eval("""(async (ms) => { const t0 = performance.now();
+      while (performance.now() - t0 < ms) { if (%s) return true; await new Promise((r) => setTimeout(r, 20)); } return false; })(%d)""" % (js, int(timeout * 1000)), await_promise=True))
 
 
 def load(page, base, route):

@@ -161,7 +161,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
             return super().do_GET()
         raw = body.encode("utf-8")
         self.send_response(200)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Type", "text/html; charset=utf-8" if self.path.split("?", 1)[0].endswith((".html", "/")) else "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(raw)))
         self.end_headers()
         self.wfile.write(raw)
@@ -319,6 +319,8 @@ def run(docs, shots=None, quick=False):
         problems += check_story(b, docs)                                 # Plan 21: The Story card, with and without a write-up, and the search
         from smoke_specfit import check_specfit
         problems += check_specfit(b, base, docs, quick)                 # Plan 22: spec values and The Tab fit, no split words
+        from smoke_csp import check_csp, check_fallback, check_live_map
+        problems += check_csp(b, base, fbase, dbase, docs)              # Plan 23: no Content-Security-Policy violation on any page, in light and dark, and the quiz
         flagged, rows = spread(docs, ROOT)                               # Plan 20 section 4: how often each drink is recommended in 500 random runs
         problems += flagged
         print(f"quiz spread: {len(rows)} drinks recommended in 500 runs; the most often: " + ", ".join(f"{k} {v / 5:.1f}%" for k, v in rows[:3]))
@@ -349,6 +351,8 @@ def run(docs, shots=None, quick=False):
             if row["empty"] or not row["placedAll"]:
                 problems.append(f"bento with {row['n']} shelves leaves {row['empty']} empty cells ({row})")
         page.close()
+    problems += check_live_map(base, False, [])                         # Plan 23: the real map under the policy (software WebGL, needs the network)
+    problems += check_fallback(base)                                     # and the three ways it falls back to the SVG map
     if shots:
         real_map_shots(base, routes, shots)
     srv.shutdown()
