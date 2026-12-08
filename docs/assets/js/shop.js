@@ -6,7 +6,7 @@ import { getJSON } from './data.js';
 import { icon } from './icons.js';
 import { kindChip, linksOf, mapLinksOf, nativeLang, visitRange } from './places.js';
 import { crumbsHTML } from './shell.js';
-import { esc, fmtDate, plural, setTitle } from './util.js';
+import { esc, fmtDate, plural, safeUrl, setTitle } from './util.js';
 
 export async function mount(root, ctx) {
   const { ix, key } = ctx;
@@ -32,11 +32,11 @@ export async function mount(root, ctx) {
   const range = visitRange(p);
   const facts = [plural(p.drinkCount, 'drink'), range].filter(Boolean).join(', ');
 
-  const links = linksOf(p);
+  const links = linksOf(p).filter(([, , url]) => safeUrl(url));
   const linkRow = links.length
     ? `<p class="place-btns">${links.map(([ic, label, url]) => `<a class="btn btn--plain btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon(ic, 20)} ${esc(label)}<span class="sr-only"> (opens in a new tab)</span></a>`).join('')}</p>`
     : '';
-  const mapBtns = mapLinksOf(p).map((m) => `<a class="btn btn--plain btn--small" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${icon('map-pin', 20)} ${esc(m.label)}<span class="sr-only"> (opens in a new tab)</span></a>`).join(' ');
+  const mapBtns = mapLinksOf(p).filter((m) => safeUrl(m.url)).map((m) => `<a class="btn btn--plain btn--small" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${icon('map-pin', 20)} ${esc(m.label)}<span class="sr-only"> (opens in a new tab)</span></a>`).join(' ');
   const address = p.address || mapBtns ? `<p class="place-address">${p.address ? `<span>${esc(p.address)}</span>` : ''} ${mapBtns}</p>` : '';
 
   const head = `<header class="titleblock titleblock--shop">

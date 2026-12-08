@@ -1,7 +1,7 @@
 // Shared bits of the Shops pages (Plan 19 section 2): the kind labels, the visit range, the first sentence of a write-up, and the row of
 // icon links (website and socials). The data is data/places.json, built from content/places.json and the ledger's Bought From column.
 import { icon } from './icons.js';
-import { esc } from './util.js';
+import { esc, safeUrl } from './util.js';
 
 export const KINDS = ['shop', 'bar', 'event', 'brewery', 'online', 'travel retail'];
 export const KIND_ONE = { shop: 'Shop', bar: 'Bar', event: 'Event', brewery: 'Brewery', online: 'Online', 'travel retail': 'Travel retail' };
@@ -40,8 +40,8 @@ export const socialOf = (network) => SOCIAL[String(network || '').toLowerCase()]
 /** The place's links as [icon, label, url]: the website first, then each social. */
 export function linksOf(p) {
   const links = [];
-  if (p.website) links.push(['globe', 'Website', p.website]);
-  for (const s of p.socials || []) { const [ic, label] = socialOf(s.network); links.push([ic, label, s.url]); }
+  if (safeUrl(p.website)) links.push(['globe', 'Website', p.website]);
+  for (const s of p.socials || []) { const [ic, label] = socialOf(s.network); if (safeUrl(s.url)) links.push([ic, label, s.url]); }
   return links;
 }
 
@@ -53,4 +53,4 @@ export function iconLinksHTML(p) {
 }
 
 /** The "open in a map" buttons the build worked out for a place, Google Maps first, then Naver Map (no map is embedded). */
-export const mapLinksOf = (p) => p.mapLinks || [];
+export const mapLinksOf = (p) => (p.mapLinks || []).filter((m) => safeUrl(m.url));

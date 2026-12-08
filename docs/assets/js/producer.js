@@ -6,7 +6,7 @@ import { getJSON } from './data.js';
 import { icon } from './icons.js';
 import { mapMode, drawMakerMap } from './mapgl.js';
 import { crumbsHTML } from './shell.js';
-import { $, esc, plural, setTitle } from './util.js';
+import { $, esc, plural, safeUrl, setTitle } from './util.js';
 
 const isHangul = (s) => /[ᄀ-ᇿ㄰-㆏가-힯]/.test(s || '');
 
@@ -45,7 +45,7 @@ export async function mount(root, ctx) {
   add('Country', esc(p.country || ''));
   add('Founded', p.founded ? esc(p.founded) : '');
   add('Master brewer', esc(p.master || ''));
-  add('Website', p.website ? `<a href="${esc(p.website)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(p.website) || p.website)} ${icon('arrow-up-right', 14)}</a>` : '');
+  add('Website', safeUrl(p.website) ? `<a href="${esc(p.website)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(p.website) || p.website)} ${icon('arrow-up-right', 14)}</a>` : '');
   const brands = p.brands.length ? `<ul class="brand-tags" aria-label="Brands">${p.brands.map((b) => `<li class="tag">${esc(b)}</li>`).join('')}</ul>` : '';
 
   const head = `<header class="titleblock titleblock--maker cat-${esc(p.main || '')}">
@@ -94,7 +94,7 @@ export async function mount(root, ctx) {
 /** Each host once, in source order (the official site first), linking to its first URL. */
 function sourceLinks(urls) {
   const seen = new Map();
-  urls.forEach((u, i) => { const h = hostOf(u) || `source ${i + 1}`; if (!seen.has(h)) seen.set(h, u); });
+  urls.filter(safeUrl).forEach((u, i) => { const h = hostOf(u) || `source ${i + 1}`; if (!seen.has(h)) seen.set(h, u); });
   return [...seen].map(([h, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h)} ${icon('arrow-up-right', 12)}</a>`).join(', ');
 }
 

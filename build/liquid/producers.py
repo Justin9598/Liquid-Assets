@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 
 from . import taxonomy as T
-from .common import clean, norm_key, slugify, sort_key
+from .common import clean, is_web_url, norm_key, slugify, sort_key
 from .ledger import to_number
 
 GATED = ("native", "brands", "founded", "master", "website", "about", "sources", "related")
@@ -52,9 +52,17 @@ def check_about(name, paragraphs, issues, key=None):
 def check_sources(name, sources, issues):
     """W24 (Plan 09 D23): every Sources entry of an approved maker must be a web address (http or https)."""
     for s in sources or []:
-        if not str(s).strip().lower().startswith(("http://", "https://")):
+        if not is_web_url(str(s).strip()):
             issues.warn("W24", f"Sources of '{name}' has an entry that is not a web address: '{str(s).strip()[:60]}'",
                         sheet="Producers", drink=name)
+
+
+def check_website(name, website, issues):
+    """E16 (Plan 23 section 1): an approved maker's Website must be a full http:// or https:// address with a host."""
+    site = clean(website)
+    if site and not is_web_url(str(site)):
+        issues.error("E16", f"Website of '{name}' is not a full http:// or https:// address: '{str(site)[:60]}'",
+                     sheet="Producers", drink=name)
 
 
 def _paragraphs(text):
@@ -207,6 +215,7 @@ def build_producers(ledger, drinks, issues):
         if approved:
             check_about(name, page["about"], issues)
             check_sources(name, page["sources"], issues)
+            check_website(name, page["website"], issues)
         pages[key] = page
 
     # sort A-Z for stable output

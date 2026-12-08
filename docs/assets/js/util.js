@@ -82,3 +82,14 @@ export function stars(rating) {
   }
   return `<span class="stars" role="img" aria-label="Rated ${rating} out of 5">${out.join('')}</span>`;
 }
+
+/** Plan 23: an outside link from data is written only if it is a full http: or https: address. Anything else comes back as ''. */
+export function safeUrl(u) {
+  if (typeof u !== 'string') return '';
+  const s = u.trim();
+  if (!/^https?:\/\/[^/?#\s]/i.test(s) || s !== u || /\s/.test(s)) return '';
+  try {
+    const p = new URL(s);
+    return (p.protocol === 'https:' || p.protocol === 'http:') && p.hostname ? s : '';
+  } catch { return ''; }
+}

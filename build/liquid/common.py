@@ -3,8 +3,24 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from urllib.parse import urlparse
 
 _WS = re.compile(r"\s+")
+
+
+def is_web_url(url, *, https_only=False):
+    """True for a full web address: http:// or https:// (only https:// when `https_only`) with a host and no spaces (Plan 23 section 1).
+
+    The one check behind E11, E12 and E16, so a link the page script turns into an href is a web address and nothing else
+    (not javascript:, data:, ftp: or a bare host name)."""
+    if not isinstance(url, str) or not url.strip() or url != url.strip() or any(c.isspace() for c in url):
+        return False
+    try:
+        u = urlparse(url)
+        host = u.hostname
+    except ValueError:
+        return False
+    return u.scheme in (("https",) if https_only else ("http", "https")) and bool(host)
 
 
 def clean(value):

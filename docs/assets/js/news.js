@@ -7,7 +7,7 @@
 import { getJSON } from './data.js';
 import { icon } from './icons.js';
 import { crumbsHTML } from './shell.js';
-import { $, $$, announce, esc, fmtDate, setTitle } from './util.js';
+import { $, $$, announce, esc, fmtDate, safeUrl, setTitle } from './util.js';
 
 export const DISCLAIMER = 'Dates come from the organisers and can change. Check the event\'s own page before you go.';
 export const EMPTY = 'No upcoming items yet.';
@@ -32,7 +32,7 @@ export function visibleItems(items, today) {
   return { events, news };
 }
 
-const ext = (url, label, cls = 'btn btn--small btn--plain') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}<span class="sr-only"> (opens in a new tab)</span></a>`;
+const ext = (url, label, cls = 'btn btn--small btn--plain') => !safeUrl(url) ? '' : `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}<span class="sr-only"> (opens in a new tab)</span></a>`;
 
 /** The date block: the day in big numerals over the month in mono, with the end of a range under it. */
 export function dateBlock(e, today) {
@@ -62,7 +62,7 @@ export function eventHTML(e, today, level = 3) {
 
 function newsHTML(items, key) {
   const rows = items.map((n, i) => `<li class="nl-item"${i >= NEWS_SHOWN ? ' hidden data-more' : ''}>
-  <a class="nl-title" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}<span class="sr-only"> (opens in a new tab)</span></a>
+  ${safeUrl(n.url) ? `<a class="nl-title" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.title)}<span class="sr-only"> (opens in a new tab)</span></a>` : `<span class="nl-title">${esc(n.title)}</span>`}
   <span class="nl-meta">${esc(fmtDate(n.published))}${n.source ? `, ${esc(n.source)}` : ''}</span>
   ${n.summary ? `<span class="nl-sum">${esc(n.summary)}</span>` : ''}
 </li>`).join('');
@@ -71,7 +71,8 @@ function newsHTML(items, key) {
 }
 
 function horizonHTML(list) {
-  if (!list?.length) return '';
+  list = (list || []).filter((h) => safeUrl(h.url));
+  if (!list.length) return '';
   return `<aside class="box horizon" aria-label="On the horizon"><h3>On the horizon</h3><ul>${list.map((h) => `<li><a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">${esc(h.name)}<span class="sr-only"> (opens in a new tab)</span></a><span class="mono">Usually ${esc(h.month)}</span></li>`).join('')}</ul></aside>`;
 }
 

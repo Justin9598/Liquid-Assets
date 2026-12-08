@@ -20,9 +20,8 @@ from __future__ import annotations
 import datetime as dt
 import json
 from pathlib import Path
-from urllib.parse import urlparse
 
-from .common import clean
+from .common import clean, is_web_url
 
 TYPES = ("event", "festival", "tasting", "trade fair", "release", "news")
 REGIONS = ("singapore", "asia")
@@ -46,11 +45,7 @@ def _date(value):
 
 
 def _https(url) -> bool:
-    try:
-        u = urlparse(str(url))
-    except ValueError:
-        return False
-    return u.scheme == "https" and bool(u.netloc)
+    return is_web_url(url, https_only=True)                # the shared check (Plan 23 section 1)
 
 
 def empty() -> dict:

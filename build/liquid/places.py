@@ -18,7 +18,7 @@ import re
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
-from .common import clean, slugify, sort_key
+from .common import clean, is_web_url, slugify, sort_key
 
 KINDS = ["shop", "bar", "event", "brewery", "online", "travel retail"]
 NOT_PLACES = {"", "unknown", "gift"}
@@ -60,11 +60,7 @@ def load_places(content_dir, issues) -> list:
 
 
 def _is_https(url) -> bool:
-    try:
-        u = urlparse(str(url))
-    except ValueError:
-        return False
-    return u.scheme == "https" and bool(u.netloc)
+    return is_web_url(url, https_only=True)                # the shared check (Plan 23 section 1)
 
 
 def _text(value):
