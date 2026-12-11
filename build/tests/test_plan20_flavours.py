@@ -102,7 +102,7 @@ def test_the_real_file_covers_every_drink_and_the_site_publishes_only_the_number
 def test_batch_1_is_in_as_researched_and_its_basis_is_not_published():
     flav = json.loads((SHIP / "content" / "flavours.json").read_text(encoding="utf-8"))
     researched = {k: v for k, v in flav.items() if isinstance(v, dict) and v.get("source") == "researched"}
-    assert len(researched) == 216  # 214 after the final batch, plus the two Shu Kuu bottles of 2026-12-05
+    assert len(researched) == 218  # 214 after the final batch, plus the two Shu Kuu bottles (2026-12-05) and Kuromatsu Hakushika and Mio (2026-12-10)
     assert all(isinstance(v["basis"], str) and v["basis"].strip() for v in researched.values())          # every researched entry says where it came from
     published = {d["id"]: d for d in json.loads((SHIP / "docs" / "data" / "drinks.json").read_text(encoding="utf-8"))}
     for k, v in researched.items():

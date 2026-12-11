@@ -66,10 +66,10 @@ def check_shops(b, base, fbase, docs=None):
     d = page.eval("""({ kinds: [...document.querySelectorAll('#kind-row .tag')].map((a) => a.textContent), countries: [...document.querySelectorAll('#country-row .tag')].map((a) => a.textContent),
       links: document.querySelectorAll('.place .icon-link').length, bad: [...document.querySelectorAll('.place .icon-link')].filter((a) => !a.href.startsWith('https://') || a.target !== '_blank' || !a.rel.includes('noopener') || !a.getAttribute('aria-label')).length,
       intro: [...document.querySelectorAll('.place-intro')].map((e) => e.textContent) })""")
-    want = ["All35", "Shops1", "Bars2", "Events2", "Breweries1", "Online1", "Travel retail1"]
+    want = ["All36", "Shops1", "Bars2", "Events2", "Breweries1", "Online1", "Travel retail1"]
     if d["kinds"] != want:
         problems.append(f"shops fixture: kind chips {d['kinds']} (wanted {want})")
-    if d["countries"][:4] != ["All countries35", "Singapore5", "Taiwan2", "Japan1"]:
+    if d["countries"][:4] != ["All countries36", "Singapore5", "Taiwan2", "Japan1"]:
         problems.append(f"shops fixture: country chips {d['countries']}")
     if not d["links"] or d["bad"]:
         problems.append(f"shops fixture: icon links missing or unsafe ({d['links']} links, {d['bad']} bad)")

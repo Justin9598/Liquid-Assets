@@ -696,6 +696,23 @@
     "Chaos Natural Wine Bar"
    ],
    "status": "approved"
+  },
+  {
+   "key": "don-don-donki",
+   "name": "Don Don Donki",
+   "native": null,
+   "kind": "shop",
+   "city": "Singapore",
+   "country": "Singapore",
+   "blurb": "A Japanese discount-store chain with outlets across Singapore, selling groceries, household goods and a large range of Japanese sake and spirits. The Suntec City outlet opened in June 2021.",
+   "website": null,
+   "maps": null,
+   "socials": [],
+   "address": "3 Temasek Boulevard, Suntec City Mall, Tower 5, West Wing, #02-379-387, Singapore 038983",
+   "aliases": [
+    "Don Don Donki"
+   ],
+   "status": "approved"
   }
  ]
 }

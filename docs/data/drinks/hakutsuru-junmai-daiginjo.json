@@ -56,7 +56,15 @@
    "note": null
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/hakutsuru-junmai-daiginjo-1.webp",
+   "w": 839,
+   "h": 1200
+  }
+ ],
  "moreFromProducer": [
   "hakutsuru-awayuki-sparkling",
   "hakutsuru-junmaishu",

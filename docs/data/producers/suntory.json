@@ -26,16 +26,26 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 2,
+  "drinks": 4,
   "categories": 2,
   "favourites": 0,
-  "timesHad": 2
+  "timesHad": 4
  },
  "drinks": [
+  {
+   "id": "suntory-kakubin",
+   "category": "spirits",
+   "sub": "whisky"
+  },
   {
    "id": "suntory-kakubin-highball",
    "category": "cocktails",
    "sub": "highball"
+  },
+  {
+   "id": "suntory-sui-gin",
+   "category": "spirits",
+   "sub": "gin"
   },
   {
    "id": "suntory-world-whisky-ao",

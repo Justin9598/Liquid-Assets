@@ -1,0 +1,64 @@
+{
+ "id": "suntory-sui-gin",
+ "name": "Suntory Sui Gin",
+ "category": "spirits",
+ "sub": "gin",
+ "producer": {
+  "key": "suntory",
+  "name": "Suntory",
+  "native": "サントリー",
+  "location": "Osaka, Japan",
+  "founded": 1899,
+  "about": "Suntory began in 1899, when Shinjiro Torii opened Torii Shoten in Osaka and started making and selling wine. In 1907 the shop launched Akadama Port Wine, a sweet wine whose profits later paid for whisky. Work on the Yamazaki Distillery, which the company calls Japan's first malt whisky distillery, began in 1923, and its first whisky, Shirofuda, was launched in 1929.",
+  "url": "https://www.suntory.com/"
+ },
+ "abv": 40,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Type",
+   "value": "Gin"
+  },
+  {
+   "label": "Flavouring or botanicals",
+   "value": "Yuzu, green tea, ginger; eight classic gin botanicals"
+  },
+  {
+   "label": "ABV",
+   "value": 40,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "700ml Bottle"
+  }
+ ],
+ "story": "A Japanese gin from Suntory that adds yuzu, green tea and ginger to eight classic gin botanicals, bottled at 40 percent. Made to suit everyday food, it has a light, citrus-led character with green tea giving a gentle savoury edge.",
+ "visits": [
+  {
+   "date": "2026-12-10",
+   "size": "700ml Bottle",
+   "where": "Don Don Donki",
+   "place": "don-don-donki",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/suntory-sui-gin-1.webp",
+   "w": 883,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "suntory-kakubin",
+  "suntory-kakubin-highball",
+  "suntory-world-whisky-ao"
+ ],
+ "prev": "fijian-sea-snake-contemporary-gin",
+ "next": "the-botanist-islay-dry-gin"
+}

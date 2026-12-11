@@ -1,0 +1,64 @@
+{
+ "id": "kerohana-87-kimoto",
+ "name": "Kerohana 87 Kimoto",
+ "category": "sake",
+ "sub": "ungraded",
+ "producer": {
+  "key": "uchigasaki-shuzoten",
+  "name": "Uchigasaki Shuzoten",
+  "native": "内ケ崎酒造店",
+  "location": "Tomiya, Miyagi, Japan",
+  "founded": 1661,
+  "about": "Uchigasaki Shuzoten is a sake brewery in Tomiya, Miyagi, which Shun Gate's profile describes as the oldest in the prefecture and dates to 1661. Its main brand is Hoyo, about 80 percent of which is drunk in Miyagi and the rest exported.",
+  "url": null
+ },
+ "abv": 13,
+ "styles": [
+  "Kimoto"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Polishing ratio",
+   "value": 87,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Kura no Hana"
+  },
+  {
+   "label": "ABV",
+   "value": 13,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "720ml Bottle"
+  }
+ ],
+ "story": "A kimoto sake from Miyagi that mills its Kura no Hana rice only to 87 percent, leaving most of the grain in, and comes in at 13 percent alcohol. Uchigasaki Shuzoten in Tomiya made it as a joint project with Zao Shuzo, and the label shows a frog in a patterned robe against Hokusai-style waves.",
+ "visits": [
+  {
+   "date": "2026-12-10",
+   "size": "720ml Bottle",
+   "where": "Don Don Donki",
+   "place": "don-don-donki",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/kerohana-87-kimoto-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "kamikawa-taisetsu-tokachi-blue",
+ "next": "mimurosugi-dio-abita"
+}

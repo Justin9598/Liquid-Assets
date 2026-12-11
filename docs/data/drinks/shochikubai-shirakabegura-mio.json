@@ -1,0 +1,59 @@
+{
+ "id": "shochikubai-shirakabegura-mio",
+ "name": "Shochikubai Shirakabegura Mio",
+ "category": "sake",
+ "sub": "ungraded",
+ "producer": {
+  "key": "takara-shuzo",
+  "name": "Takara Shuzo",
+  "native": "宝酒造",
+  "location": "Fushimi, Kyoto, Japan",
+  "founded": 1842,
+  "about": "Takara Shuzo is a Kyoto company that traces its roots to 1842, when a merchant in the Fushimi district began distilling shochu. The company was incorporated in 1925 and is part of Takara Holdings.",
+  "url": null
+ },
+ "abv": 5,
+ "styles": [
+  "Sparkling"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "SMV",
+   "value": -70,
+   "viz": "smv"
+  },
+  {
+   "label": "ABV",
+   "value": 5,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "750ml Bottle"
+  }
+ ],
+ "story": "A low-strength sparkling sake from Takara Shuzo's Shirakabegura line, made from rice and rice koji and carbonated, at 5 percent alcohol. The back label describes a lively muscat-grape and fruit aroma, a gentle sweetness and a crisp finish, and a sake meter value of -70 puts it firmly on the sweet side.",
+ "visits": [
+  {
+   "date": "2026-12-10",
+   "size": "750ml Bottle",
+   "where": "Don Don Donki",
+   "place": "don-don-donki",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/shochikubai-shirakabegura-mio-1.webp",
+   "w": 844,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "noguchi-naohiko-natsu-no-namazake-2026",
+ "next": "suppin-rumiko-no-sake-muroka-nama-genshu-no-6"
+}

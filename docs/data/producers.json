@@ -1029,7 +1029,7 @@
    "Kuromatsu Hakushika",
    "Tatsuuma Honke"
   ],
-  "drinkCount": 2,
+  "drinkCount": 3,
   "favourites": 0,
   "hasStory": true,
   "lat": 34.729,
@@ -3796,6 +3796,31 @@
   "exact": true
  },
  {
+  "key": "suishin-yamane-honten",
+  "name": "Suishin Yamane Honten",
+  "native": "酔心山根本店",
+  "region": "Hiroshima",
+  "country": "Japan",
+  "location": "Mihara, Hiroshima",
+  "brands": [
+   "Suishin",
+   "酔心"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 34.392,
+  "lon": 132.44,
+  "cid": "japan",
+  "prov": "hiroshima",
+  "provName": "Hiroshima",
+  "area": "chugoku",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
+ },
+ {
   "key": "sumikawa-shuzojo",
   "name": "Sumikawa Shuzojo",
   "native": "澄川酒造場",
@@ -3833,7 +3858,7 @@
    "Yamazaki",
    "Suntory World Whisky Ao"
   ],
-  "drinkCount": 2,
+  "drinkCount": 4,
   "favourites": 0,
   "hasStory": true,
   "lat": 34.694,
@@ -4001,6 +4026,31 @@
   "reg": "East Asia",
   "main": "sake",
   "exact": true
+ },
+ {
+  "key": "takara-shuzo",
+  "name": "Takara Shuzo",
+  "native": "宝酒造",
+  "region": "Kyoto",
+  "country": "Japan",
+  "location": "Fushimi, Kyoto",
+  "brands": [
+   "Shochikubai",
+   "Shirakabegura Mio"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 35.033,
+  "lon": 135.75,
+  "cid": "japan",
+  "prov": "kyoto",
+  "provName": "Kyoto",
+  "area": "kansai",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
  },
  {
   "key": "takasago-shuzo",
@@ -4187,6 +4237,32 @@
   "reg": "East Asia",
   "main": "sake",
   "exact": true
+ },
+ {
+  "key": "uchigasaki-shuzoten",
+  "name": "Uchigasaki Shuzoten",
+  "native": "内ケ崎酒造店",
+  "region": "Miyagi",
+  "country": "Japan",
+  "location": "Tomiya, Miyagi",
+  "brands": [
+   "Hoyo",
+   "鳳陽",
+   "Kerohana 87"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 38.441,
+  "lon": 140.921,
+  "cid": "japan",
+  "prov": "miyagi",
+  "provName": "Miyagi",
+  "area": "tohoku",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
  },
  {
   "key": "vodco-pacific",

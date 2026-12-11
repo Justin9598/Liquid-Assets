@@ -1,0 +1,55 @@
+{
+ "key": "takara-shuzo",
+ "name": "Takara Shuzo",
+ "native": "宝酒造",
+ "location": "Fushimi, Kyoto",
+ "region": "Kyoto",
+ "country": "Japan",
+ "founded": 1842,
+ "master": null,
+ "website": null,
+ "brands": [
+  "Shochikubai",
+  "Shirakabegura Mio"
+ ],
+ "about": [
+  "Takara Shuzo is a Kyoto company that traces its roots to 1842, when a merchant in the Fushimi district began distilling shochu. The company was incorporated in 1925 and is part of Takara Holdings.",
+  "Its Shochikubai range includes the Shirakabegura line, brewed at Nada in Kobe, which makes the Mio sparkling sake. The Mio back label gives its address as Takenaka-cho, Fushimi-ku, Kyoto."
+ ],
+ "sources": [
+  "https://www.fundinguniverse.com/company-histories/takara-holdings-inc-history/",
+  "https://www.gltjp.com/en/directory/item/10359/",
+  "label on Mio (photo_10)"
+ ],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "shochikubai-shirakabegura-mio",
+   "category": "sake",
+   "sub": "ungraded"
+  }
+ ],
+ "moreFromRegion": [
+  "matsui-shuzo",
+  "fujioka-shuzo",
+  "gekkeikan",
+  "masuda-tokubee-shoten",
+  "mukai-shuzo"
+ ],
+ "lat": 35.033,
+ "lon": 135.75,
+ "cid": "japan",
+ "prov": "kyoto",
+ "provName": "Kyoto",
+ "area": "kansai",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

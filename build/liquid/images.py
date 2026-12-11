@@ -36,15 +36,18 @@ def plan_outputs(photo_map):
                 jobs.append({"out": f"img/labels/{did}.webp", "src": e["front"], "type": "label",
                              "crop": e["labelCrop"], "id": did})
             jobs.append({"out": f"img/thumbs/{did}.webp", "src": e["front"], "type": "thumb",
-                         "crop": e.get("thumbCrop"), "id": did})
+                         "crop": e.get("thumbCrop"), "pcrop": e.get("photoCrop"), "id": did})
         if e.get("front"):             # the front image only: back labels and other views are not published (Plan 10 section 7)
-            jobs.append({"out": f"img/web/{did}-1.webp", "src": e["front"], "type": "web", "crop": None, "id": did,
-                         "kind": "front", "n": 1})
+            jobs.append({"out": f"img/web/{did}-1.webp", "src": e["front"], "type": "web", "crop": None, "pcrop": e.get("photoCrop"),
+                         "id": did, "kind": "front", "n": 1})
     return jobs
 
 
 def _job_hash(job, src_hash):
-    payload = json.dumps([SETTINGS_VERSION, src_hash, job["type"], job["crop"]], sort_keys=True)
+    parts = [SETTINGS_VERSION, src_hash, job["type"], job["crop"]]
+    if job.get("pcrop"):
+        parts.append(job["pcrop"])             # only when set, so every other image keeps its hash
+    payload = json.dumps(parts, sort_keys=True)
     return hashlib.sha1(payload.encode()).hexdigest()
 
 
@@ -60,6 +63,13 @@ def _crop_frac(im, crop):
     box = (round(x * w), round(y * h), round((x + cw) * w), round((y + ch) * h))
     box = (max(0, box[0]), max(0, box[1]), min(w, max(box[2], box[0] + 1)), min(h, max(box[3], box[1] + 1)))
     return im.crop(box)
+
+
+def _intersect(a, b):
+    """The overlap of two [x, y, w, h] fraction boxes (a is returned whole when they do not overlap)."""
+    x0, y0 = max(a[0], b[0]), max(a[1], b[1])
+    x1, y1 = min(a[0] + a[2], b[0] + b[2]), min(a[1] + a[3], b[1] + b[3])
+    return [x0, y0, x1 - x0, y1 - y0] if x1 > x0 and y1 > y0 else list(a)
 
 
 def _centered_34(im):
@@ -81,13 +91,19 @@ def render(im: Image.Image, job):
         if c.width > LABEL_WIDTH:
             c = c.resize((LABEL_WIDTH, max(1, round(c.height * LABEL_WIDTH / c.width))), Image.LANCZOS)
         return c, LABEL_QUALITY
+    pcrop = job.get("pcrop")                     # a hand-set crop that keeps a shop price tag out of the published copy (web and thumb)
     if t == "thumb":
-        c = _crop_frac(im, job["crop"]) if job["crop"] else im
+        box = job["crop"]
+        if pcrop:
+            box = _intersect(box, pcrop) if box else pcrop
+        c = _crop_frac(im, box) if box else im
         c = _centered_34(c)
         if c.width > THUMB_W:
             c = c.resize((THUMB_W, THUMB_H), Image.LANCZOS)
         return c, THUMB_QUALITY
     # web
+    if pcrop:
+        im = _crop_frac(im, pcrop)
     longest = max(im.size)
     c = im
     if longest > WEB_EDGE:

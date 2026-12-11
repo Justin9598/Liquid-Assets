@@ -1,0 +1,53 @@
+{
+ "key": "suishin-yamane-honten",
+ "name": "Suishin Yamane Honten",
+ "native": "酔心山根本店",
+ "location": "Mihara, Hiroshima",
+ "region": "Hiroshima",
+ "country": "Japan",
+ "founded": 1860,
+ "master": null,
+ "website": null,
+ "brands": [
+  "Suishin",
+  "酔心"
+ ],
+ "about": [
+  "Suishin Yamane Honten is a sake brewery in Mihara, Hiroshima, at 1-5-58 Higashimachi. Third-party sources give 1860 as its founding year and say the Suishin name came from merging more than twenty local sakes in the mid-Meiji era.",
+  "Its Sui-Shin Inaho is a 60 percent junmai ginjo at 15 percent alcohol."
+ ],
+ "sources": [
+  "https://www.sakenomy.jp/en/brewery/K01N034040",
+  "https://lastminutejapan.com/articles/tasting_suishinyamanehonten",
+  "label on Suishin Inaho (photo_1)"
+ ],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "suishin-inaho-junmai-ginjo",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "imada-shuzo",
+  "enoki-shuzo",
+  "kirei-shuzo"
+ ],
+ "lat": 34.392,
+ "lon": 132.44,
+ "cid": "japan",
+ "prov": "hiroshima",
+ "provName": "Hiroshima",
+ "area": "chugoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

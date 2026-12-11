@@ -2601,5 +2601,112 @@
   "labelStatus": "ok",
   "cropBy": "shipper",
   "cropCheck": "unsure"
+ },
+ "kerohana-87-kimoto": {
+  "labelCrop": [
+   0.275,
+   0.485,
+   0.54,
+   0.465
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "suishin-inaho-junmai-ginjo": {
+  "labelCrop": [
+   0.28,
+   0.49,
+   0.43,
+   0.395
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "kuromatsu-hakushika-junmai-taruzake": {
+  "labelCrop": [
+   0.28,
+   0.57,
+   0.49,
+   0.29
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed",
+  "photoCrop": [
+   0,
+   0.245,
+   1,
+   0.755
+  ]
+ },
+ "hakutsuru-junmai-daiginjo": {
+  "labelCrop": [
+   0.29,
+   0.438,
+   0.485,
+   0.485
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed",
+  "photoCrop": [
+   0,
+   0.195,
+   1,
+   0.805
+  ]
+ },
+ "shochikubai-shirakabegura-mio": {
+  "labelCrop": [
+   0.29,
+   0.505,
+   0.44,
+   0.4
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed",
+  "photoCrop": [
+   0,
+   0.2,
+   1,
+   0.8
+  ]
+ },
+ "suntory-sui-gin": {
+  "labelCrop": [
+   0.31,
+   0.447,
+   0.44,
+   0.285
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed",
+  "photoCrop": [
+   0,
+   0.235,
+   1,
+   0.765
+  ]
+ },
+ "suntory-kakubin": {
+  "labelCrop": [
+   0.365,
+   0.46,
+   0.37,
+   0.35
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "unsure",
+  "photoCrop": [
+   0,
+   0,
+   0.805,
+   1
+  ]
  }
 }

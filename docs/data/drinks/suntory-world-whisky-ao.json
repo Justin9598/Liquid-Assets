@@ -59,8 +59,10 @@
   }
  ],
  "moreFromProducer": [
-  "suntory-kakubin-highball"
+  "suntory-kakubin",
+  "suntory-kakubin-highball",
+  "suntory-sui-gin"
  ],
- "prev": "kavalan-distillery-reserve-peated-single-cask-strength",
+ "prev": "suntory-kakubin",
  "next": "woodford-reserve-distillers-select"
 }

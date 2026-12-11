@@ -1,0 +1,67 @@
+{
+ "key": "uchigasaki-shuzoten",
+ "name": "Uchigasaki Shuzoten",
+ "native": "内ケ崎酒造店",
+ "location": "Tomiya, Miyagi",
+ "region": "Miyagi",
+ "country": "Japan",
+ "founded": 1661,
+ "master": null,
+ "website": null,
+ "brands": [
+  "Hoyo",
+  "鳳陽",
+  "Kerohana 87"
+ ],
+ "about": [
+  "Uchigasaki Shuzoten is a sake brewery in Tomiya, Miyagi, which Shun Gate's profile describes as the oldest in the prefecture and dates to 1661. Its main brand is Hoyo, about 80 percent of which is drunk in Miyagi and the rest exported.",
+  "It brews from October to March, prefers Miyagi rice such as Kura no Hana, and uses very soft water. Kerohana 87 is a joint project with Zao Shuzo."
+ ],
+ "sources": [
+  "https://shun-gate.com/en/?p=17945",
+  "label on Kerohana 87 (WhatsApp .48)"
+ ],
+ "related": [
+  {
+   "key": "zao-shuzo",
+   "name": "Zao Shuzo",
+   "relationship": "joint release Kerohana 87"
+  }
+ ],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "kerohana-87-kimoto",
+   "category": "sake",
+   "sub": "ungraded"
+  }
+ ],
+ "moreFromRegion": [
+  "date-seven",
+  "onuma-shuzoten",
+  "sendai-station-brewery-fermenteria",
+  "akiu-heart-rock-sake",
+  "hagino-shuzo",
+  "hirako-shuzo",
+  "zao-shuzo",
+  "kanbai-shuzo",
+  "kawakei-shoten",
+  "niizawa-brewery",
+  "yamawa-shuzoten"
+ ],
+ "lat": 38.441,
+ "lon": 140.921,
+ "cid": "japan",
+ "prov": "miyagi",
+ "provName": "Miyagi",
+ "area": "tohoku",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

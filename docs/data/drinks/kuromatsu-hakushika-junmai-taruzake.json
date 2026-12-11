@@ -1,0 +1,76 @@
+{
+ "id": "kuromatsu-hakushika-junmai-taruzake",
+ "name": "Kuromatsu Hakushika Junmai Taruzake",
+ "category": "sake",
+ "sub": "junmai",
+ "producer": {
+  "key": "hakushika",
+  "name": "Hakushika",
+  "native": "辰馬本家酒造",
+  "location": "Nishinomiya, Hyogo, Japan",
+  "founded": 1662,
+  "about": "Tatsuuma Honke Brewing makes Hakushika in Nishinomiya, in the Nada sake region of Hyogo. By the company's account, the first head, Kichizaemon, dug a well on his grounds in 1662 and began brewing with its clear water, making sake casks as a sideline. The name comes from a Chinese tale of a white deer that lived a thousand years.",
+  "url": "https://www.hakushika.co.jp/"
+ },
+ "abv": 13.5,
+ "styles": [
+  "Taruzake"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 70,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "SMV",
+   "value": 3,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.3
+  },
+  {
+   "label": "ABV",
+   "value": 13.5,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "300ml Bottle"
+  }
+ ],
+ "story": "A junmai sake rested in wooden casks, which gives it a distinct cedar aroma. Brewed by Tatsuuma Honke in Nishinomiya, Hyogo, from rice milled to 70 percent, at about 13.5 percent alcohol, with a slightly dry profile and an acidity of 1.3.",
+ "visits": [
+  {
+   "date": "2026-12-10",
+   "size": "300ml Bottle",
+   "where": "Don Don Donki",
+   "place": "don-don-donki",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/kuromatsu-hakushika-junmai-taruzake-1.webp",
+   "w": 895,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "hakushika-nada-jikomi-karakuchi",
+  "hakushika-namachozou"
+ ],
+ "prev": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
+ "next": "kyo-no-haru-houryou-karakuchi-junmai"
+}

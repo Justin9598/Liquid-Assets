@@ -1,0 +1,68 @@
+{
+ "id": "suntory-kakubin",
+ "name": "Suntory Kakubin",
+ "category": "spirits",
+ "sub": "whisky",
+ "producer": {
+  "key": "suntory",
+  "name": "Suntory",
+  "native": "サントリー",
+  "location": "Osaka, Japan",
+  "founded": 1899,
+  "about": "Suntory began in 1899, when Shinjiro Torii opened Torii Shoten in Osaka and started making and selling wine. In 1907 the shop launched Akadama Port Wine, a sweet wine whose profits later paid for whisky. Work on the Yamazaki Distillery, which the company calls Japan's first malt whisky distillery, began in 1923, and its first whisky, Shirofuda, was launched in 1929.",
+  "url": "https://www.suntory.com/"
+ },
+ "abv": 40,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Bottler",
+   "value": "Distillery bottling"
+  },
+  {
+   "label": "Single cask or blend",
+   "value": "Blended"
+  },
+  {
+   "label": "Cask strength",
+   "value": "No"
+  },
+  {
+   "label": "ABV",
+   "value": 40,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "700ml Bottle"
+  }
+ ],
+ "story": "Suntory's square-bottled blended Japanese whisky, on sale since 1937, with a yellow label and a faceted bottle. It blends malt and grain whiskies at 40 percent, in a light, smooth house style.",
+ "visits": [
+  {
+   "date": "2026-12-10",
+   "size": "700ml Bottle",
+   "where": "Don Don Donki",
+   "place": "don-don-donki",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/suntory-kakubin-1.webp",
+   "w": 544,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "suntory-kakubin-highball",
+  "suntory-sui-gin",
+  "suntory-world-whisky-ao"
+ ],
+ "prev": "kavalan-distillery-reserve-peated-single-cask-strength",
+ "next": "suntory-world-whisky-ao"
+}

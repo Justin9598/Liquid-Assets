@@ -1452,6 +1452,54 @@
   ]
  },
  {
+  "key": "don-don-donki",
+  "name": "Don Don Donki",
+  "status": "approved",
+  "kind": "shop",
+  "native": null,
+  "city": "Singapore",
+  "country": "Singapore",
+  "blurb": "A Japanese discount-store chain with outlets across Singapore, selling groceries, household goods and a large range of Japanese sake and spirits. The Suntec City outlet opened in June 2021.",
+  "website": null,
+  "mapLinks": [
+   {
+    "label": "Open in Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Don%20Don%20Donki%203%20Temasek%20Boulevard%2C%20Suntec%20City%20Mall%2C%20Tower%205%2C%20West%20Wing%2C%20%2302-379-387%2C%20Singapore%20038983"
+   }
+  ],
+  "socials": [],
+  "address": "3 Temasek Boulevard, Suntec City Mall, Tower 5, West Wing, #02-379-387, Singapore 038983",
+  "drinkCount": 6,
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "visits": [
+   {
+    "id": "kerohana-87-kimoto",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "kuromatsu-hakushika-junmai-taruzake",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "shochikubai-shirakabegura-mio",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "suishin-inaho-junmai-ginjo",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "suntory-kakubin",
+    "date": "2026-12-10"
+   },
+   {
+    "id": "suntory-sui-gin",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ {
   "key": "mangwoo-makgeolli-bistro",
   "name": "Mangwoo Makgeolli Bistro",
   "status": "approved",

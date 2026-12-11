@@ -63,7 +63,7 @@ def _valid_crop(value):
 def build_photo_map(drinks, photo_files, manual, issues):
     """Returns (photo_map, unmatched, suggestions).
 
-    photo_map: drink id -> {"front": file|None, "others": [{"file", "kind"}], "labelCrop", "thumbCrop", "source"}
+    photo_map: drink id -> {"front": file|None, "others": [{"file", "kind"}], "labelCrop", "thumbCrop", "photoCrop", "source"}
     """
     drink_by_id = {d["id"]: d for d in drinks}
     files = set(photo_files)
@@ -79,7 +79,7 @@ def build_photo_map(drinks, photo_files, manual, issues):
         if not isinstance(entry, dict):
             issues.error("E04", f"photo-map entry '{did}' must be an object")
             continue
-        out = {"front": None, "others": [], "labelCrop": None, "thumbCrop": None, "source": "manual",
+        out = {"front": None, "others": [], "labelCrop": None, "thumbCrop": None, "photoCrop": None, "source": "manual",
                "labelStatus": None, "labelSkip": None, "cropBy": None, "cropCheck": None,
                "_fill_front": "front" not in entry, "_fill_others": "others" not in entry}
         front = entry.get("front")
@@ -99,7 +99,7 @@ def build_photo_map(drinks, photo_files, manual, issues):
                 continue
             out["others"].append({"file": f, "kind": kind})
             used.add(f)
-        for crop_key in ("labelCrop", "thumbCrop"):
+        for crop_key in ("labelCrop", "thumbCrop", "photoCrop"):
             if crop_key in entry and entry[crop_key] is not None:
                 if _valid_crop(entry[crop_key]):
                     out[crop_key] = [float(x) for x in entry[crop_key]]
@@ -167,7 +167,7 @@ def build_photo_map(drinks, photo_files, manual, issues):
         used.add(name)
     for did, slot in auto.items():
         result[did] = {"front": slot["front"], "others": slot["others"], "labelCrop": None, "labelStatus": None, "labelSkip": None,
-                       "cropBy": None, "cropCheck": None, "thumbCrop": None, "source": "exact"}
+                       "cropBy": None, "cropCheck": None, "thumbCrop": None, "photoCrop": None, "source": "exact"}
 
     for entry in result.values():
         entry.pop("_fill_front", None)

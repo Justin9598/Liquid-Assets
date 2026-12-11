@@ -103,9 +103,9 @@ def test_the_pipeline_without_a_places_file_warns_and_publishes_an_empty_list(tm
 
 def test_the_real_places_file_matches_the_ledger_and_the_approved_research():
     places = json.loads((SHIP / "content" / "places.json").read_text(encoding="utf-8"))["places"]
-    assert len(places) == 35 and len({p["key"] for p in places}) == 35
+    assert len(places) == 36 and len({p["key"] for p in places}) == 36
     aliases = [a for p in places for a in p["aliases"]]
-    assert len(aliases) == 35 and "Unknown" not in aliases and "Gift" not in aliases
+    assert len(aliases) == 36 and "Unknown" not in aliases and "Gift" not in aliases
     assert not [p for p in places if p["status"] == "draft"]                                  # every place now shows more than its ledger facts
     listed = {p["name"] for p in places if p["status"] == "listed"}
     assert listed == {"Space Box", "魚光る | SAKANAHIKARU"}, listed                  # no write-up was researched for these: links only (Sake Hub was approved on 2026-12-05)

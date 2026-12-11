@@ -1,0 +1,62 @@
+{
+ "id": "suishin-inaho-junmai-ginjo",
+ "name": "Suishin Inaho Junmai Ginjo",
+ "category": "sake",
+ "sub": "junmai-ginjo",
+ "producer": {
+  "key": "suishin-yamane-honten",
+  "name": "Suishin Yamane Honten",
+  "native": "酔心山根本店",
+  "location": "Mihara, Hiroshima, Japan",
+  "founded": 1860,
+  "about": "Suishin Yamane Honten is a sake brewery in Mihara, Hiroshima, at 1-5-58 Higashimachi. Third-party sources give 1860 as its founding year and say the Suishin name came from merging more than twenty local sakes in the mid-Meiji era.",
+  "url": null
+ },
+ "abv": 15,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Ginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "720ml Bottle"
+  }
+ ],
+ "story": "A junmai ginjo from Mihara in Hiroshima, milled to 60 percent and bottled at 15 percent alcohol. Its back-label chart places it on the rich and dry side, and a neck label cites a first-place special prize at the 2020 autumn national liquor competition.",
+ "visits": [
+  {
+   "date": "2026-12-10",
+   "size": "720ml Bottle",
+   "where": "Don Don Donki",
+   "place": "don-don-donki",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/suishin-inaho-junmai-ginjo-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "suigyoku-junmai-ginjo-muroka-nama-genshu",
+ "next": "taiheikai-junmai-ginjo-bin-gakoi"
+}
