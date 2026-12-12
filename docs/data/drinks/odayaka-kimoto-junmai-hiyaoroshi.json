@@ -1,0 +1,79 @@
+{
+ "id": "odayaka-kimoto-junmai-hiyaoroshi",
+ "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+ "category": "sake",
+ "sub": "junmai",
+ "producer": {
+  "key": "niida-honke",
+  "name": "Niida Honke",
+  "native": "仁井田本家",
+  "location": "Koriyama, Fukushima, Japan",
+  "founded": 1711,
+  "about": "Niida Honke has brewed in Tamuramachi, on the edge of Koriyama in Fukushima, since 1711. The family that runs it is now in its eighteenth generation.",
+  "url": "https://1711.jp/"
+ },
+ "abv": 15,
+ "styles": [
+  "Kimoto"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Naturally grown rice (variety not given)"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "1.8L Bottle"
+  }
+ ],
+ "story": "Autumn hiyaoroshi from Niida Honke in Fukushima, a kimoto junmai made with naturally grown rice milled to 60 percent. Hiyaoroshi sake is pasteurised once in spring, rested through summer and released in autumn. It is 15 percent alcohol, and Odayaka means gentle.",
+ "visits": [
+  {
+   "date": "2026-12-12",
+   "size": "1.8L Bottle",
+   "where": "Mirai Sake Hall",
+   "place": "mirai-sake-hall",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/odayaka-kimoto-junmai-hiyaoroshi-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "kaoruyama",
+  "natsu-odayaka",
+  "niida-shizenshu-kimoto-junmai-ginjo",
+  "niida-shizenshu-melon-333",
+  "niida-taruzake",
+  "odayaka-30th",
+  "odayaka-junmai-ginjo",
+  "odayaka-junmai-ginjo-usunigori-nama",
+  "odayaka-kimoto-junmai-daiginjo",
+  "odayaka-sparkling"
+ ],
+ "prev": "noguchi-naohiko-sake-institute",
+ "next": "odayaka-sparkling"
+}

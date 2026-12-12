@@ -89,8 +89,14 @@
  },
  "sugata-junmai-daiginjo-yamadanishiki-40": {
   "front": "Sugata MNG JDG Yamadanishiki.jpg",
-  "labelStatus": "skip",
-  "labelSkip": "printed gold lettering on dark glass, hand in the way"
+  "labelStatus": "ok",
+  "labelCrop": [
+   0.2773,
+   0.5642,
+   0.4344,
+   0.29
+  ],
+  "cropBy": "owner"
  },
  "taka-sparkling": {
   "front": "Taka Sparkling.jpg",
@@ -366,9 +372,14 @@
  },
  "umifudo-sea-food": {
   "front": "Fukucho Seafood Junmai Genshu (second photo).jpg",
-  "labelStatus": "skip",
-  "labelSkip": "no usable label (owner)",
-  "cropBy": "owner"
+  "labelStatus": "ok",
+  "cropBy": "owner",
+  "labelCrop": [
+   0.203,
+   0.5739,
+   0.4803,
+   0.3959
+  ]
  },
  "gekkeikan-argo": {
   "labelCrop": [
@@ -786,8 +797,14 @@
   "cropBy": "owner"
  },
  "kikunotsukasa-winter": {
-  "labelStatus": "skip",
-  "labelSkip": "printed on clear glass, hand in the way"
+  "labelStatus": "ok",
+  "labelCrop": [
+   0.2583,
+   0.4965,
+   0.5229,
+   0.4084
+  ],
+  "cropBy": "owner"
  },
  "kinoene-junmai-umakara-migaki-hachiwari": {
   "labelCrop": [
@@ -2594,13 +2611,12 @@
  "niida-taruzake": {
   "labelCrop": [
    0.33,
-   0.63,
-   0.4,
-   0.31
+   0.5597,
+   0.4038,
+   0.3803
   ],
   "labelStatus": "ok",
-  "cropBy": "shipper",
-  "cropCheck": "unsure"
+  "cropBy": "owner"
  },
  "kerohana-87-kimoto": {
   "labelCrop": [
@@ -2695,18 +2711,105 @@
  "suntory-kakubin": {
   "labelCrop": [
    0.365,
-   0.46,
-   0.37,
-   0.35
+   0.436,
+   0.3941,
+   0.374
   ],
   "labelStatus": "ok",
-  "cropBy": "shipper",
-  "cropCheck": "unsure",
+  "cropBy": "owner",
   "photoCrop": [
    0,
    0,
    0.805,
    1
   ]
+ },
+ "niida-shizenshu-kimoto-junmai-ginjo": {
+  "labelCrop": [
+   0.41,
+   0.405,
+   0.24,
+   0.46
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "sugata-yamadanishiki": {
+  "labelCrop": [
+   0.21,
+   0.29,
+   0.61,
+   0.64
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "koueigiku-harujion": {
+  "labelCrop": [
+   0.2,
+   0.39,
+   0.63,
+   0.43
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "odayaka-kimoto-junmai-hiyaoroshi": {
+  "labelCrop": [
+   0.22,
+   0.61,
+   0.5,
+   0.38
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "konishi-ginjo-hiyashibori": {
+  "labelCrop": [
+   0.29,
+   0.525,
+   0.6,
+   0.35
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "fukuju-daiginjo-fune-shibori-shizukuzake": {
+  "labelCrop": [
+   0.17,
+   0.425,
+   0.62,
+   0.45
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "junsei-jg": {
+  "labelCrop": [
+   0.2,
+   0.465,
+   0.62,
+   0.52
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "sakebous-hojicha-liqueur": {
+  "labelCrop": [
+   0.23,
+   0.365,
+   0.52,
+   0.54
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
  }
 }

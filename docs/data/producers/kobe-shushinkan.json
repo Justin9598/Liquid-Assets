@@ -1,0 +1,56 @@
+{
+ "key": "kobe-shushinkan",
+ "name": "Kobe Shushinkan",
+ "native": "神戸酒心館",
+ "location": "Mikage, Nada, Kobe, Hyogo",
+ "region": "Hyogo",
+ "country": "Japan",
+ "founded": 1751,
+ "master": null,
+ "website": null,
+ "brands": [
+  "Fukuju"
+ ],
+ "about": [
+  "Kobe Shushinkan makes Fukuju sake in Mikage, one of the five Nada-Gogo districts of Kobe, and traces its history to 1751. It was formed after the 1995 Hanshin earthquake by the merger of Fukuju Sake Brewery and Toyosawa Sake Brewery. Its junmai ginjo Fukuju won the top gold prize at the International Sake Challenge 2017."
+ ],
+ "sources": [
+  "https://www.feel-kobe.jp/en/attractions/detail_1075.html",
+  "https://livejapan.com/en/in-kansai/in-pref-hyogo/in-kobe_sannomiya_kitano/article-a2001002/"
+ ],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+   "category": "sake",
+   "sub": "daiginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "fukunishiki",
+  "hakutsuru-shuzo",
+  "hakushika",
+  "kiku-masamune-shuzo",
+  "eigashima-shuzo",
+  "konishi-shuzo",
+  "nihonsakari",
+  "shimomura-shuzoten",
+  "tajime-shuzo"
+ ],
+ "lat": 34.68,
+ "lon": 135.17,
+ "cid": "japan",
+ "prov": "hyogo",
+ "provName": "Hyogo",
+ "area": "kansai",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

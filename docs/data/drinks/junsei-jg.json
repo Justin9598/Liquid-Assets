@@ -52,9 +52,24 @@
    "where": "Mirai Sake Hall",
    "place": "mirai-sake-hall",
    "note": null
+  },
+  {
+   "date": "2026-12-12",
+   "size": "720ml Bottle",
+   "where": "Mirai Sake Hall",
+   "place": "mirai-sake-hall",
+   "note": null
   }
  ],
- "photos": [],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/junsei-jg-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
  "moreFromProducer": [
   "aiyama-galaxy-kimoto-junmai-ginjo-origar",
   "fukunishiki-low-alcohol-junmai",

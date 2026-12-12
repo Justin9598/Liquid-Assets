@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T15:46:13Z",
+ "generated": "2026-12-12T15:40:33Z",
  "categories": [
   {
    "key": "sake",
    "name": "Sake",
    "vessel": "sake",
-   "drinkCount": 289,
+   "drinkCount": 295,
    "subcategories": [
     {
      "key": "junmai-daiginjo",
@@ -47,6 +47,7 @@
       "img/labels/oze-no-yukidoke-junmai-daiginjo-halloween.webp",
       "img/labels/ryujin-dragon-god-junmai-daiginjo-namazume.webp",
       "img/labels/sokuu-junmai-daiginjo-yamadanishiki.webp",
+      "img/labels/sugata-junmai-daiginjo-yamadanishiki-40.webp",
       "img/labels/sugata-flying.webp",
       "img/labels/suigei-junmai-daiginjo-joh.webp",
       "img/labels/tatenokawa-malolac-junmai-daiginjo.webp",
@@ -56,6 +57,12 @@
       "img/labels/zao-junmai-daiginjo-k-omachi.webp"
      ],
      "drinks": [
+      {
+       "id": "kudoki-jozu-juicy-karakuchi-kai",
+       "name": "Kudoki Jozu Juicy Karakuchi Kai Junmai Daiginjo Namazume",
+       "shell": "sake-black",
+       "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp"
+      },
       {
        "id": "eiko-fuji-ryugin-kosho-2026",
        "name": "Eiko Fuji Junmai Daiginjo Muroka Nama Genshu Ryugin Kosho 2026",
@@ -192,7 +199,7 @@
        "id": "sugata-junmai-daiginjo-yamadanishiki-40",
        "name": "Sugata Junmai Daiginjo Muroka Nama Genshu Yamadanishiki",
        "shell": "sake-black",
-       "label": null
+       "label": "img/labels/sugata-junmai-daiginjo-yamadanishiki-40.webp"
       },
       {
        "id": "sokuu-junmai-daiginjo-yamadanishiki",
@@ -247,12 +254,6 @@
        "name": "Mansakunohana Junmai Daiginjo Nama Genshu Kame Label",
        "shell": "sake-green",
        "label": "img/labels/mansakunohana-junmai-daiginjo-nama-genshu-kame.webp"
-      },
-      {
-       "id": "kudoki-jozu-juicy-karakuchi-kai",
-       "name": "Kudoki Jozu Juicy Karakuchi Kai Junmai Daiginjo Namazume",
-       "shell": "sake-black",
-       "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp"
       },
       {
        "id": "kubota-junmai-daiginjo",
@@ -416,7 +417,7 @@
      "key": "junmai-ginjo",
      "name": "Junmai Ginjo",
      "native": "純米吟醸",
-     "drinkCount": 86,
+     "drinkCount": 88,
      "labels": [
       "img/labels/aramasa-colors-cosmos.webp",
       "img/labels/ariiso-akebono-flat.webp",
@@ -432,6 +433,7 @@
       "img/labels/hikomago-hikozon-junmai-ginjo-funakuchishu-nam.webp",
       "img/labels/hitakami-aquarium-in-winter.webp",
       "img/labels/izumibashi-shiboritate.webp",
+      "img/labels/junsei-jg.webp",
       "img/labels/kagura-nojoho-junmai-ginjo.webp",
       "img/labels/kagura-sparkling.webp",
       "img/labels/kameizumi-junmai-ginjo-nama-genshu-cel-24.webp",
@@ -455,6 +457,7 @@
       "img/labels/nabeshima-junmai-ginjo-gohyakumangoku.webp",
       "img/labels/nanbubijin-junmaiginjo-princess-michiko.webp",
       "img/labels/natsu-odayaka.webp",
+      "img/labels/niida-shizenshu-kimoto-junmai-ginjo.webp",
       "img/labels/niida-shizenshu-melon-333.webp",
       "img/labels/obuse-jamais-deux-sans-toi.webp",
       "img/labels/obuse-numero-six.webp",
@@ -473,6 +476,7 @@
       "img/labels/sugata-hitogokochi.webp",
       "img/labels/sugata-kitashizuku.webp",
       "img/labels/sugata-omachi.webp",
+      "img/labels/sugata-yamadanishiki.webp",
       "img/labels/sugata-yumesasara.webp",
       "img/labels/suishin-inaho-junmai-ginjo.webp",
       "img/labels/taiheikai-junmai-ginjo-bin-gakoi.webp",
@@ -496,6 +500,24 @@
       "img/labels/zaruso-hourai-junmai-ginjo-oringo-kudasai.webp"
      ],
      "drinks": [
+      {
+       "id": "sugata-yamadanishiki",
+       "name": "Sugata Junmai Ginjo Muroka Nama Genshu Yamadanishiki",
+       "shell": "sake-green",
+       "label": "img/labels/sugata-yamadanishiki.webp"
+      },
+      {
+       "id": "niida-shizenshu-kimoto-junmai-ginjo",
+       "name": "Niida Shizenshu Kimoto Junmai Ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/niida-shizenshu-kimoto-junmai-ginjo.webp"
+      },
+      {
+       "id": "junsei-jg",
+       "name": "Junsei Hyogo Yumenishiki Kimoto Junmai Ginjo Muroka Jikakumi",
+       "shell": "sake-green",
+       "label": "img/labels/junsei-jg.webp"
+      },
       {
        "id": "suishin-inaho-junmai-ginjo",
        "name": "Suishin Inaho Junmai Ginjo",
@@ -947,12 +969,6 @@
        "label": "img/labels/kagura-nojoho-junmai-ginjo.webp"
       },
       {
-       "id": "junsei-jg",
-       "name": "Junsei Hyogo Yumenishiki Kimoto Junmai Ginjo Muroka Jikakumi",
-       "shell": "sake-green",
-       "label": null
-      },
-      {
        "id": "izumibashi-shiboritate",
        "name": "Izumibashi Shiboritate",
        "shell": "sake-black",
@@ -1122,10 +1138,11 @@
      "key": "junmai",
      "name": "Junmai",
      "native": "純米",
-     "drinkCount": 56,
+     "drinkCount": 57,
      "labels": [
       "img/labels/akishika-moto-plus-one-junmai-muroka-nam.webp",
       "img/labels/azumatsuru-minori-kimoto-junmai.webp",
+      "img/labels/umifudo-sea-food.webp",
       "img/labels/gakki-masamune-junjo.webp",
       "img/labels/hakugakusen-mufu.webp",
       "img/labels/jozen-hachimitsu.webp",
@@ -1136,6 +1153,7 @@
       "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp",
       "img/labels/jinya-junmai-akiagari.webp",
       "img/labels/kaoruyama.webp",
+      "img/labels/kikunotsukasa-winter.webp",
       "img/labels/kinoene-junmai-umakara-migaki-hachiwari.webp",
       "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp",
       "img/labels/jozen-kiwi-yurai-kobo.webp",
@@ -1150,6 +1168,7 @@
       "img/labels/mikotsuru-junmai-muroka-nama-genshu-origarami.webp",
       "img/labels/niida-taruzake.webp",
       "img/labels/noguchi-naohiko-sake-institute.webp",
+      "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp",
       "img/labels/odayaka-sparkling.webp",
       "img/labels/okura-junmai-namazake.webp",
       "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp",
@@ -1168,6 +1187,18 @@
      ],
      "drinks": [
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
+       "id": "koueigiku-hello-omachi-sumizake",
+       "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
+       "shell": "sake-black",
+       "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
+      },
+      {
        "id": "kuromatsu-hakushika-junmai-taruzake",
        "name": "Kuromatsu Hakushika Junmai Taruzake",
        "shell": "sake-green",
@@ -1180,16 +1211,10 @@
        "label": "img/labels/niida-taruzake.webp"
       },
       {
-       "id": "koueigiku-hello-omachi-sumizake",
-       "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
-       "shell": "sake-black",
-       "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
-      },
-      {
        "id": "umifudo-sea-food",
        "name": "Fukucho \"Seafood\" Junmai Genshu",
        "shell": "sake-clear",
-       "label": null
+       "label": "img/labels/umifudo-sea-food.webp"
       },
       {
        "id": "jozen-kiwi-yurai-kobo",
@@ -1417,7 +1442,7 @@
        "id": "kikunotsukasa-winter",
        "name": "Kikunotsukasa Winter",
        "shell": "sake-frosted",
-       "label": null
+       "label": "img/labels/kikunotsukasa-winter.webp"
       },
       {
        "id": "kikunotsukasa-innocent-60-junmai",
@@ -1509,13 +1534,20 @@
      "key": "daiginjo",
      "name": "Daiginjo",
      "native": "大吟醸",
-     "drinkCount": 6,
+     "drinkCount": 7,
      "labels": [
       "img/labels/endo-daiginjo.webp",
+      "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp",
       "img/labels/gekkeikan-daiginjo.webp",
       "img/labels/sawahime-daiginjo-tobingakoi-origarami-nama.webp"
      ],
      "drinks": [
+      {
+       "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+       "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
+       "shell": "sake-green",
+       "label": "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp"
+      },
       {
        "id": "sawahime-daiginjo-tobingakoi-origarami-nama",
        "name": "Sawahime Daiginjo Tobingakoi Origarami Nama",
@@ -1558,11 +1590,18 @@
      "key": "ginjo",
      "name": "Ginjo",
      "native": "吟醸",
-     "drinkCount": 3,
+     "drinkCount": 4,
      "labels": [
+      "img/labels/konishi-ginjo-hiyashibori.webp",
       "img/labels/kubota-senju-ginjo.webp"
      ],
      "drinks": [
+      {
+       "id": "konishi-ginjo-hiyashibori",
+       "name": "Konishi Ginjo Hiyashibori",
+       "shell": "sake-green",
+       "label": "img/labels/konishi-ginjo-hiyashibori.webp"
+      },
       {
        "id": "kubota-senju-ginjo",
        "name": "Kubota Senju Ginjo",
@@ -1842,7 +1881,7 @@
      "key": "ungraded",
      "name": "Ungraded",
      "native": "日本酒",
-     "drinkCount": 31,
+     "drinkCount": 32,
      "labels": [
       "img/labels/takezumi-bamboo-spring.webp",
       "img/labels/gekkeikan-argo.webp",
@@ -1855,6 +1894,7 @@
       "img/labels/jukyu-gattolibero-557-white-cat.webp",
       "img/labels/jukyu-hirvi-19.webp",
       "img/labels/kerohana-87-kimoto.webp",
+      "img/labels/koueigiku-harujion.webp",
       "img/labels/mimurosugi-dio-abita.webp",
       "img/labels/mizubasho-artist-series-dessert-sake-2022.webp",
       "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp",
@@ -1869,6 +1909,12 @@
       "img/labels/yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows.webp"
      ],
      "drinks": [
+      {
+       "id": "koueigiku-harujion",
+       "name": "Koueigiku Harujion Muroka Nama Genshu",
+       "shell": "sake-green",
+       "label": "img/labels/koueigiku-harujion.webp"
+      },
       {
        "id": "shochikubai-shirakabegura-mio",
        "name": "Shochikubai Shirakabegura Mio",
@@ -2061,44 +2107,44 @@
    "counter": {
     "new": [
      {
-      "id": "shochikubai-shirakabegura-mio",
-      "name": "Shochikubai Shirakabegura Mio",
+      "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+      "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
       "category": "sake",
-      "sub": "ungraded",
+      "sub": "daiginjo",
       "shell": "sake-green",
-      "label": "img/labels/shochikubai-shirakabegura-mio.webp"
+      "label": "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp"
      },
      {
-      "id": "kuromatsu-hakushika-junmai-taruzake",
-      "name": "Kuromatsu Hakushika Junmai Taruzake",
+      "id": "konishi-ginjo-hiyashibori",
+      "name": "Konishi Ginjo Hiyashibori",
+      "category": "sake",
+      "sub": "ginjo",
+      "shell": "sake-green",
+      "label": "img/labels/konishi-ginjo-hiyashibori.webp"
+     },
+     {
+      "id": "odayaka-kimoto-junmai-hiyaoroshi",
+      "name": "Odayaka Kimoto Junmai Hiyaoroshi",
       "category": "sake",
       "sub": "junmai",
       "shell": "sake-green",
-      "label": "img/labels/kuromatsu-hakushika-junmai-taruzake.webp"
+      "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
      },
      {
-      "id": "suishin-inaho-junmai-ginjo",
-      "name": "Suishin Inaho Junmai Ginjo",
+      "id": "kudoki-jozu-juicy-karakuchi-kai",
+      "name": "Kudoki Jozu Juicy Karakuchi Kai Junmai Daiginjo Namazume",
       "category": "sake",
-      "sub": "junmai-ginjo",
-      "shell": "sake-green",
-      "label": "img/labels/suishin-inaho-junmai-ginjo.webp"
+      "sub": "junmai-daiginjo",
+      "shell": "sake-black",
+      "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp"
      },
      {
-      "id": "kerohana-87-kimoto",
-      "name": "Kerohana 87 Kimoto",
-      "category": "sake",
-      "sub": "ungraded",
-      "shell": "sake-green",
-      "label": "img/labels/kerohana-87-kimoto.webp"
-     },
-     {
-      "id": "niida-taruzake",
-      "name": "Niida Shizenshu Taruzake",
+      "id": "koueigiku-hello-omachi-sumizake",
+      "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
       "category": "sake",
       "sub": "junmai",
-      "shell": "sake-green",
-      "label": "img/labels/niida-taruzake.webp"
+      "shell": "sake-black",
+      "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
      }
     ],
     "newMore": false,
@@ -2189,6 +2235,14 @@
      ],
      "autumn": [
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
@@ -2219,14 +2273,6 @@
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/jinya-junmai-akiagari.webp"
-      },
-      {
-       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
-       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
       }
      ],
      "winter": [
@@ -2638,6 +2684,14 @@
        "label": "img/labels/under-15m.webp"
       },
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
@@ -2652,14 +2706,6 @@
        "sub": "junmai",
        "shell": "sake-green",
        "label": "img/labels/niida-taruzake.webp"
-      },
-      {
-       "id": "nabeshima-harvest-moon-classic",
-       "name": "Nabeshima Harvest Moon Classic",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
       }
      ],
      "winter": [
@@ -2790,20 +2836,20 @@
       "label": null
      },
      {
-      "id": "suntory-kakubin",
-      "name": "Suntory Kakubin",
-      "category": "spirits",
-      "sub": "whisky",
-      "shell": "whisky",
-      "label": "img/labels/suntory-kakubin.webp"
+      "id": "sakebous-hojicha-liqueur",
+      "name": "Sakebous Hojicha Liqueur",
+      "category": "liqueur",
+      "sub": "coffee-tea",
+      "shell": "liqueur",
+      "label": "img/labels/sakebous-hojicha-liqueur.webp"
      },
      {
-      "id": "suntory-sui-gin",
-      "name": "Suntory Sui Gin",
-      "category": "spirits",
-      "sub": "gin",
-      "shell": "gin",
-      "label": "img/labels/suntory-sui-gin.webp"
+      "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+      "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
+      "category": "sake",
+      "sub": "daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp"
      }
     ],
     "newMore": true,
@@ -2894,6 +2940,14 @@
      ],
      "autumn": [
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
@@ -2910,14 +2964,6 @@
        "label": "img/labels/niida-taruzake.webp"
       },
       {
-       "id": "nabeshima-harvest-moon-classic",
-       "name": "Nabeshima Harvest Moon Classic",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
-      },
-      {
        "id": "swanlake-amber-swan-ale",
        "name": "Swanlake Amber Swan Ale",
        "category": "fermented",
@@ -2926,12 +2972,12 @@
        "label": null
       },
       {
-       "id": "grace-cabernet-franc-2015",
-       "name": "Grace Cabernet Franc 2015",
-       "category": "wine",
-       "sub": "cabernet-franc",
-       "shell": "wine-red",
-       "label": "img/labels/grace-cabernet-franc-2015.webp"
+       "id": "sakebous-hojicha-liqueur",
+       "name": "Sakebous Hojicha Liqueur",
+       "category": "liqueur",
+       "sub": "coffee-tea",
+       "shell": "liqueur",
+       "label": "img/labels/sakebous-hojicha-liqueur.webp"
       }
      ],
      "winter": [
@@ -2989,8 +3035,25 @@
    "key": "liqueur",
    "name": "Liqueur",
    "vessel": "liqueur",
-   "drinkCount": 1,
+   "drinkCount": 2,
    "subcategories": [
+    {
+     "key": "coffee-tea",
+     "name": "Coffee & tea",
+     "native": null,
+     "drinkCount": 1,
+     "labels": [
+      "img/labels/sakebous-hojicha-liqueur.webp"
+     ],
+     "drinks": [
+      {
+       "id": "sakebous-hojicha-liqueur",
+       "name": "Sakebous Hojicha Liqueur",
+       "shell": "liqueur",
+       "label": "img/labels/sakebous-hojicha-liqueur.webp"
+      }
+     ]
+    },
     {
      "key": "fruit-liqueur",
      "name": "Fruit liqueur",
@@ -3012,6 +3075,14 @@
    "counter": {
     "new": [
      {
+      "id": "sakebous-hojicha-liqueur",
+      "name": "Sakebous Hojicha Liqueur",
+      "category": "liqueur",
+      "sub": "coffee-tea",
+      "shell": "liqueur",
+      "label": "img/labels/sakebous-hojicha-liqueur.webp"
+     },
+     {
       "id": "kagura-mitsugo-kabosu-japanese-pepper",
       "name": "Kagura Mitsugo Kabosu & Japanese Pepper",
       "category": "liqueur",
@@ -3020,36 +3091,28 @@
       "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
      },
      {
-      "id": "suntory-kakubin",
-      "name": "Suntory Kakubin",
-      "category": "spirits",
-      "sub": "whisky",
-      "shell": "whisky",
-      "label": "img/labels/suntory-kakubin.webp"
-     },
-     {
-      "id": "suntory-sui-gin",
-      "name": "Suntory Sui Gin",
-      "category": "spirits",
-      "sub": "gin",
-      "shell": "gin",
-      "label": "img/labels/suntory-sui-gin.webp"
-     },
-     {
-      "id": "shochikubai-shirakabegura-mio",
-      "name": "Shochikubai Shirakabegura Mio",
+      "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+      "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
       "category": "sake",
-      "sub": "ungraded",
+      "sub": "daiginjo",
       "shell": "sake-green",
-      "label": "img/labels/shochikubai-shirakabegura-mio.webp"
+      "label": "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp"
      },
      {
-      "id": "kuromatsu-hakushika-junmai-taruzake",
-      "name": "Kuromatsu Hakushika Junmai Taruzake",
+      "id": "konishi-ginjo-hiyashibori",
+      "name": "Konishi Ginjo Hiyashibori",
+      "category": "sake",
+      "sub": "ginjo",
+      "shell": "sake-green",
+      "label": "img/labels/konishi-ginjo-hiyashibori.webp"
+     },
+     {
+      "id": "odayaka-kimoto-junmai-hiyaoroshi",
+      "name": "Odayaka Kimoto Junmai Hiyaoroshi",
       "category": "sake",
       "sub": "junmai",
       "shell": "sake-green",
-      "label": "img/labels/kuromatsu-hakushika-junmai-taruzake.webp"
+      "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
      }
     ],
     "newMore": true,
@@ -3106,6 +3169,14 @@
        "label": "img/labels/kagura-mitsugo-kabosu-japanese-pepper.webp"
       },
       {
+       "id": "sakebous-hojicha-liqueur",
+       "name": "Sakebous Hojicha Liqueur",
+       "category": "liqueur",
+       "sub": "coffee-tea",
+       "shell": "liqueur",
+       "label": "img/labels/sakebous-hojicha-liqueur.webp"
+      },
+      {
        "id": "carlsberg-smooth-draught",
        "name": "Carlsberg Smooth Draught",
        "category": "fermented",
@@ -3128,17 +3199,25 @@
        "sub": "highball",
        "shell": "cocktail-can",
        "label": "img/labels/kavalan-highball-whisky-soda.webp"
-      },
-      {
-       "id": "kavalan-dry-single-malt-highball",
-       "name": "Kavalan Dry Single Malt Highball",
-       "category": "cocktails",
-       "sub": "highball",
-       "shell": "cocktail-can",
-       "label": "img/labels/kavalan-dry-single-malt-highball.webp"
       }
      ],
      "autumn": [
+      {
+       "id": "sakebous-hojicha-liqueur",
+       "name": "Sakebous Hojicha Liqueur",
+       "category": "liqueur",
+       "sub": "coffee-tea",
+       "shell": "liqueur",
+       "label": "img/labels/sakebous-hojicha-liqueur.webp"
+      },
+      {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
       {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
@@ -3156,28 +3235,12 @@
        "label": "img/labels/niida-taruzake.webp"
       },
       {
-       "id": "nabeshima-harvest-moon-classic",
-       "name": "Nabeshima Harvest Moon Classic",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
-      },
-      {
        "id": "swanlake-amber-swan-ale",
        "name": "Swanlake Amber Swan Ale",
        "category": "fermented",
        "sub": "pale-ale",
        "shell": "beer-pint",
        "label": null
-      },
-      {
-       "id": "grace-cabernet-franc-2015",
-       "name": "Grace Cabernet Franc 2015",
-       "category": "wine",
-       "sub": "cabernet-franc",
-       "shell": "wine-red",
-       "label": "img/labels/grace-cabernet-franc-2015.webp"
       }
      ],
      "winter": [
@@ -3560,20 +3623,20 @@
        "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp"
       },
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
        "sub": "tokubetsu-junmai",
        "shell": "sake-green",
        "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-green",
-       "label": "img/labels/niida-taruzake.webp"
       }
      ],
      "winter": [
@@ -3900,6 +3963,14 @@
        "label": "img/labels/chusa-40.webp"
       },
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
@@ -3914,14 +3985,6 @@
        "sub": "junmai",
        "shell": "sake-green",
        "label": "img/labels/niida-taruzake.webp"
-      },
-      {
-       "id": "nabeshima-harvest-moon-classic",
-       "name": "Nabeshima Harvest Moon Classic",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -4048,20 +4111,20 @@
       "label": "img/labels/kavalan-dry-single-malt-highball.webp"
      },
      {
-      "id": "suntory-kakubin",
-      "name": "Suntory Kakubin",
-      "category": "spirits",
-      "sub": "whisky",
-      "shell": "whisky",
-      "label": "img/labels/suntory-kakubin.webp"
+      "id": "sakebous-hojicha-liqueur",
+      "name": "Sakebous Hojicha Liqueur",
+      "category": "liqueur",
+      "sub": "coffee-tea",
+      "shell": "liqueur",
+      "label": "img/labels/sakebous-hojicha-liqueur.webp"
      },
      {
-      "id": "suntory-sui-gin",
-      "name": "Suntory Sui Gin",
-      "category": "spirits",
-      "sub": "gin",
-      "shell": "gin",
-      "label": "img/labels/suntory-sui-gin.webp"
+      "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+      "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
+      "category": "sake",
+      "sub": "daiginjo",
+      "shell": "sake-green",
+      "label": "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp"
      }
     ],
     "newMore": true,
@@ -4152,6 +4215,14 @@
      ],
      "autumn": [
       {
+       "id": "odayaka-kimoto-junmai-hiyaoroshi",
+       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai",
+       "shell": "sake-green",
+       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+      },
+      {
        "id": "umakara-mansaku-hiyaoroshi",
        "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
        "category": "sake",
@@ -4168,14 +4239,6 @@
        "label": "img/labels/niida-taruzake.webp"
       },
       {
-       "id": "nabeshima-harvest-moon-classic",
-       "name": "Nabeshima Harvest Moon Classic",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-brown",
-       "label": "img/labels/nabeshima-harvest-moon-classic.webp"
-      },
-      {
        "id": "swanlake-amber-swan-ale",
        "name": "Swanlake Amber Swan Ale",
        "category": "fermented",
@@ -4184,12 +4247,12 @@
        "label": null
       },
       {
-       "id": "grace-cabernet-franc-2015",
-       "name": "Grace Cabernet Franc 2015",
-       "category": "wine",
-       "sub": "cabernet-franc",
-       "shell": "wine-red",
-       "label": "img/labels/grace-cabernet-franc-2015.webp"
+       "id": "sakebous-hojicha-liqueur",
+       "name": "Sakebous Hojicha Liqueur",
+       "category": "liqueur",
+       "sub": "coffee-tea",
+       "shell": "liqueur",
+       "label": "img/labels/sakebous-hojicha-liqueur.webp"
       }
      ],
      "winter": [
@@ -4246,6 +4309,86 @@
  ],
  "counter": {
   "newArrivals": [
+   {
+    "id": "sakebous-hojicha-liqueur",
+    "name": "Sakebous Hojicha Liqueur",
+    "category": "liqueur",
+    "sub": "coffee-tea",
+    "shell": "liqueur",
+    "label": "img/labels/sakebous-hojicha-liqueur.webp"
+   },
+   {
+    "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+    "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
+    "category": "sake",
+    "sub": "daiginjo",
+    "shell": "sake-green",
+    "label": "img/labels/fukuju-daiginjo-fune-shibori-shizukuzake.webp"
+   },
+   {
+    "id": "konishi-ginjo-hiyashibori",
+    "name": "Konishi Ginjo Hiyashibori",
+    "category": "sake",
+    "sub": "ginjo",
+    "shell": "sake-green",
+    "label": "img/labels/konishi-ginjo-hiyashibori.webp"
+   },
+   {
+    "id": "odayaka-kimoto-junmai-hiyaoroshi",
+    "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+    "category": "sake",
+    "sub": "junmai",
+    "shell": "sake-green",
+    "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+   },
+   {
+    "id": "kudoki-jozu-juicy-karakuchi-kai",
+    "name": "Kudoki Jozu Juicy Karakuchi Kai Junmai Daiginjo Namazume",
+    "category": "sake",
+    "sub": "junmai-daiginjo",
+    "shell": "sake-black",
+    "label": "img/labels/kudoki-jozu-juicy-karakuchi-kai.webp"
+   },
+   {
+    "id": "koueigiku-hello-omachi-sumizake",
+    "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
+    "category": "sake",
+    "sub": "junmai",
+    "shell": "sake-black",
+    "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
+   },
+   {
+    "id": "koueigiku-harujion",
+    "name": "Koueigiku Harujion Muroka Nama Genshu",
+    "category": "sake",
+    "sub": "ungraded",
+    "shell": "sake-green",
+    "label": "img/labels/koueigiku-harujion.webp"
+   },
+   {
+    "id": "sugata-yamadanishiki",
+    "name": "Sugata Junmai Ginjo Muroka Nama Genshu Yamadanishiki",
+    "category": "sake",
+    "sub": "junmai-ginjo",
+    "shell": "sake-green",
+    "label": "img/labels/sugata-yamadanishiki.webp"
+   },
+   {
+    "id": "niida-shizenshu-kimoto-junmai-ginjo",
+    "name": "Niida Shizenshu Kimoto Junmai Ginjo",
+    "category": "sake",
+    "sub": "junmai-ginjo",
+    "shell": "sake-green",
+    "label": "img/labels/niida-shizenshu-kimoto-junmai-ginjo.webp"
+   },
+   {
+    "id": "junsei-jg",
+    "name": "Junsei Hyogo Yumenishiki Kimoto Junmai Ginjo Muroka Jikakumi",
+    "category": "sake",
+    "sub": "junmai-ginjo",
+    "shell": "sake-green",
+    "label": "img/labels/junsei-jg.webp"
+   },
    {
     "id": "suntory-kakubin",
     "name": "Suntory Kakubin",
@@ -4351,92 +4494,12 @@
     "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp"
    },
    {
-    "id": "koueigiku-hello-omachi-sumizake",
-    "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
-    "category": "sake",
-    "sub": "junmai",
-    "shell": "sake-black",
-    "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
-   },
-   {
     "id": "umifudo-sea-food",
     "name": "Fukucho \"Seafood\" Junmai Genshu",
     "category": "sake",
     "sub": "junmai",
     "shell": "sake-clear",
-    "label": null
-   },
-   {
-    "id": "jozen-kiwi-yurai-kobo",
-    "name": "Kiwi Yurai Kobo by Jozen Junmai (Kiwi-Yeast)",
-    "category": "sake",
-    "sub": "junmai",
-    "shell": "sake-clear",
-    "label": "img/labels/jozen-kiwi-yurai-kobo.webp"
-   },
-   {
-    "id": "tatenokawa-malolac-junmai-daiginjo",
-    "name": "Tatenokawa Malolac Junmai Daiginjo",
-    "category": "sake",
-    "sub": "junmai-daiginjo",
-    "shell": "sake-sparkling",
-    "label": "img/labels/tatenokawa-malolac-junmai-daiginjo.webp"
-   },
-   {
-    "id": "koueigiku-hello-aiyama-muroka-nama-genshu",
-    "name": "Hello! Koueigiku Aiyama Muroka Nama Genshu",
-    "category": "sake",
-    "sub": "ungraded",
-    "shell": "sake-black",
-    "label": "img/labels/koueigiku-hello-aiyama-muroka-nama-genshu.webp"
-   },
-   {
-    "id": "umakara-mansaku-hiyaoroshi",
-    "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-    "category": "sake",
-    "sub": "tokubetsu-junmai",
-    "shell": "sake-green",
-    "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-   },
-   {
-    "id": "mansakunohana-summer-snowman-junmai-ginjo",
-    "name": "Mansakunohana Summer Snowman Junmai Ginjo",
-    "category": "sake",
-    "sub": "junmai-ginjo",
-    "shell": "sake-green",
-    "label": "img/labels/mansakunohana-summer-snowman-junmai-ginjo.webp"
-   },
-   {
-    "id": "kirei-mannen-junmai-daiginjo-nama-genshu",
-    "name": "Kirei Mannen Junmai Daiginjo Nama Genshu",
-    "category": "sake",
-    "sub": "junmai-daiginjo",
-    "shell": "sake-black",
-    "label": "img/labels/kirei-mannen-junmai-daiginjo-nama-genshu.webp"
-   },
-   {
-    "id": "yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto",
-    "name": "Yuho UFO Kioke Junmai Muroka Nama Genshu Kimoto",
-    "category": "sake",
-    "sub": "junmai",
-    "shell": "sake-brown",
-    "label": "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp"
-   },
-   {
-    "id": "rokkon-junmai-ginjo-sapphire",
-    "name": "Rokkon Junmai Ginjo Sapphire",
-    "category": "sake",
-    "sub": "junmai-ginjo",
-    "shell": "sake-black",
-    "label": "img/labels/rokkon-junmai-ginjo-sapphire.webp"
-   },
-   {
-    "id": "fukucho-hattanso-junmai-ginjo-hybrid-kimoto",
-    "name": "Fukucho Hattanso Junmai Ginjo Hybrid Kimoto",
-    "category": "sake",
-    "sub": "junmai-ginjo",
-    "shell": "sake-green",
-    "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp"
+    "label": "img/labels/umifudo-sea-food.webp"
    }
   ],
   "inSeason": {
@@ -4504,6 +4567,22 @@
      "sub": "junmai",
      "shell": "sake-green",
      "label": null
+    },
+    {
+     "id": "odayaka-kimoto-junmai-hiyaoroshi",
+     "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-green",
+     "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+    },
+    {
+     "id": "koueigiku-harujion",
+     "name": "Koueigiku Harujion Muroka Nama Genshu",
+     "category": "sake",
+     "sub": "ungraded",
+     "shell": "sake-green",
+     "label": "img/labels/koueigiku-harujion.webp"
     },
     {
      "id": "shochikubai-shirakabegura-mio",
@@ -4616,22 +4695,6 @@
      "sub": "junmai-ginjo",
      "shell": "sake-black",
      "label": "img/labels/kagura-sparkling.webp"
-    },
-    {
-     "id": "hanami-roman",
-     "name": "Hanami Roman Junmai Ginjo",
-     "category": "sake",
-     "sub": "junmai-ginjo",
-     "shell": "sake-brown",
-     "label": "img/labels/hanami-roman.webp"
-    },
-    {
-     "id": "haccoba-secret-spring",
-     "name": "Haccoba Secret Spring",
-     "category": "sake",
-     "sub": "craft-sake",
-     "shell": "sake-green",
-     "label": "img/labels/haccoba-secret-spring.webp"
     }
    ],
    "summer": [
@@ -4830,6 +4893,14 @@
    ],
    "autumn": [
     {
+     "id": "odayaka-kimoto-junmai-hiyaoroshi",
+     "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-green",
+     "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+    },
+    {
      "id": "umakara-mansaku-hiyaoroshi",
      "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
      "category": "sake",
@@ -4846,14 +4917,6 @@
      "label": "img/labels/niida-taruzake.webp"
     },
     {
-     "id": "nabeshima-harvest-moon-classic",
-     "name": "Nabeshima Harvest Moon Classic",
-     "category": "sake",
-     "sub": "tokubetsu-junmai",
-     "shell": "sake-brown",
-     "label": "img/labels/nabeshima-harvest-moon-classic.webp"
-    },
-    {
      "id": "swanlake-amber-swan-ale",
      "name": "Swanlake Amber Swan Ale",
      "category": "fermented",
@@ -4862,12 +4925,20 @@
      "label": null
     },
     {
-     "id": "grace-cabernet-franc-2015",
-     "name": "Grace Cabernet Franc 2015",
-     "category": "wine",
-     "sub": "cabernet-franc",
-     "shell": "wine-red",
-     "label": "img/labels/grace-cabernet-franc-2015.webp"
+     "id": "sakebous-hojicha-liqueur",
+     "name": "Sakebous Hojicha Liqueur",
+     "category": "liqueur",
+     "sub": "coffee-tea",
+     "shell": "liqueur",
+     "label": "img/labels/sakebous-hojicha-liqueur.webp"
+    },
+    {
+     "id": "nabeshima-harvest-moon-classic",
+     "name": "Nabeshima Harvest Moon Classic",
+     "category": "sake",
+     "sub": "tokubetsu-junmai",
+     "shell": "sake-brown",
+     "label": "img/labels/nabeshima-harvest-moon-classic.webp"
     },
     {
      "id": "jinya-junmai-akiagari",
@@ -4910,6 +4981,22 @@
      "label": null
     },
     {
+     "id": "niida-shizenshu-kimoto-junmai-ginjo",
+     "name": "Niida Shizenshu Kimoto Junmai Ginjo",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-green",
+     "label": "img/labels/niida-shizenshu-kimoto-junmai-ginjo.webp"
+    },
+    {
+     "id": "junsei-jg",
+     "name": "Junsei Hyogo Yumenishiki Kimoto Junmai Ginjo Muroka Jikakumi",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-green",
+     "label": "img/labels/junsei-jg.webp"
+    },
+    {
      "id": "suishin-inaho-junmai-ginjo",
      "name": "Suishin Inaho Junmai Ginjo",
      "category": "sake",
@@ -4950,6 +5037,14 @@
      "label": "img/labels/fukucho-hattanso-junmai-ginjo-hybrid-kimoto.webp"
     },
     {
+     "id": "grace-cabernet-franc-2015",
+     "name": "Grace Cabernet Franc 2015",
+     "category": "wine",
+     "sub": "cabernet-franc",
+     "shell": "wine-red",
+     "label": "img/labels/grace-cabernet-franc-2015.webp"
+    },
+    {
      "id": "domaine-la-boheme-gm-2023",
      "name": "Domaine La Boheme G&M 2023",
      "category": "wine",
@@ -4988,38 +5083,6 @@
      "sub": "junmai",
      "shell": "sake-black",
      "label": "img/labels/azumatsuru-minori-kimoto-junmai.webp"
-    },
-    {
-     "id": "oze-no-yukidoke-junmai-daiginjo-halloween",
-     "name": "Oze no Yukidoke Junmai Daiginjo Halloween",
-     "category": "sake",
-     "sub": "junmai-daiginjo",
-     "shell": "sake-green",
-     "label": "img/labels/oze-no-yukidoke-junmai-daiginjo-halloween.webp"
-    },
-    {
-     "id": "under-15m",
-     "name": "Under 15M",
-     "category": "fermented",
-     "sub": "pale-ale",
-     "shell": "beer-bottle",
-     "label": "img/labels/under-15m.webp"
-    },
-    {
-     "id": "chusa-40",
-     "name": "Chusa 40",
-     "category": "spirits",
-     "sub": "brandy",
-     "shell": "brandy",
-     "label": "img/labels/chusa-40.webp"
-    },
-    {
-     "id": "yamashiroya-fuga-junmai-daiginjo",
-     "name": "Yamashiroya Fuga Junmai Daiginjo",
-     "category": "sake",
-     "sub": "junmai-daiginjo",
-     "shell": "sake-frosted",
-     "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp"
     }
    ],
    "winter": [
@@ -5184,36 +5247,36 @@
      "label": null
     },
     {
-     "id": "kerohana-87-kimoto",
-     "name": "Kerohana 87 Kimoto",
-     "category": "sake",
-     "sub": "ungraded",
-     "shell": "sake-green",
-     "label": "img/labels/kerohana-87-kimoto.webp"
-    },
-    {
-     "id": "niida-taruzake",
-     "name": "Niida Shizenshu Taruzake",
+     "id": "odayaka-kimoto-junmai-hiyaoroshi",
+     "name": "Odayaka Kimoto Junmai Hiyaoroshi",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-green",
-     "label": "img/labels/niida-taruzake.webp"
+     "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
     },
     {
-     "id": "fudoh-suisei-karakuchi",
-     "name": "Fudoh Suisei Karakuchi Junmai Ginjo Muroka Nama Genshu",
+     "id": "koueigiku-hello-omachi-sumizake",
+     "name": "Hello! Koueigiku Omachi Sumizake Muroka Nama Genshu",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-black",
+     "label": "img/labels/koueigiku-hello-omachi-sumizake.webp"
+    },
+    {
+     "id": "koueigiku-harujion",
+     "name": "Koueigiku Harujion Muroka Nama Genshu",
+     "category": "sake",
+     "sub": "ungraded",
+     "shell": "sake-green",
+     "label": "img/labels/koueigiku-harujion.webp"
+    },
+    {
+     "id": "sugata-yamadanishiki",
+     "name": "Sugata Junmai Ginjo Muroka Nama Genshu Yamadanishiki",
      "category": "sake",
      "sub": "junmai-ginjo",
      "shell": "sake-green",
-     "label": "img/labels/fudoh-suisei-karakuchi.webp"
-    },
-    {
-     "id": "eiko-fuji-ryugin-kosho-2026",
-     "name": "Eiko Fuji Junmai Daiginjo Muroka Nama Genshu Ryugin Kosho 2026",
-     "category": "sake",
-     "sub": "junmai-daiginjo",
-     "shell": "sake-green",
-     "label": "img/labels/eiko-fuji-ryugin-kosho-2026.webp"
+     "label": "img/labels/sugata-yamadanishiki.webp"
     }
    ]
   }

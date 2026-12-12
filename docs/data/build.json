@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-10T15:46:13Z",
- "drinkCount": 337,
- "producerCount": 182,
+ "generated": "2026-12-12T15:40:33Z",
+ "drinkCount": 344,
+ "producerCount": 185,
  "sections": {
   "welcome": true,
   "shelves": true,
@@ -9,5 +9,5 @@
   "makers": true
  },
  "tastingNotes": false,
- "version": "f439fa3e6a"
+ "version": "bb942eecbd"
 }

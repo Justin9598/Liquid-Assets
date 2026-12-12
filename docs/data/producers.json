@@ -1507,7 +1507,7 @@
    "Sugata",
    "Suginamiki"
   ],
-  "drinkCount": 8,
+  "drinkCount": 9,
   "favourites": 0,
   "hasStory": true,
   "lat": 36.46,
@@ -2168,6 +2168,30 @@
   "exact": true
  },
  {
+  "key": "kobe-shushinkan",
+  "name": "Kobe Shushinkan",
+  "native": "神戸酒心館",
+  "region": "Hyogo",
+  "country": "Japan",
+  "location": "Mikage, Nada, Kobe, Hyogo",
+  "brands": [
+   "Fukuju"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 34.68,
+  "lon": 135.17,
+  "cid": "japan",
+  "prov": "hyogo",
+  "provName": "Hyogo",
+  "area": "kansai",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
+ },
+ {
   "key": "kojima-sohonten",
   "name": "Kojima Sohonten",
   "native": "小嶋総本店",
@@ -2215,6 +2239,31 @@
   "reg": "East Asia",
   "main": "sake",
   "exact": true
+ },
+ {
+  "key": "konishi-shuzo",
+  "name": "Konishi Shuzo",
+  "native": "小西酒造",
+  "region": "Hyogo",
+  "country": "Japan",
+  "location": "Itami, Hyogo",
+  "brands": [
+   "Shirayuki",
+   "Konishi"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 35.092,
+  "lon": 134.82,
+  "cid": "japan",
+  "prov": "hyogo",
+  "provName": "Hyogo",
+  "area": "kansai",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
  },
  {
   "key": "konohana-brewery",
@@ -2278,7 +2327,7 @@
    "Koueigiku",
    "Hello! Koueigiku"
   ],
-  "drinkCount": 3,
+  "drinkCount": 4,
   "favourites": 0,
   "hasStory": true,
   "lat": 33.274,
@@ -3011,7 +3060,7 @@
    "Shizenshu",
    "Odayaka"
   ],
-  "drinkCount": 9,
+  "drinkCount": 11,
   "favourites": 1,
   "hasStory": true,
   "lat": 37.341,
@@ -3554,6 +3603,31 @@
   "reg": "East Asia",
   "main": "fermented",
   "exact": true
+ },
+ {
+  "key": "seto-shuzo",
+  "name": "Seto Shuzo",
+  "native": "瀬頭酒造",
+  "region": "Saga",
+  "country": "Japan",
+  "location": "Ureshino, Saga",
+  "brands": [
+   "Azumachō",
+   "Sakebous"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 33.247,
+  "lon": 130.3,
+  "cid": "japan",
+  "prov": "saga",
+  "provName": "Saga",
+  "area": "kyushu",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "liqueur",
+  "exact": false
  },
  {
   "key": "seto-shuzoten",

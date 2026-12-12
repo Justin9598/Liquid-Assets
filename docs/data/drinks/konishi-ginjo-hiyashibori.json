@@ -1,0 +1,61 @@
+{
+ "id": "konishi-ginjo-hiyashibori",
+ "name": "Konishi Ginjo Hiyashibori",
+ "category": "sake",
+ "sub": "ginjo",
+ "producer": {
+  "key": "konishi-shuzo",
+  "name": "Konishi Shuzo",
+  "native": "小西酒造",
+  "location": "Itami, Hyogo, Japan",
+  "founded": 1550,
+  "about": "Konishi Shuzo is a sake brewery in Itami, Hyogo, with a founding date of 1550 and a family line of 15 generations. It is the maker of the Shirayuki brand and has a brewery museum, restaurant and shop on site.",
+  "url": null
+ },
+ "abv": null,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Ginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Hyogo-grown rice"
+  },
+  {
+   "label": "Size",
+   "value": "300ml Bottle"
+  }
+ ],
+ "story": "Ginjo from Konishi Shuzo of Itami, Hyogo, brewed with Hyogo-grown rice milled to 60 percent and a little brewer's alcohol. The strength sits between 13 and 14 percent. Hiyashibori is Konishi's cold-pressed range.",
+ "visits": [
+  {
+   "date": "2026-12-12",
+   "size": "300ml Bottle",
+   "where": "Gift",
+   "place": null,
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/konishi-ginjo-hiyashibori-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "sawahime-ginjo",
+ "next": "kubota-senju-ginjo"
+}

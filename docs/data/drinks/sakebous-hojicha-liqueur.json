@@ -1,0 +1,64 @@
+{
+ "id": "sakebous-hojicha-liqueur",
+ "name": "Sakebous Hojicha Liqueur",
+ "category": "liqueur",
+ "sub": "coffee-tea",
+ "producer": {
+  "key": "seto-shuzo",
+  "name": "Seto Shuzo",
+  "native": "瀬頭酒造",
+  "location": "Ureshino, Saga, Japan",
+  "founded": 1789,
+  "about": "Seto Shuzo is a sake brewery in the Shiota area of Ureshino, Saga, said to have started in 1789 under the Hira Masamune brand. It was incorporated in 1920 and is best known for the Azumachō label. Saga rice is the focus, and the brewery grows part of its own Yamadanishiki.",
+  "url": null
+ },
+ "abv": 8,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Type",
+   "value": "Coffee & tea"
+  },
+  {
+   "label": "Base",
+   "value": "Distilled alcohol"
+  },
+  {
+   "label": "Flavouring or botanicals",
+   "value": "Hojicha, syrup"
+  },
+  {
+   "label": "ABV",
+   "value": 8,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "720ml Bottle"
+  }
+ ],
+ "story": "A roasted green tea liqueur made from hojicha, syrup and distilled alcohol by Seto Shuzo in Ureshino, Saga. It is dark amber in colour and 8 percent alcohol.",
+ "visits": [
+  {
+   "date": "2026-12-12",
+   "size": "720ml Bottle",
+   "where": "Mirai Sake Hall",
+   "place": "mirai-sake-hall",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/sakebous-hojicha-liqueur-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "sakebous-hojicha-liqueur",
+ "next": "sakebous-hojicha-liqueur"
+}

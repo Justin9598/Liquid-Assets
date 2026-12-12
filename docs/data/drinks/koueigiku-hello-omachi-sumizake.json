@@ -42,7 +42,7 @@
   },
   {
    "label": "Size",
-   "value": "Taster, Glass"
+   "value": "Taster, Glass, 720ml Bottle"
   }
  ],
  "story": "A muroka nama genshu junmai from Koueigiku Shuzo in Saga, brewed from Omachi milled to 50% and bottled at 14%. Sellers describe a balance of sweetness and acidity with a fruity flavour, and a lively, effervescent character.",
@@ -60,6 +60,13 @@
    "where": "Isego Honten",
    "place": "isego-honten-sg",
    "note": null
+  },
+  {
+   "date": "2026-12-12",
+   "size": "720ml Bottle",
+   "where": "Mirai Sake Hall",
+   "place": "mirai-sake-hall",
+   "note": null
   }
  ],
  "photos": [
@@ -73,7 +80,8 @@
  ],
  "moreFromProducer": [
   "koueigiku-hello-aiyama-muroka-nama-genshu",
-  "koueigiku-gekka-burai"
+  "koueigiku-gekka-burai",
+  "koueigiku-harujion"
  ],
  "prev": "harada-natsu",
  "next": "hinemos-sanji"

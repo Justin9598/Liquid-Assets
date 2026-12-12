@@ -25,10 +25,10 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 9,
+  "drinks": 11,
   "categories": 1,
   "favourites": 1,
-  "timesHad": 12
+  "timesHad": 14
  },
  "drinks": [
   {
@@ -38,6 +38,11 @@
   },
   {
    "id": "natsu-odayaka",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  },
+  {
+   "id": "niida-shizenshu-kimoto-junmai-ginjo",
    "category": "sake",
    "sub": "junmai-ginjo"
   },
@@ -70,6 +75,11 @@
    "id": "odayaka-kimoto-junmai-daiginjo",
    "category": "sake",
    "sub": "junmai-daiginjo"
+  },
+  {
+   "id": "odayaka-kimoto-junmai-hiyaoroshi",
+   "category": "sake",
+   "sub": "junmai"
   },
   {
    "id": "odayaka-sparkling",

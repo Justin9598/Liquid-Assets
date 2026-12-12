@@ -1,0 +1,50 @@
+{
+ "key": "seto-shuzo",
+ "name": "Seto Shuzo",
+ "native": "瀬頭酒造",
+ "location": "Ureshino, Saga",
+ "region": "Saga",
+ "country": "Japan",
+ "founded": 1789,
+ "master": null,
+ "website": null,
+ "brands": [
+  "Azumachō",
+  "Sakebous"
+ ],
+ "about": [
+  "Seto Shuzo is a sake brewery in the Shiota area of Ureshino, Saga, said to have started in 1789 under the Hira Masamune brand. It was incorporated in 1920 and is best known for the Azumachō label. Saga rice is the focus, and the brewery grows part of its own Yamadanishiki."
+ ],
+ "sources": [
+  "https://www.satofull.jp/koduchi/2020/08/200820.html"
+ ],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "sakebous-hojicha-liqueur",
+   "category": "liqueur",
+   "sub": "coffee-tea"
+  }
+ ],
+ "moreFromRegion": [
+  "fukuchiyo-shuzo",
+  "koueigiku-shuzo",
+  "azumatsuru-shuzo"
+ ],
+ "lat": 33.247,
+ "lon": 130.3,
+ "cid": "japan",
+ "prov": "saga",
+ "provName": "Saga",
+ "area": "kyushu",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "liqueur",
+ "exact": false
+}

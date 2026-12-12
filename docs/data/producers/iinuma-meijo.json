@@ -25,10 +25,10 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 8,
+  "drinks": 9,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 11
+  "timesHad": 12
  },
  "drinks": [
   {
@@ -58,6 +58,11 @@
   },
   {
    "id": "sugata-omachi",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  },
+  {
+   "id": "sugata-yamadanishiki",
    "category": "sake",
    "sub": "junmai-ginjo"
   },

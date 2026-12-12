@@ -1,0 +1,66 @@
+{
+ "id": "fukuju-daiginjo-fune-shibori-shizukuzake",
+ "name": "Fukuju Daiginjo Fune-Shibori Shizukuzake",
+ "category": "sake",
+ "sub": "daiginjo",
+ "producer": {
+  "key": "kobe-shushinkan",
+  "name": "Kobe Shushinkan",
+  "native": "神戸酒心館",
+  "location": "Mikage, Nada, Kobe, Hyogo, Japan",
+  "founded": 1751,
+  "about": "Kobe Shushinkan makes Fukuju sake in Mikage, one of the five Nada-Gogo districts of Kobe, and traces its history to 1751. It was formed after the 1995 Hanshin earthquake by the merger of Fukuju Sake Brewery and Toyosawa Sake Brewery. Its junmai ginjo Fukuju won the top gold prize at the International Sake Challenge 2017.",
+  "url": null
+ },
+ "abv": 15,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 35,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Yamadanishiki (Hyogo) 100%"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "360ml Bottle"
+  }
+ ],
+ "story": "Daiginjo from Kobe Shushinkan in the Nada district of Kobe, brewed with Hyogo Yamadanishiki milled to 35 percent and a little brewer's alcohol. It is 15 percent alcohol. Fune-shibori shizukuzake means it was pressed in a box press and collected as free-run drips.",
+ "visits": [
+  {
+   "date": "2026-12-12",
+   "size": "360ml Bottle",
+   "where": "Gift",
+   "place": null,
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/fukuju-daiginjo-fune-shibori-shizukuzake-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "endo-daiginjo",
+ "next": "gekkeikan-daiginjo"
+}

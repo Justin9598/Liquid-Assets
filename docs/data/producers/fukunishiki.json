@@ -27,7 +27,7 @@
   "drinks": 4,
   "categories": 1,
   "favourites": 1,
-  "timesHad": 5
+  "timesHad": 6
  },
  "drinks": [
   {
@@ -56,6 +56,8 @@
   "hakushika",
   "kiku-masamune-shuzo",
   "eigashima-shuzo",
+  "kobe-shushinkan",
+  "konishi-shuzo",
   "nihonsakari",
   "shimomura-shuzoten",
   "tajime-shuzo"

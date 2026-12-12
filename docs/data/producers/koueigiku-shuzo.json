@@ -23,10 +23,10 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 3,
+  "drinks": 4,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 4
+  "timesHad": 6
  },
  "drinks": [
   {
@@ -43,11 +43,17 @@
    "id": "koueigiku-gekka-burai",
    "category": "sake",
    "sub": "futsushu"
+  },
+  {
+   "id": "koueigiku-harujion",
+   "category": "sake",
+   "sub": "ungraded"
   }
  ],
  "moreFromRegion": [
   "fukuchiyo-shuzo",
-  "azumatsuru-shuzo"
+  "azumatsuru-shuzo",
+  "seto-shuzo"
  ],
  "lat": 33.274,
  "lon": 130.217,
