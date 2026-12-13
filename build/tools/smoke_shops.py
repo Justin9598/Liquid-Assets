@@ -90,7 +90,7 @@ def check_shops(b, base, fbase, docs=None):
         problems.append(f"shops fixture: A to Z gives {names}")
     _open(sb, page, fbase, "shops?sort=recent")
     last = page.eval("[...document.querySelectorAll('.place')].map((e) => e.dataset.key)")
-    want_last = [p["key"] for p in sorted(real, key=lambda p: ((p["last"] or ""), p["name"].lower()), reverse=True)][:3]
+    want_last = [p["key"] for p in sorted(sorted(real, key=lambda p: p["name"].lower()), key=lambda p: p["last"] or "", reverse=True)][:3]   # newest first, ties by name A to Z (as shops.js does)
     if len(last) != len(real) or last[0] != want_last[0]:
         problems.append(f"shops fixture: Most recent visit starts with {last[:2]} (wanted {want_last[:1]})")
     page.close()

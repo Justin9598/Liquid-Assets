@@ -26,7 +26,7 @@
    }
   ],
   "address": "1093 Lower Delta Road #02-13, Singapore 169204",
-  "drinkCount": 77,
+  "drinkCount": 76,
   "first": "2026-11-15",
   "last": "2026-12-12",
   "visits": [
@@ -52,10 +52,6 @@
    },
    {
     "id": "odayaka-kimoto-junmai-hiyaoroshi",
-    "date": "2026-12-12"
-   },
-   {
-    "id": "sakebous-hojicha-liqueur",
     "date": "2026-12-12"
    },
    {
@@ -2003,6 +1999,42 @@
   ]
  },
  {
+  "key": "woodstock",
+  "name": "Woodstock",
+  "status": "approved",
+  "kind": "online",
+  "native": null,
+  "city": "Singapore",
+  "country": "Singapore",
+  "blurb": "Woodstock Beverages Singapore is an online alcohol shop with a sake collection and trade supply pages. It is a company of Woodstock Beverages.",
+  "website": "https://www.woodstocksingapore.com/",
+  "mapLinks": [],
+  "socials": [
+   {
+    "network": "instagram",
+    "url": "https://instagram.com/woodstock.sg"
+   },
+   {
+    "network": "facebook",
+    "url": "https://www.facebook.com/woodstocksg"
+   }
+  ],
+  "address": null,
+  "drinkCount": 2,
+  "first": "2026-12-12",
+  "last": "2026-12-12",
+  "visits": [
+   {
+    "id": "sakebous-hojicha-liqueur",
+    "date": "2026-12-12"
+   },
+   {
+    "id": "against-the-grain-normat-tokubetsu-junma",
+    "date": null
+   }
+  ]
+ },
+ {
   "key": "gs25",
   "name": "GS25",
   "status": "approved",
@@ -2217,38 +2249,6 @@
    {
     "id": "under-15m",
     "date": "2026-10-14"
-   }
-  ]
- },
- {
-  "key": "woodstock",
-  "name": "Woodstock",
-  "status": "approved",
-  "kind": "online",
-  "native": null,
-  "city": "Singapore",
-  "country": "Singapore",
-  "blurb": "Woodstock Beverages Singapore is an online alcohol shop with a sake collection and trade supply pages. It is a company of Woodstock Beverages.",
-  "website": "https://www.woodstocksingapore.com/",
-  "mapLinks": [],
-  "socials": [
-   {
-    "network": "instagram",
-    "url": "https://instagram.com/woodstock.sg"
-   },
-   {
-    "network": "facebook",
-    "url": "https://www.facebook.com/woodstocksg"
-   }
-  ],
-  "address": null,
-  "drinkCount": 1,
-  "first": null,
-  "last": null,
-  "visits": [
-   {
-    "id": "against-the-grain-normat-tokubetsu-junma",
-    "date": null
    }
   ]
  },
