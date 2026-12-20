@@ -10020,7 +10020,7 @@
   "producerKey": "iinuma-meijo",
   "origin": "Tochigi",
   "country": "Japan",
-  "abv": null,
+  "abv": 16.8,
   "sizes": [
    "720ml Bottle"
   ],
@@ -10035,7 +10035,7 @@
   "added": null,
   "recent": 177,
   "facts": [
-   "Polished 40%",
+   "Polished 50%",
    "Yamada Nishiki"
   ],
   "thumb": "img/thumbs/sugata-flying.webp",

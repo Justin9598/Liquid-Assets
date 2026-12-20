@@ -12,7 +12,7 @@
   "about": "Iinuma Meijo is a brewery in the Nishikata district of Tochigi City. It dates from 1811, when Iwajiro Iinuma, who had come from Nagaoka in Niigata to work, set up here.",
   "url": "https://www.iinumameijo.com/"
  },
- "abv": null,
+ "abv": 16.8,
  "styles": [
   "Muroka",
   "Nama",
@@ -27,13 +27,27 @@
   },
   {
    "label": "Polishing ratio",
-   "value": 40,
+   "value": 50,
    "unit": "%",
    "viz": "polish"
   },
   {
    "label": "Rice",
    "value": "Yamada Nishiki"
+  },
+  {
+   "label": "SMV",
+   "value": -2,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.7
+  },
+  {
+   "label": "ABV",
+   "value": 16.8,
+   "unit": "%"
   },
   {
    "label": "Size",
