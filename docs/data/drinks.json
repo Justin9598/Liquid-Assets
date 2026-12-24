@@ -35,7 +35,7 @@
    "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima."
  },
  {
@@ -74,7 +74,7 @@
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A hopped doburoku from Puku Puku Brewing in Fukushima, made with Omachi and Aikoku rice."
  },
  {
@@ -112,7 +112,7 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A premium makgeolli from Daejeon Blues Brewery in Daejeon, South Korea, made from glutinous rice and rice flour and matured cold for a long period. It is unpasteurised and sold at 7% ABV. The brewery's Hwanggeum Gotgan line was chosen as the official dinner drink of the UCLG summit held in Daejeon."
  },
  {
@@ -149,7 +149,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A tokubetsu junmai from Kubiki Shuzo in Niigata, brewed from a blend of 25% Gohyakumangoku and 75% Tsukiakari rice milled to 60%, at 16% ABV."
  },
  {
@@ -190,7 +190,7 @@
    "fizz": 2,
    "funk": 3
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A kimoto junmai ginjo from Fukunishiki in Hyogo, brewed from Aiyama rice milled to 60% and bottled as nama origarami, unpasteurised with a little rice sediment left in. At 16.2% ABV, with SMV +3.5 and acidity 1.8, it leans dry with a bright edge."
  },
  {
@@ -298,7 +298,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "An umeshu from Akebono Shuzo in Fukushima, from the brewery's Color range, with a brown label."
  },
  {
@@ -491,7 +491,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A low-alcohol junmai ginjo from Takazawa Shuzojo in Himi, Toyama, brewed from Gohyakumangoku milled to 60% and bottled at 13%. Its SMV of 0 and acidity of 1.4 place it in the middle of the sweet-to-dry range."
  },
  {
@@ -645,7 +645,7 @@
    "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima, made with Akebono rice."
  },
  {
@@ -1583,7 +1583,7 @@
    "fizz": 2,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A daiginjo from Endo Shuzojo in Nagano, brewed from Miyamanishiki milled to 49% and bottled as unpasteurised, undiluted nama genshu. A close Endo bottling from the same rice lists an SMV of +1, acidity of 1.6 and 18% ABV."
  },
  {
@@ -2620,7 +2620,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A junmai from Hakutsuru in Hyogo, made with Hakutsuru Nishiki and Nakate Shinsenbon rice milled to 70 percent. At +4 it is fairly dry, with mellow rice sweetness, a clean aroma and a crisp finish."
  },
  {
@@ -2656,7 +2656,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A daiginjo from Hakutsuru in Hyogo, milled to 50 percent and made with added brewer's alcohol for a light, fragrant finish. Recorded at about +3 with moderate acidity, it reads fairly dry and clean."
  },
  {
@@ -4211,7 +4211,7 @@
    "fizz": 3,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A fruit stout from Jeju Beer Company on Jeju, part of its Barrel Series, brewed with barley and wheat malt, blueberry, raspberry and strawberry concentrates, vanilla bean and US hops."
  },
  {
@@ -4482,7 +4482,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "An umeshu from Kuge Honten in Oita, blended with kabosu, the sour citrus the prefecture is known for, and bottled at 12% ABV."
  },
  {
@@ -4598,7 +4598,7 @@
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A Kagura junmai daiginjo from Matsui Shuzo in Kyoto, made from 100% Omachi and bottled as muroka nama genshu at 17%. Kagura is the brewery's high-end label, and a related Kagura nama junmai daiginjo is described as lively on the tongue."
  },
  {
@@ -6111,7 +6111,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A junmai ginjo from Ishimoto Shuzo in Niigata, brewed from Gohyakumangoku and Yamada Nishiki milled to 55% and bottled at 15%, with an SMV of +2."
  },
  {
@@ -8006,7 +8006,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A junmai daiginjo from Fukuchiyo Shuzo in Saga, brewed from Aiyama rice milled to 40% and bottled at 16%. Aiyama is a Hyogo rice that descends from Yamada Nishiki and Omachi."
  },
  {
@@ -8231,7 +8231,7 @@
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A 6% saison from Nara Brewing in Nara, brewed with Japanese-grown pilsner malt, Shinshu Wase hops and first-flush tencha green tea."
  },
  {
@@ -9932,7 +9932,7 @@
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": false,
+  "profileEstimated": true,
   "story": "A super dry junmai from Kikunotsukasa Shuzo in Iwate, brewed from Yuinoka milled to 60% and bottled at 17%. An SMV of +12 and acidity of 1.8 make it firmly dry with a bright edge."
  },
  {
