@@ -7,6 +7,7 @@ import json
 from . import taxonomy as T
 from .common import slugify, sort_key
 from .model import build_facts, build_spec, build_tasting
+from .palate import search_text as palate_search_text
 from .photos import KIND_CAPTION
 
 
@@ -130,6 +131,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
             "label": f"img/labels/{d['id']}.webp" if has_label(photo_map, d["id"]) else None,
             "profile": d.get("profile"), "profileEstimated": bool(d.get("profile_estimated")),     # Plan 20: the six flavour scores
             **({"story": d["story"]} if d.get("story") else {}),                                   # Plan 21: the write-up, for the search box
+            **({"palate": palate_search_text(d)} if d.get("palate") else {}),                         # Plan 24: the tasting-notes text, for the search box
             **({"hasTasting": d["_tasting"] is not None} if content.get("tasting_public") else {}),
         })
     files["drinks.json"] = dumps(index)
@@ -174,6 +176,7 @@ def emit(drinks, shelf, pages, key_by_text, photo_map, dims, ledger, generated, 
             "id": d["id"], "name": d["name"], "category": d["category"], "sub": d["sub"],
             "producer": producer, "abv": d["abv"], "styles": d["styles"], "favourite": d["favourite"],
             "rating": d["rating"], "spec": build_spec(d), **({"tasting": d["_tasting"]} if content.get("tasting_public") else {}), "story": d["story"],
+            **({"palate": d["palate"]} if d.get("palate") else {}),                                    # Plan 24: the Tasting Notes card (rows and the source line)
             "visits": visits_out, "photos": photos, "moreFromProducer": more,
             "prev": pn[0], "next": pn[1],
         }

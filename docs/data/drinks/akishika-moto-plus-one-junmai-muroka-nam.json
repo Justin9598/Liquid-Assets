@@ -58,7 +58,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A yamahai junmai from Akishika Shuzo in Osaka, brewed from Yamadanishiki milled to 70% and bottled unfiltered and unpasteurised at 15%. An SMV of -20 and acidity of 4.3 mark it as very sweet and very sharp at once. A sibling Akishika sake is described as rich and sweet, balanced by grapefruit-like acidity.",
+ "story": "A yamahai junmai from Akishika Shuzo in Nose, Osaka, using Yamadanishiki milled to 70% and Association No. 7 yeast, bottled unpasteurised at 15%. The label gives an SMV of -20 and acidity of 4.3, which points to a sake that is very sweet and very sharp at once.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Dense rice sweetness set against a crisp acidity."
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled or at room temperature."
+   }
+  ],
+  "source": "From a seller. Describes the maker's MOTO ONE, a yamahai brewed from Omachi."
+ },
  "visits": [
   {
    "date": null,

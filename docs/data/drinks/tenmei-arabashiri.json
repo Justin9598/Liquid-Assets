@@ -12,9 +12,11 @@
   "about": "Akebono Shuzo is a brewery in Aizubange, in the Aizu region of Fukushima. It was founded in 1904, and its sixth-generation head took charge in 2013.",
   "url": "https://akebono-syuzou.com/"
  },
- "abv": null,
+ "abv": 16,
  "styles": [
+  "Muroka",
   "Nama",
+  "Genshu",
   "Origarami"
  ],
  "favourite": false,
@@ -33,6 +35,15 @@
   {
    "label": "Rice",
    "value": "Yamada Nishiki 100%"
+  },
+  {
+   "label": "Yeast",
+   "value": "High-aroma yeast (ethyl caproate type)"
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
   },
   {
    "label": "Size",

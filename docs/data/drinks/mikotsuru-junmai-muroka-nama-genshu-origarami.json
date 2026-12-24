@@ -49,7 +49,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka nama genshu junmai from Suwa Mikotsuru Shuzojo in Nagano, with Suwa-contracted Miyamanishiki for the koji and a Nagano rice blend for the main mash, at 16% ABV and SMV +4. The brewery's related origarami junmai is tagged fruity, mild, acidic and umami.",
+ "story": "An unfiltered, unpasteurised, undiluted junmai from Suwa Mikotsuru Shuzojo in Nagano, bottled from the lees-rich part of the batch. The koji rice is Miyamanishiki grown under contract in Suwa and milled to 60%; the Nagano rice for the main mash is milled to 70%. Sellers describe fresh gas, lees umami and a fruity aroma.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "A light melon ginjo note, or fresh white grape."
+   },
+   {
+    "label": "Palate",
+    "text": "Dry but full of umami from the lees, with a fresh prickle of gas."
+   },
+   {
+    "label": "Finish",
+    "text": "Long, with a clean cut at the end."
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

@@ -1,0 +1,373 @@
+{
+ "sugata-omachi": {
+  "aroma": "Vivid, with fresh peach and a refined ginjo note.",
+  "palate": "Soft sweetness and rich, juicy umami with acidity to match, and a faint prickle of gas.",
+  "serve": "Well chilled.",
+  "pair": "Richly flavoured fried and grilled food.",
+  "scope": "exact",
+  "scopeNote": null,
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.sakefuruya.jp/product/410",
+    "fields": [
+     "aroma"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.liquorsmasami.jp/?pid=102489614",
+    "fields": [
+     "aroma"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.tomozoe-honten.co.jp/view/item/000000002500",
+    "fields": [
+     "aroma"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://eshop.wakamatsuyasaketen.com/view/item/000000000775",
+    "fields": [
+     "palate",
+     "serve",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.mashidaya.co.jp/SHOP/1471.html",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "mikotsuru-junmai-muroka-nama-genshu-origarami": {
+  "aroma": "A light melon ginjo note, or fresh white grape.",
+  "palate": "Dry but full of umami from the lees, with a fresh prickle of gas.",
+  "finish": "Long, with a clean cut at the end.",
+  "scope": "exact",
+  "scopeNote": null,
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://sake-masashi.shop/mikoturu/",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://yokouchi.ocnk.net/product/1366",
+    "fields": [
+     "aroma",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.sakeno-kosuga.com/SHOP/miko-10.html",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "akishika-moto-plus-one-junmai-muroka-nam": {
+  "palate": "Dense rice sweetness set against a crisp acidity.",
+  "serve": "Chilled or at room temperature.",
+  "scope": "sibling",
+  "scopeNote": "Describes the maker's MOTO ONE, a yamahai brewed from Omachi.",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://kidosaketen.com/item/10361/",
+    "fields": [
+     "palate"
+    ],
+    "scope": "sibling",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.jyunmai.co.jp/SHOP/AKISHIKA-75.html",
+    "fields": [
+     "palate",
+     "serve"
+    ],
+    "scope": "sibling",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "aiyama-galaxy-kimoto-junmai-ginjo-origar": {
+  "palate": "Soft lees sweetness and full rice umami, with fresh kimoto acidity and a faint sparkle.",
+  "scope": "other-year",
+  "scopeNote": "Describes recent summer releases of this sake; the bottle's year is unknown.",
+  "from": [
+   "brewery",
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.fukunishiki.co.jp/junsei/junsei_aiyama_galaxy.html",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.sakaya-kurihara.jp/item/2015ho-998/",
+    "fields": [
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.iwaikotobuki.com/product/1632",
+    "fields": [
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "roman-satsuki-junmai-daiginjo-ikkai-hi-i": {
+  "aroma": "Gentle and fruity.",
+  "palate": "Smooth and clear, with refined sweetness, moderate acidity and the umami of mochi rice.",
+  "finish": "Clean, with a refreshing crispness.",
+  "serve": "Chilled or warmed.",
+  "scope": "exact",
+  "scopeNote": null,
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.sakenomy.jp/sake/TST0000040595/",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish",
+     "serve"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "http://www.nitaira.com/%E3%80%90%E8%8A%B1%E6%B3%89%E5%90%88%E5%90%8D%E4%BC%9A%E7%A4%BE%E3%80%91%E3%80%80%E7%9A%90%E6%9C%88%E3%83%AD%E4%B8%87%E3%80%80%E7%B4%94%E7%B1%B3%E5%A4%A7%E5%90%9F%E9%86%B8%E3%80%80%EF%BC%91%E5%9B%9E/",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "kagura-hae": {
+  "aroma": "Gentle melon and banana.",
+  "palate": "A firm Omachi flavour, with a faint, cider-like prickle of gas.",
+  "finish": "Light, clearing quickly.",
+  "serve": "Well chilled, about 5 to 15°C.",
+  "pair": "Peach and burrata caprese.",
+  "scope": "other-year",
+  "scopeNote": "Describes this summer sake across releases; this bottle was made in June 2025.",
+  "from": [
+   "brewery",
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.sakenomy.jp/sake/TST0000051356/",
+    "fields": [
+     "aroma",
+     "palate",
+     "serve",
+     "pair"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://kyoto-nishimurasaketen.com/item-detail/1935347",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://japanesecraftsake.com/review/kagura-hae/",
+    "fields": [
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "harada-natsu": {
+  "palate": "Refreshing, with distinct rice umami.",
+  "finish": "Crisp.",
+  "serve": "Over ice.",
+  "scope": "other-year",
+  "scopeNote": "Describes the brewery's Natsu releases; the bottle's year is unknown.",
+  "from": [
+   "brewery"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://hatsumomidi.co.jp/ja/item/natsujun.html",
+    "fields": [
+     "palate",
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://hatsumomidi.co.jp/ja/news/21-6-4.html",
+    "fields": [
+     "serve"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "tenmei-nakadori-urugo": {
+  "aroma": "Showy, fresh and fruity.",
+  "palate": "Smooth and youthful, juicy with umami, and richly sweet.",
+  "scope": "exact",
+  "scopeNote": null,
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.ast39.com/product/1439",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.shichikura.com/item/3153/",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "akebono-color-umeshu-brown-label": {
+  "palate": "Mild sweetness with a dry, gentle acidity.",
+  "serve": "On the rocks, with soda or warmed.",
+  "scope": "other-year",
+  "scopeNote": "Describes the 2023 and 2024 brown-label releases.",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://umeemon-aizu.com/2024/03/umeshu-2024-01-brown/",
+    "fields": [
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://umeemon-aizu.com/2023/01/2023-brown/",
+    "fields": [
+     "serve"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   }
+  ]
+ },
+ "nabeshima-junmai-daiginjo-aiyama": {
+  "aroma": "Showy and fruity.",
+  "palate": "Juicy and rich, with plenty of sweetness and umami.",
+  "finish": "Clean, with a pleasant lingering note.",
+  "serve": "Lightly chilled to room temperature, about 10 to 20°C.",
+  "pair": "Peach pasta and desserts.",
+  "scope": "other-year",
+  "scopeNote": "Releases are listed at 40% and 45% polishing; the bottle's release is unknown.",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.urano-saketen.com/product/2890",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://www.sakenomy.jp/sake/TST0000043504/",
+    "fields": [
+     "palate",
+     "finish",
+     "serve",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "url": "https://haraguchsaketen.ocnk.net/product/49",
+    "fields": [
+     "aroma"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-24"
+   }
+  ]
+ }
+}

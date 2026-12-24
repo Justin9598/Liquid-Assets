@@ -184,14 +184,15 @@
   "label": null,
   "profile": {
    "sweet": 4,
-   "body": 4,
+   "body": 3,
    "zing": 4,
    "aroma": 3,
-   "fizz": 2,
+   "fizz": 3,
    "funk": 3
   },
-  "profileEstimated": true,
-  "story": "A kimoto junmai ginjo from Fukunishiki in Hyogo, brewed from Aiyama rice milled to 60% and bottled as nama origarami, unpasteurised with a little rice sediment left in. At 16.2% ABV, with SMV +3.5 and acidity 1.8, it leans dry with a bright edge."
+  "profileEstimated": false,
+  "story": "Fukunishiki's Junsei Galaxy label: the lees-rich part of its Aiyama kimoto junmai ginjo, from rice grown in Kasai and milled to 60%, bottled unpasteurised and sold as a summer release. The faint haze suggests the Milky Way and gives it its name. Sellers describe a light sparkle, soft sweetness and fresh acidity.",
+  "palate": "Soft lees sweetness and full rice umami, with fresh kimoto acidity and a faint sparkle."
  },
  {
   "id": "aizu-homare-daiginjo",
@@ -291,15 +292,16 @@
   "thumb": null,
   "label": null,
   "profile": {
-   "sweet": 1,
+   "sweet": 2,
    "body": 3,
-   "zing": 3,
+   "zing": 4,
    "aroma": 1,
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": true,
-  "story": "An umeshu from Akebono Shuzo in Fukushima, from the brewery's Color range, with a brown label."
+  "profileEstimated": false,
+  "story": "Akebono Shuzo's brown-label Color umeshu is its autumn and winter version. Frozen Bungo and local Takada plums steep for about a year, near freezing, in the brewery's own yamahai junmai sake. A seller describes mild sweetness and a dry acidity; the white-label partner is the sharper, sourer one.",
+  "palate": "Mild sweetness with a dry, gentle acidity. On the rocks, with soda or warmed."
  },
  {
   "id": "akishika-moto-plus-one-junmai-muroka-nam",
@@ -340,7 +342,8 @@
    "funk": 3
   },
   "profileEstimated": false,
-  "story": "A yamahai junmai from Akishika Shuzo in Osaka, brewed from Yamadanishiki milled to 70% and bottled unfiltered and unpasteurised at 15%. An SMV of -20 and acidity of 4.3 mark it as very sweet and very sharp at once. A sibling Akishika sake is described as rich and sweet, balanced by grapefruit-like acidity."
+  "story": "A yamahai junmai from Akishika Shuzo in Nose, Osaka, using Yamadanishiki milled to 70% and Association No. 7 yeast, bottled unpasteurised at 15%. The label gives an SMV of -20 and acidity of 4.3, which points to a sake that is very sweet and very sharp at once.",
+  "palate": "Dense rice sweetness set against a crisp acidity. Chilled or at room temperature."
  },
  {
   "id": "allwright-momo",
@@ -2880,14 +2883,15 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 4,
+   "body": 3,
    "zing": 3,
    "aroma": 2,
    "fizz": 2,
    "funk": 2
   },
   "profileEstimated": false,
-  "story": "A summer junmai from Hatsumomiji in Yamaguchi, bottled as muroka nama genshu: unfiltered, unpasteurised and undiluted. Other Harada muroka sakes from the brewery are described with fresh green apple and honeyed red apple, mellow sweetness and gentle acidity."
+  "story": "Natsu is the summer release in Hatsumomiji's Harada range from Shunan, Yamaguchi: a muroka nama junmai made to go down easily in hot weather. The brewery describes Natsu as a low-alcohol sake with a crisp, refreshing edge that still tastes clearly of rice.",
+  "palate": "Refreshing, with distinct rice umami. Crisp. Over ice."
  },
  {
   "id": "harada-saito-no-shizuku-tokubetsu-junmai-muroka-nama-genshu",
@@ -4594,12 +4598,13 @@
    "sweet": 4,
    "body": 4,
    "zing": 3,
-   "aroma": 2,
-   "fizz": 2,
+   "aroma": 1,
+   "fizz": 3,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A Kagura junmai daiginjo from Matsui Shuzo in Kyoto, made from 100% Omachi and bottled as muroka nama genshu at 17%. Kagura is the brewery's high-end label, and a related Kagura nama junmai daiginjo is described as lively on the tongue."
+  "profileEstimated": false,
+  "story": "HAE, named with an old word for the south wind, is Matsui Shuzo's summer Kagura: a junmai daiginjo from Omachi, neither filtered, diluted nor pasteurised. The Kyoto brewery set out to evoke cider and melon soda, while keeping enough umami to set off summer food.",
+  "palate": "Gentle melon and banana. A firm Omachi flavour, with a faint, cider-like prickle of gas. Light, clearing quickly. Well chilled, about 5 to 15°C. Peach and burrata caprese."
  },
  {
   "id": "kagura-mitsugo-kabosu-japanese-pepper",
@@ -7064,12 +7069,13 @@
    "sweet": 4,
    "body": 4,
    "zing": 3,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 2,
    "funk": 3
   },
   "profileEstimated": false,
-  "story": "A muroka nama genshu junmai from Suwa Mikotsuru Shuzojo in Nagano, with Suwa-contracted Miyamanishiki for the koji and a Nagano rice blend for the main mash, at 16% ABV and SMV +4. The brewery's related origarami junmai is tagged fruity, mild, acidic and umami."
+  "story": "An unfiltered, unpasteurised, undiluted junmai from Suwa Mikotsuru Shuzojo in Nagano, bottled from the lees-rich part of the batch. The koji rice is Miyamanishiki grown under contract in Suwa and milled to 60%; the Nagano rice for the main mash is milled to 70%. Sellers describe fresh gas, lees umami and a fruity aroma.",
+  "palate": "A light melon ginjo note, or fresh white grape. Dry but full of umami from the lees, with a fresh prickle of gas. Long, with a clean cut at the end."
  },
  {
   "id": "mikotsuru-karakuchi-junmai",
@@ -7999,15 +8005,16 @@
   "thumb": "img/thumbs/nabeshima-junmai-daiginjo-aiyama.webp",
   "label": "img/labels/nabeshima-junmai-daiginjo-aiyama.webp",
   "profile": {
-   "sweet": 3,
-   "body": 2,
+   "sweet": 2,
+   "body": 3,
    "zing": 3,
    "aroma": 1,
    "fizz": 1,
    "funk": 1
   },
-  "profileEstimated": true,
-  "story": "A junmai daiginjo from Fukuchiyo Shuzo in Saga, brewed from Aiyama rice milled to 40% and bottled at 16%. Aiyama is a Hyogo rice that descends from Yamada Nishiki and Omachi."
+  "profileEstimated": false,
+  "story": "Fukuchiyo Shuzo's Nabeshima junmai daiginjo from Aiyama, a sake rice grown in Hyogo, is a limited release. Sellers describe a showy, fruity aroma and a juicy, rich palate full of sweetness and umami that still finishes cleanly.",
+  "palate": "Showy and fruity. Juicy and rich, with plenty of sweetness and umami. Clean, with a pleasant lingering note. Lightly chilled to room temperature, about 10 to 20°C. Peach pasta and desserts."
  },
  {
   "id": "nabeshima-junmai-ginjo-akaiwa-omachi",
@@ -9483,7 +9490,8 @@
    "funk": 1
   },
   "profileEstimated": false,
-  "story": "The May release in Hanaizumi's Roman seasonal series, a junmai daiginjo from Fukushima milled to 45% and pasteurised once. Gohyakumangoku is used for the koji and main mash, with the glutinous Himenomochi added at the final stage. Drinkers describe a gentle fruity aroma, a soft, full palate and a fresh finish."
+  "story": "Satsuki Roman is Hanaizumi's spring release, out from late April and themed on the young rice seedlings of May: a once-pasteurised junmai daiginjo milled to 45%, with glutinous Himenomochi rice added at the fourth mashing stage. It is described as smooth and lightly fruity, with a refined sweetness and a crisp finish.",
+  "palate": "Gentle and fruity. Smooth and clear, with refined sweetness, moderate acidity and the umami of mochi rice. Clean, with a refreshing crispness. Chilled or warmed."
  },
  {
   "id": "ryujin-dragon-god-junmai-daiginjo-namazume",
@@ -10400,12 +10408,13 @@
    "sweet": 2,
    "body": 4,
    "zing": 4,
-   "aroma": 3,
+   "aroma": 2,
    "fizz": 2,
    "funk": 3
   },
   "profileEstimated": false,
-  "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, brewed from Omachi milled to 55% and bottled at 17%, with an SMV of -3 and acidity of 1.7. A sibling Sugata release is described as more acid-driven yet still full-bodied."
+  "story": "A junmai ginjo from Iinuma Meijo in Tochigi, using only Omachi milled to 55% and bottled unfiltered, unpasteurised and undiluted. This is the nakadori, the middle run of the pressing. Sellers describe deep sweetness and juicy rice umami, with acidity to match and a vivid aroma.",
+  "palate": "Vivid, with fresh peach and a refined ginjo note. Soft sweetness and rich, juicy umami with acidity to match, and a faint prickle of gas. Well chilled. Richly flavoured fried and grilled food."
  },
  {
   "id": "sugata-yamadanishiki",
@@ -11173,13 +11182,15 @@
   "producerKey": "akebono-shuzo",
   "origin": "Fukushima",
   "country": "Japan",
-  "abv": null,
+  "abv": 16,
   "sizes": [
    "720ml Bottle"
   ],
   "occasions": 1,
   "styles": [
+   "Muroka",
    "Nama",
+   "Genshu",
    "Origarami"
   ],
   "favourite": false,
@@ -11219,7 +11230,9 @@
   ],
   "occasions": 1,
   "styles": [
+   "Muroka",
    "Nama",
+   "Genshu",
    "Origarami"
   ],
   "favourite": true,
@@ -11241,7 +11254,8 @@
    "funk": 1
   },
   "profileEstimated": false,
-  "story": "A leap-year edition of Tenmei's Nakadori series from Akebono Shuzo in Fukushima, a nama junmai daiginjo from Yamada Nishiki milled to 30%, bottled with some rice sediment left in (origarami) at 15%. A sibling release in the series is described as sweet and fruity, with strawberry and banana."
+  "story": "Uru means leap: Akebono Shuzo releases this Tenmei only in leap years. It is a nama junmai daiginjo from Yamadanishiki milled to 30%, bottled with a little lees, using an aromatic yeast the brewery does not normally use. Sellers describe a showy fruit aroma and juicy, generous sweetness.",
+  "palate": "Showy, fresh and fruity. Smooth and youthful, juicy with umami, and richly sweet."
  },
  {
   "id": "tenmei-fukunoka",

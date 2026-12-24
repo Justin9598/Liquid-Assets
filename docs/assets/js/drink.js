@@ -145,6 +145,10 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
   ${wsetNote ? `<p class="wset muted">${esc(wsetNote)}</p>` : ''}
   <div class="t-grid">${tastingHTML(d.tasting)}</div></section>` : '';
   const story = d.story ? `<section class="block story-block" aria-labelledby="h-story"><div class="box story-card"><h2 class="spec-label" id="h-story">The story</h2><div class="prose">${paragraphs(d.story)}</div></div></section>` : '';
+  // Plan 24 section 3: sourced tasting notes, never the owner's own opinion. Rows without a value are left out; no entry, no card.
+  const notesCard = d.palate?.rows?.length ? `<section class="block notes-block" aria-labelledby="h-notes"><div class="box notes-card"><h2 class="spec-label" id="h-notes">Tasting notes</h2>
+  <dl class="notes-rows">${d.palate.rows.map((r) => `<div class="notes-row"><dt>${esc(r.label)}</dt><dd>${esc(r.text)}</dd></div>`).join('')}</dl>
+  ${d.palate.source ? `<p class="notes-source">${esc(d.palate.source)}</p>` : ''}</div></section>` : '';
   const visitTags = d.visits.map((v) => `<li class="tag">${visitHTML(v) || 'A visit'}${v.note ? `, ${esc(v.note)}` : ''}</li>`).join('');
   const hasVisitInfo = d.visits.length > 1 || d.visits[0]?.date || d.visits[0]?.where;
   const tab = hasVisitInfo ? `<section class="block" aria-labelledby="h-tab"><h2 class="sec-h" id="h-tab">The Tab</h2><ul class="tab-list">${visitTags}</ul></section>` : '';
@@ -163,7 +167,7 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
   const quizLine = `<p class="quiz-nudge"><a href="#/quiz">Not your thing? Take the quiz ${icon('arrow-right', 16)}</a></p>`;
   const maker = `<section class="block" id="maker" tabindex="-1" aria-labelledby="h-maker"><h2 class="sec-h" id="h-maker">The maker</h2>${makerInner}</section>`;
 
-  root.innerHTML = `${crumbsHTML(crumbs)}<div class="wrap page drink-page">${hero}${story}${specs}${tasting}${tab}${quizLine}${maker}</div>`;
+  root.innerHTML = `${crumbsHTML(crumbs)}<div class="wrap page drink-page">${hero}${story}${notesCard}${specs}${tasting}${tab}${quizLine}${maker}</div>`;
 
   // ---- photo switching and lightbox ------------------------------------------------------------------------------------
   let cur = 0;

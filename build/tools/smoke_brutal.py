@@ -317,6 +317,8 @@ def run(docs, shots=None, quick=False):
         problems += check_quiz(b, base, docs, quick)
         from smoke_story import check_story
         problems += check_story(b, docs)                                 # Plan 21: The Story card, with and without a write-up, and the search
+        from smoke_notes import check_notes
+        problems += check_notes(b, base, docs)                           # Plan 24: the Tasting Notes card, five sizes, light and dark, and the search
         from smoke_specfit import check_specfit
         problems += check_specfit(b, base, docs, quick)                 # Plan 22: spec values and The Tab fit, no split words
         from smoke_csp import check_csp, check_fallback, check_live_map

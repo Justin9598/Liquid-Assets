@@ -45,7 +45,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "The May release in Hanaizumi's Roman seasonal series, a junmai daiginjo from Fukushima milled to 45% and pasteurised once. Gohyakumangoku is used for the koji and main mash, with the glutinous Himenomochi added at the final stage. Drinkers describe a gentle fruity aroma, a soft, full palate and a fresh finish.",
+ "story": "Satsuki Roman is Hanaizumi's spring release, out from late April and themed on the young rice seedlings of May: a once-pasteurised junmai daiginjo milled to 45%, with glutinous Himenomochi rice added at the fourth mashing stage. It is described as smooth and lightly fruity, with a refined sweetness and a crisp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Gentle and fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Smooth and clear, with refined sweetness, moderate acidity and the umami of mochi rice."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, with a refreshing crispness."
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled or warmed."
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

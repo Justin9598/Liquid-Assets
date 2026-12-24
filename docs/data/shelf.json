@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:49:59Z",
+ "generated": "2026-12-24T08:17:11Z",
  "categories": [
   {
    "key": "sake",
@@ -2839,8 +2839,12 @@
       "summer": [
        "kabosu-umeshu-sakurayama"
       ],
-      "autumn": [],
-      "winter": []
+      "autumn": [
+       "akebono-color-umeshu-brown-label"
+      ],
+      "winter": [
+       "akebono-color-umeshu-brown-label"
+      ]
      }
     }
    ],
@@ -2976,6 +2980,14 @@
      ],
      "autumn": [
       {
+       "id": "akebono-color-umeshu-brown-label",
+       "name": "Akebono Color Umeshu Brown Label",
+       "category": "umeshu",
+       "sub": "all",
+       "shell": "umeshu",
+       "label": null
+      },
+      {
        "id": "odayaka-kimoto-junmai-hiyaoroshi",
        "name": "Odayaka Kimoto Junmai Hiyaoroshi",
        "category": "sake",
@@ -3006,17 +3018,17 @@
        "sub": "pale-ale",
        "shell": "beer-pint",
        "label": null
-      },
-      {
-       "id": "sakebous-hojicha-liqueur",
-       "name": "Sakebous Hojicha Liqueur",
-       "category": "liqueur",
-       "sub": "coffee-tea",
-       "shell": "liqueur",
-       "label": "img/labels/sakebous-hojicha-liqueur.webp"
       }
      ],
      "winter": [
+      {
+       "id": "akebono-color-umeshu-brown-label",
+       "name": "Akebono Color Umeshu Brown Label",
+       "category": "umeshu",
+       "sub": "all",
+       "shell": "umeshu",
+       "label": null
+      },
       {
        "id": "izumibashi-shiboritate",
        "name": "Izumibashi Shiboritate",
@@ -3048,14 +3060,6 @@
        "sub": "stout-porter",
        "shell": "beer-bottle",
        "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
-      },
-      {
-       "id": "suntory-kakubin",
-       "name": "Suntory Kakubin",
-       "category": "spirits",
-       "sub": "whisky",
-       "shell": "whisky",
-       "label": "img/labels/suntory-kakubin.webp"
       }
      ]
     },
@@ -3313,12 +3317,12 @@
        "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
       },
       {
-       "id": "suntory-kakubin",
-       "name": "Suntory Kakubin",
-       "category": "spirits",
-       "sub": "whisky",
-       "shell": "whisky",
-       "label": "img/labels/suntory-kakubin.webp"
+       "id": "akebono-color-umeshu-brown-label",
+       "name": "Akebono Color Umeshu Brown Label",
+       "category": "umeshu",
+       "sub": "all",
+       "shell": "umeshu",
+       "label": null
       }
      ]
     },
@@ -3716,12 +3720,12 @@
        "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
       },
       {
-       "id": "suntory-kakubin",
-       "name": "Suntory Kakubin",
-       "category": "spirits",
-       "sub": "whisky",
-       "shell": "whisky",
-       "label": "img/labels/suntory-kakubin.webp"
+       "id": "akebono-color-umeshu-brown-label",
+       "name": "Akebono Color Umeshu Brown Label",
+       "category": "umeshu",
+       "sub": "all",
+       "shell": "umeshu",
+       "label": null
       }
      ]
     },
@@ -4290,12 +4294,12 @@
        "label": null
       },
       {
-       "id": "sakebous-hojicha-liqueur",
-       "name": "Sakebous Hojicha Liqueur",
-       "category": "liqueur",
-       "sub": "coffee-tea",
-       "shell": "liqueur",
-       "label": "img/labels/sakebous-hojicha-liqueur.webp"
+       "id": "akebono-color-umeshu-brown-label",
+       "name": "Akebono Color Umeshu Brown Label",
+       "category": "umeshu",
+       "sub": "all",
+       "shell": "umeshu",
+       "label": null
       }
      ],
      "winter": [
@@ -4968,12 +4972,12 @@
      "label": null
     },
     {
-     "id": "sakebous-hojicha-liqueur",
-     "name": "Sakebous Hojicha Liqueur",
-     "category": "liqueur",
-     "sub": "coffee-tea",
-     "shell": "liqueur",
-     "label": "img/labels/sakebous-hojicha-liqueur.webp"
+     "id": "akebono-color-umeshu-brown-label",
+     "name": "Akebono Color Umeshu Brown Label",
+     "category": "umeshu",
+     "sub": "all",
+     "shell": "umeshu",
+     "label": null
     },
     {
      "id": "niida-taruzake",
@@ -5038,6 +5042,14 @@
      "sub": "junmai",
      "shell": "sake-green",
      "label": "img/labels/junsei-wataribune-kimoto-junmai-kioke.webp"
+    },
+    {
+     "id": "sakebous-hojicha-liqueur",
+     "name": "Sakebous Hojicha Liqueur",
+     "category": "liqueur",
+     "sub": "coffee-tea",
+     "shell": "liqueur",
+     "label": "img/labels/sakebous-hojicha-liqueur.webp"
     },
     {
      "id": "niida-shizenshu-kimoto-junmai-ginjo",
@@ -5118,14 +5130,6 @@
      "sub": "pinot-noir",
      "shell": "wine-red",
      "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp"
-    },
-    {
-     "id": "yoshidagura-u-night-and-dance-junmai",
-     "name": "Yoshidagura u Night & Dance Junmai",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-black",
-     "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp"
     }
    ],
    "winter": [
@@ -5162,12 +5166,12 @@
      "label": "img/labels/jeju-beer-barrel-series-blueberry-stout.webp"
     },
     {
-     "id": "suntory-kakubin",
-     "name": "Suntory Kakubin",
-     "category": "spirits",
-     "sub": "whisky",
-     "shell": "whisky",
-     "label": "img/labels/suntory-kakubin.webp"
+     "id": "akebono-color-umeshu-brown-label",
+     "name": "Akebono Color Umeshu Brown Label",
+     "category": "umeshu",
+     "sub": "all",
+     "shell": "umeshu",
+     "label": null
     },
     {
      "id": "yamashiroya-fuga-junmai-daiginjo",
@@ -5250,6 +5254,14 @@
      "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
     },
     {
+     "id": "tenmei-nakadori-urugo",
+     "name": "Tenmei Junmai Daiginjo Nakadori Urugo (Leap-Year Edition)",
+     "category": "sake",
+     "sub": "junmai-daiginjo",
+     "shell": "sake-green",
+     "label": "img/labels/tenmei-nakadori-urugo.webp"
+    },
+    {
      "id": "narutotai-ginjo-shiboritate-nama-genshu",
      "name": "NARUTOTAI Ginjo Shiboritate Nama Genshu",
      "category": "sake",
@@ -5312,14 +5324,6 @@
      "sub": "junmai-ginjo",
      "shell": "sake-green",
      "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
-    },
-    {
-     "id": "junsei-wataribune-kimoto-junmai-kioke",
-     "name": "Junsei Wataribune No.2 Kimoto Junmai Kioke-jikomi",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-green",
-     "label": "img/labels/junsei-wataribune-kimoto-junmai-kioke.webp"
     }
    ]
   }

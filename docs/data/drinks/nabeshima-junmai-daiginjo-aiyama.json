@@ -41,7 +41,32 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai daiginjo from Fukuchiyo Shuzo in Saga, brewed from Aiyama rice milled to 40% and bottled at 16%. Aiyama is a Hyogo rice that descends from Yamada Nishiki and Omachi.",
+ "story": "Fukuchiyo Shuzo's Nabeshima junmai daiginjo from Aiyama, a sake rice grown in Hyogo, is a limited release. Sellers describe a showy, fruity aroma and a juicy, rich palate full of sweetness and umami that still finishes cleanly.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy and fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy and rich, with plenty of sweetness and umami."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, with a pleasant lingering note."
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled to room temperature, about 10 to 20°C."
+   },
+   {
+    "label": "Goes with",
+    "text": "Peach pasta and desserts."
+   }
+  ],
+  "source": "From a seller. Releases are listed at 40% and 45% polishing; the bottle's release is unknown."
+ },
  "visits": [
   {
    "date": null,

@@ -14,7 +14,9 @@
  },
  "abv": 15,
  "styles": [
+  "Muroka",
   "Nama",
+  "Genshu",
   "Origarami"
  ],
  "favourite": true,
@@ -35,6 +37,10 @@
    "value": "Yamada Nishiki 100%"
   },
   {
+   "label": "Yeast",
+   "value": "High-aroma yeast (ethyl caproate type)"
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -44,7 +50,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A leap-year edition of Tenmei's Nakadori series from Akebono Shuzo in Fukushima, a nama junmai daiginjo from Yamada Nishiki milled to 30%, bottled with some rice sediment left in (origarami) at 15%. A sibling release in the series is described as sweet and fruity, with strawberry and banana.",
+ "story": "Uru means leap: Akebono Shuzo releases this Tenmei only in leap years. It is a nama junmai daiginjo from Yamadanishiki milled to 30%, bottled with a little lees, using an aromatic yeast the brewery does not normally use. Sellers describe a showy fruit aroma and juicy, generous sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy, fresh and fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Smooth and youthful, juicy with umami, and richly sweet."
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

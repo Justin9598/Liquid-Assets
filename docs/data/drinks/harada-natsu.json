@@ -30,7 +30,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A summer junmai from Hatsumomiji in Yamaguchi, bottled as muroka nama genshu: unfiltered, unpasteurised and undiluted. Other Harada muroka sakes from the brewery are described with fresh green apple and honeyed red apple, mellow sweetness and gentle acidity.",
+ "story": "Natsu is the summer release in Hatsumomiji's Harada range from Shunan, Yamaguchi: a muroka nama junmai made to go down easily in hot weather. The brewery describes Natsu as a low-alcohol sake with a crisp, refreshing edge that still tastes clearly of rice.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Refreshing, with distinct rice umami."
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp."
+   },
+   {
+    "label": "Serve",
+    "text": "Over ice."
+   }
+  ],
+  "source": "From the brewery. Describes the brewery's Natsu releases; the bottle's year is unknown."
+ },
  "visits": [
   {
    "date": null,
