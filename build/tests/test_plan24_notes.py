@@ -100,9 +100,17 @@ def test_a_missing_file_gives_no_card_and_a_bad_one_is_e04(tmp_path):
     assert "E04" in [i["code"] for i in run(ship2).issues.errors]
 
 
+def test_a_label_photo_is_a_basis_only_for_a_label_sourced_entry():
+    ds = [{"id": "a", "name": "A"}, {"id": "b", "name": "B"}]
+    issues = Issues()
+    lab = [{"label": "Front label photo (private)", "fields": ["aroma"]}]
+    P.check_palate(ds, {"a": entry(basis=lab, **{"from": ["label"]}), "b": entry(basis=lab, **{"from": ["seller"]})}, [], issues)
+    assert sorted({i["drink"] for i in issues.errors if i["code"] == "E18"}) == ["B"]
+
+
 def test_the_real_trial_entries_are_approved_and_published_with_no_basis():
     palate = json.loads((SHIP / "content" / "palate.json").read_text(encoding="utf-8"))
-    assert len(palate) == 10 and all(v["status"] == "approved" for v in palate.values())
+    assert len(palate) == 11 and all(v["status"] == "approved" for v in palate.values())
     assert palate["kagura-hae"]["scopeNote"] == "Describes this summer sake across releases; this bottle was made in June 2025."
     for did, e in palate.items():
         doc = json.loads((SHIP / "docs" / "data" / "drinks" / f"{did}.json").read_text(encoding="utf-8"))
@@ -111,6 +119,6 @@ def test_the_real_trial_entries_are_approved_and_published_with_no_basis():
         assert [r["text"] for r in doc["palate"]["rows"]] == shown, did
         raw = json.dumps(doc, ensure_ascii=False)
         assert "basis" not in raw and "http" not in json.dumps(doc["palate"]), did
-        assert not [b["url"] for b in e["basis"] if b["url"] in raw], did          # no source link reaches the page data
+        assert not [b["url"] for b in e["basis"] if b.get("url") and b["url"] in raw], did          # no source link reaches the page data
     idx = json.loads((SHIP / "docs" / "data" / "drinks.json").read_text(encoding="utf-8"))
-    assert sum(1 for d in idx if d.get("palate")) == 10
+    assert sum(1 for d in idx if d.get("palate")) == 11

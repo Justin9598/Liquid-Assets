@@ -369,5 +369,35 @@
     "read": "2026-12-24"
    }
   ]
+ },
+ "tenmei-arabashiri": {
+  "aroma": "Showy and fragrant, from a yeast the brewery doesn't normally use for Tenmei.",
+  "palate": "Fresh and richly sweet.",
+  "scope": "exact",
+  "scopeNote": null,
+  "from": [
+   "label"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "label": "Front label photo (private)",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-24"
+   }
+  ]
  }
 }

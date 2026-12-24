@@ -100,7 +100,8 @@ def check_palate(drinks, palate, tasting_terms, issues):
         if e.get("scope") in ("other-year", "sibling") and not (isinstance(e.get("scopeNote"), str) and e["scopeNote"].strip()):
             issues.error("E18", f"tasting notes for '{did}' describe {e.get('scope')} but have no scopeNote", drink=name)
         basis = e.get("basis")
-        if not (isinstance(basis, list) and basis and all(isinstance(b, dict) and b.get("url") for b in basis)):
+        label_ok = isinstance(e.get("from"), list) and "label" in e["from"]       # a label photo is a private basis; no URL is invented for it
+        if not (isinstance(basis, list) and basis and all(isinstance(b, dict) and (b.get("url") or (label_ok and b.get("label"))) for b in basis)):
             issues.error("E18", f"tasting notes for '{did}' have an empty or malformed basis", drink=name)
         kinds = e.get("from")
         if not (isinstance(kinds, list) and kinds and all(k in FROM_KINDS for k in kinds)):

@@ -50,7 +50,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A nama origarami junmai daiginjo from Akebono Shuzo in Fukushima, made with 100 percent Yamada Nishiki milled to 30 percent. It is the arabashiri, the first run of the press, in the brewery's Leap-Year edition.",
+ "story": "A leap-year junmai daiginjo from Akebono Shuzo in Fukushima, brewed from Yamada Nishiki milled to 30% and bottled unfiltered, unpasteurised and undiluted at 16%, with some rice sediment left in. It opens a set of three that comes out once every four years, followed by the Nakadori and a pasteurised version. Tenmei is usually restrained in aroma; here the brewery switches to a fragrant yeast and aims for showy and sweet.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy and fragrant, from a yeast the brewery doesn't normally use for Tenmei."
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh and richly sweet."
+   }
+  ],
+  "source": "From the label."
+ },
  "visits": [
   {
    "date": null,
