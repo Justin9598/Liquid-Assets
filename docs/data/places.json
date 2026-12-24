@@ -435,10 +435,34 @@
    }
   ],
   "address": "5 Silat Avenue #01-14, Singapore 168874",
-  "drinkCount": 61,
+  "drinkCount": 65,
   "first": "2026-10-03",
-  "last": "2026-11-27",
+  "last": "2026-12-24",
   "visits": [
+   {
+    "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "mizubasho-harusake-junmai-ginjo",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "mizubasho-jikagumi-junmai-ginjo-nama-genshu",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "mizubasho-natsusake-junmai-ginjo-origarami-namachozo",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "taiheikai-sparkling",
+    "date": "2026-12-24"
+   },
+   {
+    "id": "wataribune-55-junmai-ginjo",
+    "date": "2026-12-24"
+   },
    {
     "id": "grace-cabernet-franc-2015",
     "date": "2026-11-27"
@@ -715,10 +739,14 @@
   ],
   "socials": [],
   "address": "8 Stanley Street, Singapore 068727",
-  "drinkCount": 27,
+  "drinkCount": 28,
   "first": "2026-11-07",
-  "last": "2026-12-05",
+  "last": "2026-12-23",
   "visits": [
+   {
+    "id": "junsei-wataribune-kimoto-junmai-kioke",
+    "date": "2026-12-23"
+   },
    {
     "id": "eiko-fuji-ryugin-kosho-2026",
     "date": "2026-12-05"

@@ -1644,7 +1644,14 @@
    0.4155,
    0.3986
   ],
-  "cropBy": "owner"
+  "cropBy": "owner",
+  "front": "Tenmei Arabashiri Seme Urugo 2024.jpg",
+  "others": [
+   {
+    "file": "Tenmei Arabashiri Seme Urugo 2024 (back label).jpg",
+    "kind": "back"
+   }
+  ]
  },
  "tenmei-kamenoo-65-kijoshu": {
   "labelCrop": [
@@ -2807,6 +2814,93 @@
    0.365,
    0.52,
    0.54
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "tenmei-nakadori-urugo": {
+  "front": "Tenmei Junmai Daiginjo Arabashiri Seme Urugo (Leap-Year Edition).jpg",
+  "others": [
+   {
+    "file": "Tenmei Junmai Daiginjo Nakadori Urugo (Leap-Year Edition) (back label).jpg",
+    "kind": "back"
+   },
+   {
+    "file": "Tenmei Junmai Daiginjo Nakadori Urugo (Leap-Year Edition) (second photo).jpg",
+    "kind": "second"
+   }
+  ],
+  "labelStatus": "ok",
+  "labelCrop": [
+   0.3278,
+   0.557,
+   0.4155,
+   0.3986
+  ],
+  "cropBy": "owner"
+ },
+ "wataribune-55-junmai-ginjo": {
+  "labelCrop": [
+   0.245,
+   0.39,
+   0.54,
+   0.54
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "mizubasho-akisake-junmai-ginjo-hiyaoroshi": {
+  "labelCrop": [
+   0.335,
+   0.46,
+   0.45,
+   0.46
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "mizubasho-jikagumi-junmai-ginjo-nama-genshu": {
+  "labelCrop": [
+   0.245,
+   0.37,
+   0.54,
+   0.53
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "mizubasho-harusake-junmai-ginjo": {
+  "labelCrop": [
+   0.23,
+   0.205,
+   0.57,
+   0.65
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "junsei-wataribune-kimoto-junmai-kioke": {
+  "labelCrop": [
+   0.245,
+   0.388,
+   0.56,
+   0.47
+  ],
+  "labelStatus": "ok",
+  "cropBy": "shipper",
+  "cropCheck": "passed"
+ },
+ "chateau-de-fontenille-entre-deux-mers-2021": {
+  "labelCrop": [
+   0.2,
+   0.285,
+   0.52,
+   0.43
   ],
   "labelStatus": "ok",
   "cropBy": "shipper",

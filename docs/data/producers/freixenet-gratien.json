@@ -34,7 +34,9 @@
    "sub": "blend"
   }
  ],
- "moreFromRegion": [],
+ "moreFromRegion": [
+  "chateau-de-fontenille"
+ ],
  "lat": 44.841,
  "lon": -0.58,
  "cid": "france",

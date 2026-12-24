@@ -26,10 +26,10 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 5,
+  "drinks": 6,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 5
+  "timesHad": 7
  },
  "drinks": [
   {
@@ -51,6 +51,11 @@
    "id": "wataibune-terroir-ohta-valley",
    "category": "sake",
    "sub": "ungraded"
+  },
+  {
+   "id": "wataribune-55-junmai-ginjo",
+   "category": "sake",
+   "sub": "junmai-ginjo"
   },
   {
    "id": "wataribune-shiboritate-namagin-muroka",

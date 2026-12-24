@@ -1,0 +1,47 @@
+{
+ "key": "chateau-de-fontenille",
+ "name": "Château de Fontenille",
+ "native": null,
+ "location": "La Sauve",
+ "region": "Bordeaux",
+ "country": "France",
+ "founded": null,
+ "master": "Stéphane Defraine",
+ "website": null,
+ "brands": [
+  "Château de Fontenille"
+ ],
+ "about": [
+  "Château de Fontenille is a wine estate at La Sauve (postcode 33670) in the Entre-deux-Mers appellation of Bordeaux. Its Entre-deux-Mers white is bottled at the château, and the label names Stéphane Defraine as the vigneron."
+ ],
+ "sources": [
+  "Label on Entre-deux-Mers 2021 (photo_14)"
+ ],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "chateau-de-fontenille-entre-deux-mers-2021",
+   "category": "wine",
+   "sub": "blend"
+  }
+ ],
+ "moreFromRegion": [
+  "freixenet-gratien"
+ ],
+ "lat": 44.826,
+ "lon": -0.577,
+ "cid": "france",
+ "prov": null,
+ "provName": null,
+ "area": null,
+ "cont": "Europe",
+ "reg": "Europe",
+ "main": "wine",
+ "exact": false
+}

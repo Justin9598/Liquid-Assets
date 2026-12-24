@@ -1,0 +1,68 @@
+{
+ "id": "chateau-de-fontenille-entre-deux-mers-2021",
+ "name": "Château de Fontenille Entre-deux-Mers 2021",
+ "category": "wine",
+ "sub": "blend",
+ "producer": {
+  "key": "chateau-de-fontenille",
+  "name": "Château de Fontenille",
+  "native": null,
+  "location": "La Sauve, France",
+  "founded": null,
+  "about": "Château de Fontenille is a wine estate at La Sauve (postcode 33670) in the Entre-deux-Mers appellation of Bordeaux. Its Entre-deux-Mers white is bottled at the château, and the label names Stéphane Defraine as the vigneron.",
+  "url": null
+ },
+ "abv": 13,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Vintage",
+   "value": 2021
+  },
+  {
+   "label": "Grape(s)",
+   "value": "Sauvignon Blanc, Sauvignon Gris, Muscadelle, Semillon"
+  },
+  {
+   "label": "Appellation",
+   "value": "Entre-deux-Mers"
+  },
+  {
+   "label": "Colour",
+   "value": "White"
+  },
+  {
+   "label": "ABV",
+   "value": 13,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "Taster"
+  }
+ ],
+ "story": "White Bordeaux from Château de Fontenille in the Entre-deux-Mers appellation, a blend led by Sauvignon with Sauvignon Gris, Muscadelle and Semillon at 13% ABV. The back label notes grapefruit aromas, a lively attack, a lightly peppery finish and a match with fish and seafood.",
+ "visits": [
+  {
+   "date": "2026-12-24",
+   "size": "Taster",
+   "where": null,
+   "place": null,
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/chateau-de-fontenille-entre-deux-mers-2021-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [],
+ "prev": "rachelle-the-rabbit-chrysanthemum-mead",
+ "next": "preisinger-kalkundkiesel-weiss-2023"
+}

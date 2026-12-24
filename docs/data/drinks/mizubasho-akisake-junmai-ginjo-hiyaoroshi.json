@@ -1,0 +1,77 @@
+{
+ "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+ "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+ "category": "sake",
+ "sub": "junmai-ginjo",
+ "producer": {
+  "key": "nagai-shuzo",
+  "name": "Nagai Shuzo",
+  "native": "永井酒造",
+  "location": "Kawaba, Gunma, Japan",
+  "founded": 1886,
+  "about": "Nagai Shuzo was founded in 1886 in Kawaba, a mountain village in northern Gunma, by Shoji Nagai, who chose the place for its water. Rain and snow on Mount Hotaka filter through the Oze area to reach it, and the family later bought the forest along both banks of the stream to protect it.",
+  "url": "https://nagai-sake.co.jp/"
+ },
+ "abv": 15,
+ "styles": [
+  "Hiyaoroshi"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Ginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Domestic rice (variety not given)"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "Glass"
+  }
+ ],
+ "story": "Autumn release from Nagai Shuzo in Gunma. A junmai ginjo brewed in winter and matured in temperature-controlled storage until the air outside matches the brewery in early autumn. Milled to 60% at 15% ABV. Published notes describe melon and pear fruit over a creamy rice base and a clean finish.",
+ "visits": [
+  {
+   "date": "2026-12-24",
+   "size": "Glass",
+   "where": "Fermenteria by Sake Mama",
+   "place": "fermenteria-sake-mama",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/mizubasho-akisake-junmai-ginjo-hiyaoroshi-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "mizubasho-artist-series-dessert-sake-2022",
+  "mizubasho-artist-series-floral-sparkling-2023",
+  "mizubasho-harusake-junmai-ginjo",
+  "mizubasho-jikagumi-junmai-ginjo-nama-genshu",
+  "mizubasho-junmai-daiginjo",
+  "mizubasho-junmai-daiginjo-premium",
+  "mizubasho-junmai-ginjo-sparkling-dry",
+  "mizubasho-natsusake-junmai-ginjo-origarami-namachozo"
+ ],
+ "prev": "mikotsuru-nigori",
+ "next": "mizubasho-harusake-junmai-ginjo"
+}

@@ -371,6 +371,30 @@
   "exact": true
  },
  {
+  "key": "chateau-de-fontenille",
+  "name": "Château de Fontenille",
+  "native": null,
+  "region": "Bordeaux",
+  "country": "France",
+  "location": "La Sauve",
+  "brands": [
+   "Château de Fontenille"
+  ],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": true,
+  "lat": 44.826,
+  "lon": -0.577,
+  "cid": "france",
+  "prov": null,
+  "provName": null,
+  "area": null,
+  "cont": "Europe",
+  "reg": "Europe",
+  "main": "wine",
+  "exact": false
+ },
+ {
   "key": "chiyo-shuzo",
   "name": "Chiyo Shuzo",
   "native": "千代酒造",
@@ -730,7 +754,7 @@
    "Taiheikai",
    "Huchu Homare"
   ],
-  "drinkCount": 5,
+  "drinkCount": 6,
   "favourites": 0,
   "hasStory": true,
   "lat": 36.186,
@@ -854,7 +878,7 @@
    "Fukunishiki",
    "Junsei"
   ],
-  "drinkCount": 4,
+  "drinkCount": 5,
   "favourites": 1,
   "hasStory": true,
   "lat": 34.868,
@@ -2911,7 +2935,7 @@
    "Mizubasho",
    "Tanigawadake"
   ],
-  "drinkCount": 6,
+  "drinkCount": 9,
   "favourites": 0,
   "hasStory": true,
   "lat": 36.694,

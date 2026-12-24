@@ -36,6 +36,13 @@
  "story": "A sparkling sake from Fuchu Homare in Ibaraki, made with Wataribune rice and bottled at 12 percent.",
  "visits": [
   {
+   "date": "2026-12-24",
+   "size": "720ml Bottle",
+   "where": "Fermenteria by Sake Mama",
+   "place": "fermenteria-sake-mama",
+   "note": null
+  },
+  {
    "date": null,
    "size": "720ml Bottle",
    "where": "Fermenteria by Sake Mama",
@@ -56,6 +63,7 @@
   "taiheikai-junmai-ginjo-bin-gakoi",
   "taiheikai-mukaatsu-junmai-ginjo-nama",
   "wataibune-terroir-ohta-valley",
+  "wataribune-55-junmai-ginjo",
   "wataribune-shiboritate-namagin-muroka"
  ],
  "prev": "suppin-rumiko-no-sake-muroka-nama-genshu-no-6",

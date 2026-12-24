@@ -24,10 +24,10 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 4,
+  "drinks": 5,
   "categories": 1,
   "favourites": 1,
-  "timesHad": 6
+  "timesHad": 7
  },
  "drinks": [
   {
@@ -49,6 +49,11 @@
    "id": "junsei-jg",
    "category": "sake",
    "sub": "junmai-ginjo"
+  },
+  {
+   "id": "junsei-wataribune-kimoto-junmai-kioke",
+   "category": "sake",
+   "sub": "junmai"
   }
  ],
  "moreFromRegion": [

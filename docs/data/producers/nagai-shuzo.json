@@ -23,12 +23,17 @@
  ],
  "related": [],
  "tally": {
-  "drinks": 6,
+  "drinks": 9,
   "categories": 1,
   "favourites": 0,
-  "timesHad": 6
+  "timesHad": 10
  },
  "drinks": [
+  {
+   "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  },
   {
    "id": "mizubasho-artist-series-dessert-sake-2022",
    "category": "sake",
@@ -38,6 +43,16 @@
    "id": "mizubasho-artist-series-floral-sparkling-2023",
    "category": "sake",
    "sub": "ungraded"
+  },
+  {
+   "id": "mizubasho-harusake-junmai-ginjo",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  },
+  {
+   "id": "mizubasho-jikagumi-junmai-ginjo-nama-genshu",
+   "category": "sake",
+   "sub": "junmai-ginjo"
   },
   {
    "id": "mizubasho-junmai-daiginjo",

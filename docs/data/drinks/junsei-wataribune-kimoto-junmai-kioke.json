@@ -1,0 +1,73 @@
+{
+ "id": "junsei-wataribune-kimoto-junmai-kioke",
+ "name": "Junsei Wataribune No.2 Kimoto Junmai Kioke-jikomi",
+ "category": "sake",
+ "sub": "junmai",
+ "producer": {
+  "key": "fukunishiki",
+  "name": "Fukunishiki",
+  "native": "富久錦",
+  "location": "Kasai, Hyogo, Japan",
+  "founded": 1839,
+  "about": "Fukunishiki is a brewery in Kasai, in the Harima area of inland Hyogo, founded in 1839. The Inaoka family runs it, and it traded as Inaoka Honke Shoten until 1964.",
+  "url": "https://www.fukunishiki.co.jp/"
+ },
+ "abv": 16,
+ "styles": [
+  "Kimoto"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Wataribune No.2 (Kasai, Toyokura-cho farming cooperative) 100%"
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "Taster"
+  }
+ ],
+ "story": "Kimoto junmai from the Junsei line of Fukunishiki in Kasai, Hyogo, brewed in wooden vats with Wataribune No. 2 rice grown in Kasai and milled to 60%. The brewery rebuilt two vats from the usable parts of its old ones. Published notes call it dry, with a forceful rice character and a strong, clean acidity. ABV 16%.",
+ "visits": [
+  {
+   "date": "2026-12-23",
+   "size": "Taster",
+   "where": "Shu Kuu Izakaya",
+   "place": "shukuu-izakaya",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/junsei-wataribune-kimoto-junmai-kioke-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "aiyama-galaxy-kimoto-junmai-ginjo-origar",
+  "fukunishiki-low-alcohol-junmai",
+  "junsei-jd",
+  "junsei-jg"
+ ],
+ "prev": "jinya-junmai-akiagari",
+ "next": "kaoruyama"
+}

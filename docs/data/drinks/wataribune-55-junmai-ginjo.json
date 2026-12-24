@@ -1,0 +1,72 @@
+{
+ "id": "wataribune-55-junmai-ginjo",
+ "name": "Wataribune 55 Junmai Ginjo",
+ "category": "sake",
+ "sub": "junmai-ginjo",
+ "producer": {
+  "key": "fuchu-homare",
+  "name": "Fuchu Homare",
+  "native": "府中誉",
+  "location": "Ishioka, Ibaraki, Japan",
+  "founded": 1854,
+  "about": "Fuchu Homare is a family brewery in Ishioka, Ibaraki, founded in 1854 and now run by the seventh generation. Seven of its buildings, including the main house, are registered national cultural properties. Taiheikai was its original label.",
+  "url": "https://www.huchuhomare.com/"
+ },
+ "abv": 15,
+ "styles": [],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai Ginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 55,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Wataribune (tankan) 100%"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "720ml Bottle"
+  }
+ ],
+ "story": "Junmai ginjo from Fuchu Homare in Ishioka, Ibaraki, made with Ibaraki-grown Wataribune, a short-stalk sake rice revived from 14 grams of seed grain kept at a research institute. It is milled to 55% and brewed at low temperature to 15% ABV. The brewery presents it as a balanced style that suits a wide range of dishes.",
+ "visits": [
+  {
+   "date": "2026-12-24",
+   "size": "720ml Bottle",
+   "where": "Fermenteria by Sake Mama",
+   "place": "fermenteria-sake-mama",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/wataribune-55-junmai-ginjo-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "taiheikai-junmai-ginjo-bin-gakoi",
+  "taiheikai-mukaatsu-junmai-ginjo-nama",
+  "taiheikai-sparkling",
+  "wataibune-terroir-ohta-valley",
+  "wataribune-shiboritate-namagin-muroka"
+ ],
+ "prev": "wakanoi-hanamaru-junmai-ginjo-yukimuro",
+ "next": "wataribune-shiboritate-namagin-muroka"
+}
