@@ -210,3 +210,5 @@ All five were accepted as recommended by the owner on 2026-12-24.
 - **2026-12-24, Kagura Hae:** the owner photographed the back label. It reads 50% polishing, 15% ABV and made 2025.06, so the label values replace 35% and 17% in the ledger. Its `scopeNote` becomes "Describes this summer sake across releases; this bottle was made in June 2025."
 - **Second check for later batches:** the trial had claims that were not in their sources, so the designer checks every claim in the next batch too, instead of the sample in §4.2.
 - **Sources behind an age question** are not used, even when the text can be read in the page source. Sakenowa blocks automated visitors and is not used.
+- **2026-12-25, Kagura Hae:** SMV cleared (owner: "Clear it"), because it is on neither the label nor any listing found. Its Dry score goes from 4 to 3 (owner: "Change to 3"), because the 4 came from the old specs.
+- **2026-12-25, back labels started** (owner: "start the back labels"). Batch 1 is 34 drinks. The designer checks every proposed value against its photo.

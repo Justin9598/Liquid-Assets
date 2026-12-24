@@ -36,11 +36,6 @@
    "value": "Omachi 100%"
   },
   {
-   "label": "SMV",
-   "value": 3,
-   "viz": "smv"
-  },
-  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
