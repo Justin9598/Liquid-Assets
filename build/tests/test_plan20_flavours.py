@@ -102,7 +102,7 @@ def test_the_real_file_covers_every_drink_and_the_site_publishes_only_the_number
 def test_batch_1_is_in_as_researched_and_its_basis_is_not_published():
     flav = json.loads((SHIP / "content" / "flavours.json").read_text(encoding="utf-8"))
     researched = {k: v for k, v in flav.items() if isinstance(v, dict) and v.get("source") == "researched"}
-    assert len(researched) == 243  # 206 after Plan 24 section 1, plus the four trial drinks that return to researched with their approved scores; plus Tenmei Arabashiri (11); Favourites and repeats (2026-12-25): nine estimates became researched and Niida Taruzake went the other way, 211 + 8; weak sources batch 1: 24 estimates became researched (219 + 24)
+    assert len(researched) == 273  # 206 after Plan 24 section 1, plus the four trial drinks that return to researched with their approved scores; plus Tenmei Arabashiri (11); Favourites and repeats (2026-12-25): nine estimates became researched and Niida Taruzake went the other way, 211 + 8; weak sources batch 1: 24 estimates became researched (219 + 24); weak sources batches 2 and 3: 19 + 11 estimates became researched (243 + 30)
     assert all(isinstance(v["basis"], str) and v["basis"].strip() for v in researched.values())          # every researched entry says where it came from
     published = {d["id"]: d for d in json.loads((SHIP / "docs" / "data" / "drinks.json").read_text(encoding="utf-8"))}
     for k, v in researched.items():
