@@ -49,7 +49,24 @@
    "value": "Taster, 720ml Bottle"
   }
  ],
- "story": "A cedar-cask junmai from Niida Honke in Fukushima, made by the kimoto method with the brewery's own wild yeast and aged in barrels cut from cedar grown on its mountain. Sellers describe earthy, mushroom and umami notes in a full, mellow body, with caramel and chocolate from ageing.",
+ "story": "A cask sake from Niida Honke in Fukushima: kimoto junmai fermented without added yeast, rested in casks of cedar from the brewery's own mountain and bottled once-pasteurised at 15%. The rice, naturally grown, is milled to 85%. Shops describe gentle cedar over thick, juicy umami and crisp acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Gentle cedar from casks made of the brewery's own trees."
+   },
+   {
+    "label": "Palate",
+    "text": "Thick and juicy with full umami, set off by crisp kimoto acidity."
+   },
+   {
+    "label": "Serve",
+    "text": "Good warmed; heavy chilling hides much of the cedar."
+   }
+  ],
+  "source": "From a seller. The cask sake is released yearly and varies; the shop pages describe releases at 80% or 90% milling, ours is 85%."
+ },
  "visits": [
   {
    "date": "2026-12-05",

@@ -12,7 +12,7 @@
   "about": "Endo Shuzojo has brewed since 1864 in Suzaka, Nagano, as the sake brewery appointed to the Suzaka domain. The sixth head, Hidesaburo Endo, took over in 1982 at the age of 21, when the brewery had only three employees.",
   "url": "https://www.keiryu.jp/"
  },
- "abv": null,
+ "abv": 18,
  "styles": [
   "Nama",
   "Genshu"
@@ -35,11 +35,46 @@
    "value": "Miyamanishiki"
   },
   {
+   "label": "SMV",
+   "value": 4,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.2
+  },
+  {
+   "label": "ABV",
+   "value": 18,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "720ml Bottle"
   }
  ],
- "story": "A daiginjo from Endo Shuzojo in Nagano, brewed from Miyamanishiki milled to 49% and bottled as unpasteurised, undiluted nama genshu. A close Endo bottling from the same rice lists an SMV of +1, acidity of 1.6 and 18% ABV.",
+ "story": "The daiginjo that carries the name of Endo Shuzojo, a brewery in Suzaka, Nagano. It is made from Nagano-grown Miyamanishiki milled to 49% with a little added brewing alcohol, and bottled as pressed, unpasteurised and undiluted, at 18%. The brewery describes a fruity aroma and a crisp, dry taste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Crisp and dry, with sweetness and acidity drawn out in balance."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, and goes down smoothly."
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled or at room temperature."
+   }
+  ],
+  "source": "From the brewery and drinkers."
+ },
  "visits": [
   {
    "date": null,

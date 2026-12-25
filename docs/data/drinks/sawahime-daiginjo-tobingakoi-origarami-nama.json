@@ -49,6 +49,27 @@
   }
  ],
  "story": "A daiginjo from Inoue Seikichi Shoten in Tochigi, brewed from Hitogokochi milled to 40%, bottled as nama origarami at 18%. The brewery's standard Sawahime daiginjo is described as refreshing, with crisp acidity and pear, kumquat and passion fruit.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright, fresh fruit."
+   },
+   {
+    "label": "Palate",
+    "text": "Soft, light umami in balance with acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "A crisp cut."
+   },
+   {
+    "label": "Serve",
+    "text": "Not too cold, in a wine glass."
+   }
+  ],
+  "source": "From a seller. Describes the standard Sawahime daiginjo (same rice and milling), not this tobin-gakoi origarami nama."
+ },
  "visits": [
   {
    "date": null,

@@ -49,7 +49,28 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai from Aoki Shuzo in Aichi, brewed from Gohyakumangoku and Wakamizu milled to 70% and bottled unfiltered and undiluted. An SMV of +16 puts it at the very dry end of the scale.",
+ "story": "The summer junmai from Aoki Shuzo in Aichi, unfiltered and undiluted at a hefty 21%, from Gohyakumangoku and Wakamizu milled to 70%. An SMV of +16 puts it at the very dry end. A seller of the 2025 brew describes ripe fruit, a powerful attack, dense umami and a dry, clean finish, good even over ice.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Ripe fruit."
+   },
+   {
+    "label": "Palate",
+    "text": "A powerful attack that spreads into dense, complex umami, with acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "Dry, with a clean cut."
+   },
+   {
+    "label": "Serve",
+    "text": "Cold or over ice; also good at room temperature or warm."
+   }
+  ],
+  "source": "From a seller. Describes the 2025 brewing year (SMV +19). The year of our bottle is not known."
+ },
  "visits": [
   {
    "date": null,

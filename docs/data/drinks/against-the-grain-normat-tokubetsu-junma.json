@@ -41,7 +41,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A tokubetsu junmai from Kubiki Shuzo in Niigata, brewed from a blend of 25% Gohyakumangoku and 75% Tsukiakari rice milled to 60%, at 16% ABV.",
+ "story": "Normat is a Singapore brand, and this is its No. 2 sake, made with Kubiki Shuzo in Niigata. The tokubetsu junmai blends Tsukiakari, a table rice, with Gohyakumangoku, milled to 60%, and uses the brewery's own yeast. The brand describes a fruity aroma, a velvety texture, umami and light acidity, and means the sake to stand up to bold food.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Elegant and fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Velvety, with refined umami and light acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "A lingering aftertaste."
+   },
+   {
+    "label": "Goes with",
+    "text": "Bold food: blue cheese, rojak, satay, chicken rice, tom yum, mala."
+   }
+  ],
+  "source": "From the brewery and a critic."
+ },
  "visits": [
   {
    "date": null,

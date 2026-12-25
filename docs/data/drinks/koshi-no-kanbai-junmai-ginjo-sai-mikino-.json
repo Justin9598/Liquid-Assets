@@ -46,7 +46,32 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Ishimoto Shuzo in Niigata, brewed from Gohyakumangoku and Yamada Nishiki milled to 55% and bottled at 15%, with an SMV of +2.",
+ "story": "Ishimoto Shuzo's Sai junmai ginjo from Niigata, dressed here in an illustrated 神酒ノ尊 (Miki no Mikoto) character label. It blends Gohyakumangoku and Yamada Nishiki milled to 55%, at 15%. One shop describes a mild aroma and a smooth, light body; another a light sake with a clean finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Mild and restrained."
+   },
+   {
+    "label": "Palate",
+    "text": "Light, smooth and soft, with umami that swells gently."
+   },
+   {
+    "label": "Finish",
+    "text": "A clean cut that stays easy to drink."
+   },
+   {
+    "label": "Serve",
+    "text": "Cold or warm; the brewery suggests warm in summer and chilled in winter."
+   },
+   {
+    "label": "Goes with",
+    "text": "A good sake to drink with a meal."
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

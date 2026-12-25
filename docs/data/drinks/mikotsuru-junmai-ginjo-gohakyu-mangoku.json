@@ -41,7 +41,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Suwa Mikotsuru Shuzojo in Nagano, brewed from Gohyakumangoku milled to 50% and bottled at 16%. A drinker's note on the brewery's unfiltered Gohyakumangoku junmai ginjo describes fresh pear and a smooth attack.",
+ "story": "A junmai ginjo from Suwa Mikotsuru Shuzojo in Nagano, brewed from Gohyakumangoku milled to 50% and bottled at 16%. A listing for its unpasteurised version describes a transparent, crisp dryness with a fresh, fruity feel.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Transparent, light and crisply dry."
+   },
+   {
+    "label": "Finish",
+    "text": "A sharp Gohyakumangoku cut with refreshing acidity."
+   },
+   {
+    "label": "Goes with",
+    "text": "Thin-sliced white fish, mountain-vegetable tempura or cold tofu."
+   }
+  ],
+  "source": "From a seller. Describes the muroka nama genshu listing of this junmai ginjo; which version the owner had is not recorded."
+ },
  "visits": [
   {
    "date": null,

@@ -34,7 +34,16 @@
    "value": "480ml Bottle"
   }
  ],
- "story": "A doburoku from Happy Taro Brewery in Shiga, a thick, unfiltered rice sake flavoured with strawberry and bottled at 6% ABV. It is the strawberry release of the brewery's Ichigoya Hana label.",
+ "story": "A strawberry doburoku from Happy Taro Brewery in Nagahama, Shiga, made from rice koji and strawberries grown by Ichigoya Hana in Yasu. It is a seasonal release at around 6%. The brewery says it is not meant to taste like strawberry milk, but to carry the flavour and freshness of the fruit itself.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "The taste and freshness of the strawberry itself, not strawberry milk."
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-15",

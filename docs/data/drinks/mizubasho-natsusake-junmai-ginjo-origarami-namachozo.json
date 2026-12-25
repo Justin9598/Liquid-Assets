@@ -52,7 +52,24 @@
    "value": "Glass"
   }
  ],
- "story": "A summer origarami junmai ginjo from Nagai Shuzo in Gunma, made with Yamadanishiki milled to 60 percent, rated +2 with an acidity of 1.5 and bottled at 15 percent. Origarami keeps a little fine rice sediment in the bottle for a slight haze and fuller texture. Mizubasho's junmai ginjo is fruity, with white melon and a crisp, rounded palate.",
+ "story": "Mizubasho's summer junmai ginjo from Nagai Shuzo in Gunma, stored unpasteurised and left lightly cloudy with a little lees. Rice is milled to 60% and it is bottled at 15%. The label describes a fresh ginjo aroma and refreshing sweetness, with rice umami that comes through even well chilled.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh ginjo aroma."
+   },
+   {
+    "label": "Palate",
+    "text": "Refreshing sweetness, with rice umami that stays clear even when chilled."
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, in hot weather."
+   }
+  ],
+  "source": "From the label and a seller."
+ },
  "visits": [
   {
    "date": "2026-12-24",

@@ -45,7 +45,24 @@
    "value": "Glass"
   }
  ],
- "story": "A yamahai junmai from Inoue Seikichi Shoten in Tochigi, brewed from Hitogokochi milled to 65% and bottled as nama genshu at 18%. The importer's note on the Sawahime yamahai junmai describes a bright, dry, lively palate with medium-plus acidity, a full body and a long finish.",
+ "story": "A yamahai junmai from Inoue Seikichi Shoten in Tochigi, brewed from Hitogokochi milled to 65% and bottled unpasteurised and undiluted at 18%. A shop selling the pasteurised 16% version finds juicy, wild acidity and rich umami that suits fatty, sweet-savoury dishes.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Quiet and restrained."
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy, wild acidity with good umami in a rich, full style."
+   },
+   {
+    "label": "Goes with",
+    "text": "Grilled eel, tare yakitori, braised pork or teriyaki chicken."
+   }
+  ],
+  "source": "From a seller. Describes the pasteurised 16% Sawahime yamahai junmai of the same series, not our 18% nama genshu."
+ },
  "visits": [
   {
    "date": null,

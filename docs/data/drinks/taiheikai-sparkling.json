@@ -33,7 +33,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A sparkling sake from Fuchu Homare in Ibaraki, made with Wataribune rice and bottled at 12 percent.",
+ "story": "A sparkling sake from Fuchu Homare in Ibaraki, given its bubbles by a second fermentation in the bottle, the method used for champagne, and bottled at 12%. The label promises a rich aroma and a fruity taste that bursts in the mouth.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich and refreshing."
+   },
+   {
+    "label": "Palate",
+    "text": "Fruity, with bubbles from a second fermentation that burst in the mouth."
+   },
+   {
+    "label": "Serve",
+    "text": "Chill to 5°C before opening; do not shake, and ease the cork out slowly under a towel."
+   },
+   {
+    "label": "Goes with",
+    "text": "White fish carpaccio."
+   }
+  ],
+  "source": "From the label, the brewery and a seller."
+ },
  "visits": [
   {
    "date": "2026-12-24",

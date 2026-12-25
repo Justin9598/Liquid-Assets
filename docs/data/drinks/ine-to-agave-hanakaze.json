@@ -40,6 +40,27 @@
   }
  ],
  "story": "A hopped craft sake from Ine to Agave in Akita, a junmai base of Akita rice milled to 90% and dry-hopped, at 14% ABV. Sellers describe lychee and muscat aromas from the hops, a light mouthfeel, a slightly cloudy look and a balance of umami and sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Lychee and muscat from the hops."
+   },
+   {
+    "label": "Palate",
+    "text": "Vivid umami and hop flavour, with plenty of acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, with a lingering aftertaste."
+   },
+   {
+    "label": "Goes with",
+    "text": "Sashimi, light tempura and vegetable dishes."
+   }
+  ],
+  "source": "From the brewery and a seller. Describes other batches of Hanakaze (2024 launch onwards), not necessarily the R7 brew on our label."
+ },
  "visits": [
   {
    "date": null,

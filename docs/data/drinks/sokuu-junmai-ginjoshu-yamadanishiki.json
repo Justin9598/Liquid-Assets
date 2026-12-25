@@ -50,7 +50,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Fujioka Shuzo in Kyoto, brewed from Yamadanishiki milled to 55%, with an SMV of -1, bottled at 15.6%. A seller describes a velvety texture and suggests serving it chilled or warm.",
+ "story": "A junmai ginjo from Fujioka Shuzo in Fushimi, Kyoto, brewed from Yoshikawa Yamadanishiki milled to 55% with Miyagi A yeast, with an SMV of -1, at 15.6%. A shop describes it as fresh and refreshing, gently sweet with moderate acidity, and crisp at the end.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Fresh and juicy, with gentle sweetness and moderate acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and tidy, with a crisp cut."
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

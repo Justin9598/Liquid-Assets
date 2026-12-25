@@ -42,6 +42,31 @@
   }
  ],
  "story": "A junmai daiginjo from Dassai Blue, the Asahi Shuzo brewery in New York's Hudson Valley, made from Yamadanishiki milled to 50% at 14% ABV. Sellers describe melon, pineapple and lemon, with candied pineapple, vanilla and cantaloupe, in a light, sweet-leaning style.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy and fruity."
+   },
+   {
+    "label": "Palate",
+    "text": "Delicate rice sweetness and a soft texture from the low alcohol, on a firm body."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean overall."
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled."
+   },
+   {
+    "label": "Goes with",
+    "text": "Works across a range of food."
+   }
+  ],
+  "source": "From the brewery and a seller."
+ },
  "visits": [
   {
    "date": null,

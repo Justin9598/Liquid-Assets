@@ -42,6 +42,31 @@
   }
  ],
  "story": "A junmai ginjo from Akebono Shuzo in Fukushima, brewed from Aizu-grown Yamadanishiki and heat-treated once (hiire). Competition notes describe pear, apricot and sweet cherry in a pretty, delicate style, while an earlier vintage was called light, clean and very fresh.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm and restrained."
+   },
+   {
+    "label": "Palate",
+    "text": "Clear umami and fresh, soft sweetness, held together by crisp acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and tidy."
+   },
+   {
+    "label": "Serve",
+    "text": "Good chilled, at room temperature or gently warmed."
+   },
+   {
+    "label": "Goes with",
+    "text": "Japanese and Aizu country dishes, such as salt-grilled chicken neck."
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

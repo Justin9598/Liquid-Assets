@@ -27,7 +27,20 @@
    "value": "Glass"
   }
  ],
- "story": "A betsu-shikomi, a separately brewed special batch, from Hagino Shuzo in Miyagi, bottled at 15%. Related betsu-shikomi bottlings from the brewery are described as fresh and fragrant with a gentle sweetness and refreshing acidity.",
+ "story": "The autumn bottle in Hagino Shuzo's cat-label series from Kurihara, Miyagi, with a cat dressed as a Halloween pumpkin on the front. It is a separate batch, pasteurised once, at 15%. The label calls it light and clean, for long autumn evenings, and the brewery says it is the calmest of the cats.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Light, clean and calm, the quietest of the brewery's cat-label series."
+   },
+   {
+    "label": "Goes with",
+    "text": "Autumn food."
+   }
+  ],
+  "source": "From the label and the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-01",

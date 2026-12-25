@@ -45,7 +45,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A kimoto junmai ginjo muroka from Fukunishiki in Hyogo, made with Yumenishiki rice milled to 60 percent and bottled at 17 percent. The brewery's kimoto junmai made with the same rice is described as fruity, acidic and umami, in a dry, light style.",
+ "story": "An unfiltered, unpasteurised kimoto junmai ginjo from Fukunishiki in Kasai, Hyogo, under its limited Junsei label. The rice is Hyogo Yumenishiki milled to 60%, at 17%. A shop describing the 2025BY brew finds a restrained fruity aroma, a slight prickle and a crisp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Restrained, with a pleasant fruitiness."
+   },
+   {
+    "label": "Palate",
+    "text": "A slight prickle, then clear rice flavour, with the acidity and body in good balance."
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and crisp."
+   }
+  ],
+  "source": "From a seller. Describes the 2025 brewing year of the jikagumi (16.2%); our label says 17%."
+ },
  "visits": [
   {
    "date": null,

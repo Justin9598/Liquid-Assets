@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:07:40Z",
+ "generated": "2026-12-25T00:56:23Z",
  "categories": [
   {
    "key": "sake",
@@ -2261,12 +2261,12 @@
        "label": "img/labels/shochikubai-shirakabegura-mio.webp"
       },
       {
-       "id": "kid-natsu-no-hayate-junmai-ginjo",
-       "name": "Kid Natsu no Hayate Junmai Ginjo",
+       "id": "yoshidagura-u-night-and-dance-junmai",
+       "name": "Yoshidagura u Night & Dance Junmai",
        "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-frosted",
-       "label": "img/labels/kid-natsu-no-hayate-junmai-ginjo.webp"
+       "sub": "junmai",
+       "shell": "sake-black",
+       "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp"
       }
      ],
      "autumn": [
@@ -2295,12 +2295,12 @@
        "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
       },
       {
-       "id": "niida-taruzake",
-       "name": "Niida Shizenshu Taruzake",
+       "id": "hagi-no-tsuru-betsu-shikomi",
+       "name": "Hagi no Tsuru Betsu-shikomi",
        "category": "sake",
-       "sub": "junmai",
+       "sub": "ungraded",
        "shell": "sake-green",
-       "label": "img/labels/niida-taruzake.webp"
+       "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp"
       },
       {
        "id": "nabeshima-harvest-moon-classic",
@@ -4834,6 +4834,14 @@
      "label": "img/labels/shochikubai-shirakabegura-mio.webp"
     },
     {
+     "id": "yoshidagura-u-night-and-dance-junmai",
+     "name": "Yoshidagura u Night & Dance Junmai",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-black",
+     "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp"
+    },
+    {
      "id": "kid-natsu-no-hayate-junmai-ginjo",
      "name": "Kid Natsu no Hayate Junmai Ginjo",
      "category": "sake",
@@ -4928,14 +4936,6 @@
      "sub": "ipa",
      "shell": "beer-pint",
      "label": null
-    },
-    {
-     "id": "ichigoya-hana-strawberry-doburoku",
-     "name": "Ichigoya Hana Strawberry Doburoku",
-     "category": "sake",
-     "sub": "craft-sake",
-     "shell": "sake-frosted",
-     "label": "img/labels/ichigoya-hana-strawberry-doburoku.webp"
     }
    ],
    "autumn": [
@@ -4980,12 +4980,12 @@
      "label": null
     },
     {
-     "id": "niida-taruzake",
-     "name": "Niida Shizenshu Taruzake",
+     "id": "hagi-no-tsuru-betsu-shikomi",
+     "name": "Hagi no Tsuru Betsu-shikomi",
      "category": "sake",
-     "sub": "junmai",
+     "sub": "ungraded",
      "shell": "sake-green",
-     "label": "img/labels/niida-taruzake.webp"
+     "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp"
     },
     {
      "id": "nabeshima-harvest-moon-classic",
@@ -5084,6 +5084,14 @@
      "label": "img/labels/kerohana-87-kimoto.webp"
     },
     {
+     "id": "niida-taruzake",
+     "name": "Niida Shizenshu Taruzake",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-green",
+     "label": "img/labels/niida-taruzake.webp"
+    },
+    {
      "id": "mansakunohana-summer-snowman-junmai-ginjo",
      "name": "Mansakunohana Summer Snowman Junmai Ginjo",
      "category": "sake",
@@ -5122,14 +5130,6 @@
      "sub": "other",
      "shell": "wine-white",
      "label": "img/labels/domaine-la-boheme-gm-2023.webp"
-    },
-    {
-     "id": "defialy-candlebark-hill-pinot-noir-2023",
-     "name": "Domaine Defialy Candlebark Hill Pinot Noir 2023",
-     "category": "wine",
-     "sub": "pinot-noir",
-     "shell": "wine-red",
-     "label": "img/labels/defialy-candlebark-hill-pinot-noir-2023.webp"
     }
    ],
    "winter": [

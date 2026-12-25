@@ -43,7 +43,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A sparkling junmai from Niida Honke in Fukushima, bottle-fermented and bottled at 12% ABV. Sellers describe melon and fruity notes in a light, dry-to-sweet profile, and one drinker compares the bubbles to sparkling wine, with a good balance of sweet and sour.",
+ "story": "A sparkling junmai from Niida Honke in Fukushima, made by bottle fermentation of the first run from the press and bottled at 12%. Rice is naturally grown and milled to 85%. It is lightly cloudy and delicate, with fine bubbles and a clean finish to each sip.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Fine, pleasant bubbles in a clean, crisp style, lightly cloudy."
+   },
+   {
+    "label": "Serve",
+    "text": "Keep refrigerated and open with care; the gas can make it foam over."
+   }
+  ],
+  "source": "From the label and a critic."
+ },
  "visits": [
   {
    "date": null,

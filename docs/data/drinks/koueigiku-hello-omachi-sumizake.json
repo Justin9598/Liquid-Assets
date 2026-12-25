@@ -45,7 +45,28 @@
    "value": "Taster, Glass, 720ml Bottle"
   }
  ],
- "story": "A muroka nama genshu junmai from Koueigiku Shuzo in Saga, brewed from Omachi milled to 50% and bottled at 14%. Sellers describe a balance of sweetness and acidity with a fruity flavour, and a lively, effervescent character.",
+ "story": "A muroka nama genshu from Koueigiku Shuzo in Saga, made only from Omachi: unfiltered, unpasteurised and undiluted, here as the clear sumizake pressing at 13%. The label warns that the cap can fly, so it is opened well chilled. Sellers of earlier releases describe fruit, a lively fizz and sweetness balanced by acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Grape, pear and peach, with citrus."
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy and lively, medium-bodied, with a rich fizz and sweetness balanced by acidity."
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled."
+   },
+   {
+    "label": "Goes with",
+    "text": "Sushi, sashimi, cheese and fruit plates."
+   }
+  ],
+  "source": "From a seller. Describes earlier releases of Hello! Omachi (2024, 14%; and a 15% release), not the 13% sumizake on our label."
+ },
  "visits": [
   {
    "date": "2026-11-29",

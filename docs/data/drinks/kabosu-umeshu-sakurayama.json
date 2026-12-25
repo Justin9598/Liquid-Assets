@@ -29,7 +29,28 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "An umeshu from Kuge Honten in Oita, blended with kabosu, the sour citrus the prefecture is known for, and bottled at 12% ABV.",
+ "story": "An umeshu from Kuge Honten in Usuki, Oita. Bungo and Nanko plums grown in the city are steeped, then blended with juice from kabosu, the sour green citrus Usuki is known for, and bottled at 12%. The brewery says the sharpness of the kabosu tempers the plum sweetness, and suggests it over ice or with water.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet, tangy florals with ripe citrus from the kabosu."
+   },
+   {
+    "label": "Palate",
+    "text": "Velvety and rich: sweet plum tightened by sharp kabosu, with some bitterness."
+   },
+   {
+    "label": "Finish",
+    "text": "Short to medium, earthy at first, then lingering kabosu citrus."
+   },
+   {
+    "label": "Serve",
+    "text": "On the rocks or mixed with water."
+   }
+  ],
+  "source": "From the brewery and a seller."
+ },
  "visits": [
   {
    "date": null,

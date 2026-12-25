@@ -37,6 +37,10 @@
    "viz": "smv"
   },
   {
+   "label": "Acidity",
+   "value": 1.1
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -46,7 +50,32 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A ginjo from Asahi Shuzo in Niigata, brewed from Gohyakumangoku milled to 55% with a small addition of distilled alcohol. Sellers describe a light, dry style with melon and lemon and a modest nose, in line with the Kubota range's crisp, clean finish.",
+ "story": "Asahi Shuzo's ginjo from Nagaoka, Niigata. The koji rice is Gohyakumangoku milled to 50% and the main rice to 55%, with a little added brewing alcohol. The label calls it clean, crisp and light, a sake to enjoy with food, and shops describe a mild aroma and a sharp, tidy finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Mild and restrained."
+   },
+   {
+    "label": "Palate",
+    "text": "Light, clean and dry, soft on the tongue."
+   },
+   {
+    "label": "Finish",
+    "text": "A clean cut that never tires the palate."
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled for a clear, light feel, or gently warmed for softness."
+   },
+   {
+    "label": "Goes with",
+    "text": "Made to go with meals, bringing out the flavour of the food."
+   }
+  ],
+  "source": "From the label and a seller."
+ },
  "visits": [
   {
    "date": "2026-11-15",

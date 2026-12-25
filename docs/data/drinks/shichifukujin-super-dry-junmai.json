@@ -50,7 +50,24 @@
    "value": "720ml Bottle, 1.8L Bottle"
   }
  ],
- "story": "A super dry junmai from Kikunotsukasa Shuzo in Iwate, brewed from Yuinoka milled to 60% and bottled at 17%. An SMV of +12 and acidity of 1.8 make it firmly dry with a bright edge.",
+ "story": "A super dry junmai from Kikunotsukasa Shuzo in Iwate, made in pursuit of the brewery's sharpest cut: Iwate-grown Yuinoka milled to 60%, pasteurised and bottled at 17%, with an SMV of +12 and acidity of 1.8. The brewery describes a clean, light touch with acidity and a crisp cut.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Clean and light on the palate, yet with noticeable acidity."
+   },
+   {
+    "label": "Finish",
+    "text": "A sharp, dry cut that does not tire."
+   },
+   {
+    "label": "Serve",
+    "text": "Room temperature or hot suit it best; chilled and gently warm also work."
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,
