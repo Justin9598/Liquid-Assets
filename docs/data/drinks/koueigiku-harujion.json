@@ -23,7 +23,7 @@
  "spec": [
   {
    "label": "Rice",
-   "value": "Haruhi 100%"
+   "value": "Shunyo 100%"
   },
   {
    "label": "ABV",
@@ -35,7 +35,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "Unfiltered, unpasteurised, undiluted sake from Koueigiku Shuzo in Saga, brewed entirely from Haruhi rice at 13 percent alcohol. Harujion is the Japanese name of the spring fleabane flower.",
+ "story": "Unfiltered, unpasteurised, undiluted sake from Koueigiku Shuzo in Saga, brewed from Shunyo, a low-protein rice, at 13 percent and named after the wildflower harujion. Shops describe white grape and lychee with a sharp, refreshing acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "White grape and lychee"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy and light, with a sharp, citrus-like acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled; also good on the rocks"
+   }
+  ],
+  "source": "From a seller. Shop notes on Harujion releases; the year of each is not certain"
+ },
  "visits": [
   {
    "date": "2026-12-12",

@@ -35,7 +35,24 @@
    "value": "Taster"
   }
  ],
- "story": "A muroka nama genshu from Koueigiku Shuzo in Saga, made with 100 percent Aiyama rice and bottled at 13 percent.",
+ "story": "A muroka nama genshu from Koueigiku Shuzo in Saga, made with Aiyama rice and bottled at 13 percent. Shops describing other years' releases note tropical fruit or banana, a plump sweetness and the acidity that balances it.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet and fruity: tropical fruit, banana, green apple"
+   },
+   {
+    "label": "Palate",
+    "text": "Plump Aiyama sweetness and umami balanced by clean acidity; one release was thick and dense"
+   },
+   {
+    "label": "Serve",
+    "text": "Best chilled; over ice, room temperature or lukewarm also work"
+   }
+  ],
+  "source": "From a seller. Shop notes on other years' releases of Hello! Aiyama"
+ },
  "visits": [
   {
    "date": "2026-11-29",

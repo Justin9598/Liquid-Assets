@@ -29,6 +29,11 @@
  },
  "drinks": [
   {
+   "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
+   "category": "sake",
+   "sub": "tokubetsu-junmai"
+  },
+  {
    "id": "kenkonichi-junmai-ginjo-tejikuri",
    "category": "sake",
    "sub": "junmai-ginjo"
@@ -37,11 +42,6 @@
    "id": "kenkonichi-ryu-ryu-shinka-junmai-daiginjo",
    "category": "sake",
    "sub": "junmai-daiginjo"
-  },
-  {
-   "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
-   "category": "sake",
-   "sub": "tokubetsu-junmai"
   }
  ],
  "moreFromRegion": [

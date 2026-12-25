@@ -31,7 +31,20 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A 500ml sake from RiceWine K.K. in Kanagawa, made with 100 percent domestic rice and bottled at 13 percent, in the Violet edition of the Persona 5 The Royal collaboration.",
+ "story": "The Violet bottle of HINEMOS's Persona 5 The Royal collaboration, after Kasumi Yoshizawa: a rosé-coloured 500ml sake at 13 percent with natural colouring, described by the maker as rich and sweet with a dry edge at the end.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Rich and sweet, rosé-coloured, with sweetness at first touch"
+   },
+   {
+    "label": "Finish",
+    "text": "A poised dryness in the aftertaste"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-29",

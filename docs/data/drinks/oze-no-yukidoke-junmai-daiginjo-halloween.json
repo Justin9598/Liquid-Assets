@@ -39,7 +39,24 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai daiginjo from Ryujin Shuzo in Gunma, milled to 50 percent and bottled at 15 percent, in a Halloween edition.",
+ "story": "The Halloween edition of Oze no Yukidoke junmai daiginjo from Ryujin Shuzo in Gunma: rice milled to 50 percent, 15 percent, pasteurised once. Its theme is 'sweet and mellow', with showy fruit aroma and a melting sweet finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy fruit aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet and mellow, with juicy sweet umami"
+   },
+   {
+    "label": "Finish",
+    "text": "A melting sweetness that lingers"
+   }
+  ],
+  "source": "From the label and a seller. Shop text is for a later year's Halloween release"
+ },
  "visits": [
   {
    "date": "2026-11-01",

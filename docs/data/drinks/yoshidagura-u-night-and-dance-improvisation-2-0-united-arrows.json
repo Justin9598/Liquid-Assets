@@ -39,7 +39,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A genshu sake from Yoshida Sake Brewery in Ishikawa, made with Hyakumangoku-no-shiro milled to 45 percent and bottled at 8 percent, as a collaboration edition.",
+ "story": "Version 2.0 of Yoshida's collaboration with United Arrows, from Ishikawa: an 8 percent genshu brewed by the kijoshu method, using Yoshidagura u Kinchaku sake as part of the brewing liquid, with Hyakumangoku-no-shiro rice milled to 45 percent. Shops describe pear, light sweetness and a faint fizz.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, pear-like"
+   },
+   {
+    "label": "Palate",
+    "text": "Light, sweet and juicy with a faint fizz, and depth from brewing with sake"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, around 5°C; a wine glass suits it"
+   },
+   {
+    "label": "Goes with",
+    "text": "Western, Chinese and ethnic dishes as well as Japanese"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-11-15",

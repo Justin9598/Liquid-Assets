@@ -47,7 +47,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "Kimoto junmai ginjo from Niida Honke in Fukushima, milled to 60 percent and brewed with naturally grown rice and no added yeast, so fermentation relies on the brewery's own microflora. It is 15 percent alcohol, and the hand-lettered label follows the house Shizenshu style.",
+ "story": "A kimoto junmai ginjo from Niida Honke in Fukushima, made with naturally grown rice milled to 60 percent and no added yeast, so the brewery's own yeasts do the work. A shop describes a soft, sweet-sour, umami-rich sake with muscat hints. 15 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweetness and tartness together, faintly muscat-like"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft, then a full sweet-sour flavour with strong umami and supple kimoto acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "A light linger, then a gentle, clean fade"
+   },
+   {
+    "label": "Goes with",
+    "text": "Food of almost any kind"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-12-12",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:04:13Z",
+ "generated": "2026-12-25T03:46:14Z",
  "drinkCount": 350,
  "producerCount": 186,
  "sections": {
@@ -9,5 +9,5 @@
   "makers": true
  },
  "tastingNotes": false,
- "version": "13d686fee9"
+ "version": "71a7ddb0b3"
 }

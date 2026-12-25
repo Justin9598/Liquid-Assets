@@ -41,7 +41,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A nama, hopped and flavoured craft sake from Haccoba in Fukushima, made with Fukushima-grown organic rice milled to 90 percent and bottled at 12 percent. It is the fourth Jam release of the 2025 brewing year.",
+ "story": "The fourth Jam release of Haccoba's 2025 brewing year, a nama craft sake from Fukushima brewed with organic-farm rice milled to 90 percent plus elderflower, hops and sansho pepper, at 12 percent. A shop describes it as sweet-sour, juicy and muscat-scented.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Muscat-like, from elderflower"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-sour and juicy, drawing on lactic bacteria and white koji"
+   },
+   {
+    "label": "Finish",
+    "text": "Fresh aftertaste from hops and sansho pepper"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

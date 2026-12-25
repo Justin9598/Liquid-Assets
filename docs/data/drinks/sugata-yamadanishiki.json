@@ -55,7 +55,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "Junmai ginjo from Iinuma Meijo in Tochigi, brewed with Yamadanishiki milled to 55 percent and bottled unfiltered, unpasteurised and undiluted. At 17 percent alcohol, with a sake meter value of +1 and acidity of 1.5, it is a full-strength nama genshu that leans dry.",
+ "story": "A junmai ginjo muroka nama genshu from Iinuma Meijo in Tochigi: Yamada Nishiki milled to 55 percent, pressed as drips from hanging bags and bottled at 17 percent, with a sake meter value of +1. Shops describe fruity aromas, soft texture and a sweet-sour side.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity: white peach and melon, with a minty lift"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft and light at first, then swelling umami with white-peach sweetness and berry-like sweet-sourness"
+   },
+   {
+    "label": "Finish",
+    "text": "Gentle, crisp finish with a trail of melon-like sweetness"
+   }
+  ],
+  "source": "From a seller. Some notes are from a release with different figures (SMV -3)"
+ },
  "visits": [
   {
    "date": "2026-12-12",

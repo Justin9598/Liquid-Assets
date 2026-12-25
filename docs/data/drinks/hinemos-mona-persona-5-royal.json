@@ -27,7 +27,24 @@
    "value": "170ml Bottle"
   }
  ],
- "story": "A 170ml sake from RiceWine K.K. in Kanagawa, bottled at 13 percent, in the Mona edition of the Persona 5 The Royal collaboration.",
+ "story": "The Mona bottle of HINEMOS's Persona 5 The Royal collaboration, a 170ml mini bottle at 13 percent given with the three-bottle set. The maker describes it as a fruity sake that suits sushi.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity as soon as you bring the glass close"
+   },
+   {
+    "label": "Palate",
+    "text": "A fruity sake, made to evoke nimble flight"
+   },
+   {
+    "label": "Goes with",
+    "text": "Sushi"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-29",

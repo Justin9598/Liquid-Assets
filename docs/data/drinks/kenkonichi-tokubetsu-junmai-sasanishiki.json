@@ -1,6 +1,6 @@
 {
  "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
- "name": "Kenkonichi Tokubetsu Junmai Sasanishiki",
+ "name": "Kenkonichi Heaven & Earth Tokubetsu Junmai Sasanishiki",
  "category": "sake",
  "sub": "tokubetsu-junmai",
  "producer": {
@@ -41,7 +41,24 @@
    "value": "Taster"
   }
  ],
- "story": "A tokubetsu junmai from Onuma Shuzoten in Miyagi, made with Sasanishiki rice milled to 55 percent and bottled at 16 percent. The brewery is known for its usu-nigori sake made from freshly harvested Sasanishiki.",
+ "story": "Kenkonichi HEAVEN & EARTH, a tokubetsu junmai from Onuma Shuzoten in Miyagi made with Sasanishiki milled to 55 percent. It is the twin of the house dry tokubetsu junmai, with the same rice, polishing and yeast, but described as its opposite, with acidity running through it. 16 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Refined sweetness, with tart acidity running through aroma and flavour"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp"
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled, in a glass"
+   }
+  ],
+  "source": "From the label and the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-07",

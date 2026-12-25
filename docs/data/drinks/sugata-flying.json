@@ -54,7 +54,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yamada Nishiki milled to 50 percent and grown by students at Tochigi Agricultural High School. The brewery's Kitashizuku bottling is described as fruity, with grape, melon and white peach and a creamy texture.",
+ "story": "A junmai daiginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yamada Nishiki grown by Tochigi Agricultural High School students and milled to 50 percent. The name pictures the students taking flight. Shops describe a showy, fruity aroma and gentle sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy and floral, with peach and pineapple notes"
+   },
+   {
+    "label": "Palate",
+    "text": "Tropical-fruit sweetness and clean umami; one shop calls it light, another rich"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, leaning dry at the very end"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller. Shop figures differ from this label, so other releases"
+ },
  "visits": [
   {
    "date": null,

@@ -31,7 +31,20 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A 500ml sake from RiceWine K.K. in Kanagawa, made with 100 percent domestic rice and bottled at 13 percent, in the Crow edition of the Persona 5 The Royal collaboration.",
+ "story": "The Crow bottle of HINEMOS's Persona 5 The Royal collaboration, after Goro Akechi: a 500ml sake at 13 percent that the maker describes as a balanced, dry nigori with a thick, gentle texture.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Sharp and dry, with a balanced, soft, thick texture from its nigori"
+   },
+   {
+    "label": "Finish",
+    "text": "Dry"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-29",

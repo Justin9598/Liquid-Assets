@@ -36,6 +36,19 @@
    "value": "Yume no Kaori 100%"
   },
   {
+   "label": "Yeast",
+   "value": "Utsukushima Kirameki"
+  },
+  {
+   "label": "SMV",
+   "value": -3,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 2
+  },
+  {
    "label": "ABV",
    "value": 14,
    "unit": "%"
@@ -45,7 +58,24 @@
    "value": "Glass"
   }
  ],
- "story": "A nama, muroka origarami junmai from Akebono Shuzo in Fukushima, made with 100 percent Yume no Kaori milled to 67 percent and bottled at 14 percent.",
+ "story": "The first sake of Akebono Shuzo's R8 brewing year: a nama, unfiltered junmai with lees, from Fukushima Yume no Kaori milled to 67 percent, at 14 percent. Shops describe fresh fruit, bright acidity and a light, dry finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Lively new-sake fragrance, with banana, grapefruit and pear"
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh, juicy and light-bodied, with gentle sweetness, bright acidity and a faint fizz"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp and dry"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-11-05",

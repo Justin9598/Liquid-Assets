@@ -31,7 +31,20 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A 500ml sake from RiceWine K.K. in Kanagawa, made with 100 percent domestic rice and bottled at 15 percent, in the Joker edition of the Persona 5 The Royal collaboration.",
+ "story": "The Joker bottle of HINEMOS's Persona 5 The Royal collaboration, from RiceWine K.K. in Kanagawa: a 500ml sake at 15 percent that the maker describes as rich and dry. The design is screen-printed on the bottle.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Rich and dry, with a solid, full drink to it"
+   },
+   {
+    "label": "Finish",
+    "text": "A dry, crisp cut that leaves a lingering impression"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-29",

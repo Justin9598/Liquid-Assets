@@ -44,7 +44,24 @@
    "value": "360ml Carafe"
   }
  ],
- "story": "A nama arabashiri junmai daiginjo from Zao Shuzo in Miyagi, made with Yamada Nishiki milled to 40 percent and bottled at 16 percent.",
+ "story": "The arabashiri, the first run from the press, of Zao Shuzo's K junmai daiginjo from Miyagi: Yamada Nishiki milled to 40 percent, bottled unpasteurised at 16 percent. The label describes a fresh fragrance, rounded rice sweetness and a clean finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Refined, fresh fragrance"
+   },
+   {
+    "label": "Palate",
+    "text": "Moderately full, sweet rice flavour and umami"
+   },
+   {
+    "label": "Finish",
+    "text": "A clean, lingering finish"
+   }
+  ],
+  "source": "From the label and a seller."
+ },
  "visits": [
   {
    "date": "2026-12-03",

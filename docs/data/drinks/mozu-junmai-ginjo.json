@@ -41,7 +41,24 @@
    "value": "180ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Rikyugura in Osaka, made with Yamada Nishiki milled to 60 percent and bottled at 16 percent in a 180ml bottle.",
+ "story": "A junmai ginjo from Rikyugura, the only sake brewery in Sakai, Osaka, made with Yamada Nishiki, pasteurised once and bottled at 16 percent. MOZU is named after a Sakai place name and the shrike, the Osaka prefectural bird. Listings describe banana aromas and a soft, clean sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich, banana-like aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft, with clean sweetness, gentle Yamada Nishiki umami and firm acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

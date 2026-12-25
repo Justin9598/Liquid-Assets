@@ -54,7 +54,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yamada Nishiki milled to 40 percent, rated -3 with an acidity of 1.6 and bottled at 17.3 percent. The brewery's Kitashizuku bottling is described as fruity, with grape, melon and white peach and a creamy texture.",
+ "story": "A junmai daiginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yamada Nishiki from Hosobori in Tochigi City, milled to 40 percent, rated -3 with an acidity of 1.6 and bottled at 17.3 percent. A shop calls the pasteurised 40 percent version the Sugata flagship, with a finish that stretches cleanly and melts away.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Vivid, rich fragrance"
+   },
+   {
+    "label": "Palate",
+    "text": "A rich flavour-aroma in the mouth, with the Sugata punch"
+   },
+   {
+    "label": "Finish",
+    "text": "Stretches cleanly, then melts away"
+   }
+  ],
+  "source": "From a seller. Shop notes on the pasteurised 40% Yamada Nishiki genshu, not this nama"
+ },
  "visits": [
   {
    "date": null,

@@ -2079,6 +2079,13 @@
   "cropBy": "owner"
  },
  "kenkonichi-tokubetsu-junmai-sasanishiki": {
+  "front": "Kenkonichi Tokubetsu Junmai Sasanishiki.jpg",
+  "others": [
+   {
+    "file": "Kenkonichi Tokubetsu Junmai Sasanishiki (back label).jpg",
+    "kind": "back"
+   }
+  ],
   "labelCrop": [
    0.27,
    0.58,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:04:13Z",
+ "generated": "2026-12-25T03:46:14Z",
  "categories": [
   {
    "key": "sake",
@@ -1091,7 +1091,7 @@
       },
       {
        "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
-       "name": "Kenkonichi Tokubetsu Junmai Sasanishiki",
+       "name": "Kenkonichi Heaven & Earth Tokubetsu Junmai Sasanishiki",
        "shell": "sake-black",
        "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp"
       },
@@ -2219,12 +2219,12 @@
        "label": "img/labels/hitakami-aquarium-in-winter.webp"
       },
       {
-       "id": "odayaka-kimoto-junmai-hiyaoroshi",
-       "name": "Odayaka Kimoto Junmai Hiyaoroshi",
+       "id": "haccoba-secret-spring",
+       "name": "Haccoba Secret Spring",
        "category": "sake",
-       "sub": "junmai",
+       "sub": "craft-sake",
        "shell": "sake-green",
-       "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
+       "label": "img/labels/haccoba-secret-spring.webp"
       }
      ],
      "summer": [
@@ -4600,6 +4600,14 @@
      "label": "img/labels/hitakami-aquarium-in-winter.webp"
     },
     {
+     "id": "haccoba-secret-spring",
+     "name": "Haccoba Secret Spring",
+     "category": "sake",
+     "sub": "craft-sake",
+     "shell": "sake-green",
+     "label": "img/labels/haccoba-secret-spring.webp"
+    },
+    {
      "id": "odayaka-kimoto-junmai-hiyaoroshi",
      "name": "Odayaka Kimoto Junmai Hiyaoroshi",
      "category": "sake",
@@ -4640,14 +4648,6 @@
      "label": "img/labels/taiheikai-sparkling.webp"
     },
     {
-     "id": "koueigiku-harujion",
-     "name": "Koueigiku Harujion Muroka Nama Genshu",
-     "category": "sake",
-     "sub": "ungraded",
-     "shell": "sake-green",
-     "label": "img/labels/koueigiku-harujion.webp"
-    },
-    {
      "id": "shochikubai-shirakabegura-mio",
      "name": "Shochikubai Shirakabegura Mio",
      "category": "sake",
@@ -4656,12 +4656,12 @@
      "label": "img/labels/shochikubai-shirakabegura-mio.webp"
     },
     {
-     "id": "kenkonichi-tokubetsu-junmai-sasanishiki",
-     "name": "Kenkonichi Tokubetsu Junmai Sasanishiki",
+     "id": "hinemos-crow-persona-5-royal",
+     "name": "HINEMOS Crow Edition (Persona 5 The Royal)",
      "category": "sake",
-     "sub": "tokubetsu-junmai",
-     "shell": "sake-black",
-     "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp"
+     "sub": "ungraded",
+     "shell": "sake-frosted",
+     "label": "img/labels/hinemos-crow-persona-5-royal.webp"
     },
     {
      "id": "fermenteria-sparkling",

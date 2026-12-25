@@ -30,6 +30,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Dewasansan"
+  },
+  {
    "label": "SMV",
    "value": 3,
    "viz": "smv"
@@ -43,7 +47,24 @@
    "value": "Taster"
   }
  ],
- "story": "A snow-room aged junmai ginjo from Wakanoi Shuzo in Yamagata, milled to 50 percent, rated +3 with an acidity of 1.4.",
+ "story": "A junmai ginjo from Wakanoi Shuzo in Yamagata, made with Dewasansan milled to 50 percent and stored in a snow house held at 2 degrees and high humidity, which the label says softens the sake. SMV +3, acidity 1.4.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Faint ginjo fragrance"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft and round, with gentle acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Slips down smoothly"
+   }
+  ],
+  "source": "From the label, the brewery and a seller. The shop lists acidity 1.6; this label prints 1.4"
+ },
  "visits": [
   {
    "date": "2026-11-07",

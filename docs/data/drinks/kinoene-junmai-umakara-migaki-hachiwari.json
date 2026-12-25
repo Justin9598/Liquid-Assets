@@ -29,7 +29,7 @@
   },
   {
    "label": "Rice",
-   "value": "Chiba-grown rice (variety not given)"
+   "value": "Gohyakumangoku and Fusakogane (Chiba)"
   },
   {
    "label": "ABV",
@@ -41,7 +41,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai from Iinuma Honke in Chiba, milled to 80 percent and bottled at 15 percent. The name marks it as a dry, umakara style.",
+ "story": "A junmai from Iinuma Honke in Chiba that keeps the polishing light, at 80 percent, to bring out rice umami, then ferments slowly at low temperature. At 15 percent, it is described by a shop as clean and light with a dry finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Clean and light in the mouth, with rice umami and lively acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "A light, dry finish"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled or warmed; room temperature also works"
+   },
+   {
+    "label": "Goes with",
+    "text": "Japanese food and meat dishes"
+   }
+  ],
+  "source": "From the brewery and a seller. The brewery page shows the renewed 16% version"
+ },
  "visits": [
   {
    "date": "2026-10-04",

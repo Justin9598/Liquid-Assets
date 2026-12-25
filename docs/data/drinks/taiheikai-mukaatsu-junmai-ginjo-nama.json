@@ -30,6 +30,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Gohyakumangoku"
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -39,7 +43,24 @@
    "value": "Glass"
   }
  ],
- "story": "A nama junmai ginjo from Fuchu Homare in Ibaraki, milled to 55 percent and bottled at 15 percent. The brewery's Taiheikai sakes are described as soft and round, with honeydew, pear, blueberry and mineral notes.",
+ "story": "A nama junmai ginjo from Fuchu Homare in Ibaraki, made with Gohyakumangoku milled to 55 percent. It is not pressed: only the sake that runs off under the mash's own weight is bottled. Shops describe bright fruit fragrance and juicy freshness. 15 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright ginjo fragrance with fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy and fresh, bursting with flavour; bottled only from what runs off without pressing"
+   },
+   {
+    "label": "Serve",
+    "text": "One shop finds it best lukewarm to fairly hot; room temperature also good"
+   }
+  ],
+  "source": "From a seller. Shop notes across several years' releases"
+ },
  "visits": [
   {
    "date": "2026-10-03",
