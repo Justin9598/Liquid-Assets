@@ -13,7 +13,10 @@
   "url": "https://tedorigawa.com/"
  },
  "abv": 9,
- "styles": [],
+ "styles": [
+  "Yamahai",
+  "Genshu"
+ ],
  "favourite": false,
  "rating": null,
  "spec": [

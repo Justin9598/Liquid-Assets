@@ -28,6 +28,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Chiba-grown rice (variety not given)"
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"

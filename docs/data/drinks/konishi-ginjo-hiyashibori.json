@@ -12,7 +12,7 @@
   "about": "Konishi Shuzo is a sake brewery in Itami, Hyogo, with a founding date of 1550 and a family line of 15 generations. It is the maker of the Shirayuki brand and has a brewery museum, restaurant and shop on site.",
   "url": null
  },
- "abv": null,
+ "abv": 13,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -30,6 +30,11 @@
   {
    "label": "Rice",
    "value": "Hyogo-grown rice"
+  },
+  {
+   "label": "ABV",
+   "value": 13,
+   "unit": "%"
   },
   {
    "label": "Size",

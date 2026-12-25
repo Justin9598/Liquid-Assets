@@ -14,6 +14,8 @@
  },
  "abv": 15,
  "styles": [
+  "Kimoto",
+  "Nama-zume",
   "Taruzake"
  ],
  "favourite": false,
@@ -28,6 +30,14 @@
    "value": 85,
    "unit": "%",
    "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Naturally grown rice (variety not given)"
+  },
+  {
+   "label": "Yeast",
+   "value": "No added yeast (house yeast)"
   },
   {
    "label": "ABV",

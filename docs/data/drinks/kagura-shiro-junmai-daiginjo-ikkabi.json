@@ -15,7 +15,8 @@
  "abv": 15,
  "styles": [
   "Muroka",
-  "Genshu"
+  "Genshu",
+  "Hiire once"
  ],
  "favourite": false,
  "rating": null,
@@ -32,7 +33,7 @@
   },
   {
    "label": "Rice",
-   "value": "Iwai 100%"
+   "value": "Iwai (Kyoto) 100%"
   },
   {
    "label": "ABV",

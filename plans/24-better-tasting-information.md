@@ -172,6 +172,22 @@ The proposal shows the current and proposed text side by side. It also reports h
 
 The owner approves each batch, and can stop after any of them. New bottles arrive with a `palate.json` entry from the day §3 is live.
 
+### 4.5 Specs from online sources (added 2026-12-25)
+
+Labels rarely print SMV, acidity or yeast (none of the 34 in back-label batch 2), so the §4.1 research looks for them on the same pages it reads for taste. A spec found online is proposed only when one of these holds:
+
+| What is found | What happens |
+|---|---|
+| The brewery's page or a shop listing for the same release | Propose it |
+| Two independent shops agree on the same release | Propose it |
+| No year stated, but the brewery sells it year-round with one set of specs | Propose it, marked "brewery's standard spec" |
+| Only another year, or sources disagree | Leave the cell blank and list the value for the owner |
+
+- A single shop counts only if its page clearly describes the same release (matching year, or matching polishing, rice and ABV where the drink isn't seasonal).
+- The label still wins over any online value.
+- Each value carries its page link and the date read, and the designer checks it against the page before the owner sees it.
+- Blank is a fine answer. Values are never estimated.
+
 ## 5. The owner's own notes (optional)
 
 The ledger's Tasting Notes sheet has 8 drinks and stays private. This plan doesn't publish it.
@@ -212,3 +228,6 @@ All five were accepted as recommended by the owner on 2026-12-24.
 - **Sources behind an age question** are not used, even when the text can be read in the page source. Sakenowa blocks automated visitors and is not used.
 - **2026-12-25, Kagura Hae:** SMV cleared (owner: "Clear it"), because it is on neither the label nor any listing found. Its Dry score goes from 4 to 3 (owner: "Change to 3"), because the 4 came from the old specs.
 - **2026-12-25, back labels started** (owner: "start the back labels"). Batch 1 is 34 drinks. The designer checks every proposed value against its photo.
+- **2026-12-25, back labels batch 2 approved** (owner: "approve the batch 2 changes and add the rule"): nine changes, four to Style and five to Rice. "Domestic rice" (seven sakes), Jinya's akiagari and Kiku-Masamune's ABV range are left as they are. The same message approved the §4.5 rule for specs found online.
+- **2026-12-25, back labels batch 1 approved** (owner: "Approve"): ten changes, including Sawahime Yamahai Sengen's rice from Hitomebore to Hitogokochi. Where a label prints separate koji and kake polishing ratios, the ledger's Milling cell is left as it is and the two figures go in the write-up.
+- **2026-12-25, favourites and repeats started:** 29 drinks (two more became repeats with the 24 December bottles), taste and specs together under §4.5.

@@ -1834,7 +1834,9 @@
    "360ml Bottle"
   ],
   "occasions": 1,
-  "styles": [],
+  "styles": [
+   "Shizukudori"
+  ],
   "favourite": false,
   "rating": null,
   "added": null,
@@ -4391,6 +4393,7 @@
   "occasions": 2,
   "styles": [
    "Muroka",
+   "Nama",
    "Kimoto"
   ],
   "favourite": false,
@@ -4737,7 +4740,8 @@
   "occasions": 1,
   "styles": [
    "Muroka",
-   "Genshu"
+   "Genshu",
+   "Hiire once"
   ],
   "favourite": false,
   "rating": null,
@@ -4745,7 +4749,7 @@
   "recent": 273,
   "facts": [
    "Polished 35%",
-   "Iwai 100%"
+   "Iwai (Kyoto) 100%"
   ],
   "thumb": "img/thumbs/kagura-shiro-junmai-daiginjo-ikkabi.webp",
   "label": "img/labels/kagura-shiro-junmai-daiginjo-ikkabi.webp",
@@ -5203,7 +5207,7 @@
   "recent": 76,
   "facts": [
    "Polished 50%",
-   "Yamadanishiki"
+   "Yamadanishiki (Miyagi) 100%"
   ],
   "thumb": "img/thumbs/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
   "label": "img/labels/kenkonichi-ryu-ryu-shinka-junmai-daiginjo.webp",
@@ -5240,7 +5244,7 @@
   "recent": 75,
   "facts": [
    "Polished 55%",
-   "Sasanishiki"
+   "Sasanishiki (Miyagi) 100%"
   ],
   "thumb": "img/thumbs/kenkonichi-tokubetsu-junmai-sasanishiki.webp",
   "label": "img/labels/kenkonichi-tokubetsu-junmai-sasanishiki.webp",
@@ -5346,7 +5350,8 @@
   ],
   "occasions": 1,
   "styles": [
-   "Nama"
+   "Nama",
+   "Genshu"
   ],
   "favourite": false,
   "rating": null,
@@ -5430,7 +5435,7 @@
   "recent": 70,
   "facts": [
    "Polished 59%",
-   "Yamadanishiki"
+   "Yamadanishiki (Yoshikawa, Miki, Hyogo) 100%"
   ],
   "thumb": "img/thumbs/kiku-masamune-hoken-junmai-ginjo.webp",
   "label": "img/labels/kiku-masamune-hoken-junmai-ginjo.webp",
@@ -5646,7 +5651,8 @@
   "added": "2026-10-04",
   "recent": 124,
   "facts": [
-   "Polished 80%"
+   "Polished 80%",
+   "Chiba-grown rice (variety not given)"
   ],
   "thumb": "img/thumbs/kinoene-junmai-umakara-migaki-hachiwari.webp",
   "label": "img/labels/kinoene-junmai-umakara-migaki-hachiwari.webp",
@@ -6055,7 +6061,7 @@
   "producerKey": "konishi-shuzo",
   "origin": "Hyogo",
   "country": "Japan",
-  "abv": null,
+  "abv": 13,
   "sizes": [
    "300ml Bottle"
   ],
@@ -8487,6 +8493,8 @@
   ],
   "occasions": 3,
   "styles": [
+   "Kimoto",
+   "Nama-zume",
    "Taruzake"
   ],
   "favourite": false,
@@ -8494,7 +8502,8 @@
   "added": null,
   "recent": 24,
   "facts": [
-   "Polished 85%"
+   "Polished 85%",
+   "Naturally grown rice (variety not given)"
   ],
   "thumb": "img/thumbs/niida-taruzake.webp",
   "label": "img/labels/niida-taruzake.webp",
@@ -8911,7 +8920,8 @@
   "added": null,
   "recent": 210,
   "facts": [
-   "Polished 50%"
+   "Polished 50%",
+   "Naturally grown rice (variety not given)"
   ],
   "thumb": "img/thumbs/odayaka-kimoto-junmai-daiginjo.webp",
   "label": "img/labels/odayaka-kimoto-junmai-daiginjo.webp",
@@ -8988,7 +8998,8 @@
   "added": null,
   "recent": 209,
   "facts": [
-   "Polished 85%"
+   "Polished 85%",
+   "Naturally grown rice (variety not given)"
   ],
   "thumb": "img/thumbs/odayaka-sparkling.webp",
   "label": "img/labels/odayaka-sparkling.webp",
@@ -9175,7 +9186,9 @@
    "Glass"
   ],
   "occasions": 1,
-  "styles": [],
+  "styles": [
+   "Nama-zume"
+  ],
   "favourite": false,
   "rating": null,
   "added": null,
@@ -9743,7 +9756,7 @@
   "recent": 197,
   "facts": [
    "Polished 65%",
-   "Hitomebore"
+   "Hitogokochi"
   ],
   "thumb": "img/thumbs/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
   "label": "img/labels/sawahime-yamahai-junmai-shin-jizake-sengen.webp",
@@ -9756,7 +9769,7 @@
    "funk": 4
   },
   "profileEstimated": false,
-  "story": "A yamahai junmai from Inoue Seikichi Shoten in Tochigi, brewed from Hitomebore milled to 65% and bottled as nama genshu at 18%. The importer's note on the Sawahime yamahai junmai describes a bright, dry, lively palate with medium-plus acidity, a full body and a long finish."
+  "story": "A yamahai junmai from Inoue Seikichi Shoten in Tochigi, brewed from Hitogokochi milled to 65% and bottled as nama genshu at 18%. The importer's note on the Sawahime yamahai junmai describes a bright, dry, lively palate with medium-plus acidity, a full body and a long finish."
  },
  {
   "id": "sawanohana-sasara-super-dry-junmai-ginjo",
@@ -12941,7 +12954,10 @@
    "720ml Bottle"
   ],
   "occasions": 2,
-  "styles": [],
+  "styles": [
+   "Yamahai",
+   "Genshu"
+  ],
   "favourite": false,
   "rating": null,
   "added": null,

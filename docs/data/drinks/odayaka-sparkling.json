@@ -30,6 +30,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Naturally grown rice (variety not given)"
+  },
+  {
    "label": "ABV",
    "value": 12,
    "unit": "%"
