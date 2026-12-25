@@ -68,6 +68,13 @@ LOOP_JS = r"""
       const w = splitWords(el);
       if (w.length) bad.push(`${id}: split word(s) ${w.join(', ')} in '${el.textContent.trim().slice(0, 40)}'`);
     }
+    // Plan 22 addendum: on a two-column grid no half-width card is left alone in its row
+    for (const grid of document.querySelectorAll('.specs')) {
+      if (getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length !== 2) continue;
+      const full = grid.getBoundingClientRect().width; const rows = new Map();
+      for (const c of grid.children) { if (!c.classList.contains('spec')) continue; const r = c.getBoundingClientRect(); const k = Math.round(r.top); rows.set(k, [...(rows.get(k) || []), r.width]); }
+      for (const ws of rows.values()) if (ws.length === 1 && ws[0] < full * 0.75) { bad.push(`${id}: a half-width spec card is alone in its row (${Math.round(ws[0])} of ${Math.round(full)}px)`); break; }
+    }
     const tl = document.querySelector('.tab-list');
     if (tl) {
       if (tl.scrollWidth > tl.clientWidth + 1) bad.push(`${id}: The Tab scrolls sideways (${tl.scrollWidth} > ${tl.clientWidth})`);

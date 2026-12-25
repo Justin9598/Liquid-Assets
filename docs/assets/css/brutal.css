@@ -315,7 +315,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .spec-value[data-step="2"] { font-size: 22px; line-height: 1.15; }
 .spec-value[data-step="3"] { font-size: 20px; line-height: 1.2; }
 .specs { grid-auto-flow: dense; }
-.specs .spec--w6, .specs .spec--fit-wide { grid-column: 1 / -1; }
+.specs .spec--w6, .specs .spec--fit-wide, .specs .spec--alone { grid-column: 1 / -1; }
 .spec-why { margin: 0; font-size: 14px; color: var(--muted); }
 .spec--polish { grid-column: span 3; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 18px; }
 .spec--smv { grid-column: span 3; }

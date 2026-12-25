@@ -77,7 +77,24 @@ export function fitSpecs(scope) {
     const right = Math.max(0, ...[...rg.getClientRects()].map((r) => r.right));
     return right <= v.getBoundingClientRect().right + 0.25;
   };
+  // Plan 22 addendum: on a two-column grid (phones) a card left alone in its row takes the whole row. This runs after the values are fitted,
+  // because fitting can widen a card and change which rows hold one card.
+  const fillLastRows = () => {
+    const grid = scope.matches('.specs') ? scope : scope.querySelector('.specs');
+    if (!grid) return;
+    const cards = [...grid.children].filter((c) => c.classList.contains('spec'));
+    if (getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).length !== 2) return;
+    const full = grid.getBoundingClientRect().width;
+    const rows = new Map();
+    for (const c of cards) {
+      const r = c.getBoundingClientRect();
+      const key = Math.round(r.top);
+      rows.set(key, [...(rows.get(key) || []), [c, r.width]]);
+    }
+    for (const group of rows.values()) if (group.length === 1 && group[0][1] < full * 0.75) group[0][0].classList.add('spec--alone');
+  };
   const fit = () => {
+    scope.querySelectorAll('.spec--alone').forEach((c) => c.classList.remove('spec--alone'));   // measure from the plain layout each time
     for (const card of scope.querySelectorAll('.spec--sm')) {
       const v = card.querySelector('.spec-value');
       if (!v) continue;
@@ -95,6 +112,7 @@ export function fitSpecs(scope) {
         tries(s0);
       }
     }
+    fillLastRows();
   };
   fit();
   let raf = 0;

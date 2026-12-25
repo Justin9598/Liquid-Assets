@@ -36,3 +36,7 @@ The value uses the large display type in a half-width card, so a long single wor
   The Tab must not scroll sideways.
 - **Screenshots** in `reports/plan22/`, at 390 dark and 1440 light: Defialy, Ardbeg Smoketrails, and one sake with a long rice name.
 - One commit: "Plan 22: spec values fit their cards". No push without the owner's word.
+
+## Addendum, 2026-12-25: no half-empty last row on phones
+
+At 560 px and under the plain spec cards sit two to a row, so an odd card can be left beside an empty space (Hello! Omachi: Grade, Rice, then ABV alone). When a half-width card is alone in its row, it takes the whole row. The width is worked out after `fitSpecs` has widened any long values. Desktop is unchanged.
