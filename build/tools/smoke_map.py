@@ -412,7 +412,9 @@ def maker_map_checks(page, base, tag, keys, want_capital=True):
     probs = []
     for key in keys:
         go(page, f"#/producer/{key}")
-        wait_for(page, "!!document.querySelector('#locator .mm-labels') || !document.querySelector('#locator')", 30)
+        if not wait_for(page, "!!document.querySelector('#locator .mm-labels') || !document.querySelector('#locator')", 30):
+            probs.append(f"{tag} {key}: the map had not finished drawing after 30 s")      # said plainly, not as a half-drawn map
+            continue
         r = page.eval(r"""(() => {
           const loc = document.querySelector('#locator');
           if (!loc) return { none: true };
@@ -565,14 +567,22 @@ def drag(page, dx, dy):
     for i in range(1, 7):
         page.send("Input.dispatchMouseEvent", type="mouseMoved", x=x + dx * i / 6, y=y + dy * i / 6, button="left", buttons=1)
     page.send("Input.dispatchMouseEvent", type="mouseReleased", x=x + dx, y=y + dy, button="left", buttons=0, clickCount=1)
-    page.eval("new Promise(r => setTimeout(r, 500))", await_promise=True)
+    # the map glides on after the release and only then reports that it has been moved (pins laid out again, reset button shown):
+    # wait for that, not for a fixed time
+    if not wait_for(page, f"!{STAGE}.map.isMoving() && !document.querySelector('.mm-reset').hidden", 20):
+        raise RuntimeError("the map did not come to rest after the drag, or the reset button did not appear")
 
 
 def wheel(page, delta, ctrl):
     c = page.eval("(() => { const r = document.querySelector('#mapbox').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; })()")
     page.send("Input.dispatchMouseEvent", type="mouseMoved", x=c[0], y=c[1])
+    z0 = page.eval(f"{STAGE}.map.getZoom()")
     page.send("Input.dispatchMouseEvent", type="mouseWheel", x=c[0], y=c[1], deltaX=0, deltaY=delta, modifiers=2 if ctrl else 0)
-    page.eval("new Promise(r => setTimeout(r, 600))", await_promise=True)
+    if ctrl:                                                # a zoom is wanted: wait until it has begun (the map takes the wheel on its next frame)
+        wait_for(page, f"Math.abs({STAGE}.map.getZoom() - {z0}) > 1e-3", 5)
+    else:                                                   # no zoom is wanted: a short time for one to show up if it were going to
+        page.eval("new Promise(r => setTimeout(r, 600))", await_promise=True)
+    wait_for(page, f"!{STAGE}.map.isMoving()", 10)
 
 
 GL_INFO = """(() => { const st = %(S)s; const h = document.querySelector('#mapbox'); const hr = h.getBoundingClientRect();
@@ -634,7 +644,9 @@ def gl_checks(page, base, tag):
         if len(s2["pins"]) < 1 or s2["overlaps"]:
             probs.append(f"{tag}: after moving, {len(s2['pins'])} pins, overlaps {s2['overlaps'][:2]}")
         page.eval("document.querySelector('.mm-reset').click()")
-        page.eval("new Promise(r => setTimeout(r, 1600))", await_promise=True)
+        # the return ease has ended and the map is still: the real signal, not a fixed 1.6 s
+        wait_for(page, f"document.querySelector('#mapbox').dataset.moving === '0' && !{STAGE}.map.isMoving()", 20)
+        page.eval("new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))", await_promise=True)
         c2 = page.eval(f"{STAGE}.map.getCenter().toArray()")
         z3 = page.eval(f"{STAGE}.map.getZoom()")
         if abs(c2[0] - info["center"][0]) > 0.02 or abs(c2[1] - info["center"][1]) > 0.02 or abs(z3 - info["zoom"]) > 0.02 or not page.eval("document.querySelector('.mm-reset').hidden"):
