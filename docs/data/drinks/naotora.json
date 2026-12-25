@@ -53,7 +53,34 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A nama genshu junmai daiginjo from Endo Shuzojo in Nagano, sold as the Extra grade of the Naotora line.",
+ "story": "A nama genshu junmai daiginjo from Endo Shuzojo in Nagano, the brewery's 'Bangai' or extra release of Naotora, made with Nagano Miyama Nishiki milled to 49 percent: 17 percent, meter value -1.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright, clear ginjo fragrance"
+   },
+   {
+    "label": "Palate",
+    "text": "Acidity and rice umami in balance"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, or at room temperature"
+   }
+  ],
+  "source": "From the brewery. The brewery's current 'Bangai' extra nama genshu; the bottle's brewing year is not recorded",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

@@ -29,7 +29,20 @@
    "value": "375ml Bottle"
   }
  ],
- "story": "A bottle-conditioned sparkling craft sake from Sendai Station Brewery Fermenteria in Miyagi, made from rice and rice koji at 5% ABV in a 375ml bottle.",
+ "story": "A bottle-fermented sparkling craft sake from Sendai Station Brewery Fermenteria in Miyagi, its first bottled release, at 5 percent in 375ml. The brewery lists Miyagi Hitomebore rice polished to 60 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich and fragrant"
+   },
+   {
+    "label": "Palate",
+    "text": "Very refreshing, with a fine bead from fermentation in the bottle"
+   }
+  ],
+  "source": "From the brewery and a critic."
+ },
  "visits": [
   {
    "date": "2026-10-21",

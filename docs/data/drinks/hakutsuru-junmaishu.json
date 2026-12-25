@@ -51,6 +51,36 @@
   }
  ],
  "story": "A junmai from Hakutsuru in Hyogo, made with Hakutsuru Nishiki and Nakate Shinsenbon rice milled to 70 percent. At +4 it is fairly dry, with mellow rice sweetness, a clean aroma and a crisp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Full and rounded, in a light, dry style"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, warm or hot; room temperature also works"
+   }
+  ],
+  "source": "From the brewery. Hakutsuru's Josen Tanrei Junmai, which matches the rice, polish, meter value and acidity but is 13 percent, not 15",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm",
+    "hot"
+   ],
+   "ok": [
+    "room"
+   ],
+   "text": "Chilled, warm or hot",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

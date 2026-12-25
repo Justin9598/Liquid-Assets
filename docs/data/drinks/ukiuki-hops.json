@@ -24,7 +24,28 @@
    "value": "480ml Bottle"
   }
  ],
- "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle, made with hops.",
+ "story": "A hopped doburoku-style craft sake from Happy Taro Brewery in Shiga, a year-round standard. White shochu koji and American hops give a grapefruit-like character from nothing but rice and hops.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Citrus hop scent, like grapefruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Koji sweetness and citric acid; reads like grapefruit, with little bitterness"
+   },
+   {
+    "label": "Finish",
+    "text": "A slight bitterness shows after a few sips"
+   },
+   {
+    "label": "Goes with",
+    "text": "Dishes that go with citrus, Japanese or Western"
+   }
+  ],
+  "source": "From the brewery and a seller."
+ },
  "visits": [
   {
    "date": null,

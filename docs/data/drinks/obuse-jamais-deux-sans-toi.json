@@ -41,7 +41,36 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Obuse Winery in Nagano, sold under the Sogga Pere et Fils label, made with Miyama Nishiki rice milled to 59 percent and bottled at 14 percent. The winery traces its origins to the Obuse Shuzo brewery, founded in 1867.",
+ "story": "A 2025 unpasteurised junmai ginjo from Obuse Winery in Nagano, under the Sogga Pere et Fils label, made with Miyama Nishiki milled to 59 percent and bottled at 14 percent. The name puns on the French saying jamais deux sans trois.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Muscat-like grape scent"
+   },
+   {
+    "label": "Palate",
+    "text": "Deep, firm umami with a touch of astringency"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   },
+   {
+    "label": "Goes with",
+    "text": "Fried food and other richly flavoured dishes"
+   }
+  ],
+  "source": "From a seller. A shop's notes on an undated Sogga No. 3 (Trois), not this 2025 label",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

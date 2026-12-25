@@ -51,6 +51,36 @@
   }
  ],
  "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a honey-derived yeast, made with domestic rice milled to 60 percent and bottled at 8 percent. It belongs to the brewery's Yurai Kobo line of sake fermented with yeasts from foods.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet, with a hint of honey"
+   },
+   {
+    "label": "Palate",
+    "text": "Thick texture and a gentle sweetness, at 8 percent"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, or on ice with a squeeze of lemon"
+   },
+   {
+    "label": "Goes with",
+    "text": "Spicy curry or mapo tofu; also good with vanilla ice cream"
+   }
+  ],
+  "source": "From the brewery. Aroma is from the 2021 launch release; the rest is the current product page",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, or on ice",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

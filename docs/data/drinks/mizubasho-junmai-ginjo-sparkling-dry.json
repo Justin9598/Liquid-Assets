@@ -44,6 +44,23 @@
   }
  ],
  "story": "A sparkling junmai ginjo from Nagai Shuzo in Gunma, made with Yamada Nishiki milled to 60 percent and bottled at 15 percent. The name marks it as the dry sparkling style.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Light and faintly fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Lively, fine bubbles and dry rather than sweet"
+   },
+   {
+    "label": "Finish",
+    "text": "Cuts off cleanly"
+   }
+  ],
+  "source": "From a seller and drinkers. Shop text and drinker reviews from several years; no release is recorded"
+ },
  "visits": [
   {
    "date": null,

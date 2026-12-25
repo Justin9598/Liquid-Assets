@@ -37,7 +37,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo from Kobayashi Shuzo in Tochigi, bottled at 16 percent, in the Hououbiden Mikumari line.",
+ "story": "Mikumari 'Fly High Cloudy', a cloudy, unpasteurised junmai daiginjo from Kobayashi Shuzo in Tochigi, bottled straight from the press with its sediment and a natural fizz. Domestic rice milled to 50 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet, bright and refreshing"
+   },
+   {
+    "label": "Palate",
+    "text": "Fizzy and smooth with fine sediment; fruity sweetness and umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Soft, and lingers pleasantly"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

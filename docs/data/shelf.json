@@ -2229,6 +2229,14 @@
      ],
      "summer": [
       {
+       "id": "citrene",
+       "name": "Citrene",
+       "category": "sake",
+       "sub": "craft-sake",
+       "shell": "sake-frosted",
+       "label": "img/labels/citrene.webp"
+      },
+      {
        "id": "odayaka-sparkling",
        "name": "Odayaka Sparkling",
        "category": "sake",
@@ -2259,14 +2267,6 @@
        "sub": "ungraded",
        "shell": "sake-green",
        "label": "img/labels/shochikubai-shirakabegura-mio.webp"
-      },
-      {
-       "id": "yoshidagura-u-night-and-dance-junmai",
-       "name": "Yoshidagura u Night & Dance Junmai",
-       "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-black",
-       "label": "img/labels/yoshidagura-u-night-and-dance-junmai.webp"
       }
      ],
      "autumn": [
@@ -4786,6 +4786,14 @@
      "label": "img/labels/kavalan-dry-single-malt-highball.webp"
     },
     {
+     "id": "citrene",
+     "name": "Citrene",
+     "category": "sake",
+     "sub": "craft-sake",
+     "shell": "sake-frosted",
+     "label": "img/labels/citrene.webp"
+    },
+    {
      "id": "nasu-kohgen-ai",
      "name": "Nasu Kohgen Ai",
      "category": "fermented",
@@ -4888,14 +4896,6 @@
      "sub": "ungraded",
      "shell": "sake-cobalt",
      "label": "img/labels/noguchi-naohiko-natsu-no-namazake-2026.webp"
-    },
-    {
-     "id": "tenranzan-natsu-junmai",
-     "name": "Tenranzan Natsu Junmai",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-brown",
-     "label": "img/labels/tenranzan-natsu-junmai.webp"
     },
     {
      "id": "natsu-odayaka",

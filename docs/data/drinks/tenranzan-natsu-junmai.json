@@ -26,7 +26,29 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A summer junmai from Igarashi Shuzo in Saitama, brewed under the Tenranzan brand. Drinkers describe the brand with a muscat-like aroma, acidity up front and a typical bitterness, and a summer unfiltered release as smooth with a less bitter finish.",
+ "story": "A jikagumi junmai from Igarashi Shuzo in Hanno, Saitama, under the Tenranzan brand, bottled straight from the press. The neck label marks it as a limited sake, sealed at the brewery.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Rich, with a slight natural sparkle"
+   },
+   {
+    "label": "Serve",
+    "text": "Over ice or chilled"
+   }
+  ],
+  "source": "From the brewery. The Saitama brewers' association entry for Tenranzan Junmai Jikagumi; it does not mention a summer release",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Over ice or chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

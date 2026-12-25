@@ -34,7 +34,40 @@
    "value": "Glass"
   }
  ],
- "story": "A hopped doburoku-style craft sake from Puku Puku Brewing in Fukushima, brewed with Aikoku rice.",
+ "story": "Puku Puku's sour hopped doburoku: a lot of citric-acid white koji, a wild-yeast starter with the native hop karahanaso, then a dry hop with Citra and Cascade. Aikoku rice, from Fukushima.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Grapefruit-led citrus, with orange and lychee"
+   },
+   {
+    "label": "Palate",
+    "text": "Sharp citric sourness with a light body, rice texture and hop bitterness"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp, with the acidity carrying on"
+   },
+   {
+    "label": "Serve",
+    "text": "Ice cold; also good over ice"
+   },
+   {
+    "label": "Goes with",
+    "text": "Thai and Vietnamese food with basil, mint or coriander; an aperitif"
+   }
+  ],
+  "source": "From the brewery and a seller. The release poured is not recorded; notes come from the first and summer 2026 releases",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Ice cold, or over ice",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

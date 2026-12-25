@@ -26,7 +26,16 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Kojima Sohonten in Yamagata, a brewery founded in 1597 that brews the Toko brand. The brewery's junmai ginjo genshu is described with ripe banana, apple and peach, a delicate, creamy delivery and a refreshing finish.",
+ "story": "Toko's kenjoshu junmai ginjo, sold only at the brewery's own shop. It recreates the sake Kojima Sohonten presented to the Uesugi lords, using the old tosui mash: one part water to one of rice, less water than today.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Rice sweetness and rich umami, held tight"
+   }
+  ],
+  "source": "From drinkers."
+ },
  "visits": [
   {
    "date": null,

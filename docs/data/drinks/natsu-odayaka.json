@@ -41,7 +41,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A summer junmai ginjo from Niida Honke in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16.5 percent. The brewery's standard Odayaka junmai ginjo is described with honeydew melon and lemon zest and a clean, rounded palate.",
+ "story": "A summer junmai ginjo from Niida Honke in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16.5 percent. It is the nakagumi, the middle of the pressing, with some fermentation gas kept in the bottle.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity, recalling pineapple and lychee"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy rice umami and a clean acidity, with fine gas"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, leaving a light sweetness"
+   },
+   {
+    "label": "Goes with",
+    "text": "Salads with cheese dressing, marinated octopus, chilled tofu with toppings"
+   }
+  ],
+  "source": "From a seller. A shop's notes on the 2025 brewing year, which is 65 percent and 15 percent alcohol; this bottle is 60 percent and 16.5"
+ },
  "visits": [
   {
    "date": null,

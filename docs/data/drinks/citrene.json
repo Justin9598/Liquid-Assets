@@ -27,7 +27,20 @@
    "value": "Glass"
   }
  ],
- "story": "A craft sake from Sendai Station Brewery Fermenteria, the microbrewery inside Sendai Station in Miyagi, which opened in March 2024.",
+ "story": "A citrus-brewed craft sake with yuzu and green sansho from Sendai Station Brewery Fermenteria. Miyagi Sasanishiki polished to 60 percent, white koji, no added lactic acid, bottle fermented. It took gold in the low-alcohol class at the 2026 Bishu Concours.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Yuzu and green sansho, turned floral and cool by the fermentation"
+   },
+   {
+    "label": "Palate",
+    "text": "Refreshing citric sourness from white koji and yuzu, with natural bubbles"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,

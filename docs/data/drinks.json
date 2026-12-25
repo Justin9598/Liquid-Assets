@@ -36,7 +36,7 @@
    "funk": 3
   },
   "profileEstimated": true,
-  "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima."
+  "story": "A hopped doburoku from Puku Puku Brewing in Odaka, Fukushima, with Cascade, Nelson Sauvin and Sabro hops and skullcap, a herb. Poured at SAKERAMA 2026."
  },
  {
   "id": "wadaya-soda-pop-hop",
@@ -75,7 +75,7 @@
    "funk": 3
   },
   "profileEstimated": true,
-  "story": "A hopped doburoku from Puku Puku Brewing in Fukushima, made with Omachi and Aikoku rice."
+  "story": "A hopped doburoku from Puku Puku Brewing in Odaka, Fukushima, with Omachi and Aikoku rice, karahanaso, a wild Japanese hop, and skullcap. Poured at SAKERAMA 2026."
  },
  {
   "id": "93-hwanggeum-gotgan",
@@ -650,7 +650,7 @@
    "funk": 3
   },
   "profileEstimated": true,
-  "story": "A hopped doburoku, the thick unfiltered style of rice sake, from Puku Puku Brewing in Fukushima, made with Akebono rice."
+  "story": "A hopped doburoku from Puku Puku Brewing in Odaka, Fukushima, made with Akebono rice and Dolcita hops."
  },
  {
   "id": "born-gold-junmai-daiginjo",
@@ -941,13 +941,14 @@
   "profile": {
    "sweet": 3,
    "body": 3,
-   "zing": 3,
-   "aroma": 3,
-   "fizz": 1,
+   "zing": 4,
+   "aroma": 1,
+   "fizz": 4,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A craft sake from Sendai Station Brewery Fermenteria, the microbrewery inside Sendai Station in Miyagi, which opened in March 2024."
+  "profileEstimated": false,
+  "story": "A citrus-brewed craft sake with yuzu and green sansho from Sendai Station Brewery Fermenteria. Miyagi Sasanishiki polished to 60 percent, white koji, no added lactic acid, bottle fermented. It took gold in the low-alcohol class at the 2026 Bishu Concours.",
+  "palate": "Yuzu and green sansho, turned floral and cool by the fermentation Refreshing citric sourness from white koji and yuzu, with natural bubbles"
  },
  {
   "id": "preisinger-kalkundkiesel-weiss-2023",
@@ -1628,7 +1629,8 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A bottle-conditioned sparkling craft sake from Sendai Station Brewery Fermenteria in Miyagi, made from rice and rice koji at 5% ABV in a 375ml bottle."
+  "story": "A bottle-fermented sparkling craft sake from Sendai Station Brewery Fermenteria in Miyagi, its first bottled release, at 5 percent in 375ml. The brewery lists Miyagi Hitomebore rice polished to 60 percent.",
+  "palate": "Rich and fragrant Very refreshing, with a fine bead from fermentation in the bottle"
  },
  {
   "id": "fermenteria-yeastology-philly-sour",
@@ -2378,14 +2380,15 @@
   "label": "img/labels/jozen-hachimitsu.webp",
   "profile": {
    "sweet": 1,
-   "body": 2,
+   "body": 4,
    "zing": 3,
    "aroma": 4,
    "fizz": 1,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a honey-derived yeast, made with domestic rice milled to 60 percent and bottled at 8 percent. It belongs to the brewery's Yurai Kobo line of sake fermented with yeasts from foods."
+  "profileEstimated": false,
+  "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a honey-derived yeast, made with domestic rice milled to 60 percent and bottled at 8 percent. It belongs to the brewery's Yurai Kobo line of sake fermented with yeasts from foods.",
+  "palate": "Sweet, with a hint of honey Thick texture and a gentle sweetness, at 8 percent Chilled, or on ice with a squeeze of lemon Spicy curry or mapo tofu; also good with vanilla ice cream"
  },
  {
   "id": "hagi-no-tsuru-betsu-shikomi",
@@ -2640,7 +2643,8 @@
    "funk": 1
   },
   "profileEstimated": true,
-  "story": "A junmai from Hakutsuru in Hyogo, made with Hakutsuru Nishiki and Nakate Shinsenbon rice milled to 70 percent. At +4 it is fairly dry, with mellow rice sweetness, a clean aroma and a crisp finish."
+  "story": "A junmai from Hakutsuru in Hyogo, made with Hakutsuru Nishiki and Nakate Shinsenbon rice milled to 70 percent. At +4 it is fairly dry, with mellow rice sweetness, a clean aroma and a crisp finish.",
+  "palate": "Full and rounded, in a light, dry style Clean Chilled, warm or hot; room temperature also works"
  },
  {
   "id": "hakutsuru-tokusen-daiginjo",
@@ -3664,14 +3668,15 @@
   "label": null,
   "profile": {
    "sweet": 3,
-   "body": 3,
+   "body": 2,
    "zing": 3,
-   "aroma": 2,
-   "fizz": 1,
+   "aroma": 1,
+   "fizz": 3,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A junmai daiginjo from Kobayashi Shuzo in Tochigi, bottled at 16 percent, in the Hououbiden Mikumari line."
+  "profileEstimated": false,
+  "story": "Mikumari 'Fly High Cloudy', a cloudy, unpasteurised junmai daiginjo from Kobayashi Shuzo in Tochigi, bottled straight from the press with its sediment and a natural fizz. Domestic rice milled to 50 percent.",
+  "palate": "Sweet, bright and refreshing Fizzy and smooth with fine sediment; fruity sweetness and umami Soft, and lingers pleasantly"
  },
  {
   "id": "hwanggeumbori-jeungryuju-17",
@@ -4318,12 +4323,13 @@
    "sweet": 4,
    "body": 4,
    "zing": 5,
-   "aroma": 3,
+   "aroma": 1,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A nama genshu from Ozawa Shuzojo in Nagano, made with the new Shinkoshu No. 557 rice (Yumeminishiki) milled to 59 percent, fermented with Kyokai No. 6 yeast, rated +3.7 with an acidity of 2.6 and bottled at 16 percent."
+  "profileEstimated": false,
+  "story": "A nama genshu from Ozawa Shuzojo in Nagano, made with the new Shinkoshu No. 557 rice (Yumeminishiki) milled to 59 percent, fermented with Kyokai No. 6 yeast, rated +3.7 with an acidity of 2.6 and bottled at 16 percent.",
+  "palate": "Melon-like, fruity ginjo scent Pleasant acidity with soft rice sweetness Clean and light going down White fish carpaccio and Italian food"
  },
  {
   "id": "jukyu-hirvi-19",
@@ -4830,7 +4836,8 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A tokubetsu junmai from Doi Shuzojo in Shizuoka, made with Yamada Nishiki milled to 55 percent and bottled at 16 percent in a 360ml bottle."
+  "story": "A tokubetsu junmai from Doi Shuzojo in Shizuoka, the brewery's standard bottle, made with Hyogo Yamada Nishiki milled to 55 percent and Shizuoka yeast. This one is the 360ml.",
+  "palate": "Gentle sweetness and a soft texture, with junmai depth Clean and dry, with a crisp cut Good either unwarmed or warmed"
  },
  {
   "id": "kameizumi-junmai-ginjo-nama-genshu-cel-24",
@@ -5024,7 +5031,8 @@
    "funk": 3
   },
   "profileEstimated": true,
-  "story": "A yamahai junmai from Akita Seishu in Akita, brewed with Miyamanishiki and Akinosei rice milled to 60 percent and rated +12. Reviewers describe a very dry, rice-forward sake with savoury umami, a spicy, earthy nose and a smoky, grilled-fish character, and it is often served warm."
+  "story": "A yamahai junmai from Akita Seishu in Akita, brewed with Miyamanishiki and Akinosei rice milled to 60 percent. A long, low fermentation takes it very dry, +12, and the brewery's shop stresses concentrated umami as well as dryness.",
+  "palate": "Very dry, with fine, concentrated umami behind it A clean cut, with body and heat in balance Anything from chilled to warmed at 40 to 50°C"
  },
  {
   "id": "kavalan-distillery-reserve-peated-single-cask-strength",
@@ -5438,14 +5446,15 @@
   "label": null,
   "profile": {
    "sweet": 1,
-   "body": 4,
-   "zing": 4,
-   "aroma": 3,
+   "body": 2,
+   "zing": 5,
+   "aroma": 1,
    "fizz": 4,
    "funk": 3
   },
-  "profileEstimated": true,
-  "story": "A hopped doburoku-style craft sake from Puku Puku Brewing in Fukushima, brewed with Aikoku rice."
+  "profileEstimated": false,
+  "story": "Puku Puku's sour hopped doburoku: a lot of citric-acid white koji, a wild-yeast starter with the native hop karahanaso, then a dry hop with Citra and Cascade. Aikoku rice, from Fukushima.",
+  "palate": "Grapefruit-led citrus, with orange and lychee Sharp citric sourness with a light body, rice texture and hop bitterness Crisp, with the acidity carrying on Ice cold; also good over ice Thai and Vietnamese food with basil, mint or coriander; an aperitif"
  },
  {
   "id": "kiku-masamune-hoken-junmai-ginjo",
@@ -6773,12 +6782,13 @@
    "sweet": 3,
    "body": 3,
    "zing": 3,
-   "aroma": 2,
-   "fizz": 1,
+   "aroma": 1,
+   "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A junmai ginjo from Machida Shuzoten in Gunma, made with Yamada Nishiki milled to 55 percent, jikagumi style, rated -1 and bottled at 16 percent. A drinker's note describes an elegant Yamada Nishiki sake with gentle sweetness on opening and a light acidity that leaves a clean finish."
+  "profileEstimated": false,
+  "story": "A junmai ginjo from Machida Shuzoten in Maebashi, Gunma, made with Hyogo Yamada Nishiki milled to 55 percent and bottled jikagumi, straight from the press, so a little gas stays in. 16 percent, meter value -1.",
+  "palate": "Sweet, pear-like ginjo aroma Gentle sweetness and acidity with a juicy prickle of gas Crisp and clean"
  },
  {
   "id": "makihata-bambino",
@@ -7647,15 +7657,16 @@
   "thumb": "img/thumbs/mizubasho-junmai-ginjo-sparkling-dry.webp",
   "label": "img/labels/mizubasho-junmai-ginjo-sparkling-dry.webp",
   "profile": {
-   "sweet": 3,
+   "sweet": 4,
    "body": 2,
    "zing": 4,
    "aroma": 2,
    "fizz": 5,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A sparkling junmai ginjo from Nagai Shuzo in Gunma, made with Yamada Nishiki milled to 60 percent and bottled at 15 percent. The name marks it as the dry sparkling style."
+  "profileEstimated": false,
+  "story": "A sparkling junmai ginjo from Nagai Shuzo in Gunma, made with Yamada Nishiki milled to 60 percent and bottled at 15 percent. The name marks it as the dry sparkling style.",
+  "palate": "Light and faintly fruity Lively, fine bubbles and dry rather than sweet Cuts off cleanly"
  },
  {
   "id": "mizubasho-natsusake-junmai-ginjo-origarami-namachozo",
@@ -8258,12 +8269,13 @@
    "sweet": 3,
    "body": 4,
    "zing": 4,
-   "aroma": 2,
+   "aroma": 1,
    "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A nama genshu junmai daiginjo from Endo Shuzojo in Nagano, sold as the Extra grade of the Naotora line."
+  "profileEstimated": false,
+  "story": "A nama genshu junmai daiginjo from Endo Shuzojo in Nagano, the brewery's 'Bangai' or extra release of Naotora, made with Nagano Miyama Nishiki milled to 49 percent: 17 percent, meter value -1.",
+  "palate": "Bright, clear ginjo fragrance Acidity and rice umami in balance Chilled, or at room temperature"
  },
  {
   "id": "nara-eighty-eight",
@@ -8408,12 +8420,13 @@
    "sweet": 4,
    "body": 3,
    "zing": 4,
-   "aroma": 2,
-   "fizz": 1,
+   "aroma": 1,
+   "fizz": 2,
    "funk": 2
   },
-  "profileEstimated": true,
-  "story": "A summer junmai ginjo from Niida Honke in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16.5 percent. The brewery's standard Odayaka junmai ginjo is described with honeydew melon and lemon zest and a clean, rounded palate."
+  "profileEstimated": false,
+  "story": "A summer junmai ginjo from Niida Honke in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16.5 percent. It is the nakagumi, the middle of the pressing, with some fermentation gas kept in the bottle.",
+  "palate": "Fruity, recalling pineapple and lychee Juicy rice umami and a clean acidity, with fine gas Clean, leaving a light sweetness Salads with cheese dressing, marinated octopus, chilled tofu with toppings"
  },
  {
   "id": "nihonsakari-nigiwai",
@@ -8727,7 +8740,8 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A junmai ginjo from Obuse Winery in Nagano, sold under the Sogga Pere et Fils label, made with Miyama Nishiki rice milled to 59 percent and bottled at 14 percent. The winery traces its origins to the Obuse Shuzo brewery, founded in 1867."
+  "story": "A 2025 unpasteurised junmai ginjo from Obuse Winery in Nagano, under the Sogga Pere et Fils label, made with Miyama Nishiki milled to 59 percent and bottled at 14 percent. The name puns on the French saying jamais deux sans trois.",
+  "palate": "Muscat-like grape scent Deep, firm umami with a touch of astringency Well chilled Fried food and other richly flavoured dishes"
  },
  {
   "id": "obuse-numero-six",
@@ -8838,7 +8852,8 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A junmai ginjo from Obuse Winery in Nagano, sold under the Sogga Pere et Fils label, made with Miyama Nishiki rice milled to 59 percent and bottled at 16 percent. The winery traces its origins to the Obuse Shuzo brewery, founded in 1867."
+  "story": "A junmai ginjo from Obuse Winery in Nagano, sold under the Sogga Pere et Fils label, made with Miyama Nishiki rice milled to 59 percent and bottled at 16 percent. The winery traces its origins to the Obuse Shuzo brewery, founded in 1867.",
+  "palate": "Muscat-like grape scent Deep, firm umami with a touch of astringency Well chilled Fried food and other richly flavoured dishes"
  },
  {
   "id": "odayaka-30th",
@@ -9228,7 +9243,8 @@
    "funk": 3
   },
   "profileEstimated": true,
-  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle."
+  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga. Whey from a cheese room is simmered with spices, chai style, and goes into the brewing water, with rose petal and safflower among the spices.",
+  "palate": "Oriental spice, in a scent that recalls Indian sweets Somewhere between chai and lassi, with the whey kept in check Black pepper and cinnamon after cardamom up front Spiced curry, and meat dishes, pork above all"
  },
  {
   "id": "oze-no-yukidoke-junmai-daiginjo-halloween",
@@ -11655,7 +11671,7 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A junmai from a collaborative brewing between Akebono Shuzo and Machida Shuzo in Gunma, sold as a Tenmei and Machida collaboration."
+  "story": "A junmai ginjo brewed together by Tenmei, the brand of Akebono Shuzo in Fukushima, and Machida Shuzo of Gunma, in the Reiwa 6 brewing year (July 2024 to June 2025)."
  },
  {
   "id": "tenon-harunotsuki-bihappou-junmaiginjou-nigori",
@@ -11730,7 +11746,8 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A summer junmai from Igarashi Shuzo in Saitama, brewed under the Tenranzan brand. Drinkers describe the brand with a muscat-like aroma, acidity up front and a typical bitterness, and a summer unfiltered release as smooth with a less bitter finish."
+  "story": "A jikagumi junmai from Igarashi Shuzo in Hanno, Saitama, under the Tenranzan brand, bottled straight from the press. The neck label marks it as a limited sake, sealed at the brewery.",
+  "palate": "Rich, with a slight natural sparkle Over ice or chilled"
  },
  {
   "id": "the-botanist-islay-dry-gin",
@@ -11798,7 +11815,8 @@
    "funk": 2
   },
   "profileEstimated": true,
-  "story": "A junmai ginjo from Kojima Sohonten in Yamagata, a brewery founded in 1597 that brews the Toko brand. The brewery's junmai ginjo genshu is described with ripe banana, apple and peach, a delicate, creamy delivery and a refreshing finish."
+  "story": "Toko's kenjoshu junmai ginjo, sold only at the brewery's own shop. It recreates the sake Kojima Sohonten presented to the Uesugi lords, using the old tosui mash: one part water to one of rice, less water than today.",
+  "palate": "Rice sweetness and rich umami, held tight"
  },
  {
   "id": "toyobijin-jundou-ichizu-junmai-ginjo-omachi",
@@ -11944,13 +11962,14 @@
   "profile": {
    "sweet": 1,
    "body": 4,
-   "zing": 3,
-   "aroma": 3,
+   "zing": 4,
+   "aroma": 1,
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true,
-  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle, made with hops."
+  "profileEstimated": false,
+  "story": "A hopped doburoku-style craft sake from Happy Taro Brewery in Shiga, a year-round standard. White shochu koji and American hops give a grapefruit-like character from nothing but rice and hops.",
+  "palate": "Citrus hop scent, like grapefruit Koji sweetness and citric acid; reads like grapefruit, with little bitterness A slight bitterness shows after a few sips Dishes that go with citrus, Japanese or Western"
  },
  {
   "id": "umakara-mansaku-hiyaoroshi",
@@ -13378,13 +13397,14 @@
   "label": null,
   "profile": {
    "sweet": 1,
-   "body": 4,
-   "zing": 3,
+   "body": 2,
+   "zing": 4,
    "aroma": 3,
    "fizz": 1,
    "funk": 3
   },
-  "profileEstimated": true,
-  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle, flavoured with fresh herb tea."
+  "profileEstimated": false,
+  "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga that uses fresh herb tea, mainly mint, as brewing water, with the white koji used for shochu. The brewery calls it a flagship, first made in 2022.",
+  "palate": "Brisk, fresh herbs led by mint Sweet and sour from citric-acid koji, without the weight of a usual doburoku As it is like a dessert, cut with soda, or warmed Southeast Asian and Mexican food"
  }
 ]

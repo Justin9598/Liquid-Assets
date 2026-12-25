@@ -24,7 +24,28 @@
    "value": "480ml Bottle"
   }
  ],
- "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle.",
+ "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga. Whey from a cheese room is simmered with spices, chai style, and goes into the brewing water, with rose petal and safflower among the spices.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Oriental spice, in a scent that recalls Indian sweets"
+   },
+   {
+    "label": "Palate",
+    "text": "Somewhere between chai and lassi, with the whey kept in check"
+   },
+   {
+    "label": "Finish",
+    "text": "Black pepper and cinnamon after cardamom up front"
+   },
+   {
+    "label": "Goes with",
+    "text": "Spiced curry, and meat dishes, pork above all"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,

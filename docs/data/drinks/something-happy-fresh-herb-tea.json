@@ -24,7 +24,28 @@
    "value": "480ml Bottle"
   }
  ],
- "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga, in a 480ml bottle, flavoured with fresh herb tea.",
+ "story": "A doburoku-style craft sake from Happy Taro Brewery in Shiga that uses fresh herb tea, mainly mint, as brewing water, with the white koji used for shochu. The brewery calls it a flagship, first made in 2022.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Brisk, fresh herbs led by mint"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet and sour from citric-acid koji, without the weight of a usual doburoku"
+   },
+   {
+    "label": "Serve",
+    "text": "As it is like a dessert, cut with soda, or warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Southeast Asian and Mexican food"
+   }
+  ],
+  "source": "From the brewery. Serving advice is from the brewer's notes on a 2022 batch; the rest is the current product page"
+ },
  "visits": [
   {
    "date": null,

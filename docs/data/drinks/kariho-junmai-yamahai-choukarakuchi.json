@@ -52,7 +52,36 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A yamahai junmai from Akita Seishu in Akita, brewed with Miyamanishiki and Akinosei rice milled to 60 percent and rated +12. Reviewers describe a very dry, rice-forward sake with savoury umami, a spicy, earthy nose and a smoky, grilled-fish character, and it is often served warm.",
+ "story": "A yamahai junmai from Akita Seishu in Akita, brewed with Miyamanishiki and Akinosei rice milled to 60 percent. A long, low fermentation takes it very dry, +12, and the brewery's shop stresses concentrated umami as well as dryness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Very dry, with fine, concentrated umami behind it"
+   },
+   {
+    "label": "Finish",
+    "text": "A clean cut, with body and heat in balance"
+   },
+   {
+    "label": "Serve",
+    "text": "Anything from chilled to warmed at 40 to 50°C"
+   }
+  ],
+  "source": "From the brewery and a seller. The brewery's online shop for the current product, and a shop note written for a +18 year",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm",
+    "hot"
+   ],
+   "ok": [],
+   "text": "Chilled, or warmed to 40-50°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

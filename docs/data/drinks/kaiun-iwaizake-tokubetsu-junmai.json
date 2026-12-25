@@ -41,7 +41,24 @@
    "value": "360ml Bottle"
   }
  ],
- "story": "A tokubetsu junmai from Doi Shuzojo in Shizuoka, made with Yamada Nishiki milled to 55 percent and bottled at 16 percent in a 360ml bottle.",
+ "story": "A tokubetsu junmai from Doi Shuzojo in Shizuoka, the brewery's standard bottle, made with Hyogo Yamada Nishiki milled to 55 percent and Shizuoka yeast. This one is the 360ml.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Gentle sweetness and a soft texture, with junmai depth"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and dry, with a crisp cut"
+   },
+   {
+    "label": "Serve",
+    "text": "Good either unwarmed or warmed"
+   }
+  ],
+  "source": "From a seller. Shop descriptions of the standard Iwaizake Tokubetsu Junmai; meter values vary from +3 to +5 between them"
+ },
  "visits": [
   {
    "date": null,
