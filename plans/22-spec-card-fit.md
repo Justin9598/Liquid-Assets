@@ -39,4 +39,4 @@ The value uses the large display type in a half-width card, so a long single wor
 
 ## Addendum, 2026-12-25: no half-empty last row on phones
 
-At 560 px and under the plain spec cards sit two to a row, so an odd card can be left beside an empty space (Hello! Omachi: Grade, Rice, then ABV alone). When a half-width card is alone in its row, it takes the whole row. The width is worked out after `fitSpecs` has widened any long values. Desktop is unchanged.
+On phones and small tablets (up to 900 px) the plain spec cards sit two to a row, so an odd card can be left beside an empty space (Hello! Omachi: Grade, Rice, then ABV alone). When a half-width card is alone in its row, it takes the whole row. The width is worked out after `fitSpecs` has widened any long values. Desktop is unchanged.
