@@ -6,11 +6,11 @@
  "producer": {
   "key": "yonezawa-shuzo",
   "name": "Yonezawa Shuzo",
-  "native": null,
-  "location": "Nagano, Japan",
-  "founded": null,
-  "about": null,
-  "url": null
+  "native": "米澤酒造",
+  "location": "Nakagawa, Nagano, Japan",
+  "founded": 1907,
+  "about": "Yonezawa Shuzo is a sake brewery in Nakagawa, a village in the Ina Valley of southern Nagano, founded in 1907. Its sake is sold as Imanishiki. In 2014 it joined the group of Ina Food Industry, which its website now names as the maker.",
+  "url": "https://www.imanisiki.co.jp/"
  },
  "abv": 16,
  "styles": [],

@@ -6,11 +6,11 @@
  "producer": {
   "key": "kikubijin-shuzo",
   "name": "Kikubijin Shuzo",
-  "native": null,
-  "location": "Fukuoka, Japan",
-  "founded": null,
-  "about": null,
-  "url": null
+  "native": "菊美人酒造",
+  "location": "Miyama, Fukuoka, Japan",
+  "founded": 1735,
+  "about": "Kikubijin Shuzo is a sake brewery in Setaka, part of Miyama in southern Fukuoka, founded in 1735. Setaka once had more than forty breweries, and this is the last one left. It draws its brewing water from under the Yabe River, which flows beside it.",
+  "url": "https://kikubijin.co.jp/"
  },
  "abv": 15,
  "styles": [],

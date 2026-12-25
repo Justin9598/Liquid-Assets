@@ -1,16 +1,32 @@
 {
  "key": "yonezawa-shuzo",
  "name": "Yonezawa Shuzo",
- "native": null,
- "location": "Nagano",
+ "native": "米澤酒造",
+ "location": "Nakagawa, Nagano",
  "region": "Nagano",
  "country": "Japan",
- "founded": null,
+ "founded": 1907,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://www.imanisiki.co.jp/",
+ "brands": [
+  "Imanishiki",
+  "今錦",
+  "Otamajakushi",
+  "おたまじゃくし",
+  "Nakagawa-mura no Tamago",
+  "中川村のたま子"
+ ],
+ "about": [
+  "Yonezawa Shuzo is a sake brewery in Nakagawa, a village in the Ina Valley of southern Nagano, founded in 1907. Its sake is sold as Imanishiki. In 2014 it joined the group of Ina Food Industry, which its website now names as the maker.",
+  "The brewery uses underground water from the Southern Alps and puts local rice first. Rice for its Otamajakushi series grows on terraced fields in the village's Iinuma district, with villagers helping. The mash is still pressed in a fune, a box press, and takes 48 hours to give up its last sake."
+ ],
+ "sources": [
+  "https://www.imanisiki.co.jp/",
+  "https://www.imanisiki.co.jp/original5.html",
+  "https://www.imanisiki.co.jp/company.html",
+  "https://www.imanisiki.co.jp/original9.php",
+  "https://www.imanisiki.co.jp/original10.html"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,
@@ -34,8 +50,8 @@
   "shinshu-meijo",
   "banno-shuzo"
  ],
- "lat": 36.652,
- "lon": 138.17,
+ "lat": 35.638,
+ "lon": 137.947,
  "cid": "japan",
  "prov": "nagano",
  "provName": "Nagano",
@@ -43,5 +59,5 @@
  "cont": "Asia",
  "reg": "East Asia",
  "main": "sake",
- "exact": false
+ "exact": true
 }

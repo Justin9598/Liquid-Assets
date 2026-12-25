@@ -1,16 +1,29 @@
 {
  "key": "kikubijin-shuzo",
  "name": "Kikubijin Shuzo",
- "native": null,
- "location": "Fukuoka",
+ "native": "菊美人酒造",
+ "location": "Miyama, Fukuoka",
  "region": "Fukuoka",
  "country": "Japan",
- "founded": null,
+ "founded": 1735,
  "master": null,
- "website": null,
- "brands": [],
- "about": [],
- "sources": [],
+ "website": "https://kikubijin.co.jp/",
+ "brands": [
+  "Kikubijin",
+  "菊美人"
+ ],
+ "about": [
+  "Kikubijin Shuzo is a sake brewery in Setaka, part of Miyama in southern Fukuoka, founded in 1735. Setaka once had more than forty breweries, and this is the last one left. It draws its brewing water from under the Yabe River, which flows beside it.",
+  "In 1900 the sixth head of the house married Kayo, elder sister of the poet Kitahara Hakushu. Hakushu later wrote the name Kikubijin with a brush in the brewery's own rooms.",
+  "Machine presses have been given up. All the sake is separated by hand, either from bags stacked in a fune or from bags hung to drip."
+ ],
+ "sources": [
+  "https://kikubijin.co.jp/company/",
+  "https://kikubijin.co.jp/about/history/",
+  "https://kikubijin.co.jp/about/brewing/",
+  "https://kikubijin.co.jp/about/",
+  "http://www.fukuoka-sake.org/map/detail.php?ID=24"
+ ],
  "related": [],
  "tally": {
   "drinks": 1,
@@ -28,8 +41,8 @@
  "moreFromRegion": [
   "librom-craft-sake-brewery"
  ],
- "lat": 33.596,
- "lon": 130.41,
+ "lat": 33.161,
+ "lon": 130.462,
  "cid": "japan",
  "prov": "fukuoka",
  "provName": "Fukuoka",
@@ -37,5 +50,5 @@
  "cont": "Asia",
  "reg": "East Asia",
  "main": "sake",
- "exact": false
+ "exact": true
 }
