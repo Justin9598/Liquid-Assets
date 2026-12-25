@@ -35,7 +35,28 @@
    "value": "Glass"
   }
  ],
- "story": "A prototype craft sake from Akiu Heart Rock Sake in Miyagi, flavoured with Phoenix Dancong oolong tea, milled to 60 percent and bottled at 9 percent.",
+ "story": "A prototype craft sake from Akiu Heart Rock Sake in Miyagi, brewed by sake methods with Phoenix Dancong oolong from the Hong Kong tea house LockCha, at the Asakan brewery. Milled to 60 percent and 9 percent alcohol; the label says it was pressed as lavishly as a junmai daiginjo.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Refined fragrance of Phoenix Dancong oolong"
+   },
+   {
+    "label": "Serve",
+    "text": "Serve at 2-10°C"
+   }
+  ],
+  "source": "From the label.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "2-10°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-10-21",

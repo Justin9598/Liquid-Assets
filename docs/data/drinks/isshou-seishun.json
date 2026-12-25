@@ -12,7 +12,7 @@
   "about": "Akebono Shuzo is a brewery in Aizubange, in the Aizu region of Fukushima. It was founded in 1904, and its sixth-generation head took charge in 2013.",
   "url": "https://akebono-syuzou.com/"
  },
- "abv": null,
+ "abv": 16,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -32,11 +32,50 @@
    "value": "Yamadanishiki"
   },
   {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo from Akebono Shuzo in Fukushima, made with Yamada Nishiki milled to 47 percent.",
+ "story": "A junmai daiginjo from Akebono Shuzo in Aizubange, Fukushima, with Yamada Nishiki milled to 47 percent. A shop describes a showy scent of white flowers and pear, juicy sweetness and a light finish. The brewery gave the Isshou Seishun name to the sake it began making itself in the late 1990s.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy, like white flowers and pear"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy, soft sweetness with light umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Fades away lightly and cleanly"
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled, 8-12°C, in a wine glass"
+   },
+   {
+    "label": "Goes with",
+    "text": "Kombu-cured sea bream, scallop carpaccio, or prosciutto with cream cheese"
+   }
+  ],
+  "source": "From a seller. Shop pages give no year",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "8-12°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

@@ -26,6 +26,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Hitomebore (Miyagi)"
+  },
+  {
    "label": "ABV",
    "value": 5,
    "unit": "%"
@@ -35,7 +39,24 @@
    "value": "375ml Bottle"
   }
  ],
- "story": "A hopped craft sake from Sendai Station Brewery Fermenteria in Miyagi, milled to 60 percent, in a 375ml bottle at 5 percent. The name marks it as a sour made with a Philadelphia-style yeast.",
+ "story": "A craft sake from Sendai Station Brewery Fermenteria in Miyagi, the second in its Yeastology series: rice and koji with hops, using Philly Sour yeast, which makes lactic acid as it ferments, so none is added. The brewery describes juicy acidity and a ripe-fruit scent. Milled to 60 percent, 5 percent alcohol.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Scent that recalls ripe fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy acidity from the yeast itself, with no lactic acid added"
+   },
+   {
+    "label": "Finish",
+    "text": "A quiet outline drawn by the acidity"
+   }
+  ],
+  "source": "From the label and the brewery."
+ },
  "visits": [
   {
    "date": "2026-10-21",

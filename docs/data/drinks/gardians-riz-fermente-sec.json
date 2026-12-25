@@ -31,7 +31,40 @@
    "value": "750ml Bottle"
   }
  ],
- "story": "A craft sake from Le Guishu in the Camargue, France, made with Camargue rice from the 2019 harvest and bottled at 12 percent.",
+ "story": "A dry rice drink from Le Guishu in the Camargue, France: the label gives 80 percent fermented rice and 20 percent white wine, with natural aromas from Provence, rice harvested in 2019 and 12 percent alcohol. A distributor finds it vinous, with rose and lychee.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Vinous, with lemony apple, then rose and lychee"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and fresh, with a little citrus and lasting rose"
+   },
+   {
+    "label": "Finish",
+    "text": "Recalls fermented rice, with a touch of bitterness"
+   },
+   {
+    "label": "Serve",
+    "text": "7-10°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Fish, oysters and seafood, sushi and sashimi, white meat"
+   }
+  ],
+  "source": "From the label and a seller. The label is exact; tasting notes are an undated distributor page",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "7-10°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-15",

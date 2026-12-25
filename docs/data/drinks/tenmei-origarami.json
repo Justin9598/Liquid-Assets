@@ -29,7 +29,36 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A nama origarami junmai from Akebono Shuzo in Fukushima, the Nakadori Gogou bottling in the brewery's numbered Nakadori series.",
+ "story": "A nama origarami junmai from Akebono Shuzo in Fukushima, the No. 5 release that closes the brewery's Nakadori series, blending a quick-starter mash with a kimoto one. Shops describe strawberry notes, sweetness, umami and a firming acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich strawberry-like fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy, with firm sweetness and umami from the lees; acidity pulls it together"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled; the rice and umami open as it warms a little"
+   },
+   {
+    "label": "Goes with",
+    "text": "Whitebait tempura, firefly squid with vinegar miso, or sake-steamed clams with cabbage"
+   }
+  ],
+  "source": "From a seller. Shop notes are for two different years' Nakadori Gogou",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,
@@ -55,5 +84,5 @@
   "tenmei-sarasara-junmai-lovely-summer"
  ],
  "prev": "tenmei-fukunoka",
- "next": "tenmei-nakadori-zerogo-origarami-nama"
+ "next": "tenmei-nakadori-nigo-origarami-nama"
 }

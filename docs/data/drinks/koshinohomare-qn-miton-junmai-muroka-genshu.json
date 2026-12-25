@@ -44,7 +44,33 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka genshu junmai from Hara Shuzo in Niigata, made with Niigata-grown rice milled to 65 percent and bottled at 13 percent.",
+ "story": "A winter junmai muroka genshu from Hara Shuzo in Kashiwazaki, Niigata, in its Qn series, with Niigata rice milled to 65 percent and 13 percent alcohol. The starter uses white koji for its citric acid, which gives a sweet-sour, citrus-like taste in a light style.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet, gentle fruit: grape and green apple"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-sour, fruity and light, with a citrus-like acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From the label, the brewery and a seller. The label is exact; web notes are from the 2025 release (12%) and the R8BY release (13%)",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-15",

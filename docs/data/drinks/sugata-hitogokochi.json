@@ -12,7 +12,7 @@
   "about": "Iinuma Meijo is a brewery in the Nishikata district of Tochigi City. It dates from 1811, when Iwajiro Iinuma, who had come from Nagaoka in Niigata to work, set up here.",
   "url": "https://www.iinumameijo.com/"
  },
- "abv": 15.5,
+ "abv": 17,
  "styles": [
   "Muroka",
   "Nama",
@@ -46,7 +46,7 @@
   },
   {
    "label": "ABV",
-   "value": 15.5,
+   "value": 17,
    "unit": "%"
   },
   {
@@ -54,7 +54,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Hitogokochi rice milled to 55 percent, rated -2 with an acidity of 1.5 and bottled at 15.5 percent. The brewery's Kitashizuku bottling is described as fruity, with grape, melon and white peach, a creamy texture and a full body.",
+ "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made with Hitogokochi rice milled to 55 percent, rated -2 with an acidity of 1.5. A shop describes a banana-and-melon scent, tropical-fruit sweetness and balanced acidity, a little lighter than the usual Sugata.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Banana and melon"
+   },
+   {
+    "label": "Palate",
+    "text": "Tropical-fruit sweetness with moderate, light acidity and juicy umami; a little lighter than usual Sugata"
+   }
+  ],
+  "source": "From a seller. The shop page gives no year"
+ },
  "visits": [
   {
    "date": null,

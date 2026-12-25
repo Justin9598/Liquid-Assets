@@ -2,7 +2,7 @@
  "id": "tenmei-nakadori-nigo-origarami-nama",
  "name": "Tenmei Nakadori Nigo Origarami Nama",
  "category": "sake",
- "sub": "ungraded",
+ "sub": "junmai",
  "producer": {
   "key": "akebono-shuzo",
   "name": "Akebono Shuzo",
@@ -21,11 +21,36 @@
  "rating": null,
  "spec": [
   {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Rice",
+   "value": "Yamadanishiki and Miyamanishiki (Aizu)"
+  },
+  {
+   "label": "Yeast",
+   "value": "Utsukushima Yume"
+  },
+  {
    "label": "Size",
    "value": "Taster"
   }
  ],
- "story": "A nama origarami sake from Akebono Shuzo in Fukushima, the Nakadori Nigo bottling in the brewery's numbered Nakadori series.",
+ "story": "A nama origarami junmai from Akebono Shuzo in Fukushima, the No. 2 release in the brewery's Nakadori series, made for the 2025 brewing year with two Aizu-grown rices, Yamada Nishiki milled to 50 percent and Miyamanishiki to 65, and Utsukushima Yume yeast. A shop describes a fresh banana scent and a dry, light style that still has some width.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh banana"
+   },
+   {
+    "label": "Palate",
+    "text": "Dry and light, with a little accent and width"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,
@@ -58,6 +83,6 @@
   "tenmei-nakadori-zerogo-origarami-nama",
   "tenmei-sarasara-junmai-lovely-summer"
  ],
- "prev": "tenmei-kamenoo-65-kijoshu",
- "next": "wakakoma-carnival"
+ "prev": "tenmei-origarami",
+ "next": "tenmei-nakadori-zerogo-origarami-nama"
 }

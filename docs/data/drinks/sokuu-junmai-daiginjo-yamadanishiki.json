@@ -41,7 +41,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo from Fujioka Shuzo in Kyoto, made with Yamada Nishiki milled to 40 percent and bottled at 15.5 percent.",
+ "story": "A junmai daiginjo from Fujioka Shuzo in Fushimi, Kyoto, made with Yamada Nishiki from the special A district of Yoshikawa, Hyogo, milled to 40 percent, and bottled at 15.5 percent. It is described as showy in aroma, light and soft in the mouth, with rice umami and gentle sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Clean, showy ginjo aroma with fresh fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and soft, with plump rice umami, gentle sweetness and mild acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "A lingering, refined finish"
+   }
+  ],
+  "source": "From a seller and the brewery. Notes are for the R7BY pasteurised release; this bottle's year is unknown"
+ },
  "visits": [
   {
    "date": null,

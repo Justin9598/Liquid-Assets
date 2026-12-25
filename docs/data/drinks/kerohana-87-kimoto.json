@@ -30,6 +30,11 @@
    "value": "Kura no Hana"
   },
   {
+   "label": "SMV",
+   "value": -10,
+   "viz": "smv"
+  },
+  {
    "label": "ABV",
    "value": 13,
    "unit": "%"
@@ -40,6 +45,31 @@
   }
  ],
  "story": "A kimoto sake from Miyagi that mills its Kura no Hana rice only to 87 percent, leaving most of the grain in, and comes in at 13 percent alcohol. Uchigasaki Shuzoten in Tomiya made it as a joint project with Zao Shuzo, and the label shows a frog in a patterned robe against Hokusai-style waves.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Tropical, like lychee"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy, with firm sweetness and acidity; a real drink to it at 13 percent"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-12-10",

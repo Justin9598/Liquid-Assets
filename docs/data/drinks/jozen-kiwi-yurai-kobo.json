@@ -36,6 +36,11 @@
    "value": "Kiwi-derived yeast"
   },
   {
+   "label": "SMV",
+   "value": -70,
+   "viz": "smv"
+  },
+  {
    "label": "ABV",
    "value": 8,
    "unit": "%"
@@ -45,7 +50,41 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a kiwi-derived yeast, made with domestic rice milled to 60 percent and bottled at 8 percent. It belongs to the brewery's Yurai Kobo line of sake fermented with yeasts from foods.",
+ "story": "A junmai from Shirataki Shuzo in Niigata, fermented with a yeast the brewery's own researcher collected from kiwi, with domestic rice milled to 60 percent and 8 percent alcohol. It is very sweet, at -70 on the sake meter, with a kiwi-like scent and a sweet-sour taste, and the brewery suggests it can serve as a dessert sake.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and fruity, bringing kiwi to mind"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-sour and juicy"
+   },
+   {
+    "label": "Finish",
+    "text": "A faint sweetness, then clean with a charming acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   },
+   {
+    "label": "Goes with",
+    "text": "Prosciutto salad, fried gyoza, white-fish carpaccio, eclair or rare cheesecake"
+   }
+  ],
+  "source": "From the brewery and the label.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-29",

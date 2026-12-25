@@ -42,6 +42,40 @@
   }
  ],
  "story": "Ginjo from Konishi Shuzo of Itami, Hyogo, brewed with Hyogo-grown rice milled to 60 percent and a little brewer's alcohol. The strength sits between 13 and 14 percent. Hiyashibori is Konishi's cold-pressed range.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh ginjo scent, like white flowers and green apple"
+   },
+   {
+    "label": "Palate",
+    "text": "Light-bodied, fresh and easy to drink"
+   },
+   {
+    "label": "Finish",
+    "text": "A clean, quick cut"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, 5-15°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Caesar salad with prosciutto"
+   }
+  ],
+  "source": "From a seller. One shop's tasting; the page gives no bottling date",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "5-15°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-12-12",

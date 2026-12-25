@@ -50,7 +50,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made with Aiyama rice milled to 55 percent, rated -2 and bottled at 17.5 percent. The Sugata line is known for rich, expressive flavour, and its Kitashizuku sibling is described as creamy and full-bodied with steady umami and faint lactic notes.",
+ "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made with Aiyama rice milled to 55 percent, rated -2 and bottled at 17.5 percent. Shops describe a showy scent, rich umami and generous sweetness with juicy acidity, and a taste of peach or melon.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy and floral-fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Thick, rich umami and generous sweetness with juicy acidity; peach and melon"
+   }
+  ],
+  "source": "From a seller. Shop pages give no year; one matches this bottle's 17.5% and -2"
+ },
  "visits": [
   {
    "date": null,

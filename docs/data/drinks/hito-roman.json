@@ -48,7 +48,32 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo nama genshu from Hanaizumi Shuzo in Fukushima, made with 100 percent Aizu rice milled to 45 percent, fermented with Utsukushima Yume yeast and bottled at 16 percent. The Roman junmai daiginjo genshu is described with honey, melon and cucumber aromas and a balanced, clean finish.",
+ "story": "A junmai daiginjo nama genshu from Hanaizumi Shuzo in Fukushima, with Aizu rice milled to 45 percent, Utsukushima Yume yeast and 16 percent alcohol, released from mid-December. The brewery calls Hito Roman the origin of its Roman series; a shop describes fruit-like freshness and plenty of umami.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruit-like freshness"
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh and overflowing with umami; it mellows a day or two after opening"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller. The shop page gives no year",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

@@ -28,6 +28,15 @@
    "viz": "polish"
   },
   {
+   "label": "SMV",
+   "value": 2.5,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.6
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -38,6 +47,43 @@
   }
  ],
  "story": "A junmai ginjo from Mihara in Hiroshima, milled to 60 percent and bottled at 15 percent alcohol. Its back-label chart places it on the rich and dry side, and a neck label cites a first-place special prize at the 2020 autumn national liquor competition.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Pleasant but restrained aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Simple, fine-textured flavour with the rice's umami to the fore; a little rich and dry"
+   },
+   {
+    "label": "Finish",
+    "text": "A finish that shows the rice's umami"
+   },
+   {
+    "label": "Serve",
+    "text": "Best lightly chilled in a small glass; also good at room temperature or warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Home cooking; richer dishes such as fried chicken, sukiyaki or cheese"
+   }
+  ],
+  "source": "From the label, a seller and the brewery.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [
+    "room",
+    "warm"
+   ],
+   "text": "Chilled best; room or warm too",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-12-10",

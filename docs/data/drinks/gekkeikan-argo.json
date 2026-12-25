@@ -27,7 +27,28 @@
    "value": "300ml Bottle"
   }
  ],
- "story": "A 300ml bottle of Gekkeikan Argo from Gekkeikan in Kyoto, bottled at 5 percent, a low-strength bottling.",
+ "story": "Gekkeikan Argo is a sake from Gekkeikan in Kyoto made at 5 percent alcohol, about a third of the strength of the maker's standard sake. The maker describes a fresh, fruity taste, sweet and full on its scale, with sweetness, acidity and umami in balance and a pleasant aftertaste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweetness, acidity and umami in balance; more body than 5 percent suggests"
+   },
+   {
+    "label": "Finish",
+    "text": "Umami into a pleasant aftertaste"
+   },
+   {
+    "label": "Goes with",
+    "text": "Cheese, fried chicken or pasta"
+   }
+  ],
+  "source": "From the brewery and the label."
+ },
  "visits": [
   {
    "date": "2026-10-14",

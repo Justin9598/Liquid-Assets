@@ -44,6 +44,36 @@
   }
  ],
  "story": "Daiginjo from Kobe Shushinkan in the Nada district of Kobe, brewed with Hyogo Yamadanishiki milled to 35 percent and a little brewer's alcohol. It is 15 percent alcohol. Fune-shibori shizukuzake means it was pressed in a box press and collected as free-run drips.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich, deep aroma that lingers"
+   },
+   {
+    "label": "Palate",
+    "text": "Delicate yet dense, spreading smoothly"
+   },
+   {
+    "label": "Finish",
+    "text": "A quiet lingering finish"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, 8-12°C"
+   }
+  ],
+  "source": "From the brewery. The notes are for the brewery's 17% jewel-bottle daiginjo shizukuzake, same rice and 35% milling",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "8-12°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-12-12",

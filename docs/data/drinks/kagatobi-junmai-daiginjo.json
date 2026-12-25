@@ -44,7 +44,24 @@
    "value": "180ml Bottle"
   }
  ],
- "story": "A junmai daiginjo from Fukumitsuya in Ishikawa, made with Yamadanishiki, rated +4 with an acidity of 1.7 and bottled at 15 percent. Kagatobi's junmai daiginjo releases are described as light and crisp with floral notes, and are best served cold.",
+ "story": "A junmai daiginjo from Fukumitsuya in Ishikawa, made with Yamadanishiki, rated +4 with an acidity of 1.7 and bottled at 15 percent. The brewery describes a showy ginjo fragrance with light, fresh umami and a sharp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy ginjo fragrance"
+   },
+   {
+    "label": "Palate",
+    "text": "Light, fresh umami"
+   },
+   {
+    "label": "Finish",
+    "text": "A clean, sharp cut"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,

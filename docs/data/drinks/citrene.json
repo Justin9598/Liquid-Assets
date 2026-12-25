@@ -12,11 +12,16 @@
   "about": "Sendai Station Brewery Fermenteria is a small brewery on the first floor of Sendai Station, run by the company Shokagura. It opened in spring 2024. The name joins the word fermentation with an ending that means a shop.",
   "url": "https://www.instagram.com/sakebabysendai/"
  },
- "abv": null,
+ "abv": 7,
  "styles": [],
  "favourite": false,
  "rating": null,
  "spec": [
+  {
+   "label": "ABV",
+   "value": 7,
+   "unit": "%"
+  },
   {
    "label": "Size",
    "value": "Glass"

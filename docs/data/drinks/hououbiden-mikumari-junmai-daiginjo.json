@@ -12,7 +12,7 @@
   "about": "Kobayashi Shuzo has brewed in Oyama, Tochigi, since 1872, in the former Mitamura district of rice fields and wells. It makes Hououbiden, a ginjo sake, with water that reaches the brewery through the ground from the Nikko mountains.",
   "url": "https://hououbiden.jp/"
  },
- "abv": 16,
+ "abv": 15,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -22,8 +22,14 @@
    "value": "Junmai Daiginjo"
   },
   {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
    "label": "ABV",
-   "value": 16,
+   "value": 15,
    "unit": "%"
   },
   {

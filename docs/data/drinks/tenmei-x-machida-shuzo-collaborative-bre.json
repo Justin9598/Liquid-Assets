@@ -2,7 +2,7 @@
  "id": "tenmei-x-machida-shuzo-collaborative-bre",
  "name": "Tenmei x Machida Shuzo Collaborative Brewing",
  "category": "sake",
- "sub": "junmai",
+ "sub": "junmai-ginjo",
  "producer": {
   "key": "machida-shuzoten",
   "name": "Machida Shuzoten",
@@ -19,7 +19,7 @@
  "spec": [
   {
    "label": "Grade",
-   "value": "Junmai"
+   "value": "Junmai Ginjo"
   },
   {
    "label": "Size",
@@ -50,6 +50,6 @@
   "machida-tokubetsu-junmai-55-gohyakumangoku",
   "machida-55"
  ],
- "prev": "tenmei-sarasara-junmai-lovely-summer",
- "next": "tenranzan-natsu-junmai"
+ "prev": "tenmei-junmai-ginjo-hiire-black-label",
+ "next": "tenon-harunotsuki-bihappou-junmaiginjou-nigori"
 }

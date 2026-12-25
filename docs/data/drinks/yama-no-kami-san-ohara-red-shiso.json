@@ -34,7 +34,36 @@
    "value": "Glass"
   }
  ],
- "story": "A flavoured doburoku-style craft sake from Happy Taro Brewery in Shiga, made with naturally grown rice (Shiga Asahi, Arigatou-mai and Kame no O No. 4) and red shiso from Ohara, bottled at 7 percent.",
+ "story": "A doburoku-style craft sake from Happy Taro Brewery in Nagahama, Shiga, with red shiso from the Tsuji pickle maker in Ohara, Kyoto. The brewery describes a vivid colour from the koji's citric acid, a freshness that spreads afterwards and fluffy koji grains. 7 percent alcohol.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fragrant red shiso"
+   },
+   {
+    "label": "Palate",
+    "text": "Fluffy, with koji grains left in"
+   },
+   {
+    "label": "Finish",
+    "text": "A freshness that spreads afterwards"
+   },
+   {
+    "label": "Serve",
+    "text": "Neat, over ice or with soda"
+   }
+  ],
+  "source": "From the label, the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Over ice",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-05",

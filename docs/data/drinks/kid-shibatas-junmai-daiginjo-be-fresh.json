@@ -44,7 +44,24 @@
    "value": "Taster"
   }
  ],
- "story": "A nama junmai daiginjo from Heiwa Shuzo in Wakayama, made with Yamadanishiki milled to 50 percent and bottled at 16 percent, a limited bottling brewed as a toji's special. The brewery's standard Kid junmai daiginjo is described with white flowers, juicy guava and peach, and a bright acidity.",
+ "story": "Kid Shibata's be fresh! is a yearly nama genshu junmai daiginjo from Heiwa Shuzo in Wakayama, with Yamadanishiki milled to 50 percent and 16 percent alcohol. A shop says it is chosen from the best of the brewery's Yamada Nishiki 50 percent brews and bottled only from the middle of the pressing. The label speaks of richness, softness and freshness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Clear, showy scent like pear"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft and juicy, with fruity sweet umami, tidy acidity and a faint prickle"
+   },
+   {
+    "label": "Finish",
+    "text": "Light, then a neat, quick cut"
+   }
+  ],
+  "source": "From the label and a seller. Annual release; the shop pages give no year"
+ },
  "visits": [
   {
    "date": "2026-12-03",

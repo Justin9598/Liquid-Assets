@@ -29,7 +29,24 @@
    "value": "300ml Bottle"
   }
  ],
- "story": "A 2022 dessert sake from Nagai Shuzo in Gunma, in a 300ml bottle at 12 percent, from the brewery's Artist Series.",
+ "story": "A dessert sake from Nagai Shuzo in Kawaba, Gunma, in the first Mizubasho Artist Series, with a label painted by Kataoka Tsurutaro. The brewery made it sweet, with a sweetness recalling passion fruit and apricot, for after a meal. Part of the proceeds goes to restoring mizubasho at Oze.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Recalls passion fruit and apricot"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet, with a refined sweetness"
+   },
+   {
+    "label": "Goes with",
+    "text": "On its own, or with sweets, fruit or cheese"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-27",

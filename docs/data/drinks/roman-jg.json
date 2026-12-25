@@ -45,7 +45,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Hanaizumi Shuzo in Fukushima, made with Gohyakumangoku, Yume no Kaori and Himenomochi, milled to 55 percent, fermented with Utsukushima Yume yeast and bottled at 15 percent. A check-in on the Roman junmai ginjo describes a soft, sweet aroma and a very soft mouthfeel.",
+ "story": "A junmai ginjo from Hanaizumi Shuzo in Fukushima, made with Gohyakumangoku, Yume no Kaori and Himenomochi milled to 55 percent, Utsukushima Yume yeast and 15 percent alcohol. It is sold all year, finished with glutinous rice. Shops describe melon-like aroma, sweet umami and a crisp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy, melon-like aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet, savoury umami with body; smooth like a clean white wine"
+   },
+   {
+    "label": "Finish",
+    "text": "A crisp cut after the umami"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

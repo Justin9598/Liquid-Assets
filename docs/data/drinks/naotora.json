@@ -12,7 +12,7 @@
   "about": "Endo Shuzojo has brewed since 1864 in Suzaka, Nagano, as the sake brewery appointed to the Suzaka domain. The sixth head, Hidesaburo Endo, took over in 1982 at the age of 21, when the brewery had only three employees.",
   "url": "https://www.keiryu.jp/"
  },
- "abv": null,
+ "abv": 17,
  "styles": [
   "Nama",
   "Genshu"
@@ -23,6 +23,30 @@
   {
    "label": "Grade",
    "value": "Junmai Daiginjo"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 49,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Miyama Nishiki"
+  },
+  {
+   "label": "SMV",
+   "value": -1,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.7
+  },
+  {
+   "label": "ABV",
+   "value": 17,
+   "unit": "%"
   },
   {
    "label": "Size",

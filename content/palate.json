@@ -2309,5 +2309,868 @@
     "read": "2026-12-25"
    }
   ]
+ },
+ "fermenteria-yeastology-philly-sour": {
+  "aroma": "Scent that recalls ripe fruit",
+  "palate": "Juicy acidity from the yeast itself, with no lactic acid added",
+  "finish": "A quiet outline drawn by the acidity",
+  "scope": "exact",
+  "from": [
+   "label",
+   "brewery"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://prtimes.com/main/html/rd/p/000000009.000135255.html",
+    "fields": [
+     "palate",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "gekkeikan-argo": {
+  "aroma": "Fresh and fruity",
+  "palate": "Sweetness, acidity and umami in balance; more body than 5 percent suggests",
+  "finish": "Umami into a pleasant aftertaste",
+  "pair": "Cheese, fried chicken or pasta",
+  "scope": "exact",
+  "from": [
+   "brewery",
+   "label"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.gekkeikan.co.jp/company/news/detail/596/",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "isshou-seishun": {
+  "aroma": "Showy, like white flowers and pear",
+  "palate": "Juicy, soft sweetness with light umami",
+  "finish": "Fades away lightly and cleanly",
+  "serve": "Lightly chilled, 8-12°C, in a wine glass",
+  "pair": "Kombu-cured sea bream, scallop carpaccio, or prosciutto with cream cheese",
+  "scope": "other-year",
+  "scopeNote": "Shop pages give no year",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "8-12°C",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.sakeweb.jp/product/2424",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish",
+     "serve",
+     "pair"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "kagatobi-junmai-daiginjo": {
+  "aroma": "Showy ginjo fragrance",
+  "palate": "Light, fresh umami",
+  "finish": "A clean, sharp cut",
+  "scope": "exact",
+  "scopeNote": "The brewery page gives no year, and the ledger has none",
+  "from": [
+   "brewery"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.fukumitsuya.co.jp/sake/kagatobi/",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "raizin-heart-rock-phoenix-dancong-oolong": {
+  "aroma": "Refined fragrance of Phoenix Dancong oolong",
+  "serve": "Serve at 2-10°C",
+  "scope": "exact",
+  "from": [
+   "label"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "2-10°C",
+   "tip": null
+  },
+  "basis": [
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "aroma",
+     "serve"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "yama-no-kami-san-ohara-red-shiso": {
+  "aroma": "Fragrant red shiso",
+  "palate": "Fluffy, with koji grains left in",
+  "finish": "A freshness that spreads afterwards",
+  "serve": "Neat, over ice or with soda",
+  "scope": "exact",
+  "from": [
+   "label",
+   "brewery",
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Over ice",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.kanenaka-sake.com/?pid=192633055",
+    "fields": [
+     "aroma",
+     "serve"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://happytaro.jp/doburoku/",
+    "fields": [
+     "palate",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "koshinohomare-qn-miton-junmai-muroka-genshu": {
+  "aroma": "Sweet, gentle fruit: grape and green apple",
+  "palate": "Sweet-sour, fruity and light, with a citrus-like acidity",
+  "serve": "Chilled",
+  "scope": "other-year",
+  "scopeNote": "The label is exact; web notes are from the 2025 release (12%) and the R8BY release (13%)",
+  "from": [
+   "label",
+   "brewery",
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  },
+  "basis": [
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://jp.sake-times.com/special/press/p_202501_hara-qn-mittens",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://katidoki.shop/view/item/000000026786",
+    "fields": [
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://sakaya-yayoi.com/?pid=184465937",
+    "fields": [
+     "serve"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "gardians-riz-fermente-sec": {
+  "aroma": "Vinous, with lemony apple, then rose and lychee",
+  "palate": "Light and fresh, with a little citrus and lasting rose",
+  "finish": "Recalls fermented rice, with a touch of bitterness",
+  "serve": "7-10°C",
+  "pair": "Fish, oysters and seafood, sushi and sashimi, white meat",
+  "scope": "other-year",
+  "scopeNote": "The label is exact; tasting notes are an undated distributor page",
+  "from": [
+   "label",
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "7-10°C",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.hyws.fr/particuliers-chr-cavistes/guishu/",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "serve",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "mizubasho-artist-series-dessert-sake-2022": {
+  "aroma": "Recalls passion fruit and apricot",
+  "palate": "Sweet, with a refined sweetness",
+  "pair": "On its own, or with sweets, fruit or cheese",
+  "scope": "exact",
+  "from": [
+   "brewery"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000060099.html",
+    "fields": [
+     "aroma",
+     "palate",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "jozen-kiwi-yurai-kobo": {
+  "aroma": "Fresh and fruity, bringing kiwi to mind",
+  "palate": "Sweet-sour and juicy",
+  "finish": "A faint sweetness, then clean with a charming acidity",
+  "serve": "Chilled",
+  "pair": "Prosciutto salad, fried gyoza, white-fish carpaccio, eclair or rare cheesecake",
+  "scope": "exact",
+  "scopeNote": "The brewery page gives no year, and the ledger has none",
+  "from": [
+   "brewery",
+   "label"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.jozen.co.jp/top/items/item.asp?o=11073",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish",
+     "serve",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "aroma"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "kid-shibatas-junmai-daiginjo-be-fresh": {
+  "aroma": "Clear, showy scent like pear",
+  "palate": "Soft and juicy, with fruity sweet umami, tidy acidity and a faint prickle",
+  "finish": "Light, then a neat, quick cut",
+  "scope": "other-year",
+  "scopeNote": "Annual release; the shop pages give no year",
+  "from": [
+   "label",
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.sake-kagiya.com/view/item/000000000132",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "kerohana-87-kimoto": {
+  "aroma": "Tropical, like lychee",
+  "palate": "Juicy, with firm sweetness and acidity; a real drink to it at 13 percent",
+  "serve": "Well chilled",
+  "scope": "exact",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://morinoichiba.com/shop-info/sakekikou/30381/",
+    "fields": [
+     "aroma",
+     "palate",
+     "serve"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://www.sabun-saketen.com/sp/item/sake2083/",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "suishin-inaho-junmai-ginjo": {
+  "aroma": "Pleasant but restrained aroma",
+  "palate": "Simple, fine-textured flavour with the rice's umami to the fore; a little rich and dry",
+  "finish": "A finish that shows the rice's umami",
+  "serve": "Best lightly chilled in a small glass; also good at room temperature or warmed",
+  "pair": "Home cooking; richer dishes such as fried chicken, sukiyaki or cheese",
+  "scope": "exact",
+  "scopeNote": "The trade and shop pages give no year",
+  "from": [
+   "label",
+   "seller",
+   "brewery"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [
+    "room",
+    "warm"
+   ],
+   "text": "Chilled best; room or warm too",
+   "tip": null
+  },
+  "basis": [
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "aroma"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://market.jr-central.co.jp/shop/g/gAA4956223126187/",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "label": "Back label photo (private)",
+    "fields": [
+     "palate",
+     "finish",
+     "serve",
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://www.kuramotokai.com/catalog/detail/4503",
+    "fields": [
+     "pair"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "konishi-ginjo-hiyashibori": {
+  "aroma": "Fresh ginjo scent, like white flowers and green apple",
+  "palate": "Light-bodied, fresh and easy to drink",
+  "finish": "A clean, quick cut",
+  "serve": "Chilled, 5-15°C",
+  "pair": "Caesar salad with prosciutto",
+  "scope": "other-year",
+  "scopeNote": "One shop's tasting; the page gives no bottling date",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "5-15°C",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://koaya-online.com/blogs/%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%82%B3%E3%83%A9%E3%83%A0/%E3%81%8A%E9%85%92%E6%97%A5%E8%A8%98-konishi%E5%90%9F%E9%86%B8%E3%81%B2%E3%82%84%E3%81%97%E3%81%BC%E3%82%8A",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish",
+     "serve",
+     "pair"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "fukuju-daiginjo-fune-shibori-shizukuzake": {
+  "aroma": "Rich, deep aroma that lingers",
+  "palate": "Delicate yet dense, spreading smoothly",
+  "finish": "A quiet lingering finish",
+  "serve": "Chilled, 8-12°C",
+  "scope": "sibling",
+  "scopeNote": "The notes are for the brewery's 17% jewel-bottle daiginjo shizukuzake, same rice and 35% milling",
+  "from": [
+   "brewery"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "8-12°C",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.shushinkan.co.jp/news/daiginjoshizukugold.html",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish",
+     "serve"
+    ],
+    "scope": "sibling",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "sugata-aiyama": {
+  "aroma": "Showy and floral-fruity",
+  "palate": "Thick, rich umami and generous sweetness with juicy acidity; peach and melon",
+  "scope": "other-year",
+  "scopeNote": "Shop pages give no year; one matches this bottle's 17.5% and -2",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.tomozoe-honten.co.jp/view/item/000000001686",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://www.liquorsmasami.jp/?pid=140433205",
+    "fields": [
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "sugata-hitogokochi": {
+  "aroma": "Banana and melon",
+  "palate": "Tropical-fruit sweetness with moderate, light acidity and juicy umami; a little lighter than usual Sugata",
+  "scope": "other-year",
+  "scopeNote": "The shop page gives no year",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.kagataya.net/shopdetail/000000003663/",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "http://www1.ttcn.ne.jp/kamasuya/iinuma.htm",
+    "fields": [
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "sugata-sparkling": {
+  "palate": "Lively bubbles with concentrated rice umami; one release adds faint sweetness and acidity",
+  "finish": "Sharp and crisp",
+  "scope": "sibling",
+  "scopeNote": "Iinuma Meijo has several sparkling Sugata; which one this is isn't known",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.liquorsmasami.jp/?pid=110035055",
+    "fields": [
+     "palate"
+    ],
+    "scope": "sibling",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://eshop.wakamatsuyasaketen.com/view/item/000000000748",
+    "fields": [
+     "palate",
+     "finish"
+    ],
+    "scope": "sibling",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "tenmei-origarami": {
+  "aroma": "Rich strawberry-like fruit",
+  "palate": "Juicy, with firm sweetness and umami from the lees; acidity pulls it together",
+  "serve": "Well chilled; the rice and umami open as it warms a little",
+  "pair": "Whitebait tempura, firefly squid with vinegar miso, or sake-steamed clams with cabbage",
+  "scope": "other-year",
+  "scopeNote": "Shop notes are for two different years' Nakadori Gogou",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.jizake.com/c/sake/tenmei/Sake7021_1800",
+    "fields": [
+     "aroma",
+     "palate",
+     "serve",
+     "pair"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://www.sakesake.com/item/kurabetu1/7/1-7-48.html",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "tenmei-nakadori-nigo-origarami-nama": {
+  "aroma": "Fresh banana",
+  "palate": "Dry and light, with a little accent and width",
+  "scope": "exact",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.sakesake.com/item/kurabetu1/7/1-7.html",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "hanami-roman": {
+  "aroma": "Fresh, like just-picked strawberries",
+  "palate": "Light and easy, with silky rice sweetness",
+  "finish": "A soft, lingering note like Japanese sweets",
+  "serve": "Good from 5°C up to room temperature",
+  "scope": "other-year",
+  "scopeNote": "Shop pages give no year",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "5°C up to room temperature",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.sakeweb.jp/product/1570",
+    "fields": [
+     "aroma",
+     "finish",
+     "palate",
+     "serve"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "hito-roman": {
+  "aroma": "Fruit-like freshness",
+  "palate": "Fresh and overflowing with umami; it mellows a day or two after opening",
+  "serve": "Well chilled",
+  "scope": "other-year",
+  "scopeNote": "The shop page gives no year",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  },
+  "basis": [
+   {
+    "url": "https://www.sakeweb.jp/product/1527",
+    "fields": [
+     "aroma",
+     "palate",
+     "serve"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "roman-jg": {
+  "aroma": "Showy, melon-like aroma",
+  "palate": "Sweet, savoury umami with body; smooth like a clean white wine",
+  "finish": "A crisp cut after the umami",
+  "scope": "exact",
+  "scopeNote": "The shop pages give no year, and the ledger has none",
+  "from": [
+   "seller"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://sake-y.net/shopdetail/000000005098/",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   },
+   {
+    "url": "https://chitashige.co.jp/view/item/000000004387",
+    "fields": [
+     "palate",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "sokuu-junmai-daiginjo-yamadanishiki": {
+  "aroma": "Clean, showy ginjo aroma with fresh fruit",
+  "palate": "Light and soft, with plump rice umami, gentle sweetness and mild acidity",
+  "finish": "A lingering, refined finish",
+  "scope": "other-year",
+  "scopeNote": "Notes are for the R7BY pasteurised release; this bottle's year is unknown",
+  "from": [
+   "seller",
+   "brewery"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://kyoto-nishimurasaketen.com/item-detail/1988331",
+    "fields": [
+     "aroma",
+     "palate",
+     "finish"
+    ],
+    "scope": "other-year",
+    "read": "2026-12-25"
+   }
+  ]
+ },
+ "sokuu-junmai-miyamanishiki": {
+  "palate": "Rice umami comes through clearly; very clean",
+  "finish": "A light finish",
+  "scope": "exact",
+  "scopeNote": "The brewery page gives no year, and the ledger has none",
+  "from": [
+   "brewery"
+  ],
+  "status": "approved",
+  "basis": [
+   {
+    "url": "https://www.sookuu.net/contents/sookuu.html",
+    "fields": [
+     "palate",
+     "finish"
+    ],
+    "scope": "exact",
+    "read": "2026-12-25"
+   }
+  ]
  }
 }

@@ -46,7 +46,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai from Fujioka Shuzo in Kyoto, made with Miyamanishiki milled to 60 percent, rated 0 and bottled at 16 percent.",
+ "story": "A junmai from Fujioka Shuzo in Fushimi, Kyoto, made with Nagano Miyamanishiki milled to 60 percent, rated 0 and bottled at 16 percent. The brewery describes clear rice umami with a light, very clean finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Rice umami comes through clearly; very clean"
+   },
+   {
+    "label": "Finish",
+    "text": "A light finish"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,
