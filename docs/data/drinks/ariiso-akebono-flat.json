@@ -50,7 +50,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A low-alcohol junmai ginjo from Takazawa Shuzojo in Himi, Toyama, brewed from Gohyakumangoku milled to 60% and bottled at 13%. Its SMV of 0 and acidity of 1.4 place it in the middle of the sweet-to-dry range.",
+ "story": "A low-alcohol junmai ginjo from Takazawa Shuzojo in Himi, Toyama, brewed from Gohyakumangoku milled to 60 percent and bottled at 13 percent. The name plays on the musical flat sign and on 'furatto', the Japanese for casually dropping by.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Gentle, fresh, green aroma like melon or cucumber"
+   },
+   {
+    "label": "Palate",
+    "text": "Smooth, light entry with simple sweetness and pleasant acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Slips away lightly"
+   }
+  ],
+  "source": "From a seller. The shop describes the pasteurised 2025 brewing-year release; the release of this bottle is not known."
+ },
  "visits": [
   {
    "date": null,

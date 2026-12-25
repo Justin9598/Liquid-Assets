@@ -50,7 +50,24 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Takasago Shuzo in Hokkaido, made with Kitashizuku rice milled to 55 percent, rated +2 with an acidity of 1.5. Drinkers describe a fresh aroma with fullness, a balance of rice umami, richness and acidity, and a clean, gentle finish where the rice scent comes through after opening.",
+ "story": "A junmai ginjo from Takasago Shuzo in Hokkaido, made only with Kitashizuku rice milled to 55 percent, rated +2 and bottled at 15.5 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Citrus aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Umami and richness in good balance with the acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, and easy to keep drinking"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

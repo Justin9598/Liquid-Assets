@@ -13,7 +13,9 @@
   "url": "https://kawanishiya.wixsite.com/kawanishiya"
  },
  "abv": 16,
- "styles": [],
+ "styles": [
+  "Kimoto"
+ ],
  "favourite": false,
  "rating": null,
  "spec": [
@@ -41,7 +43,40 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai from Kawanishiya Shuzoten in Kanagawa, made with Omachi rice milled to 70 percent and bottled at 16 percent.",
+ "story": "A pasteurised kimoto junmai from Kawanishiya Shuzoten in Kanagawa, made with Omachi rice milled to 70 percent. The neck label gives the 2021 brewing year.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, with a hint of banana in the mouth"
+   },
+   {
+    "label": "Palate",
+    "text": "Rich, weighty Omachi flavour with lively lactic acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Cuts away cleanly"
+   },
+   {
+    "label": "Serve",
+    "text": "Warmed, on the hot side"
+   },
+   {
+    "label": "Goes with",
+    "text": "Rich simmered dishes such as braised pork belly"
+   }
+  ],
+  "source": "From a seller. Shop notes are for the 2019 brewing year; this bottle's neck label reads 2021.",
+  "temp": {
+   "best": [
+    "hot"
+   ],
+   "ok": [],
+   "text": "Warmed, on the hot side",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

@@ -40,7 +40,40 @@
    "value": "Taster"
   }
  ],
- "story": "A sake from Mua Craft Sake in Ho Chi Minh City, made with Japonica rice, rated -8 with an acidity of 2 and bottled at 14 percent.",
+ "story": "The unflavoured sake of MÙA in Ho Chi Minh City, brewed from japonica rice grown in Vietnam using the sokujo starter method, then filtered and pasteurised.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Light and delicate: apricot, honey nectarine and lime"
+   },
+   {
+    "label": "Palate",
+    "text": "Light texture, with kiwi and unripe guava"
+   },
+   {
+    "label": "Finish",
+    "text": "Turns sweeter, with peach, rice mochi and a little warmth"
+   },
+   {
+    "label": "Serve",
+    "text": "Cold"
+   },
+   {
+    "label": "Goes with",
+    "text": "Cheese, grilled meats and deep-fried food"
+   }
+  ],
+  "source": "From a critic.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Cold",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

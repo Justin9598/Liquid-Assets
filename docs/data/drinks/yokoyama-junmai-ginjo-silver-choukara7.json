@@ -50,7 +50,33 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Omoya Shuzo on Iki Island, Nagasaki, made with Yamadanishiki milled to 50 percent and Kyokai No.7 yeast, rated +7 and bottled at 16 percent. The Silver 7 name refers to the yeast and the dryness rating. Drinkers of the Yokoyama Silver describe a fruity pear aroma, then sweetness from the rice, sourness and bitterness in turn.",
+ "story": "A junmai ginjo from Omoya Shuzo on Iki Island, Nagasaki, made with Yamada Nishiki and No.7 yeast. The 7 in its name stands for both the yeast and the sake meter value of +7.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright, natural aroma like muscat"
+   },
+   {
+    "label": "Palate",
+    "text": "Clear and dry, with some umami and sweetness"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, in a wine glass"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, in a wine glass",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

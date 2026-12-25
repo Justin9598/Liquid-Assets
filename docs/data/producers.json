@@ -1911,7 +1911,7 @@
   "area": "tohoku",
   "cont": "Asia",
   "reg": "East Asia",
-  "main": "sake",
+  "main": "liqueur",
   "exact": true
  },
  {
@@ -2065,6 +2065,28 @@
   "reg": "East Asia",
   "main": "sake",
   "exact": true
+ },
+ {
+  "key": "kikubijin-shuzo",
+  "name": "Kikubijin Shuzo",
+  "native": null,
+  "region": "Fukuoka",
+  "country": "Japan",
+  "location": "Fukuoka",
+  "brands": [],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": false,
+  "lat": 33.596,
+  "lon": 130.41,
+  "cid": "japan",
+  "prov": "fukuoka",
+  "provName": "Fukuoka",
+  "area": "kyushu",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
  },
  {
   "key": "kikunotsukasa-shuzo",
@@ -4639,6 +4661,28 @@
   "reg": "East Asia",
   "main": "spirits",
   "exact": true
+ },
+ {
+  "key": "yonezawa-shuzo",
+  "name": "Yonezawa Shuzo",
+  "native": null,
+  "region": "Nagano",
+  "country": "Japan",
+  "location": "Nagano",
+  "brands": [],
+  "drinkCount": 1,
+  "favourites": 0,
+  "hasStory": false,
+  "lat": 36.652,
+  "lon": 138.17,
+  "cid": "japan",
+  "prov": "nagano",
+  "provName": "Nagano",
+  "area": "chubu",
+  "cont": "Asia",
+  "reg": "East Asia",
+  "main": "sake",
+  "exact": false
  },
  {
   "key": "yoshida-sake-brewery",

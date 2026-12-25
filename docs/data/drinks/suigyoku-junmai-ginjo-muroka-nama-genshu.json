@@ -55,6 +55,36 @@
   }
  ],
  "story": "A junmai ginjo muroka nama genshu from Ryozeki Shuzo in Akita, made with Akita Sake Komachi rice milled to 50 percent, rated -6.9 with an acidity of 1.6 and bottled at 16 percent. The negative rating marks it as a sweet style.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Soft, sweet, fruity aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and brisk, then spreading sweet umami, with soft acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, with a sharp dry edge"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

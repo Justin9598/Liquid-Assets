@@ -14,6 +14,7 @@
  },
  "abv": null,
  "styles": [
+  "Yamahai",
   "Nama"
  ],
  "favourite": false,
@@ -30,6 +31,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Hyogo Yumenishiki"
+  },
+  {
    "label": "SMV",
    "value": 20.6,
    "viz": "smv"
@@ -39,7 +44,20 @@
    "value": "Glass"
   }
  ],
- "story": "A nama junmai ginjo from Shimomura Shuzoten in Hyogo, milled to 60 percent, brewed under the Okuharima name.",
+ "story": "A nama junmai ginjo made by the yamahai method at Shimomura Shuzoten in Hyogo, from Hyogo Yumenishiki milled to 60 percent. It is brewed to be very dry, at +20.6, and the name means yearning for spring.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Very dry, with layered acidity and restrained bitterness and astringency"
+   },
+   {
+    "label": "Finish",
+    "text": "Cuts away fresh and clean"
+   }
+  ],
+  "source": "From a seller. It is brewed each year; the shop's release is not stated."
+ },
  "visits": [
   {
    "date": null,

@@ -12,7 +12,7 @@
   "about": "Gyokusendo Shuzo was founded in 1806 in Yoro, Gifu, a town known for its spring water. It brews with the very soft water of the Yoro hills, and its main sake brand is Reisen.",
   "url": "https://www.gyokusendo.jp/"
  },
- "abv": null,
+ "abv": 16,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -22,11 +22,67 @@
    "value": "Junmai"
   },
   {
+   "label": "Polishing ratio",
+   "value": 65,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Hidahomare"
+  },
+  {
+   "label": "SMV",
+   "value": 2,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.3
+  },
+  {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai from Gyokusendo Shuzo in Gifu, in the Mukaze range and made as a betsukoshirae, a specially prepared batch.",
+ "story": "A junmai from Gyokusendo Shuzo in Gifu, made only with Hidahomare, a Gifu sake rice, milled to 65 percent. The Mukaze name is written 'no wind' and read mukade, centipede, which the label draws.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Gentle, refined rice aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Slightly dry and smooth, with quiet, soft-water umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, and easy to keep drinking"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, at room temperature or warmed to about 40°C"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room temp or gently warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

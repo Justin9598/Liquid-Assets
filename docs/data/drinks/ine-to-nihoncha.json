@@ -29,6 +29,15 @@
   }
  ],
  "story": "A craft sake from Ine to Agave in Akita, brewed from rice with Japanese tea as a flavouring.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "A faint flavour of Japanese tea"
+   }
+  ],
+  "source": "From drinkers. Drinkers' notes do not all state the release year."
+ },
  "visits": [
   {
    "date": null,

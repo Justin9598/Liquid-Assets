@@ -2,7 +2,7 @@
  "id": "wufeng-ji-qing",
  "name": "Wufeng Ji Qing Sake",
  "category": "sake",
- "sub": "ungraded",
+ "sub": "ginjo",
  "producer": {
   "key": "wufeng-farmers-association-winery",
   "name": "Wufeng Farmers' Association Winery",
@@ -12,14 +12,18 @@
   "about": "Wufeng Farmers' Association Winery is run by the Wufeng District farmers' association in Taichung. It occupies the renovated Wanfeng old granary at 345 Zhongzheng Road, with a sake cellar, an old rice-milling machine kept on show and a small shop.",
   "url": "https://www.twwfsake.com/"
  },
- "abv": null,
+ "abv": 15,
  "styles": [],
  "favourite": false,
  "rating": null,
  "spec": [
   {
+   "label": "Grade",
+   "value": "Ginjo"
+  },
+  {
    "label": "Polishing ratio",
-   "value": 50,
+   "value": 60,
    "unit": "%",
    "viz": "polish"
   },
@@ -28,11 +32,33 @@
    "value": "Yichuan fragrant rice (Tainong 71)"
   },
   {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "Glass"
   }
  ],
- "story": "A sake from Wufeng Farmers' Association Winery in Taichung, Taiwan, made with Yichuan fragrant rice (Tainong 71) milled to 50 percent.",
+ "story": "A ginjo from the Wufeng Farmers' Association Winery in Taichung, labelled Ji Qing. The winery lists rice, koji and distilled alcohol as ingredients, with the rice milled to 60 percent and the sake bottled at 15 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, with a faint apple fruitiness"
+   },
+   {
+    "label": "Palate",
+    "text": "Clean and sweet on the way down, refined yet full"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp and delicate"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,
@@ -52,6 +78,6 @@
   }
  ],
  "moreFromProducer": [],
- "prev": "wataibune-terroir-ohta-valley",
- "next": "yoshidagura-u-night-and-dance-improvisation-2-0-united-arrows"
+ "prev": "sawahime-ginjo",
+ "next": "konishi-ginjo-hiyashibori"
 }

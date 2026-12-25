@@ -1,11 +1,11 @@
 {
  "id": "iamnishiki-tokubetsu-junmai",
- "name": "Iamnishiki Tokubetsu Junmai",
+ "name": "Imanishiki Tokubetsu Junmai",
  "category": "sake",
  "sub": "tokubetsu-junmai",
  "producer": {
-  "key": null,
-  "name": null,
+  "key": "yonezawa-shuzo",
+  "name": "Yonezawa Shuzo",
   "native": null,
   "location": "Nagano, Japan",
   "founded": null,
@@ -37,7 +37,24 @@
    "value": "Taster"
   }
  ],
- "story": "A tokubetsu junmai from Nagano, milled to 59 percent and bottled at 16 percent, sold under the Iamnishiki name.",
+ "story": "A tokubetsu junmai from Yonezawa Shuzo in Nakagawa, Nagano, sold as Nakagawa-mura no Tamago under its Imanishiki label. It uses Miyama Nishiki grown in the village, milled to 59 percent, and is pressed in a wooden fune.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm aroma suggesting muscat"
+   },
+   {
+    "label": "Palate",
+    "text": "Slightly dry, with umami and acidity in balance"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, crisp"
+   }
+  ],
+  "source": "From a seller. A shop's notes on Imanishiki's Nakagawa-mura no Tamago; the year is not known"
+ },
  "visits": [
   {
    "date": null,

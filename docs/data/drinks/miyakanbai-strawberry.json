@@ -1,8 +1,8 @@
 {
  "id": "miyakanbai-strawberry",
  "name": "Miyakanbai Hi no Shizuku Strawberry Sake",
- "category": "sake",
- "sub": "craft-sake",
+ "category": "liqueur",
+ "sub": "fruit-liqueur",
  "producer": {
   "key": "kanbai-shuzo",
   "name": "Kanbai Shuzo",
@@ -13,22 +13,49 @@
   "url": "http://miyakanbai.com/"
  },
  "abv": null,
- "styles": [
-  "Flavoured"
- ],
+ "styles": [],
  "favourite": false,
  "rating": null,
  "spec": [
   {
-   "label": "Rice",
-   "value": "Rice + strawberry"
+   "label": "Type",
+   "value": "Fruit liqueur"
+  },
+  {
+   "label": "Base",
+   "value": "Sake with strawberry juice"
+  },
+  {
+   "label": "Flavouring or botanicals",
+   "value": "Strawberry (Yamamoto, Miyagi)"
   },
   {
    "label": "Size",
    "value": "720ml Bottle"
   }
  ],
- "story": "A craft sake from Kanbai Shuzo in Miyagi, brewed from rice with strawberry as a flavouring.",
+ "story": "A strawberry liqueur from Kanbai Shuzo in Miyagi, made on a sake base with juice from strawberries grown in Yamamoto, Miyagi. It is sold as Hi no Shizuku, 'drop of the sun'.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Rich strawberry sweetness with a refined acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Straight and chilled, over ice or with soda"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Chilled, over ice or with soda",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,
@@ -40,6 +67,6 @@
  ],
  "photos": [],
  "moreFromProducer": [],
- "prev": "kikiki-hopped-sour",
- "next": "oriental-whey"
+ "prev": "kagura-mitsugo-kabosu-japanese-pepper",
+ "next": "kagura-mitsugo-kabosu-japanese-pepper"
 }

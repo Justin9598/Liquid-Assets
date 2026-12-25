@@ -29,8 +29,8 @@
  "drinks": [
   {
    "id": "miyakanbai-strawberry",
-   "category": "sake",
-   "sub": "craft-sake"
+   "category": "liqueur",
+   "sub": "fruit-liqueur"
   }
  ],
  "moreFromRegion": [
@@ -54,6 +54,6 @@
  "area": "tohoku",
  "cont": "Asia",
  "reg": "East Asia",
- "main": "sake",
+ "main": "liqueur",
  "exact": true
 }

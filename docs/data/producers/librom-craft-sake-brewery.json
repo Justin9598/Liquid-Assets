@@ -35,7 +35,9 @@
    "sub": "craft-sake"
   }
  ],
- "moreFromRegion": [],
+ "moreFromRegion": [
+  "kikubijin-shuzo"
+ ],
  "lat": 33.581,
  "lon": 130.402,
  "cid": "japan",

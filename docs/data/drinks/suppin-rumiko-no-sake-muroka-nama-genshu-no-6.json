@@ -2,7 +2,7 @@
  "id": "suppin-rumiko-no-sake-muroka-nama-genshu-no-6",
  "name": "Suppin Rumiko no Sake Muroka Nama Genshu No.6",
  "category": "sake",
- "sub": "ungraded",
+ "sub": "tokubetsu-junmai",
  "producer": {
   "key": "moriki-shuzojo",
   "name": "Moriki Shuzo",
@@ -12,7 +12,7 @@
   "about": "Moriki Shuzo is a sake brewery in Iga, Mie. Its founder had a well dug by a priest and opened the brewery there, and named the first brand Tae no Hana after the Lotus Sutra. In 1992 the creator of the manga Natsuko no Sake named a new sake Rumiko no Sake, after Rumiko Moriki of the brewery.",
   "url": "https://morikishuzo.co.jp/"
  },
- "abv": null,
+ "abv": 18,
  "styles": [
   "Muroka",
   "Nama",
@@ -21,6 +21,10 @@
  "favourite": false,
  "rating": null,
  "spec": [
+  {
+   "label": "Grade",
+   "value": "Tokubetsu Junmai"
+  },
   {
    "label": "Polishing ratio",
    "value": 60,
@@ -36,11 +40,33 @@
    "value": "Yeast No.6"
   },
   {
+   "label": "ABV",
+   "value": 18,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "Glass"
   }
  ],
- "story": "A muroka nama genshu from Moriki Shuzojo in Mie, brewed with No. 6 yeast, using Yamada Nishiki for the koji and Hattannishiki for the kake, milled to 60 percent. It is No. 6 in the Rumiko no Sake series.",
+ "story": "An unfiltered, unpasteurised, undiluted tokubetsu junmai from Moriki Shuzojo in Mie, made with No.6 yeast at 18 percent, from Yamada Nishiki and Hattannishiki milled to 60 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Restrained citrus, like lime, with a little rice koji"
+   },
+   {
+    "label": "Palate",
+    "text": "Rich rice sweetness and umami with firm, lime-like acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Cuts off strongly and cleanly"
+   }
+  ],
+  "source": "From a seller and drinkers. The shop's note is for the 2020 brewing year and a drinker's gives no year."
+ },
  "visits": [
   {
    "date": null,
@@ -60,6 +86,6 @@
   }
  ],
  "moreFromProducer": [],
- "prev": "shochikubai-shirakabegura-mio",
- "next": "taiheikai-sparkling"
+ "prev": "shizenango-bio-tokubetsu-junmai",
+ "next": "taka-tokubetsu-junmai-fukamari"
 }

@@ -1,11 +1,11 @@
 {
  "id": "kiubijin-junmai-ginjo-yunagi",
- "name": "KIUBIJIN Junmai Ginjo Yunagi",
+ "name": "Kikubijin Junmai Ginjo Yunagi",
  "category": "sake",
  "sub": "junmai-ginjo",
  "producer": {
-  "key": null,
-  "name": null,
+  "key": "kikubijin-shuzo",
+  "name": "Kikubijin Shuzo",
   "native": null,
   "location": "Fukuoka, Japan",
   "founded": null,
@@ -28,6 +28,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Yamadanishiki"
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -37,7 +41,37 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai ginjo from Fukuoka, milled to 55 percent and bottled at 15 percent, sold under the Kiubijin name.",
+ "story": "A junmai ginjo from Kikubijin Shuzo in Miyama, Fukuoka, made with Yamada Nishiki milled to 55 percent, brewed slowly at low temperature and pressed in a traditional fune. The name Yunagi, evening calm, comes from a poem by Kitahara Hakushu.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Gentle but rich: banana, melon, lily and white pear"
+   },
+   {
+    "label": "Palate",
+    "text": "Softly sweet, with smooth acidity and a light savoury note"
+   },
+   {
+    "label": "Finish",
+    "text": "A pleasant finish that lingers"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From the brewery.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,
@@ -49,6 +83,6 @@
  ],
  "photos": [],
  "moreFromProducer": [],
- "prev": "kikunotsukasa-shinboshi-junmai-ginjo",
- "next": "koganesawa-hitomebore-brut"
+ "prev": "kiku-masamune-hoken-junmai-ginjo",
+ "next": "kikunotsukasa-shinboshi-junmai-ginjo"
 }

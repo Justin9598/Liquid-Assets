@@ -51,6 +51,23 @@
   }
  ],
  "story": "A daiginjo from Homare Shuzo in Fukushima, made with Yamada Nishiki milled to 40 percent, rated +3 with an acidity of 1.4 and bottled at 16.5 percent. At that rating and acidity it sits as a clean, moderately dry style.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright, fresh aroma suggesting tropical fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Dry, with a clean sweetness that opens in the mouth"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp"
+   }
+  ],
+  "source": "From a seller. No notes on this daiginjo were found; these are a shop's for the brewery's Banshu Yamada Nishiki junmai daiginjo."
+ },
  "visits": [
   {
    "date": null,

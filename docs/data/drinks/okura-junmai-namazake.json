@@ -31,12 +31,20 @@
   },
   {
    "label": "Rice",
-   "value": "Hinohikari"
+   "value": "Oyama Nishiki"
+  },
+  {
+   "label": "Yeast",
+   "value": "Kyokai No.701"
   },
   {
    "label": "SMV",
    "value": 2.5,
    "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 2.1
   },
   {
    "label": "ABV",
@@ -48,7 +56,36 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai namazake from Okura Honke in Nara, made with Hinohikari rice milled to 70 percent, rated +2.5 and bottled at 16 percent. The brewery, founded in 1896, is known for sake with a bright acidity, much of it brewed by the yamahai method.",
+ "story": "A summer namazake from Okura Honke in Nara, sold as Natsu Urara. It is a junmai made from Toyama-grown Oyama Nishiki milled to 70 percent with Kyokai No.701 yeast, at +2.5 with an acidity of 2.1.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Faintly fruity and fresh, with a sweet-sour touch"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-sour entry, then broad umami and full acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean, leaving soft sweetness and acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Very cold, or over a single cube of ice"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Very cold, or over ice",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

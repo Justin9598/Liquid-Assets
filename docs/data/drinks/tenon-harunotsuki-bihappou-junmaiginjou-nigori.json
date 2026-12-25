@@ -42,7 +42,24 @@
    "value": "Glass"
   }
  ],
- "story": "A sparkling nigori nama genshu junmai ginjo from Itakura Shuzo in Shimane, milled to 60 percent and bottled at 17 percent.",
+ "story": "A lightly sparkling, cloudy, unpasteurised and undiluted junmai ginjo from Itakura Shuzo in Shimane, a spring release called Haru no Tsuki, spring moon, milled to 60 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet and fruity with a fresh lactic note"
+   },
+   {
+    "label": "Palate",
+    "text": "Light fizz, thinly cloudy and refreshing, with sweetness and umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean"
+   }
+  ],
+  "source": "From a seller and drinkers. It is a yearly spring release and the year of this bottle is not known."
+ },
  "visits": [
   {
    "date": null,

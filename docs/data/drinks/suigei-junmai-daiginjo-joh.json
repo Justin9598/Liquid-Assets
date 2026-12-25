@@ -29,7 +29,20 @@
   },
   {
    "label": "Rice",
-   "value": "Hattannishiki"
+   "value": "Gin no Yume"
+  },
+  {
+   "label": "Yeast",
+   "value": "A-14"
+  },
+  {
+   "label": "SMV",
+   "value": 7,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.5
   },
   {
    "label": "ABV",
@@ -41,7 +54,37 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai daiginjo from Suigei Shuzo in Kochi, made with Hattannishiki rice milled to 40 percent and bottled at 16 percent. Suigei also makes its Sho junmai daiginjo with Hattannishiki, which shows melon, apricot and rice pudding notes.",
+ "story": "A junmai daiginjo from Suigei Shuzo made to be all Kochi: Gin no Yume rice from the Niyodo River basin milled to 40 percent, A-14 yeast developed in the prefecture, and water from the river's headwaters.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, restrained ginjo aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Round, with umami from soft Niyodo River headwater"
+   },
+   {
+    "label": "Finish",
+    "text": "A refined, crisp finish"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

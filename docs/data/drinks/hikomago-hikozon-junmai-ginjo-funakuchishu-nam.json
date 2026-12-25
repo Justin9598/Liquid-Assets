@@ -12,7 +12,7 @@
   "about": "Shinkame Shuzo is a sake brewery in Hasuda, Saitama, founded in 1848 as Iseya Honten. In 1987 it switched all of its sake to junmai, and it says it was the first brewery to make only junmai after the war. The name Shinkame refers to a tortoise said to live in Tenjin Pond, once behind the brewery, as a messenger of the gods.",
   "url": "https://shinkame.co.jp/"
  },
- "abv": 16,
+ "abv": 16.5,
  "styles": [
   "Nama",
   "Genshu"
@@ -31,8 +31,16 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Yamadanishiki"
+  },
+  {
+   "label": "Yeast",
+   "value": "Kyokai No.9"
+  },
+  {
    "label": "ABV",
-   "value": 16,
+   "value": 16.5,
    "unit": "%"
   },
   {
@@ -40,7 +48,20 @@
    "value": "Glass"
   }
  ],
- "story": "A nama genshu junmai ginjo from Shinkame Shuzo in Saitama, milled to 50 percent and bottled at 16 percent as a funakuchi release, drawn straight from the press. Shinkame's Hikomago junmai ginjo is described as having a fresh, unpasteurised aroma more than a perfumed one, a palate less sweet than a typical ginjo and a slightly tangy edge.",
+ "story": "A nama junmai ginjo funakuchi from Shinkame Shuzo in Saitama, from a series known for its changing label names; this one reads 'Yama ari, tani ari', there are hills and valleys. The label gives Tottori-grown Yamada Nishiki, Kyokai No.9 yeast and 16.5 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm, moderate aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Clear and straightforward"
+   }
+  ],
+  "source": "From the brewery. No page on this label was read; these are the brewery's notes for 'Nami', another bottling in the same funakuchi series."
+ },
  "visits": [
   {
    "date": null,

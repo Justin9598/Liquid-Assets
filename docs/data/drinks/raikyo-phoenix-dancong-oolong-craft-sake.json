@@ -24,7 +24,33 @@
    "value": "Glass"
   }
  ],
- "story": "A craft sake from Akiu Heart Rock Sake in Miyagi, flavoured with Phoenix Dancong oolong tea.",
+ "story": "A craft sake from Akiu Heart Rock Sake in Miyagi, made with Phoenix Dancong oolong from the Hong Kong tea house LockCha, fermented together with the rice from the start. This bottle is marked as a prototype.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "White peach and orange peel"
+   },
+   {
+    "label": "Palate",
+    "text": "Honey-like sweetness"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From the label and a seller. The event listing describes the released drink; this bottle is marked as a prototype.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

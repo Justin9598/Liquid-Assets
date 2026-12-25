@@ -1,0 +1,41 @@
+{
+ "key": "kikubijin-shuzo",
+ "name": "Kikubijin Shuzo",
+ "native": null,
+ "location": "Fukuoka",
+ "region": "Fukuoka",
+ "country": "Japan",
+ "founded": null,
+ "master": null,
+ "website": null,
+ "brands": [],
+ "about": [],
+ "sources": [],
+ "related": [],
+ "tally": {
+  "drinks": 1,
+  "categories": 1,
+  "favourites": 0,
+  "timesHad": 1
+ },
+ "drinks": [
+  {
+   "id": "kiubijin-junmai-ginjo-yunagi",
+   "category": "sake",
+   "sub": "junmai-ginjo"
+  }
+ ],
+ "moreFromRegion": [
+  "librom-craft-sake-brewery"
+ ],
+ "lat": 33.596,
+ "lon": 130.41,
+ "cid": "japan",
+ "prov": "fukuoka",
+ "provName": "Fukuoka",
+ "area": "kyushu",
+ "cont": "Asia",
+ "reg": "East Asia",
+ "main": "sake",
+ "exact": false
+}

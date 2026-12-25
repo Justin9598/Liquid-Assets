@@ -32,6 +32,10 @@
    "value": "Gin Otome"
   },
   {
+   "label": "Yeast",
+   "value": "Rose yeast PM-1"
+  },
+  {
    "label": "ABV",
    "value": 16,
    "unit": "%"
@@ -41,7 +45,20 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Nanbu Bijin in Iwate, made with Gin Otome rice milled to 55 percent and bottled at 16 percent. The brewery's Gin Otome bottlings are described with apple, pear and floral notes.",
+ "story": "A junmai ginjo from Nanbu Bijin in Iwate, made with Gin Otome rice milled to 55 percent and PM-1, a yeast isolated from the flowers of the Princess Michiko rose.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity and floral, with apple, melon and rose"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet and tart together, with fresh acidity"
+   }
+  ],
+  "source": "From a seller and drinkers. The shop and drinker notes do not all name a release."
+ },
  "visits": [
   {
    "date": null,
