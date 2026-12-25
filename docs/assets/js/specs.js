@@ -69,6 +69,14 @@ const noSplit = (html) => html.replace(/[^\s<>&;]+-[^\s<>&;]+/g, '<span class="n
  * still does not fit at the smallest step, its card takes the whole row. Words are never split, so a word that is too wide shows as overflow
  * here. Runs on load, when the fonts arrive and when the width changes. Returns a function that stops it. */
 export function fitSpecs(scope) {
+  // scrollWidth is rounded and ignores a word that overhangs by under a pixel, so the text's own right edge is measured as well
+  const fits = (v) => {
+    if (v.scrollWidth > v.clientWidth + 0.5) return false;
+    const rg = document.createRange();
+    rg.selectNodeContents(v);
+    const right = Math.max(0, ...[...rg.getClientRects()].map((r) => r.right));
+    return right <= v.getBoundingClientRect().right + 0.25;
+  };
   const fit = () => {
     for (const card of scope.querySelectorAll('.spec--sm')) {
       const v = card.querySelector('.spec-value');
@@ -77,7 +85,7 @@ export function fitSpecs(scope) {
       const tries = (s0) => {
         for (let s = s0; s <= 3; s += 1) {
           v.dataset.step = String(s);
-          if (v.scrollWidth <= v.clientWidth + 0.5) return true;
+          if (fits(v)) return true;
         }
         return false;
       };
