@@ -1462,7 +1462,7 @@
   "recent": 26,
   "facts": [
    "Polished 50%",
-   "Hashu Homare"
+   "Ushu Homare (Yamagata) 100%"
   ],
   "thumb": "img/thumbs/eiko-fuji-ryugin-kosho-2026.webp",
   "label": "img/labels/eiko-fuji-ryugin-kosho-2026.webp",
@@ -1475,7 +1475,7 @@
    "funk": 2
   },
   "profileEstimated": false,
-  "story": "A junmai daiginjo muroka nama genshu from Fuji Shuzo in Yamagata, made with 100 percent Hashu Homare and fermented with Yamagata yeast. It is rated -10 with an acidity of 1.6, bottled at 16.4 percent and dated January 2026. A related Eiko Fuji junmai daiginjo is described with ripe banana, pineapple and green apple and a clean, crisp finish."
+  "story": "A junmai daiginjo muroka nama genshu from Fuji Shuzo in Yamagata, made with 100 percent Ushu Homare and fermented with Yamagata yeast. It is rated -10 with an acidity of 1.6, bottled at 16.4 percent and dated January 2026. A related Eiko Fuji junmai daiginjo is described with ripe banana, pineapple and green apple and a clean, crisp finish."
  },
  {
   "id": "eiko-fuji-snake-eye-junmai-daiginjo",
@@ -3028,7 +3028,7 @@
   "producerKey": "koueigiku-shuzo",
   "origin": "Saga",
   "country": "Japan",
-  "abv": 14,
+  "abv": 13,
   "sizes": [
    "Taster",
    "Glass",
@@ -6881,7 +6881,8 @@
   ],
   "occasions": 1,
   "styles": [
-   "Genshu"
+   "Genshu",
+   "Hiire once"
   ],
   "favourite": false,
   "rating": null,
@@ -7570,7 +7571,7 @@
   "recent": 134,
   "facts": [
    "Polished 35%",
-   "Yamadanishiki"
+   "Yamadanishiki (Miki-Bessho, Miki, Hyogo) 100%"
   ],
   "thumb": "img/thumbs/mizubasho-junmai-daiginjo-premium.webp",
   "label": "img/labels/mizubasho-junmai-daiginjo-premium.webp",
@@ -9437,7 +9438,7 @@
   "recent": 39,
   "facts": [
    "Polished 55%",
-   "Hanasomoi (Aomori) 100%"
+   "Hanaomoi (Aomori) 100%"
   ],
   "thumb": "img/thumbs/rokkon-junmai-ginjo-sapphire.webp",
   "label": "img/labels/rokkon-junmai-ginjo-sapphire.webp",
@@ -9450,7 +9451,7 @@
    "funk": 1
   },
   "profileEstimated": false,
-  "story": "A junmai ginjo from Matsumidori Shuzo in Aomori, made with Hanasomoi rice milled to 55 percent and bottled at 16 percent. Judges noted stone fruit, flowers, golden delicious apple, peach, apricot and melon, with rich fruit and umami, a soft texture and a long finish. Some drinkers find it moderately dry with a slight bitterness late in the palate."
+  "story": "A junmai ginjo from Matsumidori Shuzo in Aomori, made with Hanaomoi rice milled to 55 percent and bottled at 16 percent. Judges noted stone fruit, flowers, golden delicious apple, peach, apricot and melon, with rich fruit and umami, a soft texture and a long finish. Some drinkers find it moderately dry with a slight bitterness late in the palate."
  },
  {
   "id": "roman-jg",
@@ -9542,7 +9543,9 @@
    "Glass"
   ],
   "occasions": 1,
-  "styles": [],
+  "styles": [
+   "Nama-zume"
+  ],
   "favourite": false,
   "rating": null,
   "added": "2026-10-03",
@@ -10232,7 +10235,7 @@
   "recent": 185,
   "facts": [
    "Polished 40%",
-   "Yamadanishiki"
+   "Yamadanishiki (Tochigi, Hosobori)"
   ],
   "thumb": "img/thumbs/sugata-junmai-daiginjo-yamadanishiki-40.webp",
   "label": "img/labels/sugata-junmai-daiginjo-yamadanishiki-40.webp",
@@ -10472,7 +10475,8 @@
   "styles": [
    "Muroka",
    "Nama",
-   "Genshu"
+   "Genshu",
+   "Shizukudori"
   ],
   "favourite": false,
   "rating": null,
@@ -11513,7 +11517,7 @@
   "recent": 165,
   "facts": [
    "Polished 77%",
-   "Mizuho Ogane (Aizu-grown) 100%"
+   "Mizuho Kogane (Aizu-grown) 100%"
   ],
   "thumb": "img/thumbs/tenmei-nakadori-zerogo-origarami-nama.webp",
   "label": "img/labels/tenmei-nakadori-zerogo-origarami-nama.webp",
@@ -11526,7 +11530,7 @@
    "funk": 2
   },
   "profileEstimated": false,
-  "story": "A muroka nama origarami junmai from Akebono Shuzo in Fukushima, made entirely with Aizu-grown Mizuho Ogane rice milled to 77 percent, rated -5 with an acidity of 1.8 and bottled at 14.5 percent. It is the first new sake of the season, with a fresh, gentle ginjo-like aroma with a hint of green and a soft sweetness balanced by the nakadori style."
+  "story": "A muroka nama origarami junmai from Akebono Shuzo in Fukushima, made entirely with Aizu-grown Mizuho Kogane rice milled to 77 percent, rated -5 with an acidity of 1.8 and bottled at 14.5 percent. It is the first new sake of the season, with a fresh, gentle ginjo-like aroma with a hint of green and a soft sweetness balanced by the nakadori style."
  },
  {
   "id": "tenmei-sarasara-junmai-lovely-summer",
@@ -11910,7 +11914,8 @@
   "occasions": 1,
   "styles": [
    "Genshu",
-   "Hiyaoroshi"
+   "Hiyaoroshi",
+   "Hiire once"
   ],
   "favourite": false,
   "rating": null,
@@ -12335,7 +12340,7 @@
   "recent": 6,
   "facts": [
    "Polished 55%",
-   "Wataribune (tankan) 100%"
+   "Wataribune (tankan, Ibaraki) 100%"
   ],
   "thumb": "img/thumbs/wataribune-55-junmai-ginjo.webp",
   "label": "img/labels/wataribune-55-junmai-ginjo.webp",
@@ -12375,7 +12380,7 @@
   "recent": 126,
   "facts": [
    "Polished 55%",
-   "Wataribune (tankan) 100%"
+   "Wataribune (tankan, Ibaraki) 100%"
   ],
   "thumb": "img/thumbs/wataribune-shiboritate-namagin-muroka.webp",
   "label": "img/labels/wataribune-shiboritate-namagin-muroka.webp",
@@ -13191,7 +13196,7 @@
   "recent": 30,
   "facts": [
    "Polished 40%",
-   "Yamadanishiki"
+   "Yamadanishiki (Hyogo) 100%"
   ],
   "thumb": "img/thumbs/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
   "label": "img/labels/zao-junmai-daiginjo-k-arabashiri-yamadanishiki.webp",
