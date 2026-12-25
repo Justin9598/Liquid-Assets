@@ -55,6 +55,15 @@ LOOP_JS = r"""
     for (const el of document.querySelectorAll('.spec .spec-value, .spec .spec-label, .spec .spec-why')) {
       if (el.scrollWidth > el.clientWidth + 1) bad.push(`${id}: '${el.textContent.trim().slice(0, 40)}' is wider than its card (${el.scrollWidth} > ${el.clientWidth})`);
     }
+    // The text's own right edge against the card's content edge. scrollWidth is no use here: in a grid cell with min-width:auto the box grows with
+    // its longest word, so scrollWidth always equals clientWidth while the word runs out of the card.
+    for (const el of document.querySelectorAll('.spec .spec-value, .spec .spec-label, .spec .spec-why')) {
+      const card = el.closest('.spec'); const cs = getComputedStyle(card);
+      const edge = card.getBoundingClientRect().right - parseFloat(cs.borderRightWidth) - parseFloat(cs.paddingRight);
+      const rg = document.createRange(); rg.selectNodeContents(el);
+      const right = Math.max(0, ...[...rg.getClientRects()].map((x) => x.right));
+      if (right > edge + 0.5) bad.push(`${id}: '${el.textContent.trim().slice(0, 40)}' runs ${(right - edge).toFixed(1)}px past its card's content edge`);
+    }
     for (const el of document.querySelectorAll('.spec .spec-value')) {
       const w = splitWords(el);
       if (w.length) bad.push(`${id}: split word(s) ${w.join(', ')} in '${el.textContent.trim().slice(0, 40)}'`);

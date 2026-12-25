@@ -307,7 +307,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .specs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
 .spec { padding: 18px; display: grid; gap: 8px; align-content: start; min-width: 0; }
 .spec-label { font: 400 13px/1.1 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
-.spec-value { font: 800 40px/1 var(--display); letter-spacing: -0.02em; overflow-wrap: normal; word-break: normal; hyphens: manual; }   /* a word is never split (Plan 22) */
+@media (max-width: 360px) { .spec-label { letter-spacing: 0.02em; } }   /* Plan 22: APPELLATION fits a half-width card at 320px */
+.spec-value { min-width: 0; font: 800 40px/1 var(--display); letter-spacing: -0.02em; overflow-wrap: normal; word-break: normal; hyphens: manual; }   /* a word is never split (Plan 22) */
 .spec-value--text { font-size: 26px; line-height: 1.1; }
 .spec-value .nb { white-space: nowrap; }
 .spec-value[data-step="1"] { font-size: 26px; line-height: 1.1; }      /* Plan 22: long values step down, measured by fitSpecs */
