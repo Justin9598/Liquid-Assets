@@ -65,7 +65,16 @@
     "text": "Peach pasta and desserts."
    }
   ],
-  "source": "From a seller. Releases are listed at 40% and 45% polishing; the bottle's release is unknown."
+  "source": "From a seller. Releases are listed at 40% and 45% polishing; the bottle's release is unknown.",
+  "temp": {
+   "best": [
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "10 to 20°C, lightly chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

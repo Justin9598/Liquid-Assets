@@ -6,6 +6,8 @@ bottling it describes. It is research from published sources (the label, the bre
   E18  an approved entry has a bad scope, no scopeNote where one is needed, an empty basis, a price, a URL, a phrase from the ledger's
        Tasting Notes sheet, a `from` value that is not a known kind, or a field that is not text
   W37  a field is over 120 characters, or uses a hype word (the W36 list)
+  E19  (Plan 25) a `temp` has an unknown zone, a zone in both lists, an empty `best`, no text, a field that is too long, a price, a URL, or
+       no `serve` beside it
   I07  how many drinks have no approved entry, and how many entries there are for each scope
   E04  the file is not valid JSON, or an entry is malformed (not an object, or a status that is not approved or draft)
 
@@ -23,6 +25,9 @@ SCOPES = ("exact", "other-year", "sibling")
 FROM_KINDS = ("label", "brewery", "seller", "critic", "drinkers")
 FIELDS = (("aroma", "Aroma"), ("palate", "Palate"), ("finish", "Finish"), ("serve", "Serve"), ("pair", "Goes with"))
 MAX_FIELD = 120
+ZONES = ("cold", "cool", "room", "warm", "hot")      # Plan 25: serving temperature zones
+MAX_TEMP_TEXT = 45
+MAX_TEMP_TIP = 120
 
 _FROM_WORDS = {"label": "the label", "brewery": "the brewery", "seller": "a seller", "critic": "a critic", "drinkers": "drinkers"}
 
@@ -80,6 +85,9 @@ def apply_palate(drinks, palate, issues):
         d = by_id[did]
         if rows:
             d["palate"] = {"rows": rows, "source": source_line(e)}
+            t = e.get("temp")
+            if isinstance(t, dict) and any(r["label"] == "Serve" for r in rows):          # Plan 25: the Serve row becomes the zone blocks
+                d["palate"]["temp"] = {"best": list(t.get("best") or []), "ok": list(t.get("ok") or []), "text": t.get("text"), "tip": t.get("tip")}
     have = sum(1 for d in drinks if d.get("palate"))
     none = len(drinks) - have
     issues.info("I07", f"{none} of {len(drinks)} drinks have no approved tasting notes; entries by scope: "
@@ -128,6 +136,56 @@ def check_palate(drinks, palate, tasting_terms, issues):
                 hits = [h for h in HYPE if _has_word(low, h)]
                 if hits:
                     issues.warn("W37", f"tasting notes for '{did}': {key} uses hype words: {', '.join(hits)}", drink=name)
+
+
+def check_temp(drinks, palate, tasting_terms, issues):
+    """E19 over the `temp` of approved entries (Plan 25 section 4)."""
+    by_id = {d["id"]: d for d in drinks}
+    for did, e in sorted((palate or {}).items()):
+        if did not in by_id or not isinstance(e, dict) or e.get("status") != "approved" or e.get("temp") is None:
+            continue
+        name = by_id[did]["name"]
+        t = e["temp"]
+
+        def bad(msg):
+            issues.error("E19", f"serving temperature for '{did}': {msg}", drink=name)
+        if not isinstance(t, dict):
+            bad("temp must be an object")
+            continue
+        best, ok = t.get("best"), t.get("ok") or []
+        if not (isinstance(best, list) and best):
+            bad("best is empty")
+            best = []
+        if not isinstance(ok, list):
+            bad("ok must be a list")
+            ok = []
+        for z in list(best) + list(ok):
+            if z not in ZONES:
+                bad(f"unknown zone {z!r} ({', '.join(ZONES)})")
+        if set(best) & set(ok):
+            bad(f"zone in both best and ok: {', '.join(sorted(set(best) & set(ok)))}")
+        text, tip = t.get("text"), t.get("tip")
+        if not (isinstance(text, str) and text.strip()):
+            bad("no text")
+        elif len(text) > MAX_TEMP_TEXT:
+            bad(f"text is {len(text)} characters (up to {MAX_TEMP_TEXT})")
+        if tip is not None and not isinstance(tip, str):
+            bad("tip is not text")
+        elif isinstance(tip, str) and len(tip) > MAX_TEMP_TIP:
+            bad(f"tip is {len(tip)} characters (up to {MAX_TEMP_TIP})")
+        if not (isinstance(e.get("serve"), str) and e["serve"].strip()):
+            bad("there is no serve beside it")
+        for key, val in (("text", text), ("tip", tip)):
+            if not isinstance(val, str):
+                continue
+            low = " ".join(val.split()).casefold()
+            if _PRICE.search(val):
+                bad(f"{key} holds a price")
+            if _URL.search(val):
+                bad(f"{key} holds a URL")
+            for term in tasting_terms:
+                if len(term.split()) >= 2 and term in low:
+                    bad(f"{key} holds a phrase from the owner's Tasting Notes ('{term}')")
 
 
 def search_text(d):

@@ -797,6 +797,26 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .notes-row { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 4px 16px; align-items: baseline; }
 .notes-row dt { font: 400 13px/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
 .notes-row dd { margin: 0; font-size: 17px; line-height: 1.5; max-width: 65ch; overflow-wrap: anywhere; }
+/* Plan 25: the serving temperature as five zone blocks, full width inside the Tasting Notes card, above the source line */
+.serve-block { margin-top: 16px; }
+.serve-label { display: block; font: 400 13px/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.serve-head { margin: 4px 0 12px; font: 800 24px/1.15 var(--display); letter-spacing: -0.01em; overflow-wrap: break-word; }
+.serve-bar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border: 3px solid var(--ink); background: var(--card); }
+.serve-zone { display: grid; grid-template-rows: 30px auto auto; gap: 6px; padding: 0 4px 8px; min-width: 0; text-align: center; background: var(--card); }
+.serve-zone + .serve-zone { border-left: 3px solid var(--ink); }
+.serve-strip { display: block; margin: 0 -4px; background: var(--card); border-bottom: 3px solid var(--ink); }
+.serve-zone--best .serve-strip { background: var(--accent); }
+.serve-zone--ok .serve-strip { background: repeating-linear-gradient(45deg, var(--accent) 0 5px, var(--card) 5px 10px); }
+.serve-name { font: 800 16px/1.1 var(--display); color: var(--ink); }
+.serve-zone--off .serve-name { color: var(--muted); font-weight: 700; }
+.serve-range { font: 400 11px/1.1 var(--mono); color: var(--muted); }
+.serve-key { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; font: 400 13px/1.3 var(--mono); }
+.serve-sw { display: inline-block; width: 18px; height: 12px; border: 2px solid var(--ink); margin-right: 6px; vertical-align: -1px; }
+.serve-sw--best { background: var(--accent); }
+.serve-sw--ok { background: repeating-linear-gradient(45deg, var(--accent) 0 4px, var(--card) 4px 8px); }
+.serve-tip { margin: 10px 0 0; font-size: 16px; line-height: 1.5; max-width: 65ch; }
+@media (max-width: 560px) { .serve-head { font-size: 20px; } }
+@media (max-width: 360px) { .notes-card { padding: 14px 12px 16px; } .serve-zone { padding: 0 1px 8px; } .serve-strip { margin: 0 -1px; } .serve-range { font-size: 10px; letter-spacing: -0.03em; } .serve-name { font-size: 14px; letter-spacing: -0.02em; } }
 .notes-source { margin: 16px 0 0; padding-top: 12px; border-top: 2px solid var(--ink); font: 400 13px/1.45 var(--mono); color: var(--muted); max-width: 65ch; }
 @media (max-width: 560px) { .notes-block { margin-top: 24px; } .notes-card { padding: 16px 18px 18px; } .notes-row { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
 

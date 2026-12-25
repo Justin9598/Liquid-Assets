@@ -65,7 +65,15 @@
     "text": "Seafood and spring vegetables, such as sake-steamed clams."
    }
   ],
-  "source": "From the label, a seller and a critic. Descriptions are of this spring release with no year stated."
+  "source": "From the label, a seller and a critic. Descriptions are of this spring release with no year stated.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": "Gas can build, so open with care."
+  }
  },
  "visits": [
   {

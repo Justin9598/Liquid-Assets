@@ -63,7 +63,16 @@
     "text": "Oysters, salt-grilled fish, seafood marinades, fried fish, creamy cheeses."
    }
   ],
-  "source": "From a seller."
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": "Serve in a wine glass."
+  }
  },
  "visits": [
   {

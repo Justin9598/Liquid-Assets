@@ -66,7 +66,19 @@
     "text": "Room temperature or hot suit it best; chilled and gently warm also work."
    }
   ],
-  "source": "From the brewery."
+  "source": "From the brewery.",
+  "temp": {
+   "best": [
+    "room",
+    "hot"
+   ],
+   "ok": [
+    "cold",
+    "warm"
+   ],
+   "text": "Room temperature or hot",
+   "tip": "Chilled and gently warm also work."
+  }
  },
  "visits": [
   {

@@ -3,6 +3,14 @@
   "aroma": "Vivid, with fresh peach and a refined ginjo note.",
   "palate": "Soft sweetness and rich, juicy umami with acidity to match, and a faint prickle of gas.",
   "serve": "Well chilled.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  },
   "pair": "Richly flavoured fried and grilled food.",
   "scope": "exact",
   "scopeNote": null,
@@ -98,6 +106,16 @@
  "akishika-moto-plus-one-junmai-muroka-nam": {
   "palate": "Dense rice sweetness set against a crisp acidity.",
   "serve": "Chilled or at room temperature.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  },
   "scope": "sibling",
   "scopeNote": "Describes the maker's MOTO ONE, a yamahai brewed from Omachi.",
   "from": [
@@ -165,6 +183,16 @@
   "palate": "Smooth and clear, with refined sweetness, moderate acidity and the umami of mochi rice.",
   "finish": "Clean, with a refreshing crispness.",
   "serve": "Chilled or warmed.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled or warmed",
+   "tip": null
+  },
   "scope": "exact",
   "scopeNote": null,
   "from": [
@@ -199,6 +227,15 @@
   "palate": "A firm Omachi flavour, with a faint, cider-like prickle of gas.",
   "finish": "Light, clearing quickly.",
   "serve": "Well chilled, about 5 to 15°C.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "5 to 15°C, well chilled",
+   "tip": null
+  },
   "pair": "Peach and burrata caprese.",
   "scope": "other-year",
   "scopeNote": "Describes this summer sake across releases; this bottle was made in June 2025.",
@@ -243,6 +280,14 @@
   "palate": "Refreshing, with distinct rice umami.",
   "finish": "Crisp.",
   "serve": "Over ice.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Over ice",
+   "tip": null
+  },
   "scope": "other-year",
   "scopeNote": "Describes the brewery's Natsu releases; the bottle's year is unknown.",
   "from": [
@@ -301,6 +346,15 @@
  "akebono-color-umeshu-brown-label": {
   "palate": "Mild sweetness with a dry, gentle acidity.",
   "serve": "On the rocks, with soda or warmed.",
+  "temp": {
+   "best": [
+    "cold",
+    "warm"
+   ],
+   "ok": [],
+   "text": "On the rocks or warmed",
+   "tip": "Also good with soda."
+  },
   "scope": "other-year",
   "scopeNote": "Describes the 2023 and 2024 brown-label releases.",
   "from": [
@@ -331,6 +385,15 @@
   "palate": "Juicy and rich, with plenty of sweetness and umami.",
   "finish": "Clean, with a pleasant lingering note.",
   "serve": "Lightly chilled to room temperature, about 10 to 20°C.",
+  "temp": {
+   "best": [
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "10 to 20°C, lightly chilled",
+   "tip": null
+  },
   "pair": "Peach pasta and desserts.",
   "scope": "other-year",
   "scopeNote": "Releases are listed at 40% and 45% polishing; the bottle's release is unknown.",
@@ -446,6 +509,14 @@
   "palate": "Delicate rice sweetness and a soft texture from the low alcohol, on a firm body.",
   "finish": "Clean overall.",
   "serve": "Lightly chilled.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Lightly chilled",
+   "tip": null
+  },
   "pair": "Works across a range of food.",
   "scope": "exact",
   "scopeNote": null,
@@ -481,6 +552,16 @@
   "palate": "Crisp and dry, with sweetness and acidity drawn out in balance.",
   "finish": "Clean, and goes down smoothly.",
   "serve": "Chilled or at room temperature.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  },
   "scope": "exact",
   "scopeNote": null,
   "from": [
@@ -513,6 +594,15 @@
   "palate": "Light and fresh, with a lemon-like citrus acidity.",
   "finish": "Clean, clearing away any fishiness from the food.",
   "serve": "Chilled, in a wine glass.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": "Serve in a wine glass."
+  },
   "pair": "Oysters, salt-grilled fish, seafood marinades, fried fish, creamy cheeses.",
   "scope": "exact",
   "scopeNote": null,
@@ -560,6 +650,15 @@
   "aroma": "Grape, pear and peach, with citrus.",
   "palate": "Juicy and lively, medium-bodied, with a rich fizz and sweetness balanced by acidity.",
   "serve": "Chilled.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  },
   "pair": "Sushi, sashimi, cheese and fruit plates.",
   "scope": "other-year",
   "scopeNote": "Describes earlier releases of Hello! Omachi (2024, 14%; and a 15% release), not the 13% sumizake on this label.",
@@ -676,6 +775,14 @@
   "palate": "Velvety and rich: sweet plum tightened by sharp kabosu, with some bitterness.",
   "finish": "Short to medium, earthy at first, then lingering kabosu citrus.",
   "serve": "On the rocks or mixed with water.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "On the rocks",
+   "tip": "Also good mixed with water."
+  },
   "scope": "exact",
   "scopeNote": null,
   "from": [
@@ -710,6 +817,17 @@
   "palate": "A powerful attack that spreads into dense, complex umami, with acidity.",
   "finish": "Dry, with a clean cut.",
   "serve": "Cold or over ice; also good at room temperature or warm.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Cold, room temperature or warm",
+   "tip": "Also good over ice."
+  },
   "scope": "other-year",
   "scopeNote": "Describes the 2025 brewing year (SMV +19). The year of this bottle is not known.",
   "from": [
@@ -735,6 +853,16 @@
   "palate": "Light, smooth and soft, with umami that swells gently.",
   "finish": "A clean cut that stays easy to drink.",
   "serve": "Cold or warm; the brewery suggests warm in summer and chilled in winter.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Cold or warm",
+   "tip": "The brewery suggests warm in summer and chilled in winter."
+  },
   "pair": "A good sake to drink with a meal.",
   "scope": "exact",
   "scopeNote": "The shop pages describe the standard Sai and do not mention this character label.",
@@ -804,6 +932,16 @@
   "palate": "Light, clean and dry, soft on the tongue.",
   "finish": "A clean cut that never tires the palate.",
   "serve": "Chilled for a clear, light feel, or gently warmed for softness.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled or gently warmed",
+   "tip": "Chilled for a clear, light feel, or gently warmed for softness."
+  },
   "pair": "Made to go with meals, bringing out the flavour of the food.",
   "scope": "exact",
   "scopeNote": null,
@@ -847,6 +985,14 @@
   "palate": "Juicy and fruity, with soft sweetness; dry in the maker's own way, though some will find it sweet.",
   "finish": "Flows away with a clean cut.",
   "serve": "Not too cold, so the softness and sweetness come through.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Not too cold",
+   "tip": "This lets the softness and sweetness come through."
+  },
   "scope": "other-year",
   "scopeNote": "The seller's tasting text is for the 改 release listed in January 2026 and worded as the Reiwa 6 (2024) first batch; this bottle's brew year is not certain.",
   "from": [
@@ -897,6 +1043,14 @@
   "aroma": "Fresh ginjo aroma.",
   "palate": "Refreshing sweetness, with rice umami that stays clear even when chilled.",
   "serve": "Well chilled, in hot weather.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": "Suits hot weather."
+  },
   "scope": "exact",
   "scopeNote": null,
   "from": [
@@ -929,6 +1083,14 @@
   "palate": "Soft and light, with gentle sweetness and a faint natural prickle from fermentation.",
   "finish": "Clean and sharp.",
   "serve": "Chill well; gas can build, so open with care.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": "Gas can build, so open with care."
+  },
   "pair": "Seafood and spring vegetables, such as sake-steamed clams.",
   "scope": "other-year",
   "scopeNote": "Descriptions are of this spring release with no year stated.",
@@ -972,6 +1134,14 @@
   "aroma": "Gentle cedar from casks made of the brewery's own trees.",
   "palate": "Thick and juicy with full umami, set off by crisp kimoto acidity.",
   "serve": "Good warmed; heavy chilling hides much of the cedar.",
+  "temp": {
+   "best": [
+    "warm"
+   ],
+   "ok": [],
+   "text": "Good warmed",
+   "tip": "Heavy chilling hides much of the cedar."
+  },
   "scope": "other-year",
   "scopeNote": "The cask sake is released yearly and varies; the shop pages describe releases at 80% or 90% milling, this bottle is 85%.",
   "from": [
@@ -1040,6 +1210,14 @@
   "palate": "Soft, light umami in balance with acidity.",
   "finish": "A crisp cut.",
   "serve": "Not too cold, in a wine glass.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Not too cold",
+   "tip": "Serve in a wine glass."
+  },
   "scope": "sibling",
   "scopeNote": "Describes the standard Sawahime daiginjo (same rice and milling), not this tobin-gakoi origarami nama.",
   "from": [
@@ -1094,6 +1272,18 @@
   "palate": "Clean and light on the palate, yet with noticeable acidity.",
   "finish": "A sharp, dry cut that does not tire.",
   "serve": "Room temperature or hot suit it best; chilled and gently warm also work.",
+  "temp": {
+   "best": [
+    "room",
+    "hot"
+   ],
+   "ok": [
+    "cold",
+    "warm"
+   ],
+   "text": "Room temperature or hot",
+   "tip": "Chilled and gently warm also work."
+  },
   "scope": "exact",
   "scopeNote": null,
   "from": [
@@ -1182,6 +1372,16 @@
   "palate": "Clear umami and fresh, soft sweetness, held together by crisp acidity.",
   "finish": "Clean and tidy.",
   "serve": "Good chilled, at room temperature or gently warmed.",
+  "temp": {
+   "best": [
+    "cold",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room or gently warmed",
+   "tip": null
+  },
   "pair": "Japanese and Aizu country dishes, such as salt-grilled chicken neck.",
   "scope": "exact",
   "scopeNote": null,
@@ -1215,6 +1415,14 @@
  "yoshidagura-u-night-and-dance-junmai": {
   "palate": "Light, fresh and clear, with a mineral feel and pleasant, lively acidity.",
   "serve": "Chill well; a wine glass suits it.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": "A wine glass suits it."
+  },
   "scope": "other-year",
   "scopeNote": "The shop page describes the 2026 summer release; this bottle is marked 2025.06.",
   "from": [
@@ -1289,6 +1497,14 @@
   "palate": "Tropical-fruit sweetness and clean umami; one shop calls it light, another rich",
   "finish": "Clean, leaning dry at the very end",
   "serve": "Well chilled",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  },
   "scope": "other-year",
   "scopeNote": "Shop figures differ from this label, so other releases",
   "from": [
@@ -1486,6 +1702,18 @@
   "aroma": "Sweet and fruity: tropical fruit, banana, green apple",
   "palate": "Plump Aiyama sweetness and umami balanced by clean acidity; one release was thick and dense",
   "serve": "Best chilled; over ice, room temperature or lukewarm also work",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [
+    "room",
+    "warm"
+   ],
+   "text": "Chilled is best",
+   "tip": null
+  },
   "scope": "other-year",
   "scopeNote": "Shop notes on other years' releases of Hello! Aiyama",
   "from": [
@@ -1518,6 +1746,14 @@
   "aroma": "White grape and lychee",
   "palate": "Juicy and light, with a sharp, citrus-like acidity",
   "serve": "Well chilled; also good on the rocks",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled or on the rocks",
+   "tip": null
+  },
   "scope": "other-year",
   "scopeNote": "Shop notes on Harujion releases; the year of each is not certain",
   "from": [
@@ -1558,6 +1794,17 @@
   "palate": "Clean and light in the mouth, with rice umami and lively acidity",
   "finish": "A light, dry finish",
   "serve": "Chilled or warmed; room temperature also works",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room temperature or warmed",
+   "tip": null
+  },
   "pair": "Japanese food and meat dishes",
   "scope": "other-year",
   "scopeNote": "The brewery page shows the renewed 16% version",
@@ -1594,6 +1841,14 @@
   "palate": "Juicy, like biting into just-picked fruit",
   "finish": "Clean acidity, then a long linger",
   "serve": "Lightly chilled, around 15°C",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "About 15°C",
+   "tip": null
+  },
   "pair": "White-fish sashimi",
   "scope": "other-year",
   "scopeNote": "The serving and pairing come from a listing for a 14% release",
@@ -1657,6 +1912,17 @@
   "aroma": "Bright ginjo fragrance with fruit",
   "palate": "Juicy and fresh, bursting with flavour; bottled only from what runs off without pressing",
   "serve": "One shop finds it best lukewarm to fairly hot; room temperature also good",
+  "temp": {
+   "best": [
+    "warm",
+    "hot"
+   ],
+   "ok": [
+    "room"
+   ],
+   "text": "Lukewarm to fairly hot",
+   "tip": null
+  },
   "scope": "other-year",
   "scopeNote": "Shop notes across several years' releases",
   "from": [
@@ -1697,6 +1963,15 @@
   "palate": "Faintly sweet and soft, with the punch and umami of a nama genshu",
   "finish": "Dry and crisp",
   "serve": "Chilled",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  },
   "pair": "Winter foods",
   "scope": "other-year",
   "scopeNote": "The chilling advice is from a listing that names no release",
@@ -1794,6 +2069,14 @@
   "palate": "Refined sweetness, with tart acidity running through aroma and flavour",
   "finish": "Crisp",
   "serve": "Lightly chilled, in a glass",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Lightly chilled",
+   "tip": "Serve it in a glass."
+  },
   "scope": "exact",
   "from": [
    "label",
@@ -1897,6 +2180,15 @@
   "palate": "Rich fruit and rice umami filling out brightly",
   "finish": "Tightens up lightly",
   "serve": "Chilled",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  },
   "scope": "exact",
   "from": [
    "brewery",
@@ -1927,6 +2219,14 @@
   "aroma": "Fresh, pear-like",
   "palate": "Light, sweet and juicy with a faint fizz, and depth from brewing with sake",
   "serve": "Well chilled, around 5°C; a wine glass suits it",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled, 5°C",
+   "tip": "A wine glass suits it."
+  },
   "pair": "Western, Chinese and ethnic dishes as well as Japanese",
   "scope": "exact",
   "from": [

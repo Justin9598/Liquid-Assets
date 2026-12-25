@@ -61,7 +61,18 @@
     "text": "Japanese food and meat dishes"
    }
   ],
-  "source": "From the brewery and a seller. The brewery page shows the renewed 16% version"
+  "source": "From the brewery and a seller. The brewery page shows the renewed 16% version",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room temperature or warmed",
+   "tip": null
+  }
  },
  "visits": [
   {

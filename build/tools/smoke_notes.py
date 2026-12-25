@@ -27,9 +27,10 @@ from smoke_story import contrast  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 SIZES = [(375, 812), (390, 844), (745, 900), (1440, 900), (1920, 1080)]
 CASES = {
-    "kagura-hae": ["Aroma", "Palate", "Finish", "Serve", "Goes with"],                      # all five rows, another release
-    "akishika-moto-plus-one-junmai-muroka-nam": ["Palate", "Serve"],                       # two rows, a sibling
-    "sugata-omachi": ["Aroma", "Palate", "Serve", "Goes with"],                             # no Finish row: a row without a value is left out
+    # Serve is drawn as the zone blocks (Plan 25) when an entry has `temp`, so it is not a text row here; check_serve covers it
+    "kagura-hae": ["Aroma", "Palate", "Finish", "Goes with"],                               # another release
+    "akishika-moto-plus-one-junmai-muroka-nam": ["Palate"],                                 # a sibling
+    "sugata-omachi": ["Aroma", "Palate", "Goes with"],                                      # no Finish row: a row without a value is left out
 }
 OPINION = re.compile(r"\b(I|my|me|mine|we|our)\b|\bowner\b|\bi (think|liked|loved)\b", re.I)
 
@@ -135,6 +136,79 @@ def check_notes(b, base, docs, shots_dir=None):
     return problems
 
 
+SERVE_CASES = {                                   # Plan 25: id -> (best, ok) zones that must be lit; None means a text row and no bar
+    "shichifukujin-super-dry-junmai": (["room", "hot"], ["cold", "warm"]),
+    "kagura-hae": (["cold", "cool"], []),
+    "komesou-brocken-splash-junmai-muroka-genshu": (["cold", "cool", "room", "warm"], []),
+    "tenmei-junmai-ginjo-hiire-black-label": (["cold", "room", "warm"], []),
+    "odayaka-sparkling": None,
+}
+SERVE_JS = r"""
+(() => {
+  const bar = document.querySelector('.serve-bar');
+  const zones = bar ? [...bar.querySelectorAll('.serve-zone')] : [];
+  const edge = (el) => { const cs = getComputedStyle(el); return el.getBoundingClientRect().right - parseFloat(cs.borderRightWidth) - parseFloat(cs.paddingRight); };
+  const cut = [];
+  for (const z of zones) for (const t of z.querySelectorAll('.serve-name, .serve-range')) {
+    const rg = document.createRange(); rg.selectNodeContents(t);
+    const rs = [...rg.getClientRects()];
+    if (Math.max(0, ...rs.map((x) => x.right)) > edge(z) + 0.5 || new Set(rs.map((x) => Math.round(x.top))).size > 1) cut.push(t.textContent);
+  }
+  const head = document.querySelector('.serve-head');
+  const hr = head && document.createRange(); if (hr) hr.selectNodeContents(head);
+  const serveRow = [...document.querySelectorAll('.notes-row dt')].some((e) => e.textContent.trim() === 'Serve');
+  const label = document.querySelector('.serve-label');
+  return {
+    bar: !!bar, serveRow, n: zones.length, tops: [...new Set(zones.map((z) => Math.round(z.getBoundingClientRect().top)))].length,
+    cls: zones.map((z) => (z.classList.contains('serve-zone--best') ? 'best' : z.classList.contains('serve-zone--ok') ? 'ok' : 'off')),
+    names: zones.map((z) => z.querySelector('.serve-name').textContent), cut, role: bar ? bar.getAttribute('role') : '', aria: bar ? bar.getAttribute('aria-label') : '',
+    headRight: head ? Math.max(...[...hr.getClientRects()].map((x) => x.right)) : 0, cardEdge: head ? edge(head.closest('.notes-card')) : 0,
+    border: bar ? getComputedStyle(bar).borderTopWidth : '', labelText: label ? label.textContent.trim() : '',
+    sw: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  };
+})()
+"""
+
+
+def check_serve(b, base):
+    problems = []
+    order = ["cold", "cool", "room", "warm", "hot"]
+    for w, h in [(320, 640)] + SIZES:
+        for scheme in ("light", "dark"):
+            page = b.page(w, h, mobile=w < 600, scheme=scheme)
+            for did, want in SERVE_CASES.items():
+                tag = f"serve {did} {w}px {scheme}"
+                page.logs.clear()
+                page.goto(f"{base}/#/drink/{did}", settle=True)
+                sb.wait_ready(page)
+                time.sleep(0.4)
+                r = page.eval(SERVE_JS)
+                if want is None:
+                    if r["bar"] or not r["serveRow"]:
+                        problems.append(f"{tag}: a drink with no temp must keep its text Serve row and show no bar (bar {r['bar']}, row {r['serveRow']})")
+                else:
+                    if not r["bar"] or r["serveRow"]:
+                        problems.append(f"{tag}: bar {r['bar']}, text row still shown {r['serveRow']}")
+                        continue
+                    if r["n"] != 5 or r["tops"] != 1:
+                        problems.append(f"{tag}: {r['n']} boxes on {r['tops']} rows (wanted 5 on one)")
+                    wanted = ["best" if z in want[0] else "ok" if z in want[1] else "off" for z in order]
+                    if r["cls"] != wanted:
+                        problems.append(f"{tag}: lit {r['cls']}, wanted {wanted}")
+                    if r["cut"]:
+                        problems.append(f"{tag}: text cut off or split in {r['cut']}")
+                    if r["role"] != "img" or not r["aria"].startswith("Serving temperature. Best:"):
+                        problems.append(f"{tag}: the bar's role/label is {r['role']!r} {r['aria']!r}")
+                    if r["border"] != "3px" or r["labelText"].upper() != "SERVE":
+                        problems.append(f"{tag}: frame {r['border']}, label {r['labelText']!r}")
+                    if r["headRight"] > r["cardEdge"] + 0.5:
+                        problems.append(f"{tag}: the heading runs past the card edge")
+                if r["sw"] > 0 or page.logs:
+                    problems.append(f"{tag}: sideways scroll {r['sw']}px or console errors {page.logs[:2]}")
+            page.close()
+    return problems
+
+
 def main(argv):
     out = Path(argv[1]) if len(argv) > 1 else None
     if out:
@@ -143,7 +217,7 @@ def main(argv):
     srv, base = sb.serve(docs)
     try:
         with Browser() as b:
-            problems = check_notes(b, base, docs, out)
+            problems = check_notes(b, base, docs, out) + check_serve(b, base)
     finally:
         srv.shutdown()
     for p in problems:

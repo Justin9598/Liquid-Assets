@@ -49,7 +49,15 @@
     "text": "On the rocks or mixed with water."
    }
   ],
-  "source": "From the brewery and a seller."
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "On the rocks",
+   "tip": "Also good mixed with water."
+  }
  },
  "visits": [
   {

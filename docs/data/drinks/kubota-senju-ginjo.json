@@ -74,7 +74,17 @@
     "text": "Made to go with meals, bringing out the flavour of the food."
    }
   ],
-  "source": "From the label and a seller."
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled or gently warmed",
+   "tip": "Chilled for a clear, light feel, or gently warmed for softness."
+  }
  },
  "visits": [
   {

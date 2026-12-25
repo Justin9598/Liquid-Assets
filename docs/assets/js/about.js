@@ -29,6 +29,10 @@ export async function mount(root, ctx) {
         <h2 id="h-est">The flavour shapes</h2>
         <p>Every drink has a flavour shape: six rays for how dry, rich, zingy, savoury, fizzy and funky it is, with five blocks on a ray for a top score. A tag that says Estimated means the shape is a rule-based guess, not a tasting. It is worked out from what the log already holds, such as the SMV, the acidity, the grade, the polishing ratio and the style, and it gets replaced with researched notes in batches.</p>
       </section>
+      <section class="box" id="serving" aria-labelledby="h-serve">
+        <h2 id="h-serve">Serving zones</h2>
+        <p>Serving zones are a guide. The words come from the label, brewery or shop named on the card.</p>
+      </section>
       <div class="facts" aria-label="The log in numbers">
         <div class="fact"><b class="num">${b ? b.drinkCount : ''}</b><span>Drinks</span></div>
         <div class="fact"><b class="num">${b ? b.producerCount : ''}</b><span>Makers</span></div>

@@ -56,7 +56,15 @@
     "text": "Chill well; a wine glass suits it."
    }
   ],
-  "source": "From the label and a seller. The shop page describes the 2026 summer release; this bottle is marked 2025.06."
+  "source": "From the label and a seller. The shop page describes the 2026 summer release; this bottle is marked 2025.06.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": "A wine glass suits it."
+  }
  },
  "visits": [
   {

@@ -65,7 +65,15 @@
     "text": "Works across a range of food."
    }
   ],
-  "source": "From the brewery and a seller."
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Lightly chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

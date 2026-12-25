@@ -65,7 +65,17 @@
     "text": "Japanese and Aizu country dishes, such as salt-grilled chicken neck."
    }
   ],
-  "source": "From a seller."
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room or gently warmed",
+   "tip": null
+  }
  },
  "visits": [
   {

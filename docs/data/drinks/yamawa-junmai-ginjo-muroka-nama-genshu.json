@@ -79,7 +79,16 @@
     "text": "Winter foods"
    }
   ],
-  "source": "From a seller. The chilling advice is from a listing that names no release"
+  "source": "From a seller. The chilling advice is from a listing that names no release",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

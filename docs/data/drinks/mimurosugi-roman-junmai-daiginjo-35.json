@@ -65,7 +65,15 @@
     "text": "White-fish sashimi"
    }
   ],
-  "source": "From a seller. The serving and pairing come from a listing for a 14% release"
+  "source": "From a seller. The serving and pairing come from a listing for a 14% release",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "About 15°C",
+   "tip": null
+  }
  },
  "visits": [
   {

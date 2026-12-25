@@ -65,7 +65,17 @@
     "text": "Chilled or warmed."
    }
   ],
-  "source": "From a seller."
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled or warmed",
+   "tip": null
+  }
  },
  "visits": [
   {

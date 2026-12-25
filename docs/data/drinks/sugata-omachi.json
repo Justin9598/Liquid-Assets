@@ -74,7 +74,15 @@
     "text": "Richly flavoured fried and grilled food."
    }
   ],
-  "source": "From a seller."
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

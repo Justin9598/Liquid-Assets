@@ -51,7 +51,19 @@
     "text": "Best chilled; over ice, room temperature or lukewarm also work"
    }
   ],
-  "source": "From a seller. Shop notes on other years' releases of Hello! Aiyama"
+  "source": "From a seller. Shop notes on other years' releases of Hello! Aiyama",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [
+    "room",
+    "warm"
+   ],
+   "text": "Chilled is best",
+   "tip": null
+  }
  },
  "visits": [
   {

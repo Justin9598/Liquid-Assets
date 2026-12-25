@@ -34,7 +34,16 @@
     "text": "On the rocks, with soda or warmed."
    }
   ],
-  "source": "From a seller. Describes the 2023 and 2024 brown-label releases."
+  "source": "From a seller. Describes the 2023 and 2024 brown-label releases.",
+  "temp": {
+   "best": [
+    "cold",
+    "warm"
+   ],
+   "ok": [],
+   "text": "On the rocks or warmed",
+   "tip": "Also good with soda."
+  }
  },
  "visits": [
   {

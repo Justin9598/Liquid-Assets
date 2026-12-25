@@ -73,7 +73,17 @@
     "text": "Chilled or at room temperature."
    }
   ],
-  "source": "From the brewery and drinkers."
+  "source": "From the brewery and drinkers.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  }
  },
  "visits": [
   {

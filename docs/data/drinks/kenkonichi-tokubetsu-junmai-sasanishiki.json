@@ -57,7 +57,15 @@
     "text": "Lightly chilled, in a glass"
    }
   ],
-  "source": "From the label and the brewery."
+  "source": "From the label and the brewery.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Lightly chilled",
+   "tip": "Serve it in a glass."
+  }
  },
  "visits": [
   {

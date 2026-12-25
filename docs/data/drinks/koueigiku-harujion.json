@@ -51,7 +51,15 @@
     "text": "Well chilled; also good on the rocks"
    }
   ],
-  "source": "From a seller. Shop notes on Harujion releases; the year of each is not certain"
+  "source": "From a seller. Shop notes on Harujion releases; the year of each is not certain",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled or on the rocks",
+   "tip": null
+  }
  },
  "visits": [
   {

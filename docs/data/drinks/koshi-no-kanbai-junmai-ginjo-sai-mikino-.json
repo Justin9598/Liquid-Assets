@@ -70,7 +70,17 @@
     "text": "A good sake to drink with a meal."
    }
   ],
-  "source": "From a seller."
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Cold or warm",
+   "tip": "The brewery suggests warm in summer and chilled in winter."
+  }
  },
  "visits": [
   {

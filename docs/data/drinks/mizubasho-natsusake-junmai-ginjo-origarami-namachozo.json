@@ -68,7 +68,15 @@
     "text": "Well chilled, in hot weather."
    }
   ],
-  "source": "From the label and a seller."
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": "Suits hot weather."
+  }
  },
  "visits": [
   {

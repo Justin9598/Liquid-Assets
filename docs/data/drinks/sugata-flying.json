@@ -74,7 +74,15 @@
     "text": "Well chilled"
    }
   ],
-  "source": "From a seller. Shop figures differ from this label, so other releases"
+  "source": "From a seller. Shop figures differ from this label, so other releases",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

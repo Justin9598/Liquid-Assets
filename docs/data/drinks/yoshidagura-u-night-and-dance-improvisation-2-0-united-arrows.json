@@ -59,7 +59,15 @@
     "text": "Western, Chinese and ethnic dishes as well as Japanese"
    }
   ],
-  "source": "From a seller."
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled, 5°C",
+   "tip": "A wine glass suits it."
+  }
  },
  "visits": [
   {

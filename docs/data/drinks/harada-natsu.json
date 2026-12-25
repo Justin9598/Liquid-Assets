@@ -46,7 +46,15 @@
     "text": "Over ice."
    }
   ],
-  "source": "From the brewery. Describes the brewery's Natsu releases; the bottle's year is unknown."
+  "source": "From the brewery. Describes the brewery's Natsu releases; the bottle's year is unknown.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Over ice",
+   "tip": null
+  }
  },
  "visits": [
   {

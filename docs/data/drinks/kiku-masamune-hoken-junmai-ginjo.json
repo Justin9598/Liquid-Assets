@@ -57,7 +57,16 @@
     "text": "Chilled"
    }
   ],
-  "source": "From the brewery and the label."
+  "source": "From the brewery and the label.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

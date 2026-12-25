@@ -69,7 +69,16 @@
     "text": "Peach and burrata caprese."
    }
   ],
-  "source": "From the brewery and a seller. Describes this summer sake across releases; this bottle was made in June 2025."
+  "source": "From the brewery and a seller. Describes this summer sake across releases; this bottle was made in June 2025.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "5 to 15°C, well chilled",
+   "tip": null
+  }
  },
  "visits": [
   {

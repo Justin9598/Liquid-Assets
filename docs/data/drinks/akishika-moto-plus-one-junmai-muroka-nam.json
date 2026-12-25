@@ -70,7 +70,17 @@
     "text": "Chilled or at room temperature."
    }
   ],
-  "source": "From a seller. Describes the maker's MOTO ONE, a yamahai brewed from Omachi."
+  "source": "From a seller. Describes the maker's MOTO ONE, a yamahai brewed from Omachi.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  }
  },
  "visits": [
   {

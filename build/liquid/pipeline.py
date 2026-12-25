@@ -190,6 +190,7 @@ def run(root, ledger_path=None, photos_dir=None, new_dir=None, check=False, forc
     tasting_terms = checks.load_tasting_terms(ledger_path)                      # a deny-list only: never copied into any output
     stories_mod.check_stories(drinks, story_counts["approved_text"], tasting_terms, issues)      # Plan 21: E15 and W36
     palate_mod.check_palate(drinks, palate_entries, tasting_terms, issues)      # Plan 24: E18 and W37
+    palate_mod.check_temp(drinks, palate_entries, tasting_terms, issues)        # Plan 25: E19
     checks.check_tasting_private(files, tasting_terms, settings["publishTastingNotes"], issues)
     checks.check_references(files, expected, issues, docs_dir=None if (check or phase < 2) else docs)
     checks.check_places(files, issues)                               # Plan 19: draft places publish no research (E02)

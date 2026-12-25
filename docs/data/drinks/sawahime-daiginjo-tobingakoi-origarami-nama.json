@@ -68,7 +68,15 @@
     "text": "Not too cold, in a wine glass."
    }
   ],
-  "source": "From a seller. Describes the standard Sawahime daiginjo (same rice and milling), not this tobin-gakoi origarami nama."
+  "source": "From a seller. Describes the standard Sawahime daiginjo (same rice and milling), not this tobin-gakoi origarami nama.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Not too cold",
+   "tip": "Serve in a wine glass."
+  }
  },
  "visits": [
   {

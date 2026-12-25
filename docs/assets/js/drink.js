@@ -7,6 +7,19 @@ import { icon } from './icons.js';
 import { crumbsHTML } from './shell.js';
 import { drinkShell } from './shells.js';
 import { specCardsHTML, fitSpecs } from './specs.js';
+
+// Plan 25: the Serve row as five zone blocks. `temp` is {best, ok, text, tip}; zones in neither list stay unlit.
+const ZONES = [['cold', 'Cold', '0-10°'], ['cool', 'Cool', '10-15°'], ['room', 'Room', '15-25°'], ['warm', 'Warm', '25-45°'], ['hot', 'Hot', '45-60°']];
+function serveBlockHTML(t) {
+  const best = new Set(t.best || []); const ok = new Set(t.ok || []);
+  const list = (s) => ZONES.filter(([k]) => s.has(k)).map(([k]) => k).join(', ');
+  const label = `Serving temperature. Best: ${list(best)}.${ok.size ? ` Also works: ${list(ok)}.` : ''}`;
+  const zones = ZONES.map(([k, name, range]) => `<div class="serve-zone ${best.has(k) ? 'serve-zone--best' : ok.has(k) ? 'serve-zone--ok' : 'serve-zone--off'}"><span class="serve-strip"></span><span class="serve-name">${name}</span><span class="serve-range">${range}</span></div>`).join('');
+  return `<div class="serve-block"><span class="serve-label">Serve</span><p class="serve-head">${esc(t.text)}</p>
+  <div class="serve-bar" role="img" aria-label="${esc(label)}">${zones}</div>
+  ${best.size && ok.size ? '<p class="serve-key"><span class="serve-sw serve-sw--best"></span>Best <span class="serve-sw serve-sw--ok"></span>Also works</p>' : ''}
+  ${t.tip ? `<p class="serve-tip">${esc(t.tip)}</p>` : ''}</div>`;
+}
 import { $, $$, esc, fmtDate, num, setTitle, short, sizeShort, stars } from './util.js';
 
 const isHangul = (s) => /[ᄀ-ᇿ㄰-㆏가-힯]/.test(s || '');
@@ -147,7 +160,8 @@ ${photos.length > 1 ? `<ul class="thumbs" aria-label="Photos">${photos.map((p, i
   const story = d.story ? `<section class="block story-block" aria-labelledby="h-story"><div class="box story-card"><h2 class="spec-label" id="h-story">The story</h2><div class="prose">${paragraphs(d.story)}</div></div></section>` : '';
   // Plan 24 section 3: sourced tasting notes, never the owner's own opinion. Rows without a value are left out; no entry, no card.
   const notesCard = d.palate?.rows?.length ? `<section class="block notes-block" aria-labelledby="h-notes"><div class="box notes-card"><h2 class="spec-label" id="h-notes">Tasting notes</h2>
-  <dl class="notes-rows">${d.palate.rows.map((r) => `<div class="notes-row"><dt>${esc(r.label)}</dt><dd>${esc(r.text)}</dd></div>`).join('')}</dl>
+  <dl class="notes-rows">${d.palate.rows.filter((r) => !(d.palate.temp && r.label === 'Serve')).map((r) => `<div class="notes-row"><dt>${esc(r.label)}</dt><dd>${esc(r.text)}</dd></div>`).join('')}</dl>
+  ${d.palate.temp ? serveBlockHTML(d.palate.temp) : ''}
   ${d.palate.source ? `<p class="notes-source">${esc(d.palate.source)}</p>` : ''}</div></section>` : '';
   const visitTags = d.visits.map((v) => `<li class="tag">${visitHTML(v) || 'A visit'}${v.note ? `, ${esc(v.note)}` : ''}</li>`).join('');
   const hasVisitInfo = d.visits.length > 1 || d.visits[0]?.date || d.visits[0]?.where;

@@ -59,7 +59,18 @@
     "text": "One shop finds it best lukewarm to fairly hot; room temperature also good"
    }
   ],
-  "source": "From a seller. Shop notes across several years' releases"
+  "source": "From a seller. Shop notes across several years' releases",
+  "temp": {
+   "best": [
+    "warm",
+    "hot"
+   ],
+   "ok": [
+    "room"
+   ],
+   "text": "Lukewarm to fairly hot",
+   "tip": null
+  }
  },
  "visits": [
   {

@@ -65,7 +65,15 @@
     "text": "Not too cold, so the softness and sweetness come through."
    }
   ],
-  "source": "From the label and a seller. The seller's tasting text is for the 改 release listed in January 2026 and worded as the Reiwa 6 (2024) first batch; this bottle's brew year is not certain."
+  "source": "From the label and a seller. The seller's tasting text is for the 改 release listed in January 2026 and worded as the Reiwa 6 (2024) first batch; this bottle's brew year is not certain.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Not too cold",
+   "tip": "This lets the softness and sweetness come through."
+  }
  },
  "visits": [
   {
