@@ -1963,6 +1963,47 @@
   ]
  },
  {
+  "key": "mediya",
+  "name": "Meidi-ya",
+  "status": "approved",
+  "kind": "shop",
+  "native": null,
+  "city": "Singapore",
+  "country": "Singapore",
+  "blurb": "Meidi-ya Singapore is a Japanese-style supermarket with branches at Millenia Walk and Great World, and a liquor shop at Takashimaya. It offers home delivery.",
+  "website": "https://www.meidi-ya.com.sg/en/",
+  "mapLinks": [
+   {
+    "label": "Open in Google Maps",
+    "url": "https://www.google.com/maps/search/?api=1&query=Meidi-ya%20Singapore"
+   }
+  ],
+  "socials": [
+   {
+    "network": "instagram",
+    "url": "https://instagram.com/meidiya.sg"
+   },
+   {
+    "network": "facebook",
+    "url": "https://facebook.com/meidiyasingapore"
+   }
+  ],
+  "address": null,
+  "drinkCount": 2,
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "visits": [
+   {
+    "id": "kagura-leap-super-frozen-ruri",
+    "date": "2026-12-26"
+   },
+   {
+    "id": "jozen-hachimitsu",
+    "date": null
+   }
+  ]
+ },
+ {
   "key": "shoot-taproom",
   "name": "Shoot Taproom",
   "status": "approved",
@@ -2138,43 +2179,6 @@
    {
     "id": "jeju-beer-barrel-series-blueberry-stout",
     "date": "2026-11-15"
-   }
-  ]
- },
- {
-  "key": "mediya",
-  "name": "Meidi-ya",
-  "status": "approved",
-  "kind": "shop",
-  "native": null,
-  "city": "Singapore",
-  "country": "Singapore",
-  "blurb": "Meidi-ya Singapore is a Japanese-style supermarket with branches at Millenia Walk and Great World, and a liquor shop at Takashimaya. It offers home delivery.",
-  "website": "https://www.meidi-ya.com.sg/en/",
-  "mapLinks": [
-   {
-    "label": "Open in Google Maps",
-    "url": "https://www.google.com/maps/search/?api=1&query=Meidi-ya%20Singapore"
-   }
-  ],
-  "socials": [
-   {
-    "network": "instagram",
-    "url": "https://instagram.com/meidiya.sg"
-   },
-   {
-    "network": "facebook",
-    "url": "https://facebook.com/meidiyasingapore"
-   }
-  ],
-  "address": null,
-  "drinkCount": 1,
-  "first": null,
-  "last": null,
-  "visits": [
-   {
-    "id": "jozen-hachimitsu",
-    "date": null
    }
   ]
  },

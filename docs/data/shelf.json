@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T02:13:12Z",
+ "generated": "2026-12-26T09:34:34Z",
  "categories": [
   {
    "key": "sake",
    "name": "Sake",
    "vessel": "sake",
-   "drinkCount": 299,
+   "drinkCount": 300,
    "subcategories": [
     {
      "key": "junmai-daiginjo",
@@ -1174,7 +1174,7 @@
      "key": "junmai",
      "name": "Junmai",
      "native": "純米",
-     "drinkCount": 59,
+     "drinkCount": 60,
      "labels": [
       "img/labels/akishika-moto-plus-one-junmai-muroka-nam.webp",
       "img/labels/aramasa-colors-cosmos.webp",
@@ -1224,6 +1224,12 @@
       "img/labels/yuho-ufo-kioke-junmai-muroka-nama-genshu-kimoto.webp"
      ],
      "drinks": [
+      {
+       "id": "kagura-leap-super-frozen-ruri",
+       "name": "Kagura Leap Super Frozen Ruri",
+       "shell": "sake-green",
+       "label": null
+      },
       {
        "id": "junsei-wataribune-kimoto-junmai-kioke",
        "name": "Junsei Wataribune No.2 Kimoto Junmai Kioke-jikomi",
@@ -2137,6 +2143,14 @@
    "counter": {
     "new": [
      {
+      "id": "kagura-leap-super-frozen-ruri",
+      "name": "Kagura Leap Super Frozen Ruri",
+      "category": "sake",
+      "sub": "junmai",
+      "shell": "sake-green",
+      "label": null
+     },
+     {
       "id": "mizubasho-harusake-junmai-ginjo",
       "name": "Mizubasho Harusake Junmai Ginjo",
       "category": "sake",
@@ -2167,14 +2181,6 @@
       "sub": "junmai-ginjo",
       "shell": "sake-green",
       "label": "img/labels/mizubasho-natsusake-junmai-ginjo-origarami-namachozo.webp"
-     },
-     {
-      "id": "taiheikai-sparkling",
-      "name": "Taiheikai Sparkling",
-      "category": "sake",
-      "sub": "ungraded",
-      "shell": "sake-green",
-      "label": "img/labels/taiheikai-sparkling.webp"
      }
     ],
     "newMore": false,
@@ -2870,20 +2876,20 @@
       "label": null
      },
      {
+      "id": "kagura-leap-super-frozen-ruri",
+      "name": "Kagura Leap Super Frozen Ruri",
+      "category": "sake",
+      "sub": "junmai",
+      "shell": "sake-green",
+      "label": null
+     },
+     {
       "id": "chateau-de-fontenille-entre-deux-mers-2021",
       "name": "Château de Fontenille Entre-deux-Mers 2021",
       "category": "wine",
       "sub": "blend",
       "shell": "wine-white",
       "label": "img/labels/chateau-de-fontenille-entre-deux-mers-2021.webp"
-     },
-     {
-      "id": "mizubasho-harusake-junmai-ginjo",
-      "name": "Mizubasho Harusake Junmai Ginjo",
-      "category": "sake",
-      "sub": "junmai-ginjo",
-      "shell": "sake-green",
-      "label": "img/labels/mizubasho-harusake-junmai-ginjo.webp"
      }
     ],
     "newMore": true,
@@ -3139,20 +3145,20 @@
       "label": null
      },
      {
+      "id": "kagura-leap-super-frozen-ruri",
+      "name": "Kagura Leap Super Frozen Ruri",
+      "category": "sake",
+      "sub": "junmai",
+      "shell": "sake-green",
+      "label": null
+     },
+     {
       "id": "chateau-de-fontenille-entre-deux-mers-2021",
       "name": "Château de Fontenille Entre-deux-Mers 2021",
       "category": "wine",
       "sub": "blend",
       "shell": "wine-white",
       "label": "img/labels/chateau-de-fontenille-entre-deux-mers-2021.webp"
-     },
-     {
-      "id": "mizubasho-harusake-junmai-ginjo",
-      "name": "Mizubasho Harusake Junmai Ginjo",
-      "category": "sake",
-      "sub": "junmai-ginjo",
-      "shell": "sake-green",
-      "label": "img/labels/mizubasho-harusake-junmai-ginjo.webp"
      }
     ],
     "newMore": true,
@@ -4158,20 +4164,20 @@
       "label": "img/labels/kavalan-dry-single-malt-highball.webp"
      },
      {
+      "id": "kagura-leap-super-frozen-ruri",
+      "name": "Kagura Leap Super Frozen Ruri",
+      "category": "sake",
+      "sub": "junmai",
+      "shell": "sake-green",
+      "label": null
+     },
+     {
       "id": "chateau-de-fontenille-entre-deux-mers-2021",
       "name": "Château de Fontenille Entre-deux-Mers 2021",
       "category": "wine",
       "sub": "blend",
       "shell": "wine-white",
       "label": "img/labels/chateau-de-fontenille-entre-deux-mers-2021.webp"
-     },
-     {
-      "id": "mizubasho-harusake-junmai-ginjo",
-      "name": "Mizubasho Harusake Junmai Ginjo",
-      "category": "sake",
-      "sub": "junmai-ginjo",
-      "shell": "sake-green",
-      "label": "img/labels/mizubasho-harusake-junmai-ginjo.webp"
      }
     ],
     "newMore": true,
@@ -4357,6 +4363,14 @@
  "counter": {
   "newArrivals": [
    {
+    "id": "kagura-leap-super-frozen-ruri",
+    "name": "Kagura Leap Super Frozen Ruri",
+    "category": "sake",
+    "sub": "junmai",
+    "shell": "sake-green",
+    "label": null
+   },
+   {
     "id": "chateau-de-fontenille-entre-deux-mers-2021",
     "name": "Château de Fontenille Entre-deux-Mers 2021",
     "category": "wine",
@@ -4539,14 +4553,6 @@
     "sub": "junmai-ginjo",
     "shell": "sake-green",
     "label": "img/labels/suishin-inaho-junmai-ginjo.webp"
-   },
-   {
-    "id": "kerohana-87-kimoto",
-    "name": "Kerohana 87 Kimoto",
-    "category": "sake",
-    "sub": "ungraded",
-    "shell": "sake-green",
-    "label": "img/labels/kerohana-87-kimoto.webp"
    }
   ],
   "inSeason": {

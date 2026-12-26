@@ -1,0 +1,101 @@
+{
+ "id": "kagura-leap-super-frozen-ruri",
+ "name": "Kagura Leap Super Frozen Ruri",
+ "category": "sake",
+ "sub": "junmai",
+ "producer": {
+  "key": "matsui-shuzo",
+  "name": "Matsui Shuzo",
+  "native": "松井酒造",
+  "location": "Kyoto, Kyoto, Japan",
+  "founded": 1726,
+  "about": "Matsui Shuzo makes sake at its Kamogawa brewery in Sakyo Ward, Kyoto. The family began brewing in 1726 in Kasumi, a Sea of Japan port in Tajima, now in Hyogo, and moved the brewery to Kyoto late in the Edo period.",
+  "url": "https://matsuishuzo.com/"
+ },
+ "abv": 15,
+ "styles": [
+  "Muroka",
+  "Nama",
+  "Genshu"
+ ],
+ "favourite": false,
+ "rating": null,
+ "spec": [
+  {
+   "label": "Grade",
+   "value": "Junmai"
+  },
+  {
+   "label": "Polishing ratio",
+   "value": 65,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
+   "label": "Rice",
+   "value": "Iwai"
+  },
+  {
+   "label": "ABV",
+   "value": 15,
+   "unit": "%"
+  },
+  {
+   "label": "Size",
+   "value": "300ml Bottle"
+  }
+ ],
+ "story": "The blue Ruri of Kagura, from Matsui Shuzo in Kyoto, in 300ml. Unfiltered, undiluted and unpasteurised, it was frozen right after pressing in the Tomin freezer and is thawed in cold water. Milled to 65%, at 15% ABV. The seller describes a fresh ginjo aroma and rich rice umami.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, elegant ginjo aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Rich rice umami that keeps changing, as it is unfiltered"
+   },
+   {
+    "label": "Serve",
+    "text": "Thaw the bottle in cold water. First sip at 4 to 5 minutes, ultra-chilled, then again 4 to 5 minutes later."
+   }
+  ],
+  "source": "From a seller and the label.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Ice-cold, from partly frozen",
+   "tip": "Thaw in cold water for 4 to 5 minutes. Never refreeze it."
+  }
+ },
+ "visits": [
+  {
+   "date": "2026-12-26",
+   "size": "300ml Bottle",
+   "where": "Mediya",
+   "place": "mediya",
+   "note": null
+  }
+ ],
+ "photos": [
+  {
+   "kind": "front",
+   "caption": "Front label",
+   "web": "img/web/kagura-leap-super-frozen-ruri-1.webp",
+   "w": 675,
+   "h": 1200
+  }
+ ],
+ "moreFromProducer": [
+  "kagura-hae",
+  "kagura-mitsugo-kabosu-japanese-pepper",
+  "kagura-nojoho-junmai-ginjo",
+  "kagura-sparkling",
+  "kagura-shiro-junmai-daiginjo-ikkabi"
+ ],
+ "prev": "junsei-wataribune-kimoto-junmai-kioke",
+ "next": "kaoruyama"
+}

@@ -6492,5 +6492,62 @@
     "read": "2026-12-26"
    }
   ]
+ },
+ "kagura-leap-super-frozen-ruri": {
+  "aroma": "Fresh, elegant ginjo aroma",
+  "palate": "Rich rice umami that keeps changing, as it is unfiltered",
+  "serve": "Thaw the bottle in cold water. First sip at 4 to 5 minutes, ultra-chilled, then again 4 to 5 minutes later.",
+  "scope": "exact",
+  "scopeNote": null,
+  "from": [
+   "seller",
+   "label"
+  ],
+  "status": "approved",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Ice-cold, from partly frozen",
+   "tip": "Thaw in cold water for 4 to 5 minutes. Never refreeze it."
+  },
+  "basis": [
+   {
+    "url": "https://www.tomin-sake.co.jp/",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-26"
+   },
+   {
+    "url": "https://www.tomin-sake.co.jp/news/news11",
+    "fields": [
+     "aroma",
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-26"
+   },
+   {
+    "url": "https://gourmetpress.net/1366677/",
+    "fields": [
+     "palate"
+    ],
+    "scope": "exact",
+    "read": "2026-12-26"
+   },
+   {
+    "label": "Tomin Namazake fact sheet (private)",
+    "fields": [
+     "serve",
+     "temp"
+    ],
+    "scope": "exact",
+    "read": "2026-12-26"
+   }
+  ]
  }
 }
