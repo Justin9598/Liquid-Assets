@@ -86,7 +86,7 @@ def test_every_row_of_section_3_matches_the_built_data():
 def test_degrees_in_the_heading_also_appear_in_serve_and_drinks_without_temp_keep_the_text_row():
     palate = json.loads((SHIP / "content" / "palate.json").read_text(encoding="utf-8"))
     with_temp = {k: e for k, e in palate.items() if "temp" in e}
-    assert len(with_temp) == 79
+    assert len(with_temp) == 89
     for did, e in with_temp.items():
         for deg in re.findall(r"\d+(?:\.\d+)?\s?°C?", e["temp"]["text"]):
             assert deg.replace(" ", "") in e["serve"].replace(" ", ""), (did, deg)
