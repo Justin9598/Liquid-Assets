@@ -407,6 +407,107 @@ def map_checks(page, base, tag, full=True):
     return probs
 
 
+MARKS_JS = r"""(async () => {
+  const M = await import('./assets/js/map.js');
+  const prods = (await (await fetch('data/producers.json')).json()).filter((p) => p.cid && p.lat != null && p.prov);
+  const loc = document.querySelector('#locator');
+  const parent = loc.parentElement;
+  const calls = [];
+  const orig = M.MapStage.prototype.toPx;
+  M.MapStage.prototype.toPx = function (pt) { const r = orig.call(this, pt); calls.push([pt[0], pt[1], r[0], r[1]]); return r; };
+  const out = [];
+  let drawn = prods.length;
+  const cache = {};
+  for (const p of prods) {
+    const div = document.createElement('div');
+    div.className = loc.className; div.id = 'tmp-loc';
+    parent.appendChild(div);
+    calls.length = 0;
+    let ok = false;
+    try { ok = await M.drawProvinceMap(div, { p }); } catch (e) { ok = false; }
+    if (!ok) { div.remove(); drawn--; continue; }
+    const data = cache[p.cid] || (cache[p.cid] = await M.loadCountry(p.cid));
+    const places = (data.places || []).filter((x) => x.p === p.prov);
+    const svg = div.querySelector('.mm-labels');
+    const pinG = div.querySelector('.mm-maker-pin');
+    const pinHead = pinG.querySelector('.pin-head') ? pinG.querySelector('.pin-head').getBoundingClientRect() : pinG.getBoundingClientRect();
+    const sr = svg.getBoundingClientRect();
+    const pin = calls[0];                                   // the pin's own place
+    const marks = [];
+    const kids = [...svg.children].filter((e) => e.classList && (e.classList.contains('mm-star') || e.classList.contains('mm-town') || e.classList.contains('mm-name')));
+    for (let i = 0; i < kids.length; i++) {
+      const k = kids[i];
+      if (k.classList.contains('mm-name')) continue;
+      const name = kids[i + 1] && kids[i + 1].classList.contains('mm-name') ? kids[i + 1] : null;
+      const nm = name ? name.textContent : '';
+      const pl = places.find((x) => x.n === nm);
+      const proj = pl ? calls.find((c) => c[0] === pl.x && c[1] === pl.y) : null;
+      let mx, my, box;
+      if (k.classList.contains('mm-town')) { mx = +k.getAttribute('cx'); my = +k.getAttribute('cy'); box = [mx - 3.2, my - 3.2, mx + 3.2, my + 3.2]; }
+      else { mx = +k.getAttribute('x'); my = +k.getAttribute('y') - 5; const b = k.getBBox(); box = [b.x, b.y, b.x + b.width, b.y + b.height]; }
+      const nb = name ? name.getBBox() : null;
+      marks.push({ kind: k.classList.contains('mm-star') ? 'cap' : 'town', nm, mx, my, box, nbox: nb ? [nb.x, nb.y, nb.x + nb.width, nb.y + nb.height] : null, proj: proj ? [proj[2], proj[3]] : null });
+    }
+    const ph = [pinHead.left - sr.left, pinHead.top - sr.top, pinHead.right - sr.left, pinHead.bottom - sr.top];
+    const under = (m) => { const r = m.kind === 'cap' ? 8.5 : 3.5; return m.proj && m.proj[0] + r > ph[0] - 3 && m.proj[0] - r < ph[2] + 3 && m.proj[1] + r > ph[1] - 3 && m.proj[1] - r < ph[3] + 3; };   // a mark the pin's head would hide is marked beside the pin too
+    const near = (m) => m.proj && pin && (Math.hypot(m.proj[0] - pin[2], m.proj[1] - pin[3]) < 16 || under(m));
+    const hit = (a, b) => a && b && a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    let moved = 0, worstMove = 0, covers = 0, nameOverlap = 0, nameOnPin = 0, worstName = '';
+    const detail = [];
+    marks.forEach((m, i) => {
+      if (m.proj && !near(m)) { const d = Math.hypot(m.mx - m.proj[0], m.my - m.proj[1]); if (d > 1) { moved++; if (d > worstMove) { worstMove = d; worstName = m.nm; } detail.push(`${m.nm} moved ${d.toFixed(0)}px`); } }
+      marks.forEach((o, j) => { if (m.nbox && hit(m.nbox, o.box)) { covers++; detail.push(`${m.nm} ${m.kind} name covers ${j === i ? 'its own' : o.nm} mark box ${o.box.map(v=>v.toFixed(0))} name ${m.nbox.map(v=>v.toFixed(0))}`); } });
+      marks.forEach((o, j) => { if (j > i && hit(m.nbox, o.nbox)) nameOverlap++; });
+      if (hit(m.nbox, ph)) nameOnPin++;
+    });
+    if (moved || covers || nameOverlap || nameOnPin) out.push({ key: p.key, moved, worstMove: Math.round(worstMove), worstName, covers, nameOverlap, nameOnPin, detail: detail.slice(0, 3) });
+    div.remove();
+  }
+  M.MapStage.prototype.toPx = orig;
+  return { out, drawn };
+})()"""
+
+
+def mark_sweep(page, base, tag):
+    """Plan 14 addendum 2026-12-26: on every maker page's drawn map, each town dot and capital star sits on its projected place (a
+    place within 16 px of the maker's pin is the one exception), no name covers any mark, and no name overlaps another name or the
+    pin. The drawn map is called for every maker in one page load: the placement is the same code as on the page itself."""
+    probs = []
+    go(page, "#/producer/akabu-shuzo")
+    wait_for(page, "!!document.querySelector('#locator .mm-labels')", 30)
+    r = page.eval(MARKS_JS, await_promise=True)
+    if r["drawn"] < 150:
+        probs.append(f"{tag}: only {r['drawn']} maker maps could be drawn for the mark check")
+    for x in r["out"][:6]:
+        probs.append(f"{tag} {x['key']}: marks moved {x['moved']} (worst {x['worstMove']} px, {x['worstName']}), names over marks {x['covers']}, name/name {x['nameOverlap']}, name on pin {x['nameOnPin']}: {x['detail']}")
+    if len(r["out"]) > 6:
+        probs.append(f"{tag}: and {len(r['out']) - 6} more maker maps with moved marks or covered marks")
+    return probs
+
+
+
+CAP_OFF_JS = r"""(async () => {
+  const key = %s;
+  const loc = document.querySelector('#locator');
+  const st = loc && loc._stage;
+  const star = loc && loc.querySelector('.mm-star');
+  if (!st || !star) return null;
+  const prods = await (await fetch('data/producers.json')).json();
+  const p = prods.find((q) => q.key === key);
+  const doc = await (await fetch(`assets/maps/${p.cid}.json`)).json();
+  const cap = (doc.places || []).find((x) => x.p === p.prov && x.cap);
+  if (!cap) return null;
+  const M = await import('./assets/js/map.js');
+  const [px, py] = st.toPx([cap.x, cap.y]);
+  const [tx, ty] = st.toPx(M.project(p.lon, p.lat));
+  const sr = loc.querySelector('.mm-labels').getBoundingClientRect();
+  const hd = loc.querySelector('.mm-maker-pin .pin-head').getBoundingClientRect();
+  const hidden = px + 8.5 > hd.left - sr.left - 3 && px - 8.5 < hd.right - sr.left + 3 && py + 8.5 > hd.top - sr.top - 3 && py - 8.5 < hd.bottom - sr.top + 3;
+  if (Math.hypot(px - tx, py - ty) < 16 || hidden) return null;        // the one exception: a place under the pin (or its head) is marked beside it
+  const sx = +star.getAttribute('x'), sy = +star.getAttribute('y') - 5;
+  return Math.hypot(sx - px, sy - py);
+})()"""
+
 def maker_map_checks(page, base, tag, keys, want_capital=True):
     """A maker page: the province hatched, the pin, the capital, towns and no overlapping labels."""
     probs = []
@@ -458,6 +559,10 @@ def maker_map_checks(page, base, tag, keys, want_capital=True):
                 probs.append(f"{label}: the real map draws its own towns, not {r['towns']} dots of ours")
         if not (r["svg"] and r["sel"] == 1 and r["pin"] and r["headIn"] and r["inset"] and r["insetSel"] == 1):
             probs.append(f"{label}: map incomplete {{svg {r['svg']}, province paths {r['sel']}, pin {r['pin']}, pin in view {r['headIn']}, inset {r['inset']}/{r['insetSel']}}}")
+        if r["gl"] and r["stars"] == 1:                     # the star stays on the capital's own place on the real map too (Plan 14 addendum 2026-12-26)
+            off = page.eval(CAP_OFF_JS % json.dumps(key), await_promise=True)
+            if off is not None and off > 1:
+                probs.append(f"{label}: the capital's star is {off:.1f} px from its place")
         if r["bad"]:
             probs.append(f"{label}: labels {r['bad'][:3]}")
         if r["stars"] != len(r["caps"]) or r["stars"] > 1:
@@ -751,6 +856,8 @@ def run_part(base, part, shots_dir, sizes, log):
                     keys = list(by_country.values()) + ["akabu-shuzo"]
                 log(f"{part} {tag}: {len(keys)} maker page maps")
                 problems += maker_map_checks(page, base, f"{part} {tag}", keys)
+                if part == "svg":
+                    problems += mark_sweep(page, base, f"{part} {tag}")
                 if shots_dir:
                     (shoot_real if part == "real" else shoot_fallback)(page, base, tag, shots_dir)
                 logs = [m for m in page.logs if "net::ERR" not in m]

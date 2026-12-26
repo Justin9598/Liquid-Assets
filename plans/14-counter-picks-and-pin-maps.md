@@ -420,3 +420,17 @@ The researcher checked the three W27 pins against OpenStreetMap's real boundarie
 - [ ] The sign shows the right words at each level, never overlaps a pin (smoke-checked), and isn't shown at World, continent or region.
 - [ ] Retake the map screenshots in `reports/plan14/` at the four sizes, plus `map-japan-745x527.png` and `map-iwate-745x527.png`.
 - [ ] The full pytest, the 0-error build and the privacy scan pass. Commit as "Plan 14 §13: zoom framing and place signs", ending with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. **No push.**
+
+## Addendum, 2026-12-26: town marks stay on their towns
+
+Status: Approved (owner: "Yes, fix it").
+
+On a maker page's map, `label()` in `map.js` moves a town's mark together with its name when the name needs room, by up to 44 px. A name centred over its mark also hides it. So Ueda was drawn below Matsumoto with no dot, though its real place is to the north-east. The capital's star uses the same code, on the real map as well as the drawn one.
+
+- **The mark never moves.** The dot or star sits at the place's projected position. Only the name is moved to find room.
+- **The name stays beside its mark.** To the right or left, level or up to 14 px up or down; or centred above or below, with the mark fully visible.
+- **A town that finds no room is left out,** with its mark. The capital is always shown: it may use the wider name positions, but its star still doesn't move.
+- **One exception stays:** a place within 16 px of the maker's pin is marked just beside the pin, as before.
+- **Names avoid marks.** A mark's box is kept clear of every other name, and a name's box is kept clear of every other mark, including marks placed later.
+
+Checks, on every maker page with a map, at 390 and 1440 px, for the drawn map, and for the capital on the real map: each mark is within 1 px of its projected position (or is the exception), no name covers any mark, and no name overlaps another or the pin.
