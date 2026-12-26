@@ -1,6 +1,6 @@
 {
  "id": "machida-jungin-55-omachi",
- "name": "Machida Junmai Ginjo 55 Omachi Jikagumi",
+ "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
  "category": "sake",
  "sub": "junmai-ginjo",
  "producer": {
@@ -15,7 +15,8 @@
  "abv": 16,
  "styles": [
   "Muroka",
-  "Nama"
+  "Nama",
+  "Nigori"
  ],
  "favourite": false,
  "rating": null,
@@ -49,7 +50,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka nama junmai ginjo from Machida Shuzoten in Gunma, made entirely with Omachi rice milled to 55 percent, rated -1 and bottled at 16 percent. It is fresh and lightly fizzy, with a sweet, aromatic ginjo nose, mild sweetness, juicy fruit, a lively acidity and the richer character of Omachi, and the finish is clean.",
+ "story": "A limited summer usunigori junmai ginjo from Machida Shuzoten in Gunma, made with Okayama Omachi milled to 55% and left lightly cloudy. A shop describes a faint muscat aroma, rice umami and a gently fizzy, refreshing drink.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Faint muscat-like aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Rice umami in a lightly cloudy, gently fizzy body"
+   },
+   {
+    "label": "Finish",
+    "text": "Fizzy, crisp and refreshing"
+   }
+  ],
+  "source": "From a seller and the label."
+ },
  "visits": [
   {
    "date": null,

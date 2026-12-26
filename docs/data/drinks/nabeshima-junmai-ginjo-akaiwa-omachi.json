@@ -43,7 +43,20 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Fukuchiyo Shuzo in Saga, made with Omachi rice grown in Akaiwa, Okayama, milled to 50 percent and bottled at 16 percent. It has a fruity nose of muscat, melon and a little banana, a clear lemon-green colour and a strong rice umami on the palate.",
+ "story": "A nama junmai ginjo from Fukuchiyo Shuzo in Saga, made with Omachi grown in Akaiwa, Okayama, milled to 50% and bottled at 16%. Shops selling the unpasteurised release describe a rich, fresh fruit aroma, juicy sweetness, clean Omachi umami and pleasing acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich, fresh fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy sweetness and clean Omachi umami with good acidity"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-10-03",

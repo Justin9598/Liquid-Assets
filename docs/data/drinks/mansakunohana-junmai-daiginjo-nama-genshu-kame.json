@@ -35,6 +35,11 @@
    "value": "Kamenoo"
   },
   {
+   "label": "SMV",
+   "value": -1,
+   "viz": "smv"
+  },
+  {
    "label": "Acidity",
    "value": 1.4
   },
@@ -48,7 +53,24 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai daiginjo nama genshu from Hinomaru Jozo in Akita, made with Kamenoo rice milled to 45 percent, with an acidity of 1.4 and bottled at 16 percent. It is described as having a fresh, clear body with deep acidity and umami, and the unfiltered, unpasteurised bottling keeps a full-bodied, fresh flavour.",
+ "story": "A junmai daiginjo nama genshu from Hinomaru Jozo in Akita, made with Akita Kame no O milled to 45% and bottled at 16%, sold with a gold turtle label. The brewery describes a showy, fresh ginjo aroma and a delicate, sharp entry with rice sweetness and gentle bitterness behind.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy, fresh ginjo aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Delicate, sharp entry, with rice sweetness and gentle bitterness behind"
+   },
+   {
+    "label": "Goes with",
+    "text": "Simple appetisers"
+   }
+  ],
+  "source": "From the brewery and a seller."
+ },
  "visits": [
   {
    "date": null,

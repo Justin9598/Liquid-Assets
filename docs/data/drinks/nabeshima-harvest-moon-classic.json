@@ -37,7 +37,24 @@
    "value": "Glass"
   }
  ],
- "story": "A tokubetsu junmai hiyaoroshi from Fukuchiyo Shuzo in Saga, milled to 60 percent and bottled at 15 percent. Hiyaoroshi is sake rested through the summer and released in autumn. Drinkers describe ripe rice flavour with grapefruit, pear and herbal tea notes, a smooth texture, a tangy acidity and a dry finish.",
+ "story": "A tokubetsu junmai from Fukuchiyo Shuzo in Saga, the autumn bottle of its Moon series, milled to 60% and bottled at 15%. Drinkers describe a calm citrus and fruit aroma, rounded umami with gentle sweetness and bright acidity, a light fizz and a clean, slightly bitter finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm citrus and mixed fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Rounded umami, gentle sweetness and bright acidity, with a light fizz"
+   },
+   {
+    "label": "Finish",
+    "text": "Slightly bitter, clean and fairly dry"
+   }
+  ],
+  "source": "From drinkers."
+ },
  "visits": [
   {
    "date": "2026-10-21",

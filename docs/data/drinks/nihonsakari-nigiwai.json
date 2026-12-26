@@ -28,6 +28,15 @@
    "viz": "polish"
   },
   {
+   "label": "SMV",
+   "value": -0.5,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 1.3
+  },
+  {
    "label": "ABV",
    "value": 13,
    "unit": "%"
@@ -37,7 +46,39 @@
    "value": "Taster"
   }
  ],
- "story": "A futsushu from Nihonsakari in Hyogo, milled to 75 percent and bottled at 13 percent. Nihonsakari's table sakes are generally described as smooth and even, and Nigiwai is listed as slightly sweet with a mild acidity.",
+ "story": "An everyday futsushu from Nihonsakari in Hyogo, bottled at 13% and rated -0.5 with an acidity of 1.3. The brewery describes a full aroma, a light, smooth texture and a clean swallow, calls it slightly sweet and marks it best served warm.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Full aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Light, smooth and slightly sweet"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean going down"
+   },
+   {
+    "label": "Serve",
+    "text": "Best warm, about 45°C; also chilled or at room temperature"
+   }
+  ],
+  "source": "From the brewery.",
+  "temp": {
+   "best": [
+    "warm"
+   ],
+   "ok": [
+    "cold",
+    "room"
+   ],
+   "text": "Best warm, about 45°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

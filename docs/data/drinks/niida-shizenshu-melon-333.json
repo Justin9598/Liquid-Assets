@@ -27,6 +27,12 @@
    "value": "Junmai Ginjo"
   },
   {
+   "label": "Polishing ratio",
+   "value": 60,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
    "label": "Rice",
    "value": "Gohyakumangoku (koji), Toyonishiki (kake)"
   },
@@ -35,7 +41,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A kimoto junmai ginjo muroka nama genshu from Niida Honke in Fukushima, brewed with naturally grown rice, with Gohyakumangoku for the koji and Toyonishiki for the kake. Drinkers describe a melon aroma, a gassy, fruity sweetness and acidity, and a melon taste that is not too sweet, with sour, umami and bitter notes in balance and a clean aftertaste.",
+ "story": "A kimoto junmai ginjo muroka nama genshu from Niida Honke in Fukushima, made from naturally grown Gohyakumangoku and Toyonishiki milled to 60%, using only the yeast living in the brewery. Shops describe a ripe melon aroma and juicy rice sweetness held firm by acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Ripe melon"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy melon, rice umami and sweetness, held firm by acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "A faint sweetness lingers"
+   },
+   {
+    "label": "Goes with",
+    "text": "Braised pork belly or demi-glace hamburger steak"
+   }
+  ],
+  "source": "From a seller. The release changes with each brewing year and has been sold at 15 and 16%."
+ },
  "visits": [
   {
    "date": null,

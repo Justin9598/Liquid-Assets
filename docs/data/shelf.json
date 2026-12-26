@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:17:13Z",
+ "generated": "2026-12-26T02:13:12Z",
  "categories": [
   {
    "key": "sake",
@@ -945,7 +945,7 @@
       },
       {
        "id": "machida-jungin-55-omachi",
-       "name": "Machida Junmai Ginjo 55 Omachi Jikagumi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
        "shell": "sake-green",
        "label": "img/labels/machida-jungin-55-omachi.webp"
       },
@@ -1460,7 +1460,7 @@
       },
       {
        "id": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
-       "name": "Kujira Junmai Yamadanishiki Kimoto Nama Genshu 80",
+       "name": "Kujira Junmai Aki-agari Ichibi Genshu",
        "shell": "sake-green",
        "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp"
       },
@@ -2197,6 +2197,14 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
+       "id": "machida-jungin-55-omachi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/machida-jungin-55-omachi.webp"
+      },
+      {
        "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
        "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
        "category": "sake",
@@ -2211,14 +2219,6 @@
        "sub": "junmai-ginjo",
        "shell": "sake-clear",
        "label": "img/labels/hitakami-aquarium-in-winter.webp"
-      },
-      {
-       "id": "hanami-roman",
-       "name": "Hanami Roman Junmai Ginjo",
-       "category": "sake",
-       "sub": "junmai-ginjo",
-       "shell": "sake-brown",
-       "label": "img/labels/hanami-roman.webp"
       }
      ],
      "summer": [
@@ -2638,12 +2638,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+       "id": "machida-jungin-55-omachi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
        "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-clear",
-       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/machida-jungin-55-omachi.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -2906,12 +2906,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+       "id": "machida-jungin-55-omachi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
        "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-clear",
-       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/machida-jungin-55-omachi.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -3175,12 +3175,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+       "id": "machida-jungin-55-omachi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
        "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-clear",
-       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/machida-jungin-55-omachi.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -3578,12 +3578,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+       "id": "machida-jungin-55-omachi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
        "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-clear",
-       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/machida-jungin-55-omachi.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -3934,12 +3934,12 @@
        "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
       },
       {
-       "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-       "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+       "id": "machida-jungin-55-omachi",
+       "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
        "category": "sake",
-       "sub": "junmai",
-       "shell": "sake-clear",
-       "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/machida-jungin-55-omachi.webp"
       },
       {
        "id": "suntory-kakubin-highball",
@@ -4568,12 +4568,12 @@
      "label": "img/labels/odayaka-junmai-ginjo-usunigori-nama.webp"
     },
     {
-     "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
-     "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+     "id": "machida-jungin-55-omachi",
+     "name": "Machida Junmai Ginjo 55 Omachi Natsujun Usunigori",
      "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-clear",
-     "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
+     "sub": "junmai-ginjo",
+     "shell": "sake-green",
+     "label": "img/labels/machida-jungin-55-omachi.webp"
     },
     {
      "id": "suntory-kakubin-highball",
@@ -4590,6 +4590,14 @@
      "sub": "highball",
      "shell": "cocktail-can",
      "label": "img/labels/kavalan-highball-whisky-soda.webp"
+    },
+    {
+     "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+     "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-clear",
+     "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
     },
     {
      "id": "hitakami-aquarium-in-winter",
@@ -4734,14 +4742,6 @@
      "sub": "junmai-ginjo",
      "shell": "sake-skyblue",
      "label": "img/labels/mizubasho-junmai-ginjo-sparkling-dry.webp"
-    },
-    {
-     "id": "mizubasho-artist-series-floral-sparkling-2023",
-     "name": "Mizubasho Artist Series Floral Sparkling 2023",
-     "category": "sake",
-     "sub": "ungraded",
-     "shell": "sake-sparkling",
-     "label": "img/labels/mizubasho-artist-series-floral-sparkling-2023.webp"
     }
    ],
    "summer": [
@@ -4996,20 +4996,20 @@
      "label": "img/labels/hagi-no-tsuru-betsu-shikomi.webp"
     },
     {
-     "id": "nabeshima-harvest-moon-classic",
-     "name": "Nabeshima Harvest Moon Classic",
-     "category": "sake",
-     "sub": "tokubetsu-junmai",
-     "shell": "sake-brown",
-     "label": "img/labels/nabeshima-harvest-moon-classic.webp"
-    },
-    {
      "id": "jinya-junmai-akiagari",
      "name": "Jinya Junmai Akiagari",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-brown",
      "label": "img/labels/jinya-junmai-akiagari.webp"
+    },
+    {
+     "id": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
+     "name": "Kujira Junmai Aki-agari Ichibi Genshu",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-green",
+     "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp"
     },
     {
      "id": "noguchi-naohiko-sake-institute",
@@ -5222,20 +5222,20 @@
      "label": "img/labels/miyoshino-jozo-hanatomoe-jundaidai-junmai-daig.webp"
     },
     {
-     "id": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
-     "name": "Kujira Junmai Yamadanishiki Kimoto Nama Genshu 80",
-     "category": "sake",
-     "sub": "junmai",
-     "shell": "sake-green",
-     "label": "img/labels/kujira-junmai-yamadanishiki-kimoto-nama-genshu-80.webp"
-    },
-    {
      "id": "koikuma-bear-no-24-and-bear-no-25-kimoto-junma",
      "name": "Koikuma Bear No. 24 and Bear No. 25 Kimoto Junmai Muroka Nama Genshu",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-brown",
      "label": "img/labels/koikuma-bear-no-24-and-bear-no-25-kimoto-junma.webp"
+    },
+    {
+     "id": "kissui-hidariuma-junmai-kasseinigori-uma-uma",
+     "name": "Kissui Hidariuma Junmai Kasseinigori Uma Uma",
+     "category": "sake",
+     "sub": "junmai",
+     "shell": "sake-clear",
+     "label": "img/labels/kissui-hidariuma-junmai-kasseinigori-uma-uma.webp"
     },
     {
      "id": "hitakami-aquarium-in-winter",

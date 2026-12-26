@@ -12,7 +12,7 @@
   "about": "Kiku-Masamune is a sake brewery in Mikage, in the Nada district of Kobe. Its history begins in 1659, when Kano Jirodayu Munenori, a timber merchant of the Kano family, moved into sake brewing. The Kiku-Masamune name was registered as a trademark in 1886.",
   "url": "https://www.kikumasamune.co.jp/"
  },
- "abv": 16,
+ "abv": 15,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -28,7 +28,7 @@
   },
   {
    "label": "ABV",
-   "value": 16,
+   "value": 15,
    "unit": "%"
   },
   {
@@ -36,7 +36,39 @@
    "value": "1.8L Bottle"
   }
  ],
- "story": "An everyday futsushu from Kiku-Masamune in Hyogo, rated around +2.5. It is made in the brewery's soft, mild house style and works either chilled or warmed.",
+ "story": "An everyday futsushu from Kiku-Masamune in Hyogo, rated +2.5. The brewery's own shop calls it smooth, easy to drink and lightly dry, with some weight and a fresh finish, and suits it to any temperature from chilled to warmed.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Smooth, balanced and lightly dry, with umami and some weight"
+   },
+   {
+    "label": "Finish",
+    "text": "Fresh going down"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, at room temperature or warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Japanese food"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room temperature or warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

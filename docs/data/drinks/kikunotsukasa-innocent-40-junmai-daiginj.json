@@ -37,7 +37,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai daiginjo from Kikunotsukasa in Iwate, made with Iwate sake rice milled to 40 percent and bottled undiluted at 14 percent. Drinkers describe apple, pear and strawberry aromas with floral lift, and a palate that balances gentle sweetness with fresh acidity.",
+ "story": "A junmai daiginjo from Kikunotsukasa in Iwate, made with Iwate sake rice milled to 40% and bottled undiluted and unpasteurised at 14% in the brewery's innocent series. The brewery describes an elegant, showy aroma and gentle sweetness, rich yet clean.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Elegant, showy aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweetness spreads gently; rich as an undiluted sake, yet clean"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,

@@ -12,7 +12,7 @@
   "about": "Suwa Mikotsuru Shuzojo makes Mikotsuru in Shimosuwa, on the shore of Lake Suwa in Nagano, near Suwa Taisha shrine. The brewery dates from the early Taisho era, and the name recalls a crane said to have appeared over the lake.",
   "url": "https://www.mikotsuru.com/"
  },
- "abv": null,
+ "abv": 16,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -22,11 +22,33 @@
    "value": "Junmai"
   },
   {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "720ml Bottle"
   }
  ],
- "story": "A dry-style junmai (karakuchi) from Suwa Mikotsuru Shuzojo in Nagano. It is described as mild and fruity, with a gentle sweetness from the rice and a good acidity.",
+ "story": "A dry junmai from Suwa Mikotsuru Shuzojo in Nagano, the brewery's everyday food sake, made with Miyama Nishiki for the koji and bottled at 16%. Shops describe it as crisp and dry with the taste of rice, good from cool to warmed.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Crisp and dry, with the taste of rice coming through"
+   },
+   {
+    "label": "Serve",
+    "text": "From cool to warmed, with food"
+   },
+   {
+    "label": "Goes with",
+    "text": "An everyday food sake"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

@@ -45,7 +45,32 @@
    "value": "Glass"
   }
  ],
- "story": "An active nigori junmai from Ariga Jozo in Fukushima, made with Yume no Kaori and Gohyakumangoku milled to 60 percent and bottled at 12 percent. It is described as very carbonated, with sweetness and bitterness that pass quickly, and a low alcohol that makes it easy to drink.",
+ "story": "An active nigori junmai from Ariga Jozo in Fukushima, made with Yume no Kaori and Gohyakumangoku. Freshly pressed yeast mash is blended with sake pressed in winter, and the live yeast gives fine bubbles. Sellers describe umami, sweetness and white-koji acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Fine bubbles, rich umami, sweetness and crisp white-koji acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp and clean"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, or over ice"
+   }
+  ],
+  "source": "From a seller. The sake is released in monthly lots; shop notes are for other or unnamed lots, and their strength runs from 12 to 13%.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

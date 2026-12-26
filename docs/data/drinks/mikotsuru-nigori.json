@@ -25,6 +25,12 @@
    "value": "Junmai Ginjo"
   },
   {
+   "label": "Polishing ratio",
+   "value": 50,
+   "unit": "%",
+   "viz": "polish"
+  },
+  {
    "label": "Rice",
    "value": "Sankei Nishiki"
   },
@@ -33,7 +39,16 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo nigori nama from Suwa Mikotsuru Shuzojo in Nagano, made with Sankei Nishiki, a rice developed in Nagano. The brewery's active nigori bottlings are described with a rich nigori flavour, a fresh gassy lift, restrained sweetness, umami and some bitterness.",
+ "story": "A junmai ginjo active nigori nama from Suwa Mikotsuru Shuzojo in Nagano, made with Sankei Nishiki milled to 50% and left to make its own fizz in the bottle. The brewery's note, carried by a shop, describes fine natural bubbles and a dry tingle. Open it slowly.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Fine natural bubbles that give a dry tingle"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

@@ -46,7 +46,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A daiginjo from Kokuryu in Fukui, made with Yamada Nishiki milled to 50 percent. At about +4 it is crisp and fairly dry, with a fruity, full aroma that suits chilling and a rounder, fuller character when warmed.",
+ "story": "A daiginjo from Kokuryu in Fukui, made with Yamada Nishiki milled to 50% and rated +4. Shops describe a fruity, full aroma, soft and clear umami, and a crisp, refreshing finish that is not overly dry.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity and full, turning softly sweet and fresh"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft, round umami that is clear and goes down smoothly"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp and refreshing"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

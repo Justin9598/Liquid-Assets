@@ -1,6 +1,6 @@
 {
  "id": "kujira-junmai-yamadanishiki-kimoto-nama-genshu-80",
- "name": "Kujira Junmai Yamadanishiki Kimoto Nama Genshu 80",
+ "name": "Kujira Junmai Aki-agari Ichibi Genshu",
  "category": "sake",
  "sub": "junmai",
  "producer": {
@@ -14,8 +14,6 @@
  },
  "abv": 14.8,
  "styles": [
-  "Kimoto",
-  "Nama",
   "Genshu"
  ],
  "favourite": false,
@@ -24,12 +22,6 @@
   {
    "label": "Grade",
    "value": "Junmai"
-  },
-  {
-   "label": "Polishing ratio",
-   "value": 80,
-   "unit": "%",
-   "viz": "polish"
   },
   {
    "label": "Rice",
@@ -45,7 +37,24 @@
    "value": "Glass"
   }
  ],
- "story": "A kimoto nama genshu junmai from Chiyo Shuzo in Nara, made with Yamadanishiki milled to only 80 percent and bottled at 14.8 percent. At that milling the rice shows through strongly, with the sharp edge typical of the brewery, and tasters also find it bright, clean and fruity, lighter and milder than the brewery's Shinomine line.",
+ "story": "A junmai from Chiyo Shuzo in Nara. The bottle is marked as an autumn release (aki-agari), pasteurised once and bottled undiluted. Drinkers of this release describe a restrained aroma, full-strength umami and some bitterness and acidity at the end.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Restrained, with rice"
+   },
+   {
+    "label": "Palate",
+    "text": "Full and strong as an undiluted sake, with umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Some bitterness and acidity"
+   }
+  ],
+  "source": "From drinkers and the label. These are drinkers' notes from several years of this once-pasteurised autumn release."
+ },
  "visits": [
   {
    "date": null,

@@ -56,7 +56,40 @@
    "value": "Glass"
   }
  ],
- "story": "A nama junmai ginjo from Morishima Shuzo in Ibaraki, made with Hitachinishiki rice milled to 55 percent and fermented with yeast no. 901, rated +7 with an acidity of 1.7 and bottled at 15 percent. A drinker describes a rising, slightly muscat-like aroma that lingers in the mouth.",
+ "story": "A dry nama junmai ginjo from Morishima Shuzo in Ibaraki, made with local Hitachinishiki milled to 55% and yeast no. 901, rated +7 with an acidity of 1.7. The brewery describes a fresh, light style with moderate acidity, clear umami and a dry finish that suits oily food.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh, lively and light, with moderate acidity and clear umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Smart and dry"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   },
+   {
+    "label": "Goes with",
+    "text": "Oily dishes; roast beef or agedashi tofu"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

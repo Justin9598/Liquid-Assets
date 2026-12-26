@@ -39,7 +39,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A Mimurosugi sake from Imanishi Shuzo in Nara, made with Yamada Nishiki milled to 60 percent and bottled undiluted at 13 percent, using water from beneath Mount Miwa. It is crisp with a noticeable acidity and a restrained aroma, and savoury umami builds through the mid-palate.",
+ "story": "A Mimurosugi sake from Imanishi Shuzo in Nara, made with Yamada Nishiki milled to 60% and bottled undiluted at 13%, brewed with water from Mount Miwa. Drinkers describe ramune soda, green apple and white peach, then sweet, juicy umami and a clean, sharp acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Ramune soda, green apple and white peach"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet, juicy umami with clean, sharp acidity; light for an undiluted sake"
+   }
+  ],
+  "source": "From drinkers."
+ },
  "visits": [
   {
    "date": null,

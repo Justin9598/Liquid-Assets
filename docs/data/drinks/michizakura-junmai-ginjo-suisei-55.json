@@ -41,7 +41,41 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Michizakura Shuzo, made with Suisei rice milled to 55 percent. Drinkers describe a sweet pear character at first, a juicy sweet and sour palate and a clean, dry aftertaste.",
+ "story": "A junmai ginjo from Michizakura Shuzo in Higashikawa, Hokkaido, made with local Suisei rice milled to 55%. Shops describe a clean aroma, soft rice umami and a light, crisp and gentle drink with a soft after-taste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Clean aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Light, crisp and gentle, with soft rice umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Soft after-taste"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, about 10 to 15°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Japanese food"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, 10 to 15°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

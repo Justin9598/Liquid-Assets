@@ -43,7 +43,34 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A cask-aged junmai from Niida Honke in Fukushima, milled to 85 percent and brewed with white koji and a multi-acid house yeast for a white-wine style. The sake is rested in barrels that previously held red wine.",
+ "story": "A cask-aged junmai from Niida Honke in Fukushima, brewed from naturally grown rice with white koji and a multi-acid yeast, then aged in oak that had held red wine. It is described as a fruit wine made from rice, with round fruit and a full, gentle acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Round fruit with a full, gentle acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled or at room temperature"
+   },
+   {
+    "label": "Goes with",
+    "text": "Carpaccio; pasta, or tomato and mozzarella"
+   }
+  ],
+  "source": "From a seller. The notes come from shop and database listings of Kaoruyama without a matching milling figure; the sake has been sold at 80, 85 and 90%.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

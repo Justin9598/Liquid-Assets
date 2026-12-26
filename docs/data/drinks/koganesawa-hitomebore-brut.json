@@ -13,9 +13,7 @@
   "url": "https://koganesawa.com/"
  },
  "abv": null,
- "styles": [
-  "Sparkling"
- ],
+ "styles": [],
  "favourite": false,
  "rating": null,
  "spec": [
@@ -32,7 +30,32 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A sparkling junmai ginjo from Kawakei Shoten in Miyagi, made with Hitomebore rice. Drinkers say the Brut label signals dryness while the aroma is mildly sweet, and that its sourness and bitterness make it taste drier than the nose suggests, with a strong kick.",
+ "story": "A summer junmai ginjo from Kawakei Shoten in Miyagi, made with Hitomebore rice and labelled Brut for its dry style. A shop describes a muscat-like aroma, crisp acidity and rice umami, and suggests drinking it well chilled on hot days.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Muscat and citrus, fresh"
+   },
+   {
+    "label": "Palate",
+    "text": "Dry style with crisp acidity and rice umami; light and clean"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled on hot days"
+   }
+  ],
+  "source": "From a seller and drinkers.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

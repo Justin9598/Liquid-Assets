@@ -42,7 +42,20 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai daiginjo from Miyoshino Jozo in Nara, milled to 50 percent and bottled at 16 percent. The brewery's Hanatomoe line is brewed by the yamahai method, and a sibling junmai daiginjo is described with bright citrus-like acidity, gentle bitterness and soft, fruity sweetness.",
+ "story": "A yamahai junmai daiginjo from Miyoshino Jozo in Nara, the JunDaiDai, brewed with no added yeast and bottled unfiltered, unpasteurised and undiluted, with rice milled to 50%. Shops describe a sweet, fruity aroma and a brisk, citrus-like bitter acidity, like orange peel.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Sweet and fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Brisk, citrus-like bitter acidity, like orange peel"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

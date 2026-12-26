@@ -32,6 +32,11 @@
    "value": "Yamadanishiki"
   },
   {
+   "label": "SMV",
+   "value": 17,
+   "viz": "smv"
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -41,7 +46,41 @@
    "value": "Glass"
   }
  ],
- "story": "A karakuchi junmai from Mukai Shuzo in Kyoto, made with Yamada Nishiki milled to 67 percent and bottled at 15 percent. The brewery in Ine, Tango, makes the Kyo no Haru brand, and another Kyo no Haru junmai is described with a strong rice flavour and a hint of cereal grain.",
+ "story": "A very dry junmai from Mukai Shuzo in Ine, Kyoto, sold as Horyo, a revival of an Edo-period dry style, rated +17 with rice milled to 67%. Shops describe a light body, a little rice flavour and umami, a faint note of age and a very sharp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "A faint note of age"
+   },
+   {
+    "label": "Palate",
+    "text": "Very dry and light, with a little rice flavour and umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Sharp and clean"
+   },
+   {
+    "label": "Serve",
+    "text": "At room temperature or warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Teriyaki fish or fatty dishes"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Room temperature or warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,
