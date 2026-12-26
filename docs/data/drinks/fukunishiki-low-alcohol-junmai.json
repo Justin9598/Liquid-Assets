@@ -37,7 +37,37 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A low-alcohol junmai from Fukunishiki in Hyogo, made with Kinuhikari rice grown in Kasai and milled to 70 percent, at 8 percent. It is slightly sweet, with floral and earthy aromas, and a fruity, lactic character.",
+ "story": "A low-alcohol junmai from Fukunishiki in Kasai, Hyogo, made with Kinuhikari rice milled to 70 percent and bottled undiluted at 8 percent. It is gently sweet with a fresh, fruit-like acidity, and a shop suggests it as an aperitif.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Gently sweet, with fresh, fruit-like acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, about 5 to 10°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "As an aperitif"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, 5 to 10°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

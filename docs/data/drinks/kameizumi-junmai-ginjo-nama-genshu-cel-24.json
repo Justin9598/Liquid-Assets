@@ -57,7 +57,32 @@
    "value": "Glass"
   }
  ],
- "story": "A nama genshu junmai ginjo from Kameizumi Shuzo in Kochi, made with Hattannishiki rice milled to 50 percent and fermented with the CEL-24 yeast, at 14 percent. Rated -11 with an acidity of 1.8, it is sweet but held in balance by acidity in the manner of a white wine. The aroma is ripe pineapple and melon, with banana, pear and a light citrus edge on the palate.",
+ "story": "A nama genshu junmai ginjo from Kameizumi Shuzo in Kochi, made with Hattannishiki milled to 50 percent and the local CEL-24 yeast, at 14 percent. The aroma runs to apple, pineapple and melon, and the sake is very sweet, held by a firm acidity much like a white wine.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Big fruit: apple, pineapple or melon"
+   },
+   {
+    "label": "Palate",
+    "text": "Very sweet, held by a firm, clean acidity, like a white wine"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller and drinkers. Figures vary by tank; the apple aroma, very-sweet and serving notes come from a release with a slightly different sake meter figure.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

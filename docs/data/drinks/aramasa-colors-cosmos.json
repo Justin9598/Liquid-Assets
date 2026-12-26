@@ -2,7 +2,7 @@
  "id": "aramasa-colors-cosmos",
  "name": "Aramasa Colors Cosmos",
  "category": "sake",
- "sub": "junmai-ginjo",
+ "sub": "junmai",
  "producer": {
   "key": "aramasa-shuzo",
   "name": "Aramasa Shuzo",
@@ -22,7 +22,7 @@
  "spec": [
   {
    "label": "Grade",
-   "value": "Junmai Ginjo"
+   "value": "Junmai"
   },
   {
    "label": "Polishing ratio",
@@ -48,7 +48,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A kimoto junmai ginjo from Aramasa in Akita, brewed in wooden vats with Kyokai No.6 yeast from Kairyo Shinko rice milled to 55%. Kairyo Shinko is an Akita-bred variety from 1959 and a relative of Miyama Nishiki. At 13% ABV, drinkers describe a delicate sweetness set against lively acidity.",
+ "story": "A kimoto sake from Aramasa in Akita, brewed in wooden vats with Kyokai No.6 yeast from Kairyo Shinko rice and bottled undiluted at 13%. It opens soft and sweet with plenty of citrus-like acidity, which turns the whole into a bright sweet-sour sake.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Soft sweet-sour aroma; lemon, lime and honey in the 2023 release"
+   },
+   {
+    "label": "Palate",
+    "text": "Silky sweetness and umami, overtaken by citrus-like acidity"
+   }
+  ],
+  "source": "From a seller and drinkers."
+ },
  "visits": [
   {
    "date": null,
@@ -68,6 +81,6 @@
   }
  ],
  "moreFromProducer": [],
- "prev": "aiyama-galaxy-kimoto-junmai-ginjo-origar",
- "next": "ariiso-akebono-flat"
+ "prev": "akishika-moto-plus-one-junmai-muroka-nam",
+ "next": "azumatsuru-minori-kimoto-junmai"
 }

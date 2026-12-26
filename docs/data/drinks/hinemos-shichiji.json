@@ -40,7 +40,41 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A sparkling nama junmai from RiceWine in Kanagawa, milled to 70 percent and bottled at 5 percent, the 7 o'clock bottle in the Hinemos line. A second fermentation in the bottle leaves it slightly cloudy. It is effervescent with a sweet-and-sour fruit character, sweetness and umami in balance and a light, dry finish, with aromas of rice flour, mochi and lactic creaminess.",
+ "story": "A sparkling junmai from the Hinemos line in Kanagawa, named for 7 o'clock and bottled at 5 percent. A second fermentation in the bottle leaves it cloudy and lively, with a sweet-and-sour fruit aroma, gentle sweetness and umami and a light, fairly dry finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Suggests sweet-and-sour fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Lively bubbles, with gentle sweetness and umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Light and on the dry side"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, about 5 to 10°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "As the opening toast of a meal"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, 5 to 10°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

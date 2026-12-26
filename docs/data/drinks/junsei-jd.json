@@ -47,7 +47,33 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A kimoto junmai daiginjo from Fukunishiki in Hyogo, made with Hyogo Yumenishiki grown in Kasai, milled to 50 percent, with Kyokai No.9 yeast and a lower strength, at 14 percent. It is made to go with meals rather than as a showpiece, so it aims for balance over perfume.",
+ "story": "A kimoto junmai daiginjo from Fukunishiki in Hyogo, made with Hyogo Yumenishiki grown in Kasai and milled to 50 percent, with Kyokai No.9 yeast, at a modest 14 percent. It is meant for the table, with a mellow kimoto acidity and crisp rice umami rather than show.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Mellow kimoto acidity with crisp rice umami; quiet and food-friendly"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, about 5 to 15°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Fish and seafood, or nanban-zuke in summer"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, 5 to 15°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

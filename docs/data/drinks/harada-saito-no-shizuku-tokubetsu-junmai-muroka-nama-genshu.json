@@ -45,7 +45,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "An unfiltered, unpasteurised and undiluted tokubetsu junmai from Hatsumomiji in Yamaguchi, made with Saito no Shizuku rice milled to 60 percent and bottled at 16 percent. Drinkers describe a beautiful aroma, a fluffy sweetness softer than Yamadanishiki, a rich, mellow rice flavour and a clean, slightly sharp finish, in a balanced, refreshing style.",
+ "story": "An unfiltered, unpasteurised and undiluted tokubetsu junmai from Hatsumomiji in Yamaguchi, made with Saito no Shizuku, a Yamaguchi sake rice, milled to 60 percent and bottled at 16 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Smooth, with gentle rice umami and sweetness"
+   },
+   {
+    "label": "Finish",
+    "text": "Pleasant aftertaste"
+   }
+  ],
+  "source": "From a seller. The notes are for the pasteurised Harada tokubetsu junmai from Saito no Shizuku, not this unpasteurised, undiluted release."
+ },
  "visits": [
   {
    "date": null,

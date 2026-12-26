@@ -53,7 +53,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A winter-season, lightly cloudy junmai ginjo from Hirako Shuzo in Miyagi, made with Yamadanishiki from Hyogo milled to 50 percent and bottled unpasteurised at 16 percent. Drinkers describe a light nigori that does not push koji or rice, a fresh texture with a slight fizz and the full flavour of the rice.",
+ "story": "A winter, lightly cloudy junmai ginjo from Hirako Shuzo in Miyagi, made with Hyogo Yamadanishiki milled to 50 percent and left unpasteurised. Shops describe a fruity aroma, a soft, gentle sweetness with rice umami, a moderate fizz and a smooth finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft and gently sweet, with rice umami and a moderate fizz"
+   },
+   {
+    "label": "Finish",
+    "text": "Goes down smoothly"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

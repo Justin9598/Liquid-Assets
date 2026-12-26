@@ -35,7 +35,36 @@
    "value": "500ml Bottle"
   }
  ],
- "story": "A cedar-barrel-aged junmai from RiceWine in Kanagawa, brewed with a blend of sake yeast and wine yeast and bottled at 15 percent. It is the 3 o'clock bottle in the Hinemos line, described as dry but lighter and less sake-like, made to go with Western food.",
+ "story": "A sake from the Hinemos line in Kanagawa, named for 3 o'clock and bottled at 15 percent. It is aged in cedar and brewed with a blend of sake and wine yeasts. Its aroma suggests smoke, grain and cedar, and the brand counts it among its dry bottles.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Smoke, grain and cedar"
+   },
+   {
+    "label": "Palate",
+    "text": "Dry"
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled, about 10 to 15°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Bacon, sausage or beef jerky"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Lightly chilled, 10 to 15°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

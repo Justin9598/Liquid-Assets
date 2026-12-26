@@ -43,7 +43,35 @@
    "value": "Glass"
   }
  ],
- "story": "A kimoto junmai from Izumibashi in Kanagawa, made with Omachi rice milled to 65 percent. Izumibashi's kimoto sakes from this series are described as gutsy, with a lactic acidity and a hint of spice, and Omachi is known as a deep, full-flavoured rice.",
+ "story": "A kimoto junmai from Izumibashi in Ebina, Kanagawa, made with Omachi rice milled to 65 percent and released in autumn after a summer in the brewery. The brewery describes a mellow, almost thick sweetness and a voluminous umami from the kimoto starter and the Omachi.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Mellow, almost thick sweetness with a voluminous umami"
+   },
+   {
+    "label": "Serve",
+    "text": "Anywhere from chilled to warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Simmered saury or other rich autumn dishes"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled through to warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

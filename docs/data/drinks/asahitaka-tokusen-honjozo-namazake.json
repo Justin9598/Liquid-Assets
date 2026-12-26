@@ -47,7 +47,29 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A honjozo from Takagi Shuzo, the Yamagata brewery behind Juyondai, brewed from Miyamanishiki and Sake Mirai milled to 55% and bottled at 15%. It is a seasonal cold-stored unpasteurised release. Drinkers describe a smooth, gently sweet palate and a mild, ginjo-like aroma.",
+ "story": "A honjozo from Takagi Shuzo of Murayama, Yamagata, the brewery known for Juyondai, and a label it sells mainly close to home. The front label marks this bottle unpasteurised and yeast No.7. The closely related nama-chozo release is described as light, juicy and fresh.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Light, juicy and fresh, like newly pressed sake"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, about 5 to 15°C"
+   }
+  ],
+  "source": "From a seller. The descriptions are for the brewery's nama-chozo (stored unpasteurised) release of the same Asahitaka tokusen honjozo.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, 5 to 15°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

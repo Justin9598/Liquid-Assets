@@ -41,7 +41,32 @@
    "value": "Glass"
   }
  ],
- "story": "An autumn-matured (akiagari) junmai from Ariga Jozo in Fukushima, made with Fukushima-grown Yume no Kaori rice milled to 70 percent and bottled at 15 percent. It is light in body with a subdued aroma and a slight sense of maturity, and its flavour profile is floral, dry and acidic with a touch of bitterness and sweetness.",
+ "story": "An autumn-matured junmai from Ariga Jozo in Fukushima, made with Fukushima Yume no Kaori rice milled to 70 percent, bottled at 15 percent and pasteurised once. A shop describes ripe banana, refreshing acidity and a broad flavour with a faint bitterness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Ripe banana"
+   },
+   {
+    "label": "Palate",
+    "text": "Broad and soft, with refreshing acidity and a little natural fizz"
+   },
+   {
+    "label": "Finish",
+    "text": "A faint bitterness"
+   },
+   {
+    "label": "Serve",
+    "text": "From cool to warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Agedashi tofu"
+   }
+  ],
+  "source": "From the label and a seller."
+ },
  "visits": [
   {
    "date": "2026-10-21",

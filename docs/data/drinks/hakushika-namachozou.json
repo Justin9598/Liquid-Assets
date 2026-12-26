@@ -31,7 +31,7 @@
   },
   {
    "label": "SMV",
-   "value": 1,
+   "value": 2,
    "viz": "smv"
   },
   {
@@ -44,7 +44,33 @@
    "value": "300ml Bottle"
   }
  ],
- "story": "A honjozo from Hakushika in Hyogo, milled to 70% and bottled at 13.5% in a 300ml size. Namachozo means it is stored cold without heating and given a single low-temperature pasteurisation at bottling, rather than the usual two heat treatments.",
+ "story": "A honjozo from Hakushika in Hyogo, milled to 70 percent and bottled at 13.5 percent. Namachozo means it is aged cold without heating and given one brief low-temperature pasteurisation at bottling. The brewery describes a fresh aroma and a light, mild taste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and refreshing"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and mild"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From the brewery and the label.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

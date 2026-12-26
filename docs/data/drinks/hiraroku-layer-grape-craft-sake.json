@@ -24,7 +24,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A craft sake from Hiraroku Jozo in Iwate, part of the brewery's Layer series, in which fruit is fermented together with the rice. The grape version uses grape juice and is described with a strong grape aroma and a taste that still shows the rice.",
+ "story": "A craft sake from Hiraroku Jozo in Shiwa, Iwate, made by fermenting local Campbell and other grape juice together with the rice. Shops describe a pink-purple pour with red grape and acerola aromas, sweet-and-sour fruit, light umami and a bitter edge.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Red grape and acerola"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-and-sour grape with light umami and a faint bead of bubbles"
+   },
+   {
+    "label": "Finish",
+    "text": "A bitter edge that tightens it, with a clean cut"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

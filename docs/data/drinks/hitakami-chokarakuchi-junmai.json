@@ -46,7 +46,24 @@
    "value": "360ml Carafe"
   }
  ],
- "story": "A very dry junmai from Hirako Shuzo in Ishinomaki, Miyagi, made with Hitomebore rice milled to 60 percent and rated +11. It is crisp and structured, with bright acidity, layered umami and a clean, sharp finish, and aromas of yellow apple and pineapple over wet leaves and a little mushroom.",
+ "story": "A very dry junmai from Hirako Shuzo in Ishinomaki, Miyagi, made with Hitomebore rice milled to 60 percent and rated +11. Shops describe a sake that is extremely dry yet keeps solid body and umami, made to be good warmed as well, and one that suits fish above all.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Very dry, yet with solid body and umami"
+   },
+   {
+    "label": "Serve",
+    "text": "Also good warmed"
+   },
+   {
+    "label": "Goes with",
+    "text": "Fish, from mackerel and sardines to red-fleshed fish"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

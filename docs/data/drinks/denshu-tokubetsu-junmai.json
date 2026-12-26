@@ -12,7 +12,7 @@
   "about": "Nishida Shuzoten is a sake brewery in Aburakawa, in Aomori City, and the only brewery in the city. It was founded in 1878 at the old port of Ohama, once the busiest harbour on the Sotogahama coast of the Tsugaru peninsula. Its two brands are Denshu and Kikuizumi.",
   "url": "http://www.densyu.co.jp/"
  },
- "abv": null,
+ "abv": 15.5,
  "styles": [],
  "favourite": false,
  "rating": null,
@@ -41,11 +41,33 @@
    "value": 1.5
   },
   {
+   "label": "ABV",
+   "value": 15.5,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "Taster"
   }
  ],
- "story": "A tokubetsu junmai from Nishida Shuzoten in Aomori, made with Hanafubuki rice milled to 55 percent. Rated around the middle of the dry to sweet range, it shows tree fruit and dark fruit with a mellow umami and is often poured with sashimi.",
+ "story": "A tokubetsu junmai from Nishida Shuzoten in Aomori, made with Hanafubuki rice milled to 55 percent. Shops describe a soft muscat-like aroma, full, clean rice umami and a crisp cut that keeps it from tiring.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Soft muscat-like aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Full, clean rice umami with body"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp, so it does not tire"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

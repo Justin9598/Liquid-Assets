@@ -54,7 +54,37 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai daiginjo from Fuji Shuzo in Yamagata, brewed with Wakamizu rice milled to 50 percent and fermented with a wine yeast, at 16.9 percent. It is bright and acidic in the manner of a white wine, with white grape notes. Drinkers find a strong aftertaste where sourness and bitterness build a deep flavour.",
+ "story": "A junmai daiginjo from Fuji Shuzo in Yamagata, milled to 50 percent and fermented with a white-wine yeast, at 16.9 percent. Shops describe white-wine-like acidity, a white grape sweetness and a dry, crisp finish, with a faint astringency unusual for sake.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "White-wine-like acidity and white grape sweetness, dry overall, with a faint astringency"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and crisp"
+   },
+   {
+    "label": "Serve",
+    "text": "Cold or lightly chilled, in a wine glass"
+   },
+   {
+    "label": "Goes with",
+    "text": "Japanese or Western dishes, including ones with olive oil"
+   }
+  ],
+  "source": "From a seller. The descriptions are of recent releases, one of which uses a different rice from the ledger's Wakamizu.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Cold or lightly chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

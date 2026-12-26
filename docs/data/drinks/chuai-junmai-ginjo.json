@@ -12,7 +12,7 @@
   "about": "Tomikawa Shuzoten is a small sake brewery in Otsuki, Yaita, in Tochigi. It brews Chuai and Fumigawa. Two listings date it to 1913, though the brewery's own site gives no year.",
   "url": "http://www.kubun.jp/"
  },
- "abv": null,
+ "abv": 16,
  "styles": [
   "Muroka",
   "Nama",
@@ -26,11 +26,33 @@
    "value": "Junmai Ginjo"
   },
   {
+   "label": "ABV",
+   "value": 16,
+   "unit": "%"
+  },
+  {
    "label": "Size",
    "value": "360ml Carafe"
   }
  ],
- "story": "A muroka nama genshu junmai ginjo from Tomikawa Shuzoten in Tochigi, sold under the Chuai brand. Unfiltered, unpasteurised and undiluted, it belongs to a brewery whose range centres on fresh, raw sake. Related Chuai junmai ginjo are made from Miyamanishiki rice milled to 55%.",
+ "story": "A junmai ginjo from Tomikawa Shuzoten in Tochigi, drawn straight from the press and bottled unfiltered, unpasteurised and undiluted. A specialist shop describes white peach and pear, a thick sweetness, plump umami and a clean cut.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "White peach and pear"
+   },
+   {
+    "label": "Palate",
+    "text": "Thick, rounded sweetness with plump umami"
+   },
+   {
+    "label": "Finish",
+    "text": "Cuts off well"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

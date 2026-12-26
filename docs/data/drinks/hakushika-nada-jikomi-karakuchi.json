@@ -40,7 +40,30 @@
    "value": "1.8L Bottle"
   }
  ],
- "story": "A futsushu from Hakushika in Nishinomiya, brewed with local Miyamizu water and rated +4 by the brewery. It is crisp and clean, with a gentle ginjo-style fragrance, and is served at room temperature or gently warmed, which opens the aroma.",
+ "story": "A futsushu from Tatsuuma Honke, the maker of Hakushika in Nishinomiya, Hyogo, brewed with the Miyamizu spring water of Nada. The brewery presents it as a dry sake born and raised in Nada, rates it +4 and bottles it at 14 to 15 percent.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Dry; a straightforward Nada-style karakuchi"
+   },
+   {
+    "label": "Serve",
+    "text": "At room temperature, or warmed to 40 to 55°C"
+   }
+  ],
+  "source": "From the brewery.",
+  "temp": {
+   "best": [
+    "room",
+    "warm",
+    "hot"
+   ],
+   "ok": [],
+   "text": "Room temp or warmed, 40 to 55°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

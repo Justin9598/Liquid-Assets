@@ -33,7 +33,41 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A bottle-fermented sparkling sake from Matsui Shuzo in Kyoto, at 7 percent. It is light and gently sweet, with floral pear and green apple aromas, a fine bead of bubbles and a clean, youthful finish.",
+ "story": "A sparkling sake from Matsui Shuzo in Kyoto, at 7 percent, made with the opening toast in mind. A database and drinkers describe muscat-like aromas, layered rice sweetness and umami, and a slight lingering acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Muscat-like, sweet and sour"
+   },
+   {
+    "label": "Palate",
+    "text": "Fine bubbles with layered rice sweetness and umami; light"
+   },
+   {
+    "label": "Finish",
+    "text": "A slight acidity stays on the tongue"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, about 5 to 15°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "As the toast that opens a meal"
+   }
+  ],
+  "source": "From a seller and drinkers.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled, 5 to 15°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

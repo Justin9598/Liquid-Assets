@@ -28,10 +28,6 @@
    "viz": "polish"
   },
   {
-   "label": "Rice",
-   "value": "Yamada Nishiki"
-  },
-  {
    "label": "Yeast",
    "value": "Iwate yeast"
   },
@@ -45,7 +41,40 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai daiginjo from Akabu Shuzo in Iwate, milled to 40 percent, brewed with Iwate yeast and bottled at 16 percent. Notes include melon and white flowers, with a clear, fruity flavour that is very slightly off-dry. It is mild on the palate with umami behind the fruit.",
+ "story": "A junmai daiginjo from Akabu Shuzo in Morioka, Iwate, milled to 40 percent. It smells of fresh flowers with ripe melon and pineapple, then spreads a rounded sweetness and umami with gentle acidity, and the finish vanishes cleanly.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh flowers, with ripe melon and pineapple"
+   },
+   {
+    "label": "Palate",
+    "text": "Rounded sweetness and umami, freshened by gentle acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Vanishes cleanly"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, 0 to 5°C, in a wine glass"
+   },
+   {
+    "label": "Goes with",
+    "text": "Sashimi of white fish or shellfish"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled, 0 to 5°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

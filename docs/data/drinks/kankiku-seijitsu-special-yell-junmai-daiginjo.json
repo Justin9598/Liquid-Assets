@@ -45,7 +45,24 @@
    "value": "Glass"
   }
  ],
- "story": "A muroka nama genshu junmai daiginjo from Kankiku Meijo in Chiba, made with Yamadanishiki and Akaiwa Omachi milled to 50 percent and bottled at 15 percent. Drinkers find a restrained aroma for a daiginjo, with pineapple and tangerine-like citrus, then muscat, apple and grape on the palate with crisp acidity. It is less sweet than expected, with a pleasantly bitter aftertaste typical of the brewery.",
+ "story": "A muroka nama genshu junmai daiginjo from Kankiku Meijo in Chiba, released in spring to send people off, with Yamadanishiki and Akaiwa Omachi milled to 50 percent, at 15 percent. Drinkers find bright fruit, juicy sweetness and acidity, a light prickle and a faint bitterness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright, ripe fruit: muscat, white peach or pineapple"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy sweetness and acidity with a light prickle of gas"
+   },
+   {
+    "label": "Finish",
+    "text": "A faint bitterness"
+   }
+  ],
+  "source": "From a seller and drinkers."
+ },
  "visits": [
   {
    "date": null,
