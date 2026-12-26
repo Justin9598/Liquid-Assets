@@ -241,4 +241,5 @@ All five were accepted as recommended by the owner on 2026-12-24.
 - **2026-12-25, weak sources batch 3 approved** (owner: "Approve all"; the two Obuse drinks "Keep separate"): 25 drinks, 20 with cards. To be built and pushed after batch 2 (owner: "push batch 3 when its done too").
 - **2026-12-25, weak sources batch 1, the phone last-row fix and the serving temperature bar (Plan 25) pushed** (owner: "push when its done and start batch 3"), version 50189fbf86.
 - **2026-12-25, weak sources batches 2 and 3 pushed together** (owner: "push batch 2 when its done too", "push batch 3 when its done too"), version 9d43b136f6.
-- **2026-12-25, weak sources batch 4 approved** (owner: "Approve all"): the last 28 drinks, 25 with cards. The push is not approved yet.
+- **2026-12-25, weak sources batch 4 approved** (owner: "Approve all"): the last 28 drinks, 25 with cards. Pushed 2026-12-26 (owner: "Yes, push it") with the new makers Yonezawa Shuzo and Kikubijin Shuzo (owner: "Approve both"), version 824bcb782b.
+- **2026-12-26, batch 5 started** (owner: "start the next batch when its done"): the first 28 sakes without a card whose write-up or scores cite hellosake or Sakenowa.
