@@ -37,7 +37,28 @@
    "value": "Glass"
   }
  ],
- "story": "A tokubetsu junmai from Fukuchiyo in Saga, made with rice milled to 55 percent. Listings give it a sake meter of about +2, with melon aromas and a savoury umami character at moderate strength.",
+ "story": "A tokubetsu junmai from Fukuchiyo Shuzo in Saga, made with rice milled to 55% and bottled at 15%. A shop describes a koji aroma like bread yeast, a faint prickle of gas, mellow sweetness and bitterness and a rich, lingering finish, and suggests trying it warmed.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Soft koji aroma, like bread yeast"
+   },
+   {
+    "label": "Palate",
+    "text": "Mellow sweetness and bitterness, with a faint prickle of gas"
+   },
+   {
+    "label": "Finish",
+    "text": "Rich and lingering"
+   },
+   {
+    "label": "Serve",
+    "text": "Also worth trying warmed"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-11-27",

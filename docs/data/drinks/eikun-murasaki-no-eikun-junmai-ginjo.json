@@ -54,7 +54,24 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai ginjo from Eikun Shuzo in Shizuoka, brewed from Yamadanishiki milled to 55%. A distributor describes a refined ginjo aroma with a hint of sweetness, notes of apple and pear, a juicy grape-like palate and a clean, crisp finish. The ledger lists SMV +1 and acidity 1.8.",
+ "story": "A junmai ginjo from Eikun Shuzo in Shizuoka, made with Yamada Nishiki milled to 55% and Shizuoka 5MT14 yeast, pasteurised once. The brewery calls it sweet-savoury and juicy, with plenty of grape-like fruit, a lively but not heavy ginjo aroma and a clean finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy, fruity ginjo aroma that is not heavy"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet and savoury, juicy, with a grape-like fruitiness"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and crisp"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": "2026-11-07",

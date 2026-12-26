@@ -45,7 +45,28 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Takenoi Shuzo in Yamanashi, made with Omachi rice milled to 50 percent and Tsurubara rose yeast, at 15 percent. A drinker finds a light rice aroma with a floral note from the rose yeast, a clear, dry palate with a hint of acidity and a distinctive yeast character.",
+ "story": "A junmai ginjo from Takenoi Shuzo in Yamanashi, made with Omachi rice milled to 50% and Tsurubara rose-flower yeast, at 15%. Shops describe a rich, elegant aroma from the yeast, fresh acidity, a faint sweetness and a light palate with a full aftertaste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Rich, elegant aroma from the rose-flower yeast"
+   },
+   {
+    "label": "Palate",
+    "text": "Light on the tongue, faintly sweet, with fresh acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "A full aftertaste"
+   },
+   {
+    "label": "Serve",
+    "text": "Unheated (hiya), so cool or at room temperature"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

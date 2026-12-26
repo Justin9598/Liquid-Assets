@@ -44,7 +44,32 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai from Hara Shuzo in Niigata, milled to 65 percent from Niigata-grown rice and made with white koji. It is bottled unfiltered and undiluted at 13 percent. The Qn line is described as having a clean sweetness and a grapefruit-like acidity, in a light, smooth style.",
+ "story": "A junmai from Hara Shuzo in Niigata, made from Niigata rice milled to 65% with a white-koji starter and bottled unfiltered and undiluted at 13%. The label calls it a sweet-sour, fruity, light sake; shops mention green apple and a faint trace of gas.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh green apple and white grape"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-sour, juicy and light, with a faint trace of gas"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-05",

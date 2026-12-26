@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:34:34Z",
+ "generated": "2026-12-26T10:24:34Z",
  "categories": [
   {
    "key": "sake",
@@ -1418,7 +1418,7 @@
       },
       {
        "id": "ookura-hinohikari-yamahai-junmai-jikagumi",
-       "name": "Ookura Hinohikari Yamahai Junmai Jukadumi Seiryuu-Nama-Genshu",
+       "name": "Ookura Hinohikari Yamahai Junmai Jikagumi Muroka Nama Genshu",
        "shell": "sake-brown",
        "label": "img/labels/ookura-hinohikari-yamahai-junmai-jikagumi.webp"
       },
@@ -5205,7 +5205,7 @@
     },
     {
      "id": "ookura-hinohikari-yamahai-junmai-jikagumi",
-     "name": "Ookura Hinohikari Yamahai Junmai Jukadumi Seiryuu-Nama-Genshu",
+     "name": "Ookura Hinohikari Yamahai Junmai Jikagumi Muroka Nama Genshu",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-brown",

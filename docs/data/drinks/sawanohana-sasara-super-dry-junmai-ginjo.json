@@ -41,7 +41,36 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Banno Shuzo in Tochigi, made with Hitogokochi rice milled to 60 percent. Though labelled super dry, drinkers find it soft and fluffy, with a faint rice aroma, moderate sweetness and a gentle, dry finish.",
+ "story": "A junmai ginjo from Banno Shuzo in Nagano, made with Nagano Hitogokochi rice milled to 60% and bottled undiluted at 16%. Shops describe an apple, pear and melon aroma, a gentle entry, and a dry, crisp finish, true to its super-dry name.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Refined ginjo aroma of apple, pear and melon"
+   },
+   {
+    "label": "Palate",
+    "text": "Gentle on entry, quite dry, with a faint prickle and fresh acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Short, crisp and dry"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, around 10°C"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Around 10°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

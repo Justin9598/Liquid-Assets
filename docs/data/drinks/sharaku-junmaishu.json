@@ -50,7 +50,24 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai from Miyaizumi Meijo in Fukushima, made with Yumenoka rice milled to 60 percent, rated +1 with an acidity of 1.3 and bottled at 16 percent. It is light and dry with a gentle sweetness and subtle floral and fruit notes, including banana and pear, and a crisp, clean finish with a slight richness from the rice.",
+ "story": "A junmai from Miyaizumi Meijo in Fukushima, made with Yumenoka rice milled to 60% and pasteurised once. The brewery describes a calm, faintly sweet aroma, a fresh, fruit-like flavour with rice umami and body, and a clean, crisp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm, with a touch of sweetness"
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh fruit-like flavour, rice umami and body"
+   },
+   {
+    "label": "Finish",
+    "text": "Faint acidity tightens it to a clean, crisp end"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,

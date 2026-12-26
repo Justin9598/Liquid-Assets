@@ -41,7 +41,36 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Matsumidori Shuzo in Aomori, made with Hanaomoi rice milled to 55 percent and bottled at 16 percent. Judges noted stone fruit, flowers, golden delicious apple, peach, apricot and melon, with rich fruit and umami, a soft texture and a long finish. Some drinkers find it moderately dry with a slight bitterness late in the palate.",
+ "story": "A junmai ginjo from Matsumidori Shuzo in Aomori, made with Aomori's Hanaomoi rice milled to 55% and bottled at 16%. The label describes gentle umami and fresh acidity that give it a clean finish, in a delicate balance.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Gentle umami with fresh, quite firm acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Cleanly cut, with good length"
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled, in a wine glass"
+   },
+   {
+    "label": "Goes with",
+    "text": "Shellfish, scallop or squid sashimi; cheese or creamy pasta"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cool"
+   ],
+   "ok": [],
+   "text": "Lightly chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-29",

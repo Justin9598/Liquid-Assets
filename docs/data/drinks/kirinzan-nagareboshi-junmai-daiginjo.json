@@ -41,7 +41,29 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai daiginjo from Kirinzan Shuzo in Niigata, made with Gohyakumangoku rice from Okuaga milled to 45 percent and bottled at 15 percent. It is described as elegant and restrained, with melon, white flowers, a little chocolate and light salted caramel. The texture turns silkier as it warms, and it is not a sweet sake.",
+ "story": "A junmai daiginjo from Kirinzan Shuzo in Niigata, made with Gohyakumangoku from the Okuaga area milled to 45% and bottled at 15%. The brewery describes a vivid first impression and a clear, wide-open feel, and suggests drinking it lightly chilled.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Vivid on the tongue, with a wide, clear feel"
+   },
+   {
+    "label": "Serve",
+    "text": "Lightly chilled, 10 to 20°C"
+   }
+  ],
+  "source": "From the label and the brewery.",
+  "temp": {
+   "best": [
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Lightly chilled, 10 to 20°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-22",

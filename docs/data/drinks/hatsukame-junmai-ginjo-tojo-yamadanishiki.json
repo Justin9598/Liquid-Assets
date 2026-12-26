@@ -41,7 +41,39 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Hatsukame Shuzo in Shizuoka, made with Yamadanishiki from Tojo in Hyogo milled to 55 percent and bottled at 15 percent. Judges noted kiwi, strawberry, pineapple and banana aromas with rice mochi and pear skin, and a smooth texture. Drinkers add a mellow palate with sweet, sour and bitter notes and a refreshing finish.",
+ "story": "A junmai ginjo from Hatsukame Shuzo in Shizuoka, made with Yamada Nishiki from Tojo in Hyogo, milled to 55% and bottled at 15%. Shops describe a ripe tropical-fruit aroma and a very smooth palate with acidity and umami in balance, suited to dashi dishes and white fish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Refined aroma of ripe tropical fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Very smooth; dry, with gentle rice sweetness, acidity and umami in balance"
+   },
+   {
+    "label": "Serve",
+    "text": "Anywhere from 10°C to a hot 50°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Dashi soup dishes and light seasonal white fish"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cool",
+    "room",
+    "warm",
+    "hot"
+   ],
+   "ok": [],
+   "text": "10°C to 50°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-22",

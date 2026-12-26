@@ -57,7 +57,42 @@
    "value": "Taster"
   }
  ],
- "story": "A summer genshu junmai ginjo from Hinomaru Jozo in Akita, made with Akita Sake Komachi and Yamadanishiki milled to 50 percent, bottled at 16 percent and aged cold at snow-cellar temperature. Rated +0.5 with an acidity of 1.5, it is smooth and slightly fruity with a tropical feel and a crisp acidity, and its rice flavour is not heavy.",
+ "story": "A summer junmai ginjo genshu from Hinomaru Jozo in Akita, pasteurised once, made with Akita Sake Komachi and Yamada Nishiki milled to 50% and bottled at 16%. It is aged at snow-cellar temperature. The brewery describes a tropical-fruit note, light acidity and a gentle rice sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Faint tropical-fruit aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Refreshing, medium-dry, with light acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Gentle rice sweetness"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled or at room temperature"
+   },
+   {
+    "label": "Goes with",
+    "text": "Salads and marinated dishes"
+   }
+  ],
+  "source": "From the label and the brewery.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "Chilled or room temperature",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-29",

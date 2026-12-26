@@ -13,7 +13,9 @@
   "url": "http://obusewinery.com/"
  },
  "abv": 15,
- "styles": [],
+ "styles": [
+  "Nama"
+ ],
  "favourite": false,
  "rating": null,
  "spec": [
@@ -41,7 +43,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo made by Obuse Winery in Nagano, with Miyama Nishiki rice milled to 59 percent. Produced in small quantities, it shows fresh melon and banana sweetness and apple and muscat top notes, with a lactic, cream and yogurt character that makes it read like a white wine at first.",
+ "story": "A junmai ginjo from Obuse Winery in Nagano, from its Sogga Pere et Fils line, made with Miyama Nishiki milled to 59% by the old kimoto method with No. 6 yeast. The label marks it unpasteurised. Drinkers of earlier releases describe sweet umami, fresh acidity and a clean finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and fruity"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet umami with fresh acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and light"
+   }
+  ],
+  "source": "From drinkers. Described by drinkers of earlier years' releases, not the 2025 one."
+ },
  "visits": [
   {
    "date": null,

@@ -30,7 +30,16 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Seto Shuzoten in Kanagawa, made with Omachi rice. Drinkers describe a clear, refreshing aroma on the Omachi bottling and a fruity ginjo aroma followed by a tingling, sharp spiciness on the Kakupi.",
+ "story": "A junmai ginjo from Seto Shuzoten in Kanagawa, made with Omachi rice. A shop describes it as a blend of two of the brewery's sakes, joining the showy roundness of one, Kakukaku Shikajika, with the light, firm character of the other, Piihyara.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Showy and rounded, yet light with a firm core"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

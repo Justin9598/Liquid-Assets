@@ -50,7 +50,36 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made entirely from Kitashizuku rice milled to 55 percent, rated +2 and bottled at 17.7 percent. The aroma suggests grape, melon and white peach with a hint of fresh grass, and the palate is creamy and full-bodied with steady umami, faint lactic notes and a clean, medium-length finish with a bitter-sour edge.",
+ "story": "A muroka nama genshu junmai ginjo from Iinuma Meijo in Tochigi, made from Hokkaido-grown Kitashizuku rice milled to 55%. Shops describe a showy apple and grapefruit aroma, juicy grape-like sweetness, a prickly acidity and a refreshing aftertaste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy fruit: apple and grapefruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Juicy grape-like sweetness with a prickly acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "A refreshing aftertaste that slowly spreads"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

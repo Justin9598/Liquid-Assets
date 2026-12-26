@@ -45,7 +45,24 @@
    "value": "Taster"
   }
  ],
- "story": "A muroka, shizukudori nama-zume junmai daiginjo from Shindo Shuzoten in Yamagata, made with Dewasansan rice milled to 40 percent and bottled at 16 percent. Brewed with the National New Sake Appraisal in mind, it is described with rose, blueberry and ripe melon, bright and lively, with the fullness typical of a Yamagata junmai daiginjo.",
+ "story": "A junmai daiginjo from Shindo Shuzoten in Yamagata, made from Dewasansan milled to 40%. It is drawn as free drops, as for appraisal entries, and bottled at 16%. A shop describes a showy aroma and a clean but full flavour, smooth enough to suggest a white wine.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy, refined aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Clean but full in flavour, smooth, a little like a white wine"
+   },
+   {
+    "label": "Serve",
+    "text": "In a wine glass, which opens up the aroma"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-11-07",

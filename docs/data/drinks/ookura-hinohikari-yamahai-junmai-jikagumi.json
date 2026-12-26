@@ -1,6 +1,6 @@
 {
  "id": "ookura-hinohikari-yamahai-junmai-jikagumi",
- "name": "Ookura Hinohikari Yamahai Junmai Jukadumi Seiryuu-Nama-Genshu",
+ "name": "Ookura Hinohikari Yamahai Junmai Jikagumi Muroka Nama Genshu",
  "category": "sake",
  "sub": "junmai",
  "producer": {
@@ -46,7 +46,24 @@
    "value": "Glass"
   }
  ],
- "story": "A yamahai junmai from Okura Honke in Nara, made with Hinohikari rice milled to 70 percent and bottled unfiltered, unpasteurised and undiluted at 17 percent. Okura's Hinohikari junmai is described as a balance of sweetness and umami with notes of chocolate, fruit and acidity, and as improving the longer it breathes.",
+ "story": "A yamahai junmai from Okura Honke in Nara, made with the brewery's home-grown Hinohikari milled to 70% and bottled straight from the press, unfiltered, unpasteurised and undiluted at 17%. Shops describe rich sweetness and umami, a clean acidity and a light astringency.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and light"
+   },
+   {
+    "label": "Palate",
+    "text": "Rich sweetness and umami, clean acidity, a faint trace of gas"
+   },
+   {
+    "label": "Finish",
+    "text": "A light astringency helps it cut cleanly"
+   }
+  ],
+  "source": "From a seller and the brewery. The release year of this bottle isn't known. Described from shop listings of several years' releases."
+ },
  "visits": [
   {
    "date": null,

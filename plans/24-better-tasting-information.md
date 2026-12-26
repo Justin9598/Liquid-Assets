@@ -243,3 +243,7 @@ All five were accepted as recommended by the owner on 2026-12-24.
 - **2026-12-25, weak sources batches 2 and 3 pushed together** (owner: "push batch 2 when its done too", "push batch 3 when its done too"), version 9d43b136f6.
 - **2026-12-25, weak sources batch 4 approved** (owner: "Approve all"): the last 28 drinks, 25 with cards. Pushed 2026-12-26 (owner: "Yes, push it") with the new makers Yonezawa Shuzo and Kikubijin Shuzo (owner: "Approve both"), version 824bcb782b.
 - **2026-12-26, batch 5 started** (owner: "start the next batch when its done"): the first 28 sakes without a card whose write-up or scores cite hellosake or Sakenowa.
+- **2026-12-26, batch 5 approved** (owner: "Approve all (Recommended)") and pushed with the town-label fix (owner: "push batch 5 when its done and start the next batch"), version dd3bbe0512.
+- **2026-12-26, batch 6 approved and pushed** (owner: "Approve and push (Recommended)"): 28 drinks, version c5cbcae1d3.
+- **2026-12-26, Kagura Leap Super Frozen Ruri added and pushed** (owner: "Approve and push (Recommended)"), version adf95b3354.
+- **2026-12-26, batch 7 approved** (owner: "Approve and push (Recommended)"): 26 drinks, 24 with cards. Corrections chosen by the owner: Nama on Obuse Numero Six, the Ookura rename, and Yumenoka rice on Shizenango BIO. Sugata Kitashizuku keeps its SMV.

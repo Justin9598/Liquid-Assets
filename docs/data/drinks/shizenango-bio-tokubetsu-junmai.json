@@ -29,7 +29,7 @@
   },
   {
    "label": "Rice",
-   "value": "Gohyakumangoku"
+   "value": "Yumenoka"
   },
   {
    "label": "ABV",
@@ -41,7 +41,35 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A tokubetsu junmai from Ohki Daikichi Honten in Fukushima, made with Gohyakumangoku rice milled to 60 percent and bottled at 16 percent. It is described as a modern pure-rice sake in the lactic-acid-cultured namahashimoto style, fresh and light yet full-bodied, with melon, banana, acidity and umami.",
+ "story": "A tokubetsu junmai from Ohki Daikichi Honten in Fukushima, made from rice milled to 60% with a kimoto-style starter raised by the brewery's own method. The brewery describes crisp sweetness and umami balanced by lactic acidity, served chilled, at room temperature or warmed.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Fresh and light, with depth from lactic bacteria"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp sweetness and umami, balanced by acidity"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, at room temperature or warmed"
+   }
+  ],
+  "source": "From the brewery and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room or warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

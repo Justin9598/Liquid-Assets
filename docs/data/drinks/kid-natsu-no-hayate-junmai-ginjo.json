@@ -35,7 +35,40 @@
    "value": "Taster"
   }
  ],
- "story": "A summer-release junmai ginjo from Heiwa Shuzo in Wakayama, made with Gohyakumangoku rice and bottled at 15 percent. The koji rice is milled to 50 percent and the rest to 55 percent. It is described as juicy and fruity with an apple note, in a light, elegant style.",
+ "story": "A summer-release junmai ginjo from Heiwa Shuzo in Wakayama, made with Gohyakumangoku and bottled at 15%. The koji rice is milled to 50% and the rest to 55%. The label and shops describe a soft texture, a fresh summery aroma and a refreshing acidity with a sharp finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, summery aroma, likened to muscat"
+   },
+   {
+    "label": "Palate",
+    "text": "Soft on the tongue, with light umami and sharp, refreshing acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Sharp, refreshing cut"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled, around 5 to 10°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Somen noodles, grilled aubergine, ayu or cutlassfish"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Around 5 to 10°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-07",

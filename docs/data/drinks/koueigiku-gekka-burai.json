@@ -41,7 +41,38 @@
    "value": "Glass"
   }
  ],
- "story": "A futsushu from Koueigiku Shuzo in Saga, milled to 93 percent with Shinriki rice and bottled at 17 percent. Check-ins describe a rugged texture, a heavy body and a strong, refreshing acidity, a contrast to the brewery's usual lighter, acidic style.",
+ "story": "A pure-rice sake from Koueigiku Shuzo in Saga, classed as ordinary sake, made with Shinriki rice milled only to 93% and bottled at 17%, using naturally occurring lactic bacteria. Shops describe a full, powerful body with firm, sharp acidity and a banana-like sweetness.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Melon or gourd, with a sweet banana-cake note"
+   },
+   {
+    "label": "Palate",
+    "text": "Full-bodied and powerful, with firm acidity and slight astringency"
+   },
+   {
+    "label": "Finish",
+    "text": "Sharp acid with a faint bitterness"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, or warmed, which opens the flavour"
+   }
+  ],
+  "source": "From a seller. The finish and serving notes come from a release milled to 80%; this bottle is milled to 93%.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled or warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-05",

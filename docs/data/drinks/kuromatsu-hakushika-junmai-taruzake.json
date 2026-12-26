@@ -48,7 +48,38 @@
    "value": "300ml Bottle"
   }
  ],
- "story": "A junmai sake rested in wooden casks, which gives it a distinct cedar aroma. Brewed by Tatsuuma Honke in Nishinomiya, Hyogo, from rice milled to 70 percent, at about 13.5 percent alcohol, with a slightly dry profile and an acidity of 1.3.",
+ "story": "A junmai rested in Yoshino cedar casks, which gives it a gentle, fresh cedar aroma. Brewed by Tatsuuma Honke in Nishinomiya, Hyogo, from rice milled to 70%, at 13 to under 14%. The brewery calls it dry, with the solid umami of a pure-rice sake, and suggests it with rich food.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Gentle, fresh cedar from the cask"
+   },
+   {
+    "label": "Palate",
+    "text": "Dry, with the solid umami of a pure-rice sake"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled to 10-15°C, at room temperature, or lukewarm at 40-45°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "Richly flavoured dishes"
+   }
+  ],
+  "source": "From the brewery.",
+  "temp": {
+   "best": [
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "10-15°C, room, or 40-45°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-12-10",

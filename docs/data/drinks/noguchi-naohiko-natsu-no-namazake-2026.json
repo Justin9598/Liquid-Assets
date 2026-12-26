@@ -34,7 +34,40 @@
    "value": "Glass"
   }
  ],
- "story": "A summer namazake from Noguchi Naohiko Sake Institute in Ishikawa, made with 100 percent Gohyakumangoku and bottled at 17 percent. It is described as milder and more transparent than the brewery's other bottlings, with hints of Asian pear, bitter greens and green tea, and a crisp, clean, dry finish.",
+ "story": "A summer unpasteurised, unfiltered sake from Noguchi Naohiko Sake Institute in Ishikawa, made with Gohyakumangoku and bottled at 17% with added brewing alcohol. Shops describe a fresh banana and white-peach aroma, a light, smooth palate with rice umami and a dry finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh: banana, white peach, a cool ramune-soda lift"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and smooth, with rice umami and fairly gentle acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Dry"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   },
+   {
+    "label": "Goes with",
+    "text": "Water aubergine, carpaccio and early-summer ayu"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-10-03",

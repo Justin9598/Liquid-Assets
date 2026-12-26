@@ -41,7 +41,24 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Kitanishi Shuzo in Saitama, made with Yamada Nishiki for the koji and Omachi for the kake, milled to 50 percent and bottled at 16 percent. A drinker finds the standard junmai ginjo a little more acidic and refreshing than the brewery's special junmai.",
+ "story": "A junmai ginjo from Kitanishi Shuzo in Saitama, made with Yamada Nishiki for the koji and Omachi for the main mash, milled to 50% and bottled at 16%. A shop selling the pasteurised 15% version describes a muscat-like aroma, spreading rice sweetness and a clear, acid-cut finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Muscat-like, with a refined ginjo aroma"
+   },
+   {
+    "label": "Palate",
+    "text": "Rice sweetness spreading across the mouth"
+   },
+   {
+    "label": "Finish",
+    "text": "Clear, with acidity giving the cut"
+   }
+  ],
+  "source": "From a seller. Described from shop listings of the pasteurised 15% version of Sara Junmai Ginjo. This entry is recorded at 16%."
+ },
  "visits": [
   {
    "date": null,

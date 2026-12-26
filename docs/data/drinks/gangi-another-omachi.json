@@ -41,7 +41,24 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai ginjo from Yaoshin Shuzo in Yamaguchi, made with Omachi rice. It belongs to the brewery's Another series, which changes the rice or polishing to try new directions. Retailers describe the plump, round flavour of Omachi with a crisp acidity, and a drinker adds a smooth mouthfeel, a full rice flavour and a subtle aftertaste.",
+ "story": "A junmai ginjo from Yaoshin Shuzo in Yamaguchi, made with Omachi rice milled to 60% and bottled at 15%. It belongs to the brewery's Another series, for rice or polishing outside its usual choices. Shops describe earlier releases as plump and round, with a crisp acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity, apple-like, with a little creaminess"
+   },
+   {
+    "label": "Palate",
+    "text": "Plump, round umami with good acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp"
+   }
+  ],
+  "source": "From a seller. Described from shop listings of releases milled to 50% or 55% at 16%. This bottle is milled to 60% at 15%."
+ },
  "visits": [
   {
    "date": "2026-12-03",
