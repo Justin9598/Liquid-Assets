@@ -495,9 +495,10 @@ export async function drawProvinceMap(host, { p }, opts = {}) {
   /** Puts a capital or town on the map with its name. The mark (dot or star) stays on the place's own projected position: only
    * the name moves to find room, to the right or left, level or up to 14 px up or down, or centred above or below with the mark
    * fully visible. A name keeps clear of every other mark, including those of places not labelled yet. A town that finds no room
-   * is left out with its mark. The capital is always placed: when nothing clear is found it takes the first spot in range, and its
-   * star still does not move. One exception: a place within 16 px of the maker's pin is marked just beside the pin, so the reader
-   * still sees it named (Akabu stands in Morioka). */
+   * is left out with its mark, and so is a town whose true place is within 16 px of the maker's pin or under the pin's head (it
+   * would be hidden, and a moved mark would be a false place). The capital is always shown: its name may take the wider positions,
+   * and when its star falls within 16 px of the pin's tip or under the pin's head, the star alone moves, by the smallest step that
+   * clears the pin (Akabu stands in Morioka), so the reader still sees it named. */
   const overlap = (a, b) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
   const places = [];
   if (capital) places.push({ pl: capital, kind: 'cap' });
@@ -506,36 +507,42 @@ export async function drawProvinceMap(host, { p }, opts = {}) {
     [q.x, q.y] = stage.toPx([q.pl.x, q.pl.y]);
     q.must = q.kind === 'cap';
     q.dot = q.must ? 8 : 3.5;                                               // the star glyph is about 17 px wide
-    q.near = Math.hypot(q.x - tx, q.y - ty) < 16;
     q.live = q.must || !(q.x < 6 || q.x > W - 6 || q.y < 6 || q.y > H - 6);
     const r = q.must ? 8.5 : q.dot;
     q.markBox = { l: q.x - r, r: q.x + r, t: q.y - r, b: q.y + r };
-    if (used.slice(0, 2).some((u) => overlap(q.markBox, u))) q.near = true;       // a mark under the pin's head would be hidden by it: marked beside the pin too
+    q.near = Math.hypot(q.x - tx, q.y - ty) < 16 || used.slice(0, 2).some((u) => overlap(q.markBox, u));
+    if (q.near && !q.must) q.live = false;                                  // a town under the pin is left out, never drawn somewhere false
+    q.mx = q.x;
+    q.my = q.y;
+    if (q.near && q.must) {                                                 // the capital's star: the smallest step that clears the pin and stays in view
+      let done = false;
+      for (let d = 1; d <= 60 && !done; d++) {
+        for (let a = 0; a < 360 && !done; a += 10) {
+          const cx = q.x + d * Math.cos((a * Math.PI) / 180);
+          const cy = q.y + d * Math.sin((a * Math.PI) / 180);
+          const b = { l: cx - r, r: cx + r, t: cy - r, b: cy + r };
+          if (b.l < 4 || b.r > W - 4 || b.t < 4 || b.b > H - 4 || used.slice(0, 2).some((u) => hit(u, b))) continue;
+          q.mx = cx; q.my = cy; q.markBox = b; done = true;
+        }
+      }
+    }
   }
-  const pending = new Set(places.filter((q) => q.live && !q.near));         // marks that are fixed in place but not labelled yet
+  const pending = new Set(places.filter((q) => q.live && !q.must));          // town marks that are fixed in place but not labelled yet
   const label = (q) => {
-    const { x, y, must, dot, near } = q;
+    const { mx, my, must, dot } = q;
     const w = textW(q.pl.n, must ? 15 : 14);
     pending.delete(q);
     if (!q.live) return;
-    const tries = [];                                  // side: 1 right, -1 left, 0 centred; dy: the name's step from its mark; md: a near mark's step
-    if (near) {
-      for (const md of [0, 14, -14, 26, -26]) for (const side of [1, -1]) tries.push({ side, dy: 0, md, off: 15 });
-      for (const dy of must ? [20, -20, 32, -32, 44, -44] : [16, -16, 30, -30, 44, -44]) tries.push({ side: 0, dy, md: 0, off: 15 });
-    } else {
-      for (const dy of [0, 14, -14]) for (const side of [1, -1]) tries.push({ side, dy });
-      for (const dy of must ? [20, -20, 32, -32, 44, -44] : [16, -16]) tries.push({ side: 0, dy });          // centred under or over its mark, which stays in view
-    }
+    const tries = [];                                  // side: 1 right, -1 left, 0 centred; dy: the name's step from its mark
+    for (const dy of [0, 14, -14]) for (const side of [1, -1]) tries.push({ side, dy });
+    for (const dy of must ? [20, -20, 32, -32, 44, -44] : [16, -16]) tries.push({ side: 0, dy });          // centred under or over its mark, which stays in view
     const spot = (t) => {
-      const mx = near ? Math.min(Math.max(x + (t.side || 1) * t.off, 8), W - 8) : x;
-      const my = near ? Math.min(Math.max(y + 3 + t.md, 10), H - 10) : y;
       const ny = my + t.dy;                                               // out of the frame is refused by inside(), not pulled back over the mark
       const l = t.side === 0 ? mx - w / 2 : t.side > 0 ? mx + dot + 3 : mx - dot - 3 - w;
-      const r2 = must ? 8.5 : dot;
-      return { mx, my, ny, l, box: { l, r: l + w, t: ny - 10, b: ny + 10 }, markBox: { l: mx - r2, r: mx + r2, t: my - r2, b: my + r2 }, dotBox: { l: mx - dot, r: mx + dot, t: my - dot, b: my + dot } };
+      return { mx, my, ny, l, box: { l, r: l + w, t: ny - 10, b: ny + 10 }, markBox: q.markBox };
     };
     const inside = (b) => b.l >= 2 && b.r <= W - 2 && b.t >= 2 && b.b <= H - 2;
-    const clear = (sp) => !used.some((u) => hit(u, sp.box) || (near && hit(u, sp.dotBox)))
+    const clear = (sp) => !used.some((u) => hit(u, sp.box))
       && ![...pending].some((o) => hit(o.markBox, sp.box)) && !overlap(sp.markBox, sp.box);
     let pick = null;
     for (const t of tries) {
@@ -545,7 +552,7 @@ export async function drawProvinceMap(host, { p }, opts = {}) {
       break;
     }
     if (!pick && must) {                               // nothing clear: the first spot that at least stays off the pin
-      for (const t of tries) { const sp = spot(t); if (inside(sp.box) && !used.slice(0, 2).some((u) => hit(u, sp.box) || hit(u, sp.dotBox))) { pick = { t, sp }; break; } }
+      for (const t of tries) { const sp = spot(t); if (inside(sp.box) && !used.slice(0, 2).some((u) => hit(u, sp.box))) { pick = { t, sp }; break; } }
       if (!pick) for (const t of tries) { const sp = spot(t); if (inside(sp.box)) { pick = { t, sp }; break; } }
       if (!pick) { const t = tries.find((u) => !overlap(spot(u).markBox, spot(u).box)) || tries[0]; pick = { t, sp: spot(t) }; }
     }

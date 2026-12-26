@@ -417,6 +417,7 @@ MARKS_JS = r"""(async () => {
   M.MapStage.prototype.toPx = function (pt) { const r = orig.call(this, pt); calls.push([pt[0], pt[1], r[0], r[1]]); return r; };
   const out = [];
   let drawn = prods.length;
+  const maxCap = { d: 0, key: '' };
   const cache = {};
   for (const p of prods) {
     const div = document.createElement('div');
@@ -455,7 +456,12 @@ MARKS_JS = r"""(async () => {
     let moved = 0, worstMove = 0, covers = 0, nameOverlap = 0, nameOnPin = 0, worstName = '';
     const detail = [];
     marks.forEach((m, i) => {
-      if (m.proj && !near(m)) { const d = Math.hypot(m.mx - m.proj[0], m.my - m.proj[1]); if (d > 1) { moved++; if (d > worstMove) { worstMove = d; worstName = m.nm; } detail.push(`${m.nm} moved ${d.toFixed(0)}px`); } }
+      if (m.proj) {                                       // a town never leaves its place; only a capital under the pin moves, by the smallest step that clears it
+        const d = Math.hypot(m.mx - m.proj[0], m.my - m.proj[1]);
+        const free = m.kind === 'cap' && near(m);
+        if (free && d > maxCap.d) { maxCap.d = d; maxCap.key = p.key; }
+        if (d > 1 && (!free || d > 32)) { moved++; if (d > worstMove) { worstMove = d; worstName = m.nm; } detail.push(`${m.nm} moved ${d.toFixed(0)}px`); }
+      }
       marks.forEach((o, j) => { if (m.nbox && hit(m.nbox, o.box)) { covers++; detail.push(`${m.nm} ${m.kind} name covers ${j === i ? 'its own' : o.nm} mark box ${o.box.map(v=>v.toFixed(0))} name ${m.nbox.map(v=>v.toFixed(0))}`); } });
       marks.forEach((o, j) => { if (j > i && hit(m.nbox, o.nbox)) nameOverlap++; });
       if (hit(m.nbox, ph)) nameOnPin++;
@@ -464,8 +470,11 @@ MARKS_JS = r"""(async () => {
     div.remove();
   }
   M.MapStage.prototype.toPx = orig;
-  return { out, drawn };
+  return { out, drawn, maxCap };
 })()"""
+
+
+MAX_CAP_MOVE = {}          # the biggest step a capital's star took to clear its maker's pin, by size (reported, and limited to 32 px by the check)
 
 
 def mark_sweep(page, base, tag):
@@ -476,6 +485,7 @@ def mark_sweep(page, base, tag):
     go(page, "#/producer/akabu-shuzo")
     wait_for(page, "!!document.querySelector('#locator .mm-labels')", 30)
     r = page.eval(MARKS_JS, await_promise=True)
+    MAX_CAP_MOVE[tag] = (round(r["maxCap"]["d"], 1), r["maxCap"]["key"])
     if r["drawn"] < 150:
         probs.append(f"{tag}: only {r['drawn']} maker maps could be drawn for the mark check")
     for x in r["out"][:6]:
