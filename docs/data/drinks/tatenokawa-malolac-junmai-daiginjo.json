@@ -32,6 +32,19 @@
    "value": "Dewasansan (Yamagata) 100%"
   },
   {
+   "label": "Yeast",
+   "value": "No.28 (high malic acid)"
+  },
+  {
+   "label": "SMV",
+   "value": -15,
+   "viz": "smv"
+  },
+  {
+   "label": "Acidity",
+   "value": 2.6
+  },
+  {
    "label": "ABV",
    "value": 13,
    "unit": "%"
@@ -41,7 +54,24 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai daiginjo from Tatenokawa Shuzo in Yamagata, made with Dewasansan rice milled to 50 percent and bottled at 13 percent. It is brewed with a yeast that produces a lot of malic acid, giving a high acidity of 2.6 and a yogurt-like character, and a drinker suggests soft cheeses and pork with it.",
+ "story": "A junmai daiginjo from Tatenokawa Shuzo in Yamagata, made with Dewasansan rice milled to 50% and bottled at 13%. Malolactic fermentation, a winemaking step, gives a yoghurt-like character. The label describes a sweet-sour taste with yoghurt and banana aromas.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Yoghurt and banana"
+   },
+   {
+    "label": "Palate",
+    "text": "Sweet-sour and very light, somewhat like a white wine"
+   },
+   {
+    "label": "Goes with",
+    "text": "Pasta with whitebait and sansho, lamb curry, or cream cheese with cod roe"
+   }
+  ],
+  "source": "From the label and a seller."
+ },
  "visits": [
   {
    "date": "2026-11-29",

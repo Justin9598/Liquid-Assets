@@ -41,7 +41,41 @@
    "value": "750ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Shimizu Seizaburo Shoten in Mie, made with 100 percent Okayama Omachi rice milled to 55 percent and bottled at 15 percent. Notes for the Omachi bottling describe a pineapple aroma with apple and grapefruit, then apple, white peach and strawberry on a juicy, rich palate with a smooth finish.",
+ "story": "The 2026 Omachi release from Shimizu Seizaburo in Mie, a limited junmai ginjo made with Okayama Omachi rice milled to 55% and bottled at 15%. A shop describes a pineapple and apple aroma, a rich, juicy palate and a crisp end with refined acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Showy and fruity: pineapple, with apple and grapefruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Rich, juicy Omachi savour with apple and white peach"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp, with refined acidity and a little lingering savour"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled to 13 to 18°C, or at room temperature"
+   },
+   {
+    "label": "Goes with",
+    "text": "Japanese food, or buttery Western dishes"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cool",
+    "room"
+   ],
+   "ok": [],
+   "text": "13 to 18°C or room temperature",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

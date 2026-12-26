@@ -48,7 +48,20 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai from Shimizu Seizaburo Shoten in Mie, bottled unfiltered and undiluted in the Impression series, which is bottled directly from freshly pressed sake. Type G is brewed with Mie no Yume rice milled to 60 percent and Kyokai No.7 yeast, and is described as having an expressive aroma.",
+ "story": "The Type G Impression from Shimizu Seizaburo in Mie: the brewery's Gen no Tomo junmai bottled straight from the press, undiluted, and pasteurised, with rice milled to 60% and No.7 yeast. A shop describes a fresh sweet aroma, lively gas and a fairly dry, crisp taste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, sweet, like a fermenting mash"
+   },
+   {
+    "label": "Palate",
+    "text": "Sharp acidity and savour with a live prickle, on the dry side"
+   }
+  ],
+  "source": "From a seller. From shop notes on releases sold at 16%; this bottle is recorded at 15%."
+ },
  "visits": [
   {
    "date": null,

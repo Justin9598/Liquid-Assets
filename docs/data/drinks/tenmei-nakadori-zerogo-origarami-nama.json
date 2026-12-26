@@ -54,7 +54,16 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka nama origarami junmai from Akebono Shuzo in Fukushima, made entirely with Aizu-grown Mizuho Kogane rice milled to 77 percent, rated -5 with an acidity of 1.8 and bottled at 14.5 percent. It is the first new sake of the season, with a fresh, gentle ginjo-like aroma with a hint of green and a soft sweetness balanced by the nakadori style.",
+ "story": "A junmai from Akebono Shuzo in Fukushima, made with Aizu-grown Mizuho Kogane rice milled to 77% and bottled unfiltered, unpasteurised and lightly cloudy. The label calls it the most acidic and the sweetest of the Tenmei range, aiming to balance savour, sweetness and acid.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Sweet and juicy, balancing savour, sweetness and acidity, with fine lees"
+   }
+  ],
+  "source": "From the label and a seller."
+ },
  "visits": [
   {
    "date": null,

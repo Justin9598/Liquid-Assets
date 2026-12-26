@@ -41,7 +41,29 @@
    "value": "Glass"
   }
  ],
- "story": "A tokubetsu junmai from Nagayama Honke Shuzojo in Yamaguchi, made with Omachi rice milled to 60 percent and bottled at 15 percent. It leans savoury and dry, with acidity, a light bitterness and a crisp edge, and some sweetness underneath.",
+ "story": "A tokubetsu junmai from Nagayama Honke in Yamaguchi, made with Okayama Omachi milled to 60%. A shop says it uses a kimoto starter and about a year and a half of ageing for depth. The label suggests the first glass at room temperature and the second warmed.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Acidity and savoury depth, thickened by ageing"
+   },
+   {
+    "label": "Serve",
+    "text": "First glass at room temperature, the second gently warmed"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Room temperature, then gently warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-10-21",

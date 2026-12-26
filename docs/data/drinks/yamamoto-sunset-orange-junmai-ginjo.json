@@ -45,7 +45,36 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Yamamoto Shuzoten in Akita, made with Miyamanishiki milled to 55 percent and Kyokai No.6 yeast. A retailer describes big flavours of red orange, apple, lemon and orange sherbet, with a slight tingle from dissolved carbon dioxide, and drinkers add a light lactic acidity. The aroma is fairly muted, so the palate carries the flavour.",
+ "story": "An autumn junmai ginjo from Yamamoto Shuzoten in Akita, made with Miyama Nishiki milled to 55% and No.6 yeast. The name comes from the sun setting into the Sea of Japan. Shops describe earlier releases as citrus-scented and lightly juicy, finishing dry.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh citrus"
+   },
+   {
+    "label": "Palate",
+    "text": "Gently fruity sweetness, light juicy savour and a little acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Turns dry at the end"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller. From shop notes on 15% releases of 2022 to 2024; this bottle is 14%.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-01",

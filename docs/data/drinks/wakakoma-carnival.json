@@ -41,7 +41,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka nama genshu from Wakakoma Shuzo in Tochigi, made with Gohyakumangoku rice milled to 55 percent and bottled at 16.5 percent. It is a summer release that pours cloudy, with a colour like a sports drink, and is described as not very sweet, with umami, a little astringency and a bitter aftertaste.",
+ "story": "An unfiltered, unpasteurised and undiluted sake from Wakakoma Shuzo in Tochigi, sold as Carnival (カーニ馬ル), made with Gohyakumangoku milled to 55% and bottled at 16.5%. Shops describe a lightly cloudy, faintly sparkling, fruity sake with a sharp, dry finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Juicy and fruity: melon, pineapple or ripe pear"
+   },
+   {
+    "label": "Palate",
+    "text": "Lightly cloudy and faintly sparkling, mellow with good acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Sharp and dry"
+   }
+  ],
+  "source": "From a seller. From shop notes on the 2023 release of Carnival; the year of this glass is not recorded."
+ },
  "visits": [
   {
    "date": null,

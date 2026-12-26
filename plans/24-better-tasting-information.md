@@ -247,3 +247,5 @@ All five were accepted as recommended by the owner on 2026-12-24.
 - **2026-12-26, batch 6 approved and pushed** (owner: "Approve and push (Recommended)"): 28 drinks, version c5cbcae1d3.
 - **2026-12-26, Kagura Leap Super Frozen Ruri added and pushed** (owner: "Approve and push (Recommended)"), version adf95b3354.
 - **2026-12-26, batch 7 approved** (owner: "Approve and push (Recommended)"): 26 drinks, 24 with cards. Corrections chosen by the owner: Nama on Obuse Numero Six, the Ookura rename, and Yumenoka rice on Shizenango BIO. Sugata Kitashizuku keeps its SMV.
+- **2026-12-26, batch 7 pushed**, version 35c13611df. Sawanohana's write-up names the brewery Tomono Shuzo.
+- **2026-12-26, batch 8 approved** (owner: "Approve and push (Recommended)"): the last 25 drinks, all with cards. Wataribune Terroir Ohta-Valley's spelling corrected (owner: "Yes, fix both") and Yamamoto Midnight Blue set to 15% (owner: "Change to 15%"). This finishes the weak-sources list.

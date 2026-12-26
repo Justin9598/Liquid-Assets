@@ -28,6 +28,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Gohyakumangoku"
+  },
+  {
    "label": "ABV",
    "value": 15,
    "unit": "%"
@@ -37,7 +41,37 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Fuchu Homare in Ibaraki, milled to 50 percent and bottled at 15 percent, in the brewery's bottle-enclosed style. A drinker describes a subtle, fruity and sweet aroma, a mild texture and a sharp finish.",
+ "story": "A junmai ginjo from Fuchu Homare in Ibaraki, made with Gohyakumangoku rice milled to 50%. It rests in bottle in the brewery's cold store over summer and is released in autumn. Shops describe a full, calm aroma and a mellow, rounded savour.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Full, calm and rounded"
+   },
+   {
+    "label": "Palate",
+    "text": "Mellow, settled savour that fills out after a summer of resting in bottle"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled, or a little short of room temperature"
+   },
+   {
+    "label": "Goes with",
+    "text": "Autumn food, especially oily fish"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled or just under room temperature",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-10-21",
@@ -59,9 +93,9 @@
  "moreFromProducer": [
   "taiheikai-mukaatsu-junmai-ginjo-nama",
   "taiheikai-sparkling",
-  "wataibune-terroir-ohta-valley",
   "wataribune-55-junmai-ginjo",
-  "wataribune-shiboritate-namagin-muroka"
+  "wataribune-shiboritate-namagin-muroka",
+  "wataibune-terroir-ohta-valley"
  ],
  "prev": "suishin-inaho-junmai-ginjo",
  "next": "taiheikai-mukaatsu-junmai-ginjo-nama"

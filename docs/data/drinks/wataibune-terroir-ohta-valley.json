@@ -1,6 +1,6 @@
 {
  "id": "wataibune-terroir-ohta-valley",
- "name": "Wataibune Terroir Ohta-Valley",
+ "name": "Wataribune Terroir Ohta-Valley",
  "category": "sake",
  "sub": "ungraded",
  "producer": {
@@ -19,14 +19,31 @@
  "spec": [
   {
    "label": "Rice",
-   "value": "Tanka Watarabune (short-culm)"
+   "value": "Wataribune (short-culm)"
   },
   {
    "label": "Size",
    "value": "Glass"
   }
  ],
- "story": "A sake from Fuchu Homare in Ibaraki, brewed from Tanka Watarabune, a short-culm heirloom rice used for the brewery's Wataribune range. One drinker describes it as sweet at first, with acidity that keeps it smooth and a rum-like aroma.",
+ "story": "A vintage sake from Fuchu Homare in Ibaraki, brewed from short-stemmed Wataribune, an old sake rice, grown in the Ota valley. A shop describes a later harvest as fruity, soft and clear, with a gentle finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity, hinting at banana and melon"
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh, yet moist, soft and clear, with rich savour and acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Gentle and seamless"
+   }
+  ],
+  "source": "From a seller. From a shop's notes on the 2025 harvest; this bottle is labelled 2023."
+ },
  "visits": [
   {
    "date": null,

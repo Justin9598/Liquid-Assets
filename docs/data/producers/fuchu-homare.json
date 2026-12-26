@@ -48,11 +48,6 @@
    "sub": "ungraded"
   },
   {
-   "id": "wataibune-terroir-ohta-valley",
-   "category": "sake",
-   "sub": "ungraded"
-  },
-  {
    "id": "wataribune-55-junmai-ginjo",
    "category": "sake",
    "sub": "junmai-ginjo"
@@ -61,6 +56,11 @@
    "id": "wataribune-shiboritate-namagin-muroka",
    "category": "sake",
    "sub": "junmai-ginjo"
+  },
+  {
+   "id": "wataibune-terroir-ohta-valley",
+   "category": "sake",
+   "sub": "ungraded"
   }
  ],
  "moreFromRegion": [

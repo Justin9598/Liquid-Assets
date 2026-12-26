@@ -35,7 +35,24 @@
    "value": "350ml Can"
   }
  ],
- "story": "A beer brewed in Nara with No.7 sake yeast and koji, a yearly collaboration between Nara Brewing and a sake brewery in Gose. It uses no hops and is described as dry like a beer yet sweet like a sake, with white wine, pineapple and berry notes and a yoghurt-like lift from soyashi water.",
+ "story": "A hop-free beer from Nara Brewing, made with Kaze no Mori's sake yeast, brewing water and soyashi water, plus koji and sugar. The 2026 release, the sixth, was fermented longer and colder. The brewery describes it as on the dry side, with strawberry and apple aromas.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fruity ginjo aroma, like strawberry and apple, gentle and lingering"
+   },
+   {
+    "label": "Palate",
+    "text": "Slightly dry, with a touch of sweetness from the alcohol"
+   },
+   {
+    "label": "Finish",
+    "text": "The ginjo aroma lingers"
+   }
+  ],
+  "source": "From the brewery."
+ },
  "visits": [
   {
    "date": null,

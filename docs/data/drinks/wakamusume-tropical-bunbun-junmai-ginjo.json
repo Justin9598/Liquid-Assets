@@ -32,6 +32,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Saito no Shizuku"
+  },
+  {
    "label": "ABV",
    "value": 14,
    "unit": "%"
@@ -41,7 +45,40 @@
    "value": "Glass"
   }
  ],
- "story": "A limited-edition junmai ginjo from Shintani Shuzo in Yamaguchi, milled to 60 percent and bottled unfiltered, unpasteurised and undiluted at 14 percent. It has a fresh pineapple-like aroma, a gassy mouthfeel and a refreshing sweet and sour taste that recalls passion fruit, with a clean, lively finish.",
+ "story": "A summer junmai ginjo from Shintani Shuzo in Yamaguchi, made with Saito no Shizuku rice milled to 60% and bottled unpasteurised and undiluted at 14%. Its theme is the tropics: shops describe pineapple and lychee aromas, a bright acidity and a refreshing feel.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Tropical: pineapple and lychee"
+   },
+   {
+    "label": "Palate",
+    "text": "Bright acidity over the brewery's full savour, yet light and refreshing"
+   },
+   {
+    "label": "Finish",
+    "text": "Some savour lingers"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   },
+   {
+    "label": "Goes with",
+    "text": "Salt-grilled chicken, pork shabu with citrus ponzu, or white fish carpaccio"
+   }
+  ],
+  "source": "From a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

@@ -44,7 +44,20 @@
    "value": "Glass"
   }
  ],
- "story": "A sparkling junmai from Nagayama Honke Shuzojo in Yamaguchi, made with 100 percent Yamaguchi Yamada Nishiki milled to 60 percent. A drinker notes very lively bubbles when it is opened. The brewery's sake is generally described as light, crisp and dry.",
+ "story": "A sparkling junmai from Nagayama Honke in Yamaguchi, made with Yamaguchi Yamada Nishiki milled to 60% and unpasteurised. Its bubbles come from a second fermentation in the bottle. Shops describe a light body, a pleasant prickle and a dry, refreshing taste.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Light-bodied, cloudy yet refreshing, with a dry taste"
+   },
+   {
+    "label": "Finish",
+    "text": "Fresh and dry"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": "2026-10-03",

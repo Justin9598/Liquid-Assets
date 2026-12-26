@@ -32,7 +32,37 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A light summer junmai from Akebono Shuzo in Fukushima, milled to 65 percent. Drinkers describe a fresh, peach-like nose with grape and melon, a soft sweetness with a hint of sourness and a low-alcohol, smooth texture, though some find the acidity stronger than the sweetness.",
+ "story": "A summer junmai from Akebono Shuzo in Fukushima, milled to 65% and made light for hot weather. Shops describe releases at about 11% alcohol, with a fresh aroma, a hint of melon, a light, smooth feel and soft acidity.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and lively, faintly like melon"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and clear, with gentle savour and soft acidity"
+   },
+   {
+    "label": "Finish",
+    "text": "Smooth and light"
+   },
+   {
+    "label": "Serve",
+    "text": "Chilled"
+   }
+  ],
+  "source": "From a seller. From shop notes on the 65% 'fireworks' summer release, 2025 and 2026; the year of this bottle is not recorded.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool"
+   ],
+   "ok": [],
+   "text": "Chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

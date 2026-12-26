@@ -54,7 +54,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo muroka nama genshu from Iinuma Meijo in Tochigi, made with Yumesasara rice milled to 55 percent, rated 0 with an acidity of 1.6. A drinker describes a refreshing ginjo aroma and a slightly sweet, smooth taste that is easy to drink.",
+ "story": "A junmai ginjo from Iinuma Meijo in Tochigi, made with Yumesasara rice milled to 55% and bottled unfiltered, unpasteurised and undiluted at 16.8%. Shops describe a light, refined feel, a bright fruity aroma and a clean sweet savour.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Bright and fruity; pineapple with apple and custard"
+   },
+   {
+    "label": "Palate",
+    "text": "Light, refined and clear, with a clean sweet savour"
+   },
+   {
+    "label": "Finish",
+    "text": "Cuts off cleanly"
+   }
+  ],
+  "source": "From a seller. The finish line is from a shop listing of an earlier season's release at 17.2%."
+ },
  "visits": [
   {
    "date": null,

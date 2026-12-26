@@ -41,7 +41,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A junmai ginjo from Sumikawa Shuzojo in Yamaguchi, made with Omachi rice milled to 50 percent and bottled at 14 percent. Other bottles in the Jundo Ichizu series are described as fruity and juicy, with citrus, melon and pear aromas balanced by acidity and a touch of bitterness.",
+ "story": "A limited junmai ginjo in the Jundo Ichizu series from Sumikawa Shuzojo in Yamaguchi, made with Omachi rice and bottled at 14%. A shop describes generous sweetness and savour, a fresh banana-like aroma and a crisp cut that suits many kinds of food.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh, banana-like"
+   },
+   {
+    "label": "Palate",
+    "text": "Plenty of sweetness and savour from the Omachi rice"
+   },
+   {
+    "label": "Finish",
+    "text": "Crisp"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

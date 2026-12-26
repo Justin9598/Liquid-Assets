@@ -48,7 +48,24 @@
    "value": "Glass"
   }
  ],
- "story": "A nama genshu junmai ginjo from Yamamoto Gomei Kaisha in Akita, made with Akita Sake Komachi for the koji and Gin no Sei for the main mash, milled to 55 percent and fermented with Kyokai No.7 yeast, at 15 percent. Drinkers describe a clear, bright nose with citrus and melon-like sweetness over a slightly green top note, which they call typical of the No.7 yeast.",
+ "story": "A nama genshu junmai ginjo from Yamamoto Gomei Kaisha in Akita, fermented with No.7 yeast and milled to 55%, with Sake Komachi for the koji and Gin no Sei for the rest. It is sold to compare with a No.6 twin. Shops describe citrus, juicy melon and a crisp, dry edge.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Restrained, with fresh citrus like orange"
+   },
+   {
+    "label": "Palate",
+    "text": "Melon-like juicy savour with rice sweetness and a slight bitterness; a prickle when first opened"
+   },
+   {
+    "label": "Finish",
+    "text": "Dry and crisp"
+   }
+  ],
+  "source": "From a seller. The bitter-dry and fizz notes are from a shop listing of a 16% release; this bottle is 15%."
+ },
  "visits": [
   {
    "date": null,

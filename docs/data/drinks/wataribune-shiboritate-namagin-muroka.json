@@ -44,7 +44,36 @@
    "value": "Glass"
   }
  ],
- "story": "A muroka nama junmai ginjo from Fuchu Homare in Ibaraki, made with Wataribune rice milled to 55 percent and bottled at 15 percent. It is described as fresh and juicy, with a fruity aroma and a balance of umami, sweetness and acidity, and some tasters note melon and a mushroom-like savour with a long finish.",
+ "story": "An unfiltered, unpasteurised junmai ginjo from Fuchu Homare in Ibaraki, made with local short-stemmed Wataribune rice milled to 55% and bottled just after pressing. Shops describe a juicy, green-apple freshness and a lively prickle on the tongue.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh and juicy, like green apple"
+   },
+   {
+    "label": "Palate",
+    "text": "Fresh savour that spreads in the mouth, with a lively prickle"
+   },
+   {
+    "label": "Serve",
+    "text": "Very cold, around 5°C"
+   },
+   {
+    "label": "Goes with",
+    "text": "White-fish sushi"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Very cold, about 5°C",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-10-03",
@@ -67,8 +96,8 @@
   "taiheikai-junmai-ginjo-bin-gakoi",
   "taiheikai-mukaatsu-junmai-ginjo-nama",
   "taiheikai-sparkling",
-  "wataibune-terroir-ohta-valley",
-  "wataribune-55-junmai-ginjo"
+  "wataribune-55-junmai-ginjo",
+  "wataibune-terroir-ohta-valley"
  ],
  "prev": "wataribune-55-junmai-ginjo",
  "next": "yamamoto-junmai-ginjo-uki-uki"

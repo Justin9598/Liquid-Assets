@@ -35,7 +35,32 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A kijoshu nama re-preparation sake from Akebono Shuzo in Fukushima, made with Kamenoo rice milled to 65 percent. The unpasteurised re-preparation is described as light, sweet and refreshing.",
+ "story": "A sweet kijoshu-style nama from Akebono Shuzo in Fukushima, made with Kamenoo rice milled to 65%. In place of some water, finished sake goes into the last addition to the mash. Shops describe a light, juicy sweetness cut by fresh acidity, with citrus and pineapple.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Citrus, with a lively sourness"
+   },
+   {
+    "label": "Palate",
+    "text": "Smooth and juicy; rice sweetness with fresh acidity, faintly cloudy with fine lees"
+   },
+   {
+    "label": "Serve",
+    "text": "Well chilled"
+   }
+  ],
+  "source": "From a seller. From shop notes on this Kamenoo 65 kijoshu; the pages do not say which year's release.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Well chilled",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": null,

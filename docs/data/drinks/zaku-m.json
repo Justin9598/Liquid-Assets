@@ -48,7 +48,24 @@
    "value": "720ml Bottle"
   }
  ],
- "story": "A muroka genshu junmai ginjo from Shimizu Seizaburo Shoten in Mie, made with Mie no Yume rice milled to 60 percent and bottled at 16 percent. Drinkers describe sweet floral and fruity aromas of pear, green apple and melon with muscat and lychee, and a light micro-foam fizz that makes it drink like cider when well chilled. The finish is slightly spicy, and a wine glass is recommended.",
+ "story": "The Type M Impression from Shimizu Seizaburo in Mie, a direct-draw, undiluted version of the brewery's Megumi no Tomo, pasteurised yet lightly sparkling, at 16%. Shops describe a green-apple freshness, a smooth, fine fizz and savour that opens out with time.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh green apple; a sweet, fruity fragrance"
+   },
+   {
+    "label": "Palate",
+    "text": "Smooth and refreshing with a fine sparkle that softens into savour"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and light"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

@@ -45,7 +45,24 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Yamamoto Gomei Kaisha in Akita, made with Gin no Sei rice milled to 55 percent and bottled at 15 percent, brewed with a Chardonnay wine yeast alongside Kyokai No.6. A drinker compares it to a fine, slightly sweet white wine with a hint of cheese, while it still reads clearly as a junmai ginjo.",
+ "story": "A junmai ginjo from Yamamoto Gomei Kaisha in Akita, fermented with a Chardonnay wine yeast alongside a sake yeast, No.6 on this label, and milled to 55%. Shops describe an earlier version as brisk with wine-like acidity, calm in aroma, with a clear, dry finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm, from the sake yeast"
+   },
+   {
+    "label": "Palate",
+    "text": "Brisk acidity from the wine yeast"
+   },
+   {
+    "label": "Finish",
+    "text": "Clear and dry"
+   }
+  ],
+  "source": "From a seller. From shop notes on a release made with AK-1 sake yeast at 14%; this bottle says No.6 yeast."
+ },
  "visits": [
   {
    "date": null,

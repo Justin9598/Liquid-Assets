@@ -32,6 +32,10 @@
    "viz": "polish"
   },
   {
+   "label": "Rice",
+   "value": "Akita Sake Komachi (koji), Gin no Sei (kake), some Aki no Sei"
+  },
+  {
    "label": "Yeast",
    "value": "Kyokai No. 9"
   },
@@ -54,7 +58,35 @@
    "value": "Taster"
   }
  ],
- "story": "An autumn-aged (hiyaoroshi) genshu tokubetsu junmai from Hinomaru Jozo in Akita, milled to 55 percent with Kyokai No.9 yeast, rated +9 with an acidity of 1.7 and bottled at 16 percent. Drinkers describe a dry, spicy, full-bodied sake with a slightly long aftertaste, the fuller body tied to its autumn ageing.",
+ "story": "An autumn-release tokubetsu junmai from Hinomaru Jozo in Akita, milled to 55%, pasteurised once and undiluted at 16%. It rests over summer to round off its edges. The label describes soft savour, clear acidity and a clean finish that suits meals.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Palate",
+    "text": "Soft, mellowed savour with clear acidity; the savour spreads slowly"
+   },
+   {
+    "label": "Finish",
+    "text": "Clean and neat"
+   },
+   {
+    "label": "Serve",
+    "text": "Good chilled, at room temperature or warmed"
+   }
+  ],
+  "source": "From the label and the brewery.",
+  "temp": {
+   "best": [
+    "cold",
+    "cool",
+    "room",
+    "warm"
+   ],
+   "ok": [],
+   "text": "Chilled, room temperature or warmed",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-11-29",

@@ -13,7 +13,10 @@
   "url": "https://yamamoto-brewery.com/"
  },
  "abv": 14,
- "styles": [],
+ "styles": [
+  "Nama",
+  "Origarami"
+ ],
  "favourite": false,
  "rating": null,
  "spec": [
@@ -29,7 +32,7 @@
   },
   {
    "label": "Rice",
-   "value": "Akita rice"
+   "value": "Gin no Sei"
   },
   {
    "label": "ABV",
@@ -41,7 +44,24 @@
    "value": "Glass"
   }
  ],
- "story": "A junmai ginjo from Yamamoto Shuzoten in Akita, made with Akita rice milled to 55 percent and bottled at 14 percent. It is described as light and fresh, with fruity and citrus notes, a refreshing aroma that is subdued when cold, a pleasant fine effervescence and a clean, balanced flavour with crisp acidity and a little bitterness.",
+ "story": "A spring junmai ginjo from Yamamoto Shuzoten in Akita, lightly cloudy and unpasteurised, made with Gin no Sei rice milled to 55% at 14%. Shops describe fresh fruit aromas, a light, sweet-sour taste and a pleasant acidity at the finish.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Fresh fruit"
+   },
+   {
+    "label": "Palate",
+    "text": "Light and smooth with thin lees; sweet-sour, the lees lifting the sweetness"
+   },
+   {
+    "label": "Finish",
+    "text": "A pleasant acidity spreads at the end"
+   }
+  ],
+  "source": "From a seller."
+ },
  "visits": [
   {
    "date": null,

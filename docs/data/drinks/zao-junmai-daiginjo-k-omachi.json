@@ -41,7 +41,36 @@
    "value": "Taster"
   }
  ],
- "story": "A junmai daiginjo from Zao Shuzo in Miyagi, made with Omachi rice milled to 45 percent and bottled at 16 percent. Zao's Yamadanishiki junmai daiginjo is described with melon, fruit and umami and a crisp finish, and Omachi is known for a deep, full-flavoured rice.",
+ "story": "A junmai daiginjo from Zao Shuzo in Miyagi, made with Okayama Omachi rice milled to 45% and bottled at 16%. A shop describes a calm aroma, a thick, mellow savour and a clear, clean side that offsets the richness. The importer's label advises drinking it cold.",
+ "palate": {
+  "rows": [
+   {
+    "label": "Aroma",
+    "text": "Calm and settled"
+   },
+   {
+    "label": "Palate",
+    "text": "A thick, rounded feel with mellow Omachi savour"
+   },
+   {
+    "label": "Finish",
+    "text": "Clear and clean against the richness"
+   },
+   {
+    "label": "Serve",
+    "text": "Cold"
+   }
+  ],
+  "source": "From the label and a seller.",
+  "temp": {
+   "best": [
+    "cold"
+   ],
+   "ok": [],
+   "text": "Cold",
+   "tip": null
+  }
+ },
  "visits": [
   {
    "date": "2026-12-03",

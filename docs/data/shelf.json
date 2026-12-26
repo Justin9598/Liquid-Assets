@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:24:34Z",
+ "generated": "2026-12-26T12:08:33Z",
  "categories": [
   {
    "key": "sake",
@@ -2049,7 +2049,7 @@
       },
       {
        "id": "wataibune-terroir-ohta-valley",
-       "name": "Wataibune Terroir Ohta-Valley",
+       "name": "Wataribune Terroir Ohta-Valley",
        "shell": "sake-green",
        "label": "img/labels/wataibune-terroir-ohta-valley.webp"
       },
@@ -2279,14 +2279,6 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
@@ -2301,6 +2293,14 @@
        "sub": "junmai-ginjo",
        "shell": "sake-green",
        "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
+      },
+      {
+       "id": "umakara-mansaku-hiyaoroshi",
+       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "category": "sake",
+       "sub": "tokubetsu-junmai",
+       "shell": "sake-green",
+       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
       },
       {
        "id": "hagi-no-tsuru-betsu-shikomi",
@@ -2728,20 +2728,20 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+      },
+      {
+       "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+       "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
       }
      ],
      "winter": [
@@ -2996,20 +2996,20 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+      },
+      {
+       "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+       "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -3265,20 +3265,20 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+      },
+      {
+       "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+       "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -3684,12 +3684,12 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
+       "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
+       "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
+       "sub": "junmai",
+       "shell": "sake-brown",
+       "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
       }
      ],
      "winter": [
@@ -4024,20 +4024,20 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+      },
+      {
+       "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+       "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -4276,20 +4276,20 @@
        "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
       },
       {
-       "id": "umakara-mansaku-hiyaoroshi",
-       "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-       "category": "sake",
-       "sub": "tokubetsu-junmai",
-       "shell": "sake-green",
-       "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-      },
-      {
        "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
        "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
        "category": "sake",
        "sub": "junmai",
        "shell": "sake-brown",
        "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+      },
+      {
+       "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+       "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+       "category": "sake",
+       "sub": "junmai-ginjo",
+       "shell": "sake-green",
+       "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
       },
       {
        "id": "swanlake-amber-swan-ale",
@@ -4718,6 +4718,14 @@
      "label": "img/labels/taka-sparkling.webp"
     },
     {
+     "id": "zaku-m",
+     "name": "Zaku Impression Type M",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-black",
+     "label": "img/labels/zaku-m.webp"
+    },
+    {
      "id": "yamashiroya-fuga-junmai-daiginjo",
      "name": "Yamashiroya Fuga Junmai Daiginjo",
      "category": "sake",
@@ -4726,28 +4734,20 @@
      "label": "img/labels/yamashiroya-fuga-junmai-daiginjo.webp"
     },
     {
+     "id": "yamamoto-junmai-ginjo-uki-uki",
+     "name": "Yamamoto Junmai Ginjo Uki Uki",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-frosted",
+     "label": "img/labels/yamamoto-junmai-ginjo-uki-uki.webp"
+    },
+    {
      "id": "okuharima-harumachikogarete",
      "name": "Okuharima \"Harumachikogarete\"",
      "category": "sake",
      "sub": "junmai-ginjo",
      "shell": "sake-black",
      "label": "img/labels/okuharima-harumachikogarete.webp"
-    },
-    {
-     "id": "nabeshima-blossoms-moon",
-     "name": "Nabeshima Blossoms Moon",
-     "category": "sake",
-     "sub": "junmai-ginjo",
-     "shell": "sake-black",
-     "label": "img/labels/nabeshima-blossoms-moon.webp"
-    },
-    {
-     "id": "mizubasho-junmai-ginjo-sparkling-dry",
-     "name": "Mizubasho Junmai Ginjo Sparkling Dry",
-     "category": "sake",
-     "sub": "junmai-ginjo",
-     "shell": "sake-skyblue",
-     "label": "img/labels/mizubasho-junmai-ginjo-sparkling-dry.webp"
     }
    ],
    "summer": [
@@ -4954,20 +4954,20 @@
      "label": "img/labels/odayaka-kimoto-junmai-hiyaoroshi.webp"
     },
     {
-     "id": "umakara-mansaku-hiyaoroshi",
-     "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
-     "category": "sake",
-     "sub": "tokubetsu-junmai",
-     "shell": "sake-green",
-     "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
-    },
-    {
      "id": "izumibashi-aki-tombo-omachi-kimoto-junmai",
      "name": "Izumibashi “Aki Tombo” (Red Dragonfly) Omachi Kimoto Junmai",
      "category": "sake",
      "sub": "junmai",
      "shell": "sake-brown",
      "label": "img/labels/izumibashi-aki-tombo-omachi-kimoto-junmai.webp"
+    },
+    {
+     "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
+     "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+     "category": "sake",
+     "sub": "junmai-ginjo",
+     "shell": "sake-green",
+     "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
     },
     {
      "id": "swanlake-amber-swan-ale",
@@ -4986,12 +4986,12 @@
      "label": null
     },
     {
-     "id": "mizubasho-akisake-junmai-ginjo-hiyaoroshi",
-     "name": "Mizubasho Akisake Junmai Ginjo Hiyaoroshi",
+     "id": "umakara-mansaku-hiyaoroshi",
+     "name": "Umakara Mansaku Hiyaoroshi Tokubetsu Junmai",
      "category": "sake",
-     "sub": "junmai-ginjo",
+     "sub": "tokubetsu-junmai",
      "shell": "sake-green",
-     "label": "img/labels/mizubasho-akisake-junmai-ginjo-hiyaoroshi.webp"
+     "label": "img/labels/umakara-mansaku-hiyaoroshi.webp"
     },
     {
      "id": "hagi-no-tsuru-betsu-shikomi",
